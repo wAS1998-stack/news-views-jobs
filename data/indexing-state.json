@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-11-28",
   "tz": "PT",
-  "used": 112,
+  "used": 116,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -13536,5 +13536,21 @@
  "https://news-views.in/jobs/nluj-professor-associate-professor-more-2026/": {
   "sentAt": "2026-11-28T21:20:23.235Z",
   "hash": "703f97ef1f2b"
+ },
+ "https://news-views.in/jobs/aiims-jammu-superintending-engineer-assistant-2027/": {
+  "sentAt": "2026-11-28T23:22:16.458Z",
+  "hash": "ccaf2ebb8430"
+ },
+ "https://news-views.in/jobs/gbu-junior-research-fellow-jrf-2026/": {
+  "sentAt": "2026-11-28T23:22:16.717Z",
+  "hash": "68d7577a79fd"
+ },
+ "https://news-views.in/jobs/iit-mandi-jrf-scee-2026/": {
+  "sentAt": "2026-11-28T23:22:16.978Z",
+  "hash": "7c74e4621e8d"
+ },
+ "https://news-views.in/jobs/vnmkv-course-teacher-2026/": {
+  "sentAt": "2026-11-28T23:22:17.228Z",
+  "hash": "aa160ae22827"
  }
 }
