@@ -1,8 +1,8 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "runs": {},
   "fetch": {
-    "at": "2026-11-28T18:07:15.165Z",
+    "at": "2026-11-28T18:47:24.595Z",
     "integrations": {
       "ai": "OpenAI (gpt-4o-mini)",
       "googleIndexing": true,
@@ -75,27 +75,27 @@
   },
   "note": "Written by the automation after each step so run health can be checked without opening Actions logs.",
   "watch": {
-    "at": "2026-11-28T18:07:43.067Z",
+    "at": "2026-11-28T18:47:52.879Z",
     "aiStatus": "ok (0 calls; ₹7.8 of ₹10 used in the last 24 h)",
     "sources": 59,
-    "healthy": 22,
+    "healthy": 23,
     "newLinks": 0,
     "publishedJobs": 0,
     "publishedUpdates": 0,
     "skipped": [],
     "sources_health": {
       "nvs": "paused (fails 204, geo-blocked)",
-      "ssc": "6 links, 0 new via news-views.in",
+      "rbi": "15 links, 0 new via direct",
       "aiims": "paused (fails 127)",
       "army": "paused (fails 204, geo-blocked)",
       "navy": "paused (fails 204, geo-blocked)",
       "iaf-agniveer": "paused (fails 204, geo-blocked)",
       "rrb-portal": "paused (fails 200, geo-blocked)",
-      "rbi": "15 links, 0 new via direct",
+      "ssc": "6 links, 0 new via news-views.in",
       "ncs": "paused (fails 127)",
+      "ibps": "9 links, 0 new via news-views.in",
       "indiapost-gds": "142 links, 0 new via news-views.in",
-      "ctet": "6 links, 0 new via news-views.in",
-      "upsc": "4 links, 0 new via news-views.in",
+      "nta": "1 links, 0 new via news-views.in",
       "mppsc": "paused (fails 124, geo-blocked)",
       "mpsc": "paused (fails 204)",
       "dsssb": "5 links, 0 new via news-views.in",
@@ -107,10 +107,10 @@
       "hpsc": "paused (fails 204, geo-blocked)",
       "hppsc": "paused (fails 204, geo-blocked)",
       "ukpsc": "paused (fails 204, geo-blocked)",
-      "tgpsc": "3 links, 0 new via news-views.in",
+      "ctet": "6 links, 0 new via news-views.in",
       "cgpsc": "paused (fails 204, geo-blocked)",
       "gpsc": "paused (fails 204, geo-blocked)",
-      "bpsc": "5 links, 0 new via news-views.in",
+      "uppsc": "1 links, 0 new via news-views.in",
       "ppsc": "paused (fails 204, geo-blocked)",
       "apsc": "paused (fails 22, geo-blocked)",
       "jkpsc": "paused (fails 204, geo-blocked)",
@@ -118,9 +118,9 @@
       "upsssc": "paused (fails 28, geo-blocked)",
       "rssb": "paused (fails 204, geo-blocked)",
       "esb-mp": "paused (fails 204, geo-blocked)",
-      "nta": "1 links, 0 new via news-views.in",
-      "uppsc": "1 links, 0 new via news-views.in",
-      "tnpsc": "35 links, 0 new via news-views.in",
+      "tgpsc": "3 links, 0 new via news-views.in",
+      "bpsc": "5 links, 0 new via news-views.in",
+      "upsc": "4 links, 0 new via news-views.in",
       "jssc": "paused (fails 204, geo-blocked)",
       "osssc": "paused (fails 127, geo-blocked)",
       "gsssb": "paused (fails 204, geo-blocked)",
@@ -128,21 +128,21 @@
       "hprca": "paused (fails 204, geo-blocked)",
       "jkssb": "paused (fails 18, geo-blocked)",
       "kea": "paused (fails 204, geo-blocked)",
-      "jpsc": "47 links, 0 new via news-views.in",
-      "dsssb2": "paused (fails 204, geo-blocked)",
-      "ibps": "9 links, 0 new via news-views.in",
       "hssc": "9 links, 0 new via direct",
+      "dsssb2": "paused (fails 204, geo-blocked)",
       "uksssc": "26 links, 0 new via direct",
+      "tnpsc": "35 links, 0 new via news-views.in",
+      "bssc": "793 links, 0 new via news-views.in",
       "tnusrb": "paused (fails 204, geo-blocked)",
       "tslprb": "paused (fails 204, geo-blocked)",
       "slprb-ap": "paused (fails 204, geo-blocked)",
-      "keralapsc": "6 links, 0 new via news-views.in",
-      "bssc": "793 links, 0 new via news-views.in",
+      "jpsc": "47 links, 0 new via news-views.in",
       "uppbpb": "5 links, 0 new via direct",
       "wbssc": "13 links, 0 new via direct",
-      "bpssc": "209 links, 0 new via news-views.in",
       "csbc": "195 links, 0 new via news-views.in",
-      "rpsc": "0 notice links (fails 1)"
+      "keralapsc": "6 links, 0 new via news-views.in",
+      "bpssc": "209 links, 0 new via news-views.in",
+      "rpsc": "182 links, 0 new via news-views.in"
     },
     "log": [
       "Watch: 59 official sources | AI OpenAI (gpt-4o-mini) | pdf on | max publish 25",
@@ -150,104 +150,20 @@
     ]
   },
   "apply": {
-    "at": "2026-11-28T18:07:43.679Z",
+    "at": "2026-11-28T18:49:10.164Z",
     "ok": true,
     "aiStatus": "ok (0 calls; ₹7.8 of ₹10 used in the last 24 h)",
-    "checked": 0,
+    "checked": 4,
     "found": 0,
-    "due": 0,
-    "cands": 0,
+    "due": 4,
+    "cands": 2,
     "passed": 0,
     "jobsWithCands": 0,
     "careers": 0,
     "log": [
-      "apply-links: checked 0, found 0 real application pages (0 due, pdf reader on)",
-      "  candidates seen 0, passed the rules 0 (in 0 jobs); recruitment pages found: 0"
-    ]
-  },
-  "notify": {
-    "at": "2026-11-28T16:55:20.444Z",
-    "ok": true,
-    "websub": 204,
-    "sitemap-latest.xml": 204,
-    "news-sitemap.xml": 204,
-    "feed.xml": 204,
-    "log": [
-      "notify-search: {\"websub\":204,\"sitemap-latest.xml\":204,\"news-sitemap.xml\":204,\"feed.xml\":204}"
-    ]
-  },
-  "indexing-api": {
-    "at": "2026-11-28T16:55:23.324Z",
-    "ok": true,
-    "submitted": 9,
-    "failed": 0,
-    "limited": false,
-    "kept": 4,
-    "usedToday": 108,
-    "log": [
-      "Indexing API: 9 to send (9 updated, 0 deleted); 99/200 used in Google's day 2026-11-28 (Pacific).",
-      "Indexing API: sent 9."
-    ]
-  },
-  "push": {
-    "at": "2026-11-28T16:55:57.189Z",
-    "ok": true,
-    "sent": 0,
-    "quiet": true,
-    "log": [
-      "push-notify: nothing new to send (quiet hours)."
-    ]
-  },
-  "enrich": {
-    "at": "2026-11-28T18:07:46.517Z",
-    "ai": "OpenAI (gpt-4o-mini)",
-    "factsRead": 0,
-    "factsPending": 0,
-    "linksFixed": 0,
-    "linksPending": 0,
-    "updatesEnriched": 0,
-    "updatesPending": 0,
-    "contentWritten": 0,
-    "contentPending": 217,
-    "hindiJobsPending": 222,
-    "hindiUpdatesPending": 44,
-    "searchFaqPages": 0,
-    "opportunities": 7,
-    "aiStatus": "paused: AI budget: upkeep wait (₹7.8 of ₹10 used in the last 24 hours; new notices come first)",
-    "log": [
-      "Enrich/facts: 0 job(s) without the notice's facts | doing up to 40",
-      "Enrich/links: 1 job(s) still link to the source blog | doing up to 25",
-      "  - no official link found on source: MPESB Group 2 (Sub Group 1) Recruitment 2026",
-      "Enrich/updates: 0 thin update(s) | doing up to 15",
-      "Enrich/content: 222 job(s) on template content | doing up to 5",
-      "  (AI budget: upkeep wait (₹7.8 of ₹10 used in the last 24 hours; new notices come first) — the work is kept for a later run)",
-      "Enrich/hindi: 222 job(s) without Hindi | doing up to 25"
-    ]
-  },
-  "news": {
-    "at": "2026-11-28T18:07:47.121Z",
-    "ai": "OpenAI",
-    "aiStatus": "ok (0 calls; ₹7.8 of ₹10 used in the last 24 h)",
-    "published": 0,
-    "quizzes": 0,
-    "existing": 400,
-    "feeds": {},
-    "log": [
-      "News: AI OpenAI (gpt-4o-mini) | feeds 1 | min words 300 | existing 400",
-      "  current affairs for today already exists."
-    ]
-  },
-  "gsc": {
-    "at": "2026-11-28T00:04:30.138Z",
-    "ok": true,
-    "property": "https://news-views.in/",
-    "clicks28d": 24,
-    "impressions28d": 676,
-    "pages": 87,
-    "opportunities": 7,
-    "sitemap": 204,
-    "log": [
-      "GSC: property https://news-views.in/ | sitemap submit HTTP 204"
+      "Warning: TT: undefined function: 21",
+      "apply-links: checked 4, found 0 real application pages (4 due, pdf reader on)",
+      "  candidates seen 2, passed the rules 0 (in 0 jobs); recruitment pages found: 0"
     ]
   }
 }
