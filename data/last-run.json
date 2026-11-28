@@ -166,7 +166,7 @@
     ]
   },
   "notify": {
-    "at": "2026-11-28T14:55:47.283Z",
+    "at": "2026-11-28T16:55:20.444Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -177,24 +177,25 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-11-28T14:55:50.891Z",
+    "at": "2026-11-28T16:55:23.324Z",
     "ok": true,
-    "submitted": 13,
+    "submitted": 9,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 99,
+    "usedToday": 108,
     "log": [
-      "Indexing API: 13 to send (13 updated, 0 deleted); 86/200 used in Google's day 2026-11-28 (Pacific).",
-      "Indexing API: sent 13."
+      "Indexing API: 9 to send (9 updated, 0 deleted); 99/200 used in Google's day 2026-11-28 (Pacific).",
+      "Indexing API: sent 9."
     ]
   },
   "push": {
-    "at": "2026-11-28T14:56:44.280Z",
+    "at": "2026-11-28T16:55:57.189Z",
     "ok": true,
-    "sent": 98,
+    "sent": 0,
+    "quiet": true,
     "log": [
-      "push-notify: 98 sent\n  job district-court-jharsuguda-persons-on-daily-2026 en ['s-odisha' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job district-court-jharsuguda-persons-on-daily-2026 hi ['s-odisha' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  follow o-ibps ibp"
+      "push-notify: nothing new to send (quiet hours)."
     ]
   },
   "enrich": {
