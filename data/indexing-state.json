@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-11-28",
   "tz": "PT",
-  "used": 108,
+  "used": 109,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -13520,5 +13520,9 @@
  "https://news-views.in/jobs/rhfl-technical-manager-2026/": {
   "sentAt": "2026-11-28T16:55:23.201Z",
   "hash": "56bedd65feb1"
+ },
+ "https://news-views.in/jobs/gmrc-joint-general-manager-manager-more-2026/": {
+  "sentAt": "2026-11-28T18:55:38.099Z",
+  "hash": "0cda13a049d4"
  }
 }
