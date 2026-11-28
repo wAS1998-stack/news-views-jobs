@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-11-28",
   "tz": "PT",
-  "used": 109,
+  "used": 112,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -13524,5 +13524,17 @@
  "https://news-views.in/jobs/gmrc-joint-general-manager-manager-more-2026/": {
   "sentAt": "2026-11-28T18:55:38.099Z",
   "hash": "0cda13a049d4"
+ },
+ "https://news-views.in/jobs/mmmut-junior-research-fellow-2026/": {
+  "sentAt": "2026-11-28T21:20:22.752Z",
+  "hash": "2020bc476807"
+ },
+ "https://news-views.in/jobs/niscpr-walkin-project-associate-project-scientist-2026/": {
+  "sentAt": "2026-11-28T21:20:22.991Z",
+  "hash": "e987202a8e92"
+ },
+ "https://news-views.in/jobs/nluj-professor-associate-professor-more-2026/": {
+  "sentAt": "2026-11-28T21:20:23.235Z",
+  "hash": "703f97ef1f2b"
  }
 }
