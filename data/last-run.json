@@ -168,7 +168,7 @@
     ]
   },
   "notify": {
-    "at": "2026-11-29T04:10:43.935Z",
+    "at": "2026-11-29T06:11:36.543Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -179,7 +179,7 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-11-29T04:10:44.374Z",
+    "at": "2026-11-29T06:11:37.165Z",
     "ok": true,
     "submitted": 0,
     "budgetLeft": 84,
@@ -191,11 +191,11 @@
     ]
   },
   "push": {
-    "at": "2026-11-29T04:10:56.374Z",
+    "at": "2026-11-29T06:11:39.284Z",
     "ok": true,
-    "sent": 42,
+    "sent": 2,
     "log": [
-      "push-notify: 42 sent\n  job district-court-nalanda-clerk-stenographer-peon-2026 en [('s-bihar' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job district-court-nalanda-clerk-stenographer-peon-2026 hi [('s-bihar' in topics || 's-any' in topics) && 'q-graduate' in"
+      "push-notify: 2 sent\n  job coenstds-winter-internship-program-2026 en ['s-central' in topics && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job coenstds-winter-internship-program-2026 hi ['s-central' in topics && 'q-post-graduate' in topics && 'l-hi' in topics]: ok"
     ]
   },
   "enrich": {
