@@ -166,7 +166,7 @@
     ]
   },
   "notify": {
-    "at": "2026-11-29T08:16:21.435Z",
+    "at": "2026-11-29T10:17:55.524Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -177,24 +177,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-11-29T08:16:23.387Z",
+    "at": "2026-11-29T10:17:56.017Z",
     "ok": true,
-    "submitted": 5,
-    "failed": 0,
-    "limited": false,
-    "kept": 4,
+    "submitted": 0,
+    "budgetLeft": 195,
     "usedToday": 5,
+    "kept": 4,
+    "quotaDay": "2026-11-29",
     "log": [
-      "Indexing API: 5 to send (5 updated, 0 deleted); 0/200 used in Google's day 2026-11-29 (Pacific).",
-      "Indexing API: sent 5."
+      "Indexing API: 0 to send (0 updated, 0 deleted); 5/200 used in Google's day 2026-11-29 (Pacific)."
     ]
   },
   "push": {
-    "at": "2026-11-29T08:16:44.478Z",
+    "at": "2026-11-29T10:17:56.931Z",
     "ok": true,
-    "sent": 4,
+    "sent": 0,
+    "quiet": false,
     "log": [
-      "push-notify: 4 sent\n  follow o-dpo-raebareli district-programme-officer-raebareli-anganwadi-sahayika-2026 en: ok\n  follow o-dpo-raebareli district-programme-officer-raebareli-anganwadi-sahayika-2026 hi: ok\n  follow o-dpo-amroha district-programme-officer-amroha-anganwadi-sahayika-2026 en: ok\n  follo"
+      "push-notify: nothing new to send."
     ]
   },
   "enrich": {
