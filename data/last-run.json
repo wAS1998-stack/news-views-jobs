@@ -166,7 +166,7 @@
     ]
   },
   "notify": {
-    "at": "2026-11-28T23:22:15.489Z",
+    "at": "2026-11-29T02:02:03.274Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -177,25 +177,23 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-11-28T23:22:17.351Z",
+    "at": "2026-11-29T02:02:03.731Z",
     "ok": true,
-    "submitted": 4,
-    "failed": 0,
-    "limited": false,
-    "kept": 4,
+    "submitted": 0,
+    "budgetLeft": 84,
     "usedToday": 116,
+    "kept": 4,
+    "quotaDay": "2026-11-28",
     "log": [
-      "Indexing API: 4 to send (4 updated, 0 deleted); 112/200 used in Google's day 2026-11-28 (Pacific).",
-      "Indexing API: sent 4."
+      "Indexing API: 0 to send (0 updated, 0 deleted); 116/200 used in Google's day 2026-11-28 (Pacific)."
     ]
   },
   "push": {
-    "at": "2026-11-28T23:22:33.118Z",
+    "at": "2026-11-29T02:02:32.031Z",
     "ok": true,
-    "sent": 0,
-    "quiet": true,
+    "sent": 122,
     "log": [
-      "push-notify: nothing new to send (quiet hours)."
+      "push-notify: 122 sent\n  job greater-chennai-corporation-out-medical-officer-2026 en [('s-tamil-nadu' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job greater-chennai-corporation-out-medical-officer-2026 hi [('s-tamil-nadu' in topics || 's-any' in topics) && 'q"
     ]
   },
   "enrich": {
