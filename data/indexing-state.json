@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-11-29",
   "tz": "PT",
-  "used": 5,
+  "used": 6,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -13572,5 +13572,9 @@
  "https://news-views.in/jobs/district-programme-officer-sultanpur-anganwadi-sahayika-2026/": {
   "sentAt": "2026-11-29T08:16:23.264Z",
   "hash": "b27995194784"
+ },
+ "https://news-views.in/jobs/fire-department-fireman-fire-safety-2026/": {
+  "sentAt": "2026-11-29T12:26:31.939Z",
+  "hash": "0024ae4e0431"
  }
 }
