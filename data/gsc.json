@@ -1,20 +1,15 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "property": "https://news-views.in/",
  "range": [
-  "2026-10-30",
-  "2026-11-26"
+  "2026-10-31",
+  "2026-11-27"
  ],
  "totals": {
-  "clicks": 24,
-  "impressions": 676
+  "clicks": 20,
+  "impressions": 692
  },
  "daily": [
-  {
-   "date": "2026-10-30",
-   "clicks": 5,
-   "impressions": 28
-  },
   {
    "date": "2026-10-31",
    "clicks": 5,
@@ -149,6 +144,11 @@
    "date": "2026-11-26",
    "clicks": 0,
    "impressions": 44
+  },
+  {
+   "date": "2026-11-27",
+   "clicks": 1,
+   "impressions": 44
   }
  ],
  "home": {
@@ -160,19 +160,12 @@
  },
  "brand": {
   "range": [
-   "2026-08-29",
-   "2026-11-26"
+   "2026-08-30",
+   "2026-11-27"
   ],
   "rows": []
  },
  "topPages": [
-  {
-   "page": "/jobs/cmrl-manager-assistant-manager-more-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "clicks": 6,
-   "impressions": 19,
-   "ctr": 31.58,
-   "position": 2.3
-  },
   {
    "page": "/jobs/dcpu-chennai-south-legal-cum-probation-2026/",
    "clicks": 4,
@@ -188,11 +181,11 @@
    "position": 4.4
   },
   {
-   "page": "/jobs/district-panchayat-kondagaon-accountant-program-officer-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "page": "/jobs/cmrl-manager-assistant-manager-more-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 2,
-   "impressions": 4,
-   "ctr": 50,
-   "position": 2
+   "impressions": 8,
+   "ctr": 25,
+   "position": 2.6
   },
   {
    "page": "/jobs/iocl-trade-apprentice-technician-apprentice-more-2026/",
@@ -200,6 +193,20 @@
    "impressions": 113,
    "ctr": 1.77,
    "position": 4.5
+  },
+  {
+   "page": "/jobs/jhdc-latehar-rural-home-guard-urban-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "clicks": 2,
+   "impressions": 99,
+   "ctr": 2.02,
+   "position": 3
+  },
+  {
+   "page": "/jobs/district-panchayat-kondagaon-accountant-program-officer-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "clicks": 1,
+   "impressions": 2,
+   "ctr": 50,
+   "position": 2
   },
   {
    "page": "/jobs/esic-hospital-tiruppur-walkin-specialist-senior-2026/",
@@ -221,13 +228,6 @@
    "impressions": 6,
    "ctr": 16.67,
    "position": 3.7
-  },
-  {
-   "page": "/jobs/jhdc-latehar-rural-home-guard-urban-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "clicks": 1,
-   "impressions": 88,
-   "ctr": 1.14,
-   "position": 3
   },
   {
    "page": "/jobs/rajasthan-safai-karamchari-2026/",
@@ -270,13 +270,6 @@
    "impressions": 4,
    "ctr": 0,
    "position": 8
-  },
-  {
-   "page": "/guides/how-to-prepare-ssc-cgl/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 68
   },
   {
    "page": "/hi/",
@@ -370,13 +363,6 @@
    "position": 4
   },
   {
-   "page": "/jobs/bpsc-auditor-mains-2026/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 9
-  },
-  {
    "page": "/jobs/central-railway-act-apprentice-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
    "impressions": 1,
@@ -414,7 +400,7 @@
   {
    "page": "/jobs/esic-hospital-tiruppur-walkin-specialist-senior-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 4,
    "ctr": 0,
    "position": 3
   },
@@ -456,16 +442,16 @@
   {
    "page": "/jobs/igntu-junior-research-fellow-project-fellow-2026/",
    "clicks": 0,
-   "impressions": 47,
+   "impressions": 53,
    "ctr": 0,
    "position": 3.2
   },
   {
    "page": "/jobs/iit-delhi-walkin-senior-project-engineer-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
-   "impressions": 10,
+   "impressions": 8,
    "ctr": 0,
-   "position": 3.8
+   "position": 4
   },
   {
    "page": "/jobs/iit-indore-senior-research-fellow-walkin-2026/",
@@ -477,9 +463,9 @@
   {
    "page": "/jobs/income-tax-delhi-sports-quota-mts-2026/",
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 6,
    "ctr": 0,
-   "position": 4.9
+   "position": 5.5
   },
   {
    "page": "/jobs/indian-army-tgc-out-lieutenant-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
@@ -503,6 +489,13 @@
    "position": 3
   },
   {
+   "page": "/jobs/jipmer-project-research-scientist-iii-walkin-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
    "page": "/jobs/jrhms-specialist-medical-officer-out-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
    "impressions": 1,
@@ -515,6 +508,13 @@
    "impressions": 1,
    "ctr": 0,
    "position": 5
+  },
+  {
+   "page": "/jobs/maids-dental-hygienist-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 3.8
   }
  ],
  "topQueries": [
@@ -540,13 +540,6 @@
    "position": 2
   },
   {
-   "query": "chennai metro rail limited job vacancy",
-   "clicks": 1,
-   "impressions": 1,
-   "ctr": 100,
-   "position": 2
-  },
-  {
    "query": "jharkhand government jobs",
    "clicks": 1,
    "impressions": 3,
@@ -554,11 +547,11 @@
    "position": 3
   },
   {
-   "query": "job",
+   "query": "jharkhand government jobs vacancy 2026",
    "clicks": 1,
-   "impressions": 2,
-   "ctr": 50,
-   "position": 2
+   "impressions": 13,
+   "ctr": 7.69,
+   "position": 3
   },
   {
    "query": "2026 vacancy government",
@@ -687,20 +680,6 @@
    "position": 2
   },
   {
-   "query": "company secretary vacancy in government sector",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 5
-  },
-  {
-   "query": "contractual government jobs in delhi",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 5
-  },
-  {
    "query": "court master salary",
    "clicks": 0,
    "impressions": 1,
@@ -759,9 +738,9 @@
   {
    "query": "dgafms group c cut off",
    "clicks": 0,
-   "impressions": 8,
+   "impressions": 9,
    "ctr": 0,
-   "position": 53.4
+   "position": 52.6
   },
   {
    "query": "esic hospital job vacancy 2026",
@@ -850,7 +829,7 @@
   {
    "query": "free job alert jharkhand",
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 10,
    "ctr": 0,
    "position": 3
   },
@@ -885,7 +864,7 @@
   {
    "query": "freejobalert jharkhand",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
    "position": 3
   },
@@ -960,6 +939,13 @@
    "position": 4
   },
   {
+   "query": "homeguard job vacancy",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
    "query": "ibps rrb po exam date",
    "clicks": 0,
    "impressions": 1,
@@ -976,14 +962,14 @@
   {
    "query": "igntu recruitment",
    "clicks": 0,
-   "impressions": 19,
+   "impressions": 21,
    "ctr": 0,
-   "position": 3.1
+   "position": 3
   },
   {
    "query": "igntu recruitment 2026",
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 8,
    "ctr": 0,
    "position": 3.9
   },
@@ -1065,13 +1051,6 @@
    "position": 3
   },
   {
-   "query": "jharkhand government jobs vacancy 2026",
-   "clicks": 0,
-   "impressions": 10,
-   "ctr": 0,
-   "position": 3
-  },
-  {
    "query": "jharkhand government jobs vacancy 2026 pdf",
    "clicks": 0,
    "impressions": 1,
@@ -1114,6 +1093,13 @@
    "position": 3
   },
   {
+   "query": "jharkhand recruitment 2026",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
    "query": "jharkhand sarkari job",
    "clicks": 0,
    "impressions": 1,
@@ -1135,6 +1121,13 @@
    "position": 3
   },
   {
+   "query": "jipmer recruitment 2026",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
    "query": "job alert 2026",
    "clicks": 0,
    "impressions": 1,
@@ -1144,7 +1137,7 @@
   {
    "query": "job alert jharkhand",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 7,
    "ctr": 0,
    "position": 3
   },
@@ -1213,6 +1206,13 @@
   },
   {
    "query": "manipur police constable notification",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 80
+  },
+  {
+   "query": "manipur police constable result",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
@@ -1309,6 +1309,40 @@
    ]
   },
   {
+   "page": "/jobs/niepmd-ear-mould-technician-assistant-professor-2026/",
+   "clicks": 0,
+   "impressions": 33,
+   "ctr": 0,
+   "position": 6.2,
+   "queries": [
+    {
+     "q": "niepmd recruitment 2026",
+     "impressions": 13,
+     "position": 6.1
+    },
+    {
+     "q": "niepmd recruitment",
+     "impressions": 10,
+     "position": 5.5
+    },
+    {
+     "q": "niepmd chennai recruitment 2026",
+     "impressions": 6,
+     "position": 6.8
+    },
+    {
+     "q": "niepmd vacancy 2026",
+     "impressions": 2,
+     "position": 5
+    },
+    {
+     "q": "niepmd job vacancy",
+     "impressions": 1,
+     "position": 13
+    }
+   ]
+  },
+  {
    "page": "/",
    "clicks": 0,
    "impressions": 26,
@@ -1336,45 +1370,6 @@
    ]
   },
   {
-   "page": "/jobs/maids-dental-hygienist-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "clicks": 0,
-   "impressions": 11,
-   "ctr": 0,
-   "position": 4,
-   "queries": [
-    {
-     "q": "company secretary vacancy in government sector",
-     "impressions": 1,
-     "position": 5
-    },
-    {
-     "q": "contractual government jobs in delhi",
-     "impressions": 1,
-     "position": 5
-    },
-    {
-     "q": "delhi srship vacancy",
-     "impressions": 1,
-     "position": 4
-    },
-    {
-     "q": "dental hygienist job vacancy",
-     "impressions": 1,
-     "position": 4
-    },
-    {
-     "q": "dental job vacancy near me",
-     "impressions": 1,
-     "position": 4
-    },
-    {
-     "q": "dentist vacancy near me",
-     "impressions": 1,
-     "position": 2
-    }
-   ]
-  },
-  {
    "page": "/jobs/esic-hospital-peenya-walkin-senior-resident-2026/",
    "clicks": 0,
    "impressions": 10,
@@ -1397,35 +1392,6 @@
      "position": 8
     }
    ]
-  },
-  {
-   "page": "/jobs/niepmd-ear-mould-technician-assistant-professor-2026/",
-   "clicks": 0,
-   "impressions": 10,
-   "ctr": 0,
-   "position": 5.7,
-   "queries": [
-    {
-     "q": "niepmd recruitment 2026",
-     "impressions": 4,
-     "position": 5.8
-    },
-    {
-     "q": "niepmd chennai recruitment 2026",
-     "impressions": 3,
-     "position": 6.3
-    },
-    {
-     "q": "niepmd vacancy 2026",
-     "impressions": 2,
-     "position": 5
-    },
-    {
-     "q": "niepmd recruitment",
-     "impressions": 1,
-     "position": 5
-    }
-   ]
   }
  ],
  "lowCtr": [
@@ -1437,11 +1403,11 @@
    "position": 4.5
   },
   {
-   "page": "/jobs/jhdc-latehar-rural-home-guard-urban-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "clicks": 1,
-   "impressions": 88,
-   "ctr": 1.14,
-   "position": 3
+   "page": "/jobs/igntu-junior-research-fellow-project-fellow-2026/",
+   "clicks": 0,
+   "impressions": 53,
+   "ctr": 0,
+   "position": 3.2
   }
  ]
 }
