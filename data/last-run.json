@@ -166,7 +166,7 @@
     ]
   },
   "notify": {
-    "at": "2026-11-29T02:02:03.274Z",
+    "at": "2026-11-29T04:10:43.935Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -177,7 +177,7 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-11-29T02:02:03.731Z",
+    "at": "2026-11-29T04:10:44.374Z",
     "ok": true,
     "submitted": 0,
     "budgetLeft": 84,
@@ -189,11 +189,11 @@
     ]
   },
   "push": {
-    "at": "2026-11-29T02:02:32.031Z",
+    "at": "2026-11-29T04:10:56.374Z",
     "ok": true,
-    "sent": 122,
+    "sent": 42,
     "log": [
-      "push-notify: 122 sent\n  job greater-chennai-corporation-out-medical-officer-2026 en [('s-tamil-nadu' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job greater-chennai-corporation-out-medical-officer-2026 hi [('s-tamil-nadu' in topics || 's-any' in topics) && 'q"
+      "push-notify: 42 sent\n  job district-court-nalanda-clerk-stenographer-peon-2026 en [('s-bihar' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job district-court-nalanda-clerk-stenographer-peon-2026 hi [('s-bihar' in topics || 's-any' in topics) && 'q-graduate' in"
     ]
   },
   "enrich": {
