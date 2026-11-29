@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-11-29",
   "tz": "PT",
-  "used": 6,
+  "used": 8,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -13576,5 +13576,13 @@
  "https://news-views.in/jobs/fire-department-fireman-fire-safety-2026/": {
   "sentAt": "2026-11-29T12:26:31.939Z",
   "hash": "0024ae4e0431"
+ },
+ "https://news-views.in/jobs/dlsa-sirohi-para-legal-volunteers-2026/": {
+  "sentAt": "2026-11-29T15:43:44.380Z",
+  "hash": "835b6a059f52"
+ },
+ "https://news-views.in/jobs/iit-kharagpur-research-associate-analytics-2026/": {
+  "sentAt": "2026-11-29T15:43:44.618Z",
+  "hash": "f45a735cfb89"
  }
 }

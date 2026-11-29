@@ -167,7 +167,7 @@
     ]
   },
   "notify": {
-    "at": "2026-11-29T14:29:14.353Z",
+    "at": "2026-11-29T15:43:43.510Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -178,23 +178,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-11-29T14:29:14.971Z",
+    "at": "2026-11-29T15:43:44.740Z",
     "ok": true,
-    "submitted": 0,
-    "budgetLeft": 194,
-    "usedToday": 6,
+    "submitted": 2,
+    "failed": 0,
+    "limited": false,
     "kept": 4,
-    "quotaDay": "2026-11-29",
+    "usedToday": 8,
     "log": [
-      "Indexing API: 0 to send (0 updated, 0 deleted); 6/200 used in Google's day 2026-11-29 (Pacific)."
+      "Indexing API: 2 to send (2 updated, 0 deleted); 6/200 used in Google's day 2026-11-29 (Pacific).",
+      "Indexing API: sent 2."
     ]
   },
   "push": {
-    "at": "2026-11-29T14:29:29.099Z",
+    "at": "2026-11-29T15:44:03.550Z",
     "ok": true,
-    "sent": 62,
+    "sent": 12,
     "log": [
-      "push-notify: 62 sent\n  digest s-any en (12): ok\n  digest s-any hi (12): ok\n  digest: 31 audiences"
+      "push-notify: 12 sent\n  job dlsa-sirohi-para-legal-volunteers-2026 en ['s-rajasthan' in topics && 'q-10th-pass' in topics && 'l-en' in topics]: ok\n  job dlsa-sirohi-para-legal-volunteers-2026 hi ['s-rajasthan' in topics && 'q-10th-pass' in topics && 'l-hi' in topics]: ok\n  update rpsc-ras-pre-exam-ci"
     ]
   },
   "enrich": {
