@@ -1,8 +1,8 @@
 {
  "_day": {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "tz": "PT",
-  "used": 116,
+  "used": 5,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -13552,5 +13552,25 @@
  "https://news-views.in/jobs/vnmkv-course-teacher-2026/": {
   "sentAt": "2026-11-28T23:22:17.228Z",
   "hash": "aa160ae22827"
+ },
+ "https://news-views.in/jobs/district-programme-officer-amroha-anganwadi-sahayika-2026/": {
+  "sentAt": "2026-11-29T08:16:22.409Z",
+  "hash": "f7f2296870cb"
+ },
+ "https://news-views.in/jobs/district-programme-officer-jhansi-anganwadi-sahayika-2026/": {
+  "sentAt": "2026-11-29T08:16:22.634Z",
+  "hash": "21278ec2a904"
+ },
+ "https://news-views.in/jobs/district-programme-officer-pratapgarh-anganwadi-2026/": {
+  "sentAt": "2026-11-29T08:16:22.847Z",
+  "hash": "0a8f4e38a990"
+ },
+ "https://news-views.in/jobs/district-programme-officer-raebareli-anganwadi-sahayika-2026/": {
+  "sentAt": "2026-11-29T08:16:23.043Z",
+  "hash": "3a2fd741a32e"
+ },
+ "https://news-views.in/jobs/district-programme-officer-sultanpur-anganwadi-sahayika-2026/": {
+  "sentAt": "2026-11-29T08:16:23.264Z",
+  "hash": "b27995194784"
  }
 }

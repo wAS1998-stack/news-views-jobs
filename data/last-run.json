@@ -166,7 +166,7 @@
     ]
   },
   "notify": {
-    "at": "2026-11-29T06:11:36.543Z",
+    "at": "2026-11-29T08:16:21.435Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -177,23 +177,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-11-29T06:11:37.165Z",
+    "at": "2026-11-29T08:16:23.387Z",
     "ok": true,
-    "submitted": 0,
-    "budgetLeft": 84,
-    "usedToday": 116,
+    "submitted": 5,
+    "failed": 0,
+    "limited": false,
     "kept": 4,
-    "quotaDay": "2026-11-28",
+    "usedToday": 5,
     "log": [
-      "Indexing API: 0 to send (0 updated, 0 deleted); 116/200 used in Google's day 2026-11-28 (Pacific)."
+      "Indexing API: 5 to send (5 updated, 0 deleted); 0/200 used in Google's day 2026-11-29 (Pacific).",
+      "Indexing API: sent 5."
     ]
   },
   "push": {
-    "at": "2026-11-29T06:11:39.284Z",
+    "at": "2026-11-29T08:16:44.478Z",
     "ok": true,
-    "sent": 2,
+    "sent": 4,
     "log": [
-      "push-notify: 2 sent\n  job coenstds-winter-internship-program-2026 en ['s-central' in topics && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job coenstds-winter-internship-program-2026 hi ['s-central' in topics && 'q-post-graduate' in topics && 'l-hi' in topics]: ok"
+      "push-notify: 4 sent\n  follow o-dpo-raebareli district-programme-officer-raebareli-anganwadi-sahayika-2026 en: ok\n  follow o-dpo-raebareli district-programme-officer-raebareli-anganwadi-sahayika-2026 hi: ok\n  follow o-dpo-amroha district-programme-officer-amroha-anganwadi-sahayika-2026 en: ok\n  follo"
     ]
   },
   "enrich": {
