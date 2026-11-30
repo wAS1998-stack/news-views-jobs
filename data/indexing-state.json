@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-11-29",
   "tz": "PT",
-  "used": 13,
+  "used": 18,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -13600,5 +13600,25 @@
  "https://news-views.in/jobs/nrlm-karnataka-taluk-program-manager-svep-2026/": {
   "sentAt": "2026-11-30T05:06:15.469Z",
   "hash": "fbde8cf4bc12"
+ },
+ "https://news-views.in/jobs/gmc-mahabubnagar-walkin-junior-resident-professor-2026/": {
+  "sentAt": "2026-11-30T05:49:52.381Z",
+  "hash": "8fb79d2097ce"
+ },
+ "https://news-views.in/jobs/iiser-berhampur-faculty-professor-associate-assistant-2027/": {
+  "sentAt": "2026-11-30T05:49:52.636Z",
+  "hash": "55aa20a8b382"
+ },
+ "https://news-views.in/jobs/irde-paid-intern-2026/": {
+  "sentAt": "2026-11-30T05:49:52.894Z",
+  "hash": "12fe8000c70c"
+ },
+ "https://news-views.in/jobs/pspcl-lineman-2026/": {
+  "sentAt": "2026-11-30T05:49:53.153Z",
+  "hash": "3f5a250152f3"
+ },
+ "https://news-views.in/jobs/rrc-north-central-railway-scouts-guides-2026/": {
+  "sentAt": "2026-11-30T05:49:53.410Z",
+  "hash": "5852bdc36aca"
  }
 }
