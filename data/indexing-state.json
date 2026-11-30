@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-11-29",
   "tz": "PT",
-  "used": 8,
+  "used": 13,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -10207,7 +10207,9 @@
  },
  "https://news-views.in/jobs/govt-girls-2026/": {
   "sentAt": "2026-11-21T16:29:18.747Z",
-  "hash": "e9a021957f9b"
+  "hash": "e9a021957f9b",
+  "deleted": true,
+  "deletedAt": "2026-11-30T05:06:15.940Z"
  },
  "https://news-views.in/jobs/grsa-resource-person-2026/": {
   "sentAt": "2026-11-21T16:29:18.964Z",
@@ -13575,7 +13577,9 @@
  },
  "https://news-views.in/jobs/fire-department-fireman-fire-safety-2026/": {
   "sentAt": "2026-11-29T12:26:31.939Z",
-  "hash": "0024ae4e0431"
+  "hash": "0024ae4e0431",
+  "deleted": true,
+  "deletedAt": "2026-11-30T05:06:15.722Z"
  },
  "https://news-views.in/jobs/dlsa-sirohi-para-legal-volunteers-2026/": {
   "sentAt": "2026-11-29T15:43:44.380Z",
@@ -13584,5 +13588,17 @@
  "https://news-views.in/jobs/iit-kharagpur-research-associate-analytics-2026/": {
   "sentAt": "2026-11-29T15:43:44.618Z",
   "hash": "f45a735cfb89"
+ },
+ "https://news-views.in/jobs/nrlm-karnataka-cluster-supervisor-skill-2026/": {
+  "sentAt": "2026-11-30T05:06:14.963Z",
+  "hash": "9931f189c391"
+ },
+ "https://news-views.in/jobs/nrlm-karnataka-deo-mis-coordinator-2026/": {
+  "sentAt": "2026-11-30T05:06:15.211Z",
+  "hash": "31dad0670832"
+ },
+ "https://news-views.in/jobs/nrlm-karnataka-taluk-program-manager-svep-2026/": {
+  "sentAt": "2026-11-30T05:06:15.469Z",
+  "hash": "fbde8cf4bc12"
  }
 }
