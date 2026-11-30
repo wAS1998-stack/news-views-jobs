@@ -230,6 +230,8 @@ function buildHindi(ctx) {
     <li><a class="tool-card" href="/hi/tools/photo-resizer/"><b>फोटो और सिग्नेचर रिसाइज़र</b><span>SSC, IBPS, RRB फॉर्म के लिए सही साइज़ (20–50 KB) में फोटो बनाएं — बिना अपलोड।</span></a></li>
     <li><a class="tool-card" href="/hi/tools/age-calculator/"><b>आयु कैलकुलेटर</b><span>कट-ऑफ तिथि पर अपनी सटीक आयु और OBC/SC/ST छूट के साथ पात्रता जाँचें।</span></a></li>
     <li><a class="tool-card" href="/hi/tools/7th-pay-commission-salary-calculator/"><b>सैलरी कैलकुलेटर (7वां वेतन आयोग)</b><span>बेसिक, DA, HRA, TA और इन-हैंड सैलरी हर लेवल के लिए।</span></a></li>
+    <li><a class="tool-card" href="/hi/tools/kruti-dev-to-unicode/"><b>कृतिदेव से यूनिकोड कन्वर्टर</b><span>Kruti Dev 010 टेक्स्ट को मंगल (यूनिकोड) में और यूनिकोड को कृतिदेव में बदलें — बिना अपलोड।</span></a></li>
+    <li><a class="tool-card" href="/hi/tools/hindi-typing-test/"><b>हिंदी टाइपिंग टेस्ट</b><span>कृतिदेव / रेमिंगटन लेआउट पर स्किल टेस्ट का अभ्यास: नेट-ग्रॉस स्पीड और एक्यूरेसी।</span></a></li>
     <li><a class="tool-card" href="/quiz/"><b>डेली करंट अफेयर्स क्विज़</b><span>रोज़ 10 सवाल, उत्तर और व्याख्या के साथ।</span></a></li>
   </ul></section>
 </main>` + foot() });

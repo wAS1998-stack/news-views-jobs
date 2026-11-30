@@ -613,17 +613,22 @@ const NON_GOVT = new RegExp([
   "\\bpvt\\.? ?ltd\\b|\\bprivate limited\\b|\\(p\\) ?ltd\\b|\\bm\\/s\\.? |sbc exports|\\bdav (public school|college managing|cmc)|delhi public school|nilachal seva pratisthan|surjeet memorial college|muktisar institute of higher education|\\bngos?\\b|non[- ]governmental organi[sz]ation",
 ].join("|"), "i");
 const isNonGovt = (job = {}) => NON_GOVT.test(`${job.title || ""} | ${job.organization || ""}`);
-const JUNK_TITLE = /assignment abroad times|employment news(paper)? (pdf|this week)|rojgar samachar pdf|gulf times pdf|walk-?in (interview )?today|daily (job )?(update|digest)|\btop \d+ (\w+ ){0,3}(jobs?|vacanc\w*|recruitments?|notifications?|bharti)\b|jobs? (alert|digest) (today|this week)|weekly (jobs?|round-?up)|latest jobs? (today|list)|\bpdf today\b|newspaper pdf|latest (govt|government|sarkari) jobs? (on|for|of) \d|\b\d[\d,]*\+? (all india )?vacancies open\b|government jobs on \d{1,2}(st|nd|rd|th)? \w+ 20\d\d|\(\d[\d,]*\+ [^)]*vacanc|\b\d[\d,]*\+ vacancies\b|closing govt jobs|free ?job ?alert|latest (\w+ )?(vacancy )?notifications\s*$|^latest\b[^–—:]*\b(govt|government|sarkari|railway|bank)\b[^–—:]*\bjobs\b|^[\w&.,' -]{0,30}\bgovt jobs 20\d\d\b|\b(govt|government) jobs for (diploma|engineers|graduates|10th|12th|iti|women|females?)\b/i;
+const JUNK_TITLE = /assignment abroad times|employment news(paper)? (pdf|this week)|rojgar samachar pdf|gulf times pdf|walk-?in (interview )?today|daily (job )?(update|digest)|\btop \d+ (\w+ ){0,3}(jobs?|vacanc\w*|recruitments?|notifications?|bharti)\b|jobs? (alert|digest) (today|this week)|weekly (jobs?|round-?up)|latest jobs? (today|list)|\bpdf today\b|newspaper pdf|latest (govt|government|sarkari) jobs? (on|for|of) \d|\b\d[\d,]*\+? (all india )?vacancies open\b|government jobs on \d{1,2}(st|nd|rd|th)? \w+ 20\d\d|\(\d[\d,]*\+ [^)]*vacanc|\b\d[\d,]*\+ vacancies\b|closing govt jobs|free ?job ?alert|latest (\w+ )?(vacancy )?notifications\s*$|^latest\b[^–—:]*\b(govt|government|sarkari|railway|bank)\b[^–—:]*\bjobs\b|^[\w&.,' -]{0,30}\bgovt jobs 20\d\d\b|\b(govt|government) jobs for (diploma|engineers|graduates|10th|12th|iti|women|girls|females?)\b/i;
 
 /** Evergreen listicles, not a notification ("Latest High Court Jobs 2026 – Court Vacancies in India",
  *  "Government Jobs Without Exam", "Earn Money Online…"). Only rejected when the title names no post count. */
-const GENERIC_LIST = /\blatest\b.*\b(jobs?|vacancies)\b|\bjobs? without exam\b|\bjob opportunities in\b|\bearn money\b|\bwork from home\b|\b(govt|government|sarkari) jobs list\b/i;
+const GENERIC_LIST = /\blatest\b.*\b(jobs?|vacancies)\b|\bjobs? without exam\b|\bjob opportunities in\b|\bearn money\b|\bwork from home\b|\b(govt|government|sarkari) jobs list\b|\bupcoming (govt |government |sarkari )?exams?\b/i;
 // Evergreen explainers ("NABARD Grade A Eligibility Criteria 2026 - Check Age Limit…") are articles, not notifications.
 const EVERGREEN = /\b(eligibility criteria|syllabus|exam pattern|salary (structure|details|slip)|previous year (question )?papers?|preparation (tips|strategy)|how to prepare|books? list|selection process explained)\b/i;
-const isGenericList = (title) => {
+const isGenericList = (title, url = "") => {
   const t = String(title || "");
   const counted = /\b\d[\d,]*\+?\s*(posts?|vacanc\w*|seats?|openings?)\b/i.test(t);
   if (GENERIC_LIST.test(t) && !counted) return true;
+  // A topic page first written years ago and re-dated by the aggregator ("/2019/12/Fireman-Jobs.html" →
+  // "Fire Department Recruitment 2026: Fireman, Fire & Safety Vacancies") is an evergreen roundup unless the title
+  // names a post count (re-used pages that carry one real notice do: "/2014/01/…sports-quota" → "…for 54 Posts").
+  const y = /\/(20\d\d)\/\d\d\//.exec(String(url || ""));
+  if (y && +y[1] < +todayIST().slice(0, 4) - 1 && !counted) return true;
   return EVERGREEN.test(t) && !counted && !/recruit|vacanc|apply|online form|notification|bharti|भर्ती|walk[- ]?in/i.test(t);
 };
 

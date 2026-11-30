@@ -41,7 +41,7 @@ const BUILD_ID = `${(process.env.CF_PAGES_COMMIT_SHA || process.env.GITHUB_SHA |
 try {
   const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, "config.json"), "utf8"));
   for (const k of ["url", "email", "adsenseId", "adsenseSlot", "admob", "appAds", "brand", "name", "tagline", "staleDays",
-    "adsTxtExtra", "webAdsHead", "crawlHindiDetail", "minOrgIndex", "minComboJobs", "androidCertSha256", "trackingSince", "sitemapHindi", "sitemapClosedDays", "homeMax", "playUrl", "adsenseSlots", "appMinVersion",
+    "adsTxtExtra", "webAdsHead", "crawlHindiDetail", "minOrgIndex", "minComboJobs", "androidCertSha256", "trackingSince", "sitemapHindi", "sitemapClosedDays", "homeMax", "hubMaxLines", "playUrl", "adsenseSlots", "appMinVersion",
     "ogMaxJobs", "ogMaxUpdates", "hiClosedDays", "maxFiles"]) {
     if (cfg[k] !== undefined && cfg[k] !== "") SITE[k] = cfg[k];
   }
@@ -673,10 +673,14 @@ function withListAd(items, label) {
   const ad = label && items.length > 6 ? adSlot(label, { format: "responsive", tag: "div" }) : "";
   return ad ? [...items.slice(0, 6), `<li class="ad-li">${ad}</li>`, ...items.slice(6)] : items;
 }
-function jobList(list, { rich = 40, id = "", moreTitle = "More jobs", ad = "" } = {}) {
-  const cards = list.slice(0, rich), rest = list.slice(rich);
+// Hub pages stay under ~250 KB (config hubMaxLines): /jobs/ and the big qualification pages had grown to 440–570 KB
+// with 2,000+ one-line links. The rest of a long list is reachable through the state, state × qualification and
+// department pages, the homepage search and the sitemap.
+function jobList(list, { rich = 40, id = "", moreTitle = "More jobs", ad = "", maxLines = Number(SITE.hubMaxLines || 700) } = {}) {
+  const cards = list.slice(0, rich), all = list.slice(rich), rest = all.slice(0, maxLines), cut = all.length - rest.length;
   return `<ul class="jobs"${id ? ` id="${id}"` : ""}>${withListAd(cards.map(jobCard), ad).join("\n")}</ul>` +
-    (rest.length ? `<h2 class="section-h more-h">${esc(moreTitle)} <span class="grp-count">${rest.length}</span></h2><ul class="joblines">${rest.map(jobLine).join("")}</ul>` : "");
+    (rest.length ? `<h2 class="section-h more-h">${esc(moreTitle)} <span class="grp-count">${all.length}</span></h2><ul class="joblines">${rest.map(jobLine).join("")}</ul>` : "") +
+    (cut > 0 ? `<p class="more-note">${inr(cut)} more listings are not shown here. Find them by <a href="/state/">state</a>, on the <a href="/">homepage search</a>, or among the jobs <a href="/closing-soon/">closing soon</a>.</p>` : "");
 }
 function jobCard(job) {
   const st = statusOf(job);
@@ -2046,7 +2050,8 @@ function buildLatestSitemap({ jobs, updates, news }) {
   for (const h of ["", "latest/", "jobs/", "closing-soon/", ...TOPIC_HUBS.map((t) => `${t.slug}/`), "vacancy-tracker/", "updates/", ...Object.keys(UPDATE_TYPES).map((k) => `updates/${k}/`), "news/"]) add(h, IST_DATE);
   // English pages only: while Google's crawl budget for the site is small, the fresh list points it at the
   // primary job/result pages first (the Hindi twins stay in sitemap.xml and are linked via hreflang).
-  for (const j of jobs) if (fresh(j.published)) add(`jobs/${j.id}/`, day(j.published));
+  // Headline-only jobs are noindex until their notice is read: listing them would spend crawls on pages Google must drop.
+  for (const j of jobs) if (fresh(j.published) && !LIB.factless(j)) add(`jobs/${j.id}/`, day(j.published));
   for (const u of updates) if (fresh(u.date)) add(`updates/${u.id}/`, day(u.date));
   for (const a of news) if (fresh(a.date) && !isAnalysis(a)) add(`news/${a.id}/`, day(a.date));
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.join("")}</urlset>\n`;
@@ -2335,7 +2340,7 @@ function buildIndexQueue({ jobs, updates }) {
   const day = (x) => (String(x || "").match(/^\d{4}-\d{2}-\d{2}/) || [])[0];
   const ago = (x) => { const d = day(x) ? daysLeft(day(x)) : null; return d === null ? 99 : -d; };
   const BIG = /\b(ssc|rrb|railway|ibps|sbi|upsc|nvs|jnvst?|ctet|tet|police|constable|army|navy|air ?force|agniveer|bpsc|uppsc|upsssc|mppsc|mpesb|rpsc|rssb|rsmssb|hpsc|hssc|kpsc|kea|tnpsc|tspsc|tgpsc|appsc|opsc|osssc|wbpsc|wbssc|gpsc|gsssb|mpsc|jkssb|bssc|dsssb|kvs|aiims|drdo|isro|bel|bhel|ntpc|ongc|iocl|lic|gds|post office|high court)\b/i;
-  const J = jobs.filter((j) => ago(j.published) <= 3 && statusOf(j).live)
+  const J = jobs.filter((j) => ago(j.published) <= 3 && statusOf(j).live && !LIB.factless(j))
     .sort((a, b) => (Number(b.total_vacancies) || 0) - (Number(a.total_vacancies) || 0) || String(b.published).localeCompare(String(a.published)))
     .slice(0, 24).map((j) => `${SITE.url}/jobs/${j.id}/`);
   const U = updates.filter((u) => ago(u.date) <= 2)
@@ -2343,7 +2348,7 @@ function buildIndexQueue({ jobs, updates }) {
     .slice(0, 12).map((u) => `${SITE.url}/updates/${u.id}/`);
   // New evergreen pages go first for their first ten days, so the daily requests reach them once (the task skips
   // anything it requested in the last 14 days).
-  const NEW_PAGES = [["tools/job-eligibility-finder/", "2026-11-09"], ["tools/da-arrears-calculator/", "2026-11-02"], ["", "2026-10-31"], ["about/", "2026-10-31"],   // homepage + About: brand-first title and Organization data
+  const NEW_PAGES = [["hi/tools/kruti-dev-to-unicode/", "2026-11-30"], ["hi/tools/hindi-typing-test/", "2026-11-30"], ["hi/tools/unicode-to-kruti-dev/", "2026-11-30"], ["tools/job-eligibility-finder/", "2026-11-09"], ["tools/da-arrears-calculator/", "2026-11-02"], ["", "2026-10-31"], ["about/", "2026-10-31"],   // homepage + About: brand-first title and Organization data
     ["vacancy-tracker/", "2026-10-30"], ["tools/kruti-dev-to-unicode/", "2026-10-30"], ["tools/unicode-to-kruti-dev/", "2026-10-30"], ["tools/hindi-typing-test/", "2026-10-30"], ["tools/english-typing-test/", "2026-10-30"],
     ["walk-in-interview/", "2026-10-30"], ["jobs-without-exam/", "2026-10-30"], ["apprentice/", "2026-10-30"]];
   const out = NEW_PAGES.filter(([, d]) => Date.parse(IST_DATE) - Date.parse(d) <= 10 * 86400000).map(([p]) => `${SITE.url}/${p}`);
@@ -2355,7 +2360,7 @@ function buildIndexQueue({ jobs, updates }) {
 // the WebSub hub link lets notify-search.js announce each update the moment a deploy is live.
 function buildFeed(jobs, updates = []) {
   const items = [
-    ...jobs.map((j) => ({ title: j.title, url: `${SITE.url}/jobs/${j.id}/`, date: j.published, desc: j.summary || j.post_name || j.title })),
+    ...jobs.filter((j) => !LIB.factless(j)).map((j) => ({ title: j.title, url: `${SITE.url}/jobs/${j.id}/`, date: j.published, desc: j.summary || j.post_name || j.title })),
     ...updates.map((u) => ({ title: u.title, url: `${SITE.url}/updates/${u.id}/`, date: u.date, desc: u.summary || u.title })),
   ].filter((x) => /^\d{4}-\d{2}-\d{2}/.test(String(x.date || ""))).sort((a, b) => String(b.date).localeCompare(String(a.date))).slice(0, 60);
   const when = (d) => new Date(Math.min(Date.parse(String(d).slice(0, 10) + "T09:00:00+05:30"), BUILT.getTime())).toUTCString();
@@ -3096,11 +3101,12 @@ function main() {
   for (const u of archivedUpdates) if (String(u.date || "") < SITEMAP_CUTOFF) oldClosed.add(`hi/updates/${u.id}/`);
   // Hindi twins stay out of the sitemap while Google's crawl budget for the site is small (they were 45% of it
   // and earn almost no impressions yet); they stay live and Google still finds them via hreflang links.
-  // Set config.json "sitemapHindi": true to list them again.
+  // Set config.json "sitemapHindi": true to list them again. Hindi tools are pages of their own (Hindi searches such as
+  // "कृतिदेव से यूनिकोड"), not twins, and stay listed.
   // Gulf pages are noindex while they list no live job, so they stay out of the sitemap until they do
   const anyGulf = [...gulfCounts.values()].some((n) => n > 0);
   const mapCats = cats.filter((c) => c.kind !== "gulf" || (c.slug ? gulfCounts.get(c.slug) > 0 : anyGulf));
-  write("sitemap.xml", buildSitemap(jobs, mapCats, extra.filter((u) => !oldClosed.has(u) && (SITE.sitemapHindi || !u.startsWith("hi/"))), mods));
+  write("sitemap.xml", buildSitemap(jobs, mapCats, extra.filter((u) => !oldClosed.has(u) && (SITE.sitemapHindi || !u.startsWith("hi/") || u.startsWith("hi/tools/"))), mods));
 
   // Human-readable master list of every URL — handy for checking/indexing.
   const allUrls = [

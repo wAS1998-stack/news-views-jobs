@@ -440,7 +440,7 @@ async function main() {
       // Stop only when BOTH caps are hit (jobs and updates are independent).
       if (fresh.length >= MAX_NEW && updatesAdded >= MAX_UPDATES) break;
       if (L.JUNK_TITLE.test(it.title) || L.OFF_TOPIC.test(it.title) || L.NON_GOVT.test(it.title)) { if (classify(it.title) !== "job" && updDiag.filtered.length < 15) updDiag.filtered.push(String(it.title).slice(0, 80)); continue; }   // PDF dumps, syllabus, admissions, university results, private employers
-      if (L.isGenericList(it.title)) continue;                                    // evergreen "Latest X Jobs" listicles, not a notification
+      if (L.isGenericList(it.title, it.link)) continue;                                    // evergreen "Latest X Jobs" listicles, not a notification
       const kind = classify(it.title);
       if (kind !== "job") {
         if (updatesAdded >= MAX_UPDATES) continue;

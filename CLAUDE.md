@@ -258,5 +258,12 @@ hurting users or breaking Google's policies.
   indexed (2/90 on 16 Nov, 7/39 on 2 Nov); almost all "Discovered – currently not indexed" (Google knows them and does
   not crawl). ~1,650 job pages in 14 days, half for 1–2 posts. GSC 28 days: 32 clicks / 617 impressions, more than half
   from Google for Jobs. Next lever to consider: concentrate sitemaps/internal links on substantial listings.
+- **Weekly check, 30 Nov:** 1 of 84 job pages from the last 14 days indexed (URL Inspection; 0/85 on 23 Nov) — still
+  "Discovered – not indexed"; GSC 28 days 14 clicks / 687 impressions (31 / 642 a week earlier). Shipped: Hindi
+  Kruti Dev converters and Hindi typing test (`/hi/tools/…`, `HI_TOOLS` + per-tool `labels` in tools.js; Hindi tools
+  are listed in sitemap.xml even while `sitemapHindi` is false), hub pages capped at `hubMaxLines` (700) one-line links
+  (/jobs/ was 571 KB), headline-only jobs kept out of sitemap-latest, feed.xml and index-queue.txt, and
+  `isGenericList(title, url)` rejects aggregator topic pages re-dated from old years ("/2019/12/Fireman-Jobs.html")
+  unless the title names a post count (3 such listings retired).
 - Ideas with the biggest upside: faster coverage of big notifications (SSC, RRB, IBPS, state PSCs), results/admit-card
   pages that rank, Hindi coverage once English pages are indexed, app retention through relevant alerts.
