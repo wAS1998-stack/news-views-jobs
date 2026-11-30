@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-11-30",
   "tz": "PT",
-  "used": 90,
+  "used": 111,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -11480,8 +11480,8 @@
   "hash": "2c4b5c635118"
  },
  "https://news-views.in/jobs/jipmer-technical-assistant-qc-manager-more-2026/": {
-  "sentAt": "2026-11-25T12:34:42.294Z",
-  "hash": "a714eb3964b3"
+  "sentAt": "2026-11-30T15:23:26.706Z",
+  "hash": "c34116b252c3"
  },
  "https://news-views.in/jobs/matiali-block-jalpaiguri-lady-tutor-2026/": {
   "sentAt": "2026-11-25T12:34:42.497Z",
@@ -13980,5 +13980,85 @@
  "https://news-views.in/jobs/wbpsc-veterinary-pharmacist-2026/": {
   "sentAt": "2026-11-30T12:43:47.145Z",
   "hash": "d3aa298b9031"
+ },
+ "https://news-views.in/jobs/aiims-nagpur-project-technical-support-i-2026/": {
+  "sentAt": "2026-11-30T15:23:22.135Z",
+  "hash": "7fada6184abe"
+ },
+ "https://news-views.in/jobs/apsc-assistant-geologist-screening-test-candidate-2026/": {
+  "sentAt": "2026-11-30T15:23:22.385Z",
+  "hash": "6df970fa7e29"
+ },
+ "https://news-views.in/jobs/bhatkhande-sanskriti-university-office-coordinator-2026/": {
+  "sentAt": "2026-11-30T15:23:22.627Z",
+  "hash": "46b1d00ce530"
+ },
+ "https://news-views.in/jobs/bknmu-walkin-research-advisor-facilitator-statistical-2026/": {
+  "sentAt": "2026-11-30T15:23:22.884Z",
+  "hash": "e189769a9eed"
+ },
+ "https://news-views.in/jobs/bopt-er-officer-on-special-duty-2026/": {
+  "sentAt": "2026-11-30T15:23:23.134Z",
+  "hash": "f030d47c4c5b"
+ },
+ "https://news-views.in/jobs/concor-general-manager-c-o-senior-2026/": {
+  "sentAt": "2026-11-30T15:23:23.378Z",
+  "hash": "bd1d95c4a7f2"
+ },
+ "https://news-views.in/jobs/daic-intern-2026/": {
+  "sentAt": "2026-11-30T15:23:23.621Z",
+  "hash": "1fabc5f6c820"
+ },
+ "https://news-views.in/jobs/dhas-walk-senior-resident-2026/": {
+  "sentAt": "2026-11-30T15:23:23.890Z",
+  "hash": "3a6dfe6faaeb"
+ },
+ "https://news-views.in/jobs/fmu-walkin-assistant-professor-associate-professor-2026/": {
+  "sentAt": "2026-11-30T15:23:24.160Z",
+  "hash": "a0b21d8b52f0"
+ },
+ "https://news-views.in/jobs/iit-goa-junior-research-fellow-mechanical-2026/": {
+  "sentAt": "2026-11-30T15:23:24.386Z",
+  "hash": "dbcba7765c57"
+ },
+ "https://news-views.in/jobs/nalgonda-office-subordinate-provisional-list-out-2026/": {
+  "sentAt": "2026-11-30T15:23:24.624Z",
+  "hash": "397b5aca5880"
+ },
+ "https://news-views.in/jobs/ncert-dtp-operator-walkin-2026/": {
+  "sentAt": "2026-11-30T15:23:24.863Z",
+  "hash": "fe4d8d09b3e8"
+ },
+ "https://news-views.in/jobs/punjab-sind-bank-physiotherapist-2026/": {
+  "sentAt": "2026-11-30T15:23:25.064Z",
+  "hash": "2778aa077441"
+ },
+ "https://news-views.in/jobs/rbi-part-time-bank-s-medical-2026/": {
+  "sentAt": "2026-11-30T15:23:25.266Z",
+  "hash": "7b40f2a01e31"
+ },
+ "https://news-views.in/jobs/rvnl-additional-general-manager-2026/": {
+  "sentAt": "2026-11-30T15:23:25.468Z",
+  "hash": "2cb26abc5f2e"
+ },
+ "https://news-views.in/jobs/rvnl-senior-manager-manager-2026/": {
+  "sentAt": "2026-11-30T15:23:25.675Z",
+  "hash": "8ee7fb9f90a3"
+ },
+ "https://news-views.in/jobs/sheikhpura-civil-court-clerk-stenographer-peon-2026/": {
+  "sentAt": "2026-11-30T15:23:25.883Z",
+  "hash": "8c04f1ab26f1"
+ },
+ "https://news-views.in/jobs/tnbb-young-professional-2026/": {
+  "sentAt": "2026-11-30T15:23:26.087Z",
+  "hash": "1ec91abad69e"
+ },
+ "https://news-views.in/jobs/vmmc-safdarjung-hospital-junior-resident-mbbs-2026/": {
+  "sentAt": "2026-11-30T15:23:26.293Z",
+  "hash": "1f446ff37aa5"
+ },
+ "https://news-views.in/jobs/vnmkv-junior-research-fellow-other-2026/": {
+  "sentAt": "2026-11-30T15:23:26.498Z",
+  "hash": "76b1561ce60d"
  }
 }
