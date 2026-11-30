@@ -1,42 +1,8 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "runs": {},
-  "notify": {
-    "at": "2026-11-30T17:26:33.854Z",
-    "ok": true,
-    "websub": 204,
-    "sitemap-latest.xml": 204,
-    "news-sitemap.xml": 204,
-    "feed.xml": 204,
-    "log": [
-      "notify-search: {\"websub\":204,\"sitemap-latest.xml\":204,\"news-sitemap.xml\":204,\"feed.xml\":204}"
-    ]
-  },
-  "note": "Written by the automation after each step so run health can be checked without opening Actions logs.",
-  "indexing-api": {
-    "at": "2026-11-30T17:26:38.322Z",
-    "ok": true,
-    "submitted": 17,
-    "failed": 0,
-    "limited": false,
-    "kept": 4,
-    "usedToday": 128,
-    "log": [
-      "Indexing API: 17 to send (17 updated, 0 deleted); 111/200 used in Google's day 2026-11-30 (Pacific).",
-      "Indexing API: sent 17."
-    ]
-  },
-  "push": {
-    "at": "2026-11-30T17:27:12.753Z",
-    "ok": true,
-    "sent": 0,
-    "quiet": true,
-    "log": [
-      "push-notify: nothing new to send (quiet hours)."
-    ]
-  },
   "fetch": {
-    "at": "2026-11-30T17:51:43.520Z",
+    "at": "2026-11-30T18:33:02.790Z",
     "integrations": {
       "ai": "OpenAI (gpt-4o-mini)",
       "googleIndexing": true,
@@ -46,18 +12,18 @@
     "feeds": 4,
     "ai": "OpenAI (gpt-4o-mini)",
     "aiStatus": "paused: daily AI budget reached (₹9 of ₹10 in the last 24 hours)",
-    "newJobs": 4,
-    "newUpdates": 0,
+    "newJobs": 3,
+    "newUpdates": 3,
     "feedStatus": {
-      "https://www.freejobalert.com/feed/": "100 items via direct; newest 2026-11-30; 79 already known",
+      "https://www.freejobalert.com/feed/": "100 items via direct; newest 2026-11-30; 83 already known",
       "https://www.sarkariexam.com/feed/": "40 items via direct; newest 2026-11-30; 9 already known",
       "https://www.indgovtjobs.in/feeds/posts/default?alt=rss": "25 items via direct; newest 2026-11-30; 6 already known",
       "https://www.sarkarijobs.com/feed/": "30 items via direct; newest 2026-11-26; 1 already known"
     },
     "updDiag": {
-      "seen": 37,
-      "known": 33,
-      "added": 0,
+      "seen": 35,
+      "known": 28,
+      "added": 3,
       "filtered": [
         "DU SOL Admit Card 2026 Out - Download UG, PG December Exam Hall Ticket @ du.ac.i",
         "SSC CHSL 10+2 Admit Card 2026",
@@ -83,8 +49,6 @@
       ]
     },
     "log": [
-      "   = rejected after reading on an earlier run, skipped: Delhi University Assistant Recruitment 2026: Deadline Extended for 126 Non-Teaching Posts",
-      "   = rejected after reading on an earlier run, skipped: AUD Delhi Recruitment 2026 Announced For Non-Teaching Posts for Registrar, Statistical Officer and Stenographer",
       "   = rejected after reading on an earlier run, skipped: UPSC Recruitment 2026 Announced: Apply to 13 Dental Surgeon, Physician and Scientist Vacancies Online Through UPSC Online",
       "   = rejected after reading on an earlier run, skipped: Indian Bank Apprentice Recruitment 2026 Announced for 1,500 Training Seats, Apply by 25 November",
       "   = rejected after reading on an earlier run, skipped: SBI Security Officer Recruitment 2026 Announced for 60 Specialist Cadre Posts, Last Date to Apply is 25 November",
@@ -107,14 +71,17 @@
       "   = rejected after reading on an earlier run, skipped: SCI Junior Court Attendant Recruitment 2026: 130 Vacancies, Apply Online by 25 November",
       "   = rejected after reading on an earlier run, skipped: ONGC Apprentice Recruitment 2026 Announced: Apply Online for 3,047 Posts by November 20",
       "   = same source page as an existing job, skipped: BPCL PwBD Recruitment 2026: Apply Online to 49 Executive Vacancies by November 29",
-      "   = rejected after reading on an earlier run, skipped: UPPSC RO ARO Recruitment 2026: Applications Open for 501 Posts, Last Date November 26"
+      "   = rejected after reading on an earlier run, skipped: UPPSC RO ARO Recruitment 2026: Applications Open for 501 Posts, Last Date November 26",
+      "Moved 3 older update(s) to data/updates-archive.json.",
+      "Added 3 update(s) (results/admit cards/answer keys)."
     ]
   },
+  "note": "Written by the automation after each step so run health can be checked without opening Actions logs.",
   "watch": {
-    "at": "2026-11-30T17:52:45.310Z",
+    "at": "2026-11-30T18:33:32.227Z",
     "aiStatus": "ok (0 calls; ₹9 of ₹10 used in the last 24 h)",
     "sources": 59,
-    "healthy": 20,
+    "healthy": 22,
     "newLinks": 0,
     "publishedJobs": 0,
     "publishedUpdates": 0,
@@ -130,14 +97,14 @@
       "ssc": "6 links, 0 new via news-views.in",
       "ncs": "paused (fails 140)",
       "dsssb": "5 links, 0 new via news-views.in",
-      "ibps": "9 links, 0 new via news-views.in",
-      "ctet": "6 links, 0 new via news-views.in",
+      "indiapost-gds": "142 links, 0 new via news-views.in",
+      "kvs": "2 links, 0 new via direct",
       "mppsc": "paused (fails 137, geo-blocked)",
       "mpsc": "paused (fails 217)",
-      "indiapost-gds": "142 links, 0 new via news-views.in",
+      "upsc": "2 links, 0 new via news-views.in",
       "kpsc": "paused (fails 217, geo-blocked)",
       "appsc": "paused (fails 217, geo-blocked)",
-      "kvs": "2 links, 0 new via direct",
+      "ctet": "6 links, 0 new via news-views.in",
       "wbpsc": "paused (fails 6, geo-blocked)",
       "opsc": "paused (fails 140, geo-blocked)",
       "hpsc": "paused (fails 217, geo-blocked)",
@@ -151,12 +118,12 @@
       "apsc": "paused (fails 35, geo-blocked)",
       "jkpsc": "paused (fails 217, geo-blocked)",
       "goapsc": "paused (fails 217, geo-blocked)",
-      "tnpsc": "35 links, 0 new via news-views.in",
+      "upsssc": "paused (fails 6, geo-blocked)",
       "rssb": "paused (fails 217, geo-blocked)",
       "esb-mp": "paused (fails 217, geo-blocked)",
-      "nta": "1 links, 0 new via news-views.in",
-      "jpsc": "47 links, 0 new via news-views.in",
-      "keralapsc": "6 links, 0 new via news-views.in",
+      "bpsc": "5 links, 0 new via news-views.in",
+      "tnpsc": "35 links, 0 new via news-views.in",
+      "hssc": "9 links, 0 new via direct",
       "jssc": "paused (fails 217, geo-blocked)",
       "osssc": "paused (fails 140, geo-blocked)",
       "gsssb": "paused (fails 217, geo-blocked)",
@@ -164,21 +131,21 @@
       "hprca": "paused (fails 217, geo-blocked)",
       "jkssb": "paused (fails 31, geo-blocked)",
       "kea": "paused (fails 217, geo-blocked)",
-      "hssc": "9 links, 0 new via direct",
+      "jpsc": "47 links, 0 new via news-views.in",
       "dsssb2": "paused (fails 217, geo-blocked)",
-      "upsc": "2 links, 0 new via news-views.in",
-      "uksssc": "26 links, 0 new via direct",
+      "keralapsc": "6 links, 0 new via news-views.in",
       "uppbpb": "5 links, 0 new via direct",
+      "wbssc": "13 links, 0 new via direct",
       "tnusrb": "paused (fails 217, geo-blocked)",
       "tslprb": "paused (fails 217, geo-blocked)",
       "slprb-ap": "paused (fails 217, geo-blocked)",
+      "uksssc": "26 links, 0 new via direct",
+      "nta": "1 links, 0 new via news-views.in",
       "csbc": "195 links, 0 new via news-views.in",
-      "wbssc": "13 links, 0 new via direct",
+      "bpssc": "209 links, 0 new via news-views.in",
+      "bssc": "794 links, 0 new via news-views.in",
       "rpsc": "196 links, 0 new via news-views.in",
-      "bpssc": "error: news-views.in: HTTP 500 | api.allorigins.win: HTTP 408 | api.codetabs.com: HTTP 522 (fails 1)",
-      "upsssc": "error: news-views.in: HTTP 522 | api.allorigins.win: HTTP 500 | api.codetabs.com: HTTP 522 (fails 6)",
-      "bpsc": "error: news-views.in: HTTP 525 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP 522 (fails 2)",
-      "bssc": "error: news-views.in: HTTP 525 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP 522 (fails 1)"
+      "ibps": "error: news-views.in: HTTP 525 | api.allorigins.win: HTTP 400 | api.codetabs.com: HTTP 522 (fails 1)"
     },
     "log": [
       "Watch: 59 official sources | AI OpenAI (gpt-4o-mini) | pdf on | max publish 25",
@@ -186,92 +153,22 @@
     ]
   },
   "apply": {
-    "at": "2026-11-30T17:52:55.488Z",
+    "at": "2026-11-30T18:33:43.063Z",
     "ok": true,
     "aiStatus": "paused: AI budget: upkeep wait (₹9 of ₹10 used in the last 24 hours; new notices come first)",
-    "checked": 1,
+    "checked": 2,
     "found": 0,
-    "due": 9,
-    "cands": 6,
+    "due": 20,
+    "cands": 4,
     "passed": 2,
     "jobsWithCands": 1,
     "careers": 0,
     "log": [
       "Warning: TT: undefined function: 21",
       "  (AI budget: upkeep wait (₹9 of ₹10 used in the last 24 hours; new notices come first) — the work is kept for a later run)",
-      "apply-links: checked 1, found 0 real application pages (9 due, pdf reader on)",
+      "apply-links: checked 2, found 0 real application pages (20 due, pdf reader on)",
       "  stopped: the AI is not answering (AI budget: upkeep wait (₹9 of ₹10 used in the last 24 hours; new notices come first))",
-      "  candidates seen 6, passed the rules 2 (in 1 jobs); recruitment pages found: 0"
-    ]
-  },
-  "enrich": {
-    "at": "2026-11-30T17:18:02.938Z",
-    "ai": "OpenAI (gpt-4o-mini)",
-    "factsRead": 15,
-    "factsPending": 14,
-    "linksFixed": 0,
-    "linksPending": 0,
-    "updatesEnriched": 0,
-    "updatesPending": 6,
-    "contentWritten": 0,
-    "contentPending": 267,
-    "hindiJobsPending": 241,
-    "hindiUpdatesPending": 29,
-    "searchFaqPages": 0,
-    "opportunities": 5,
-    "aiStatus": "paused: daily AI budget reached (₹9 of ₹10 in the last 24 hours) (after 15 calls)",
-    "log": [
-      "  ✓ facts: AIIMS Rishikesh Recruitment 2026 – Apply Offline for 14 Consultant and Public Relation Officer Posts (last date 2026-12-30)",
-      "  ✓ facts: ILBS Senior Project Associate Recruitment 2026 – Walkin",
-      "  ✓ facts: IIIT-Delhi Assistant Professor Recruitment 2027 – Apply Online (last date 2027-01-15)",
-      "  ✓ facts: GSVM Senior Resident & Non PG JR Recruitment 2026 – Walkin for 135 Posts",
-      "  ✓ facts: ICAR-NIAP Recruitment 2026 – Apply Offline for 2 UDC, MTS Posts (last date 2026-12-29)",
-      "  ✓ facts: TDSAT Recruitment 2026 – Apply Offline for 13 Personal Assistant or Stenographer, Registrar and More Posts (last date 2026-12-30)",
-      "  ✓ facts: IIT Ropar Junior Research Fellow (JRF) (Physics) Recruitment 2026 – Apply Online (last date 2026-12-10)",
-      "  ✓ facts: CBI-SUAPS Recruitment 2026 – Apply Offline for 3 Faculty, Office Assistant Posts (last date 2026-12-21)",
-      "  ✓ facts: PONSHE Consultant Recruitment 2026 – Apply Offline (last date 2026-12-09)",
-      "  ✓ facts: ILBS Project Research Scientist Recruitment 2026 – Apply Online (last date 2026-12-15)",
-      "  ✓ facts: ASSEB Junior Administrative Assistant cum Program Assistant Recruitment 2026 – Apply Online (last date 2026-12-24)",
-      "  ✓ facts: BPCL Non Management Recruitment 2026 Last date Extended - Apply Online for 154 Technician & Operator Posts (last date 2026-08-19)",
-      "  ✓ facts: UKSSSC Recruitment 2027 – Apply Online for 186 Draftsman, Surveyor and More Posts (last date 2027-01-07)",
-      "  ✓ facts: BMC Recruitment 2026 – Apply Online for 9 Technical Assistant, Multipurpose Assistant and More Posts (last date 2026-12-04)",
-      "  ✓ facts: SVNIRTAR Recruitment 2026 – Apply Online for 75 DEO, Occupational Therapist and More Posts (last date 2026-12-30)",
-      "  (daily AI budget reached (₹9 of ₹10 in the last 24 hours) — the work is kept for a later run)",
-      "  (AI extract failed)",
-      "  - the AI is not answering: 14 job(s) wait for a later run",
-      "Enrich/links: 1 job(s) still link to the source blog | doing up to 25",
-      "  - no official link found on source: MPESB Group 2 (Sub Group 1) Recruitment 2026",
-      "Enrich/updates: 6 thin update(s) | doing up to 15",
-      "  - the AI is not answering: thin updates wait for a later run",
-      "Enrich/content: 272 job(s) on template content | doing up to 5",
-      "  - the AI is not answering: content waits for a later run",
-      "Enrich/hindi: 241 job(s) without Hindi | doing up to 25"
-    ]
-  },
-  "news": {
-    "at": "2026-11-30T17:18:03.535Z",
-    "ai": "OpenAI",
-    "aiStatus": "ok (0 calls; ₹9 of ₹10 used in the last 24 h)",
-    "published": 0,
-    "quizzes": 0,
-    "existing": 400,
-    "feeds": {},
-    "log": [
-      "News: AI OpenAI (gpt-4o-mini) | feeds 1 | min words 300 | existing 400",
-      "  current affairs for today already exists."
-    ]
-  },
-  "gsc": {
-    "at": "2026-11-30T00:11:50.186Z",
-    "ok": true,
-    "property": "https://news-views.in/",
-    "clicks28d": 14,
-    "impressions28d": 687,
-    "pages": 82,
-    "opportunities": 5,
-    "sitemap": 204,
-    "log": [
-      "GSC: property https://news-views.in/ | sitemap submit HTTP 204"
+      "  candidates seen 4, passed the rules 2 (in 1 jobs); recruitment pages found: 0"
     ]
   }
 }
