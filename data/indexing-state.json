@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-11-30",
   "tz": "PT",
-  "used": 142,
+  "used": 146,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -14184,5 +14184,21 @@
  "https://news-views.in/jobs/zilla-parishad-dharashiv-medical-officer-walkin-2026/": {
   "sentAt": "2026-11-30T21:26:14.872Z",
   "hash": "0b7bf8075fac"
+ },
+ "https://news-views.in/jobs/iiit-lucknow-faculty-professor-associate-professor-2027/": {
+  "sentAt": "2026-11-30T23:46:14.638Z",
+  "hash": "4a0c053d6ea7"
+ },
+ "https://news-views.in/jobs/iiit-lucknow-junior-assistant-junior-engineer-2027/": {
+  "sentAt": "2026-11-30T23:46:14.891Z",
+  "hash": "1f68ccb23ccb"
+ },
+ "https://news-views.in/jobs/nam-ayurveda-pharmacist-2026/": {
+  "sentAt": "2026-11-30T23:46:15.137Z",
+  "hash": "f56ebd86fb8f"
+ },
+ "https://news-views.in/jobs/nit-goa-faculty-civil-engineering-2026/": {
+  "sentAt": "2026-11-30T23:46:15.355Z",
+  "hash": "3e439213964a"
  }
 }
