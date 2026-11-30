@@ -2,7 +2,7 @@
   "date": "2026-11-30",
   "runs": {},
   "notify": {
-    "at": "2026-11-29T23:41:17.528Z",
+    "at": "2026-11-30T01:46:05.322Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -14,7 +14,7 @@
   },
   "note": "Written by the automation after each step so run health can be checked without opening Actions logs.",
   "indexing-api": {
-    "at": "2026-11-29T23:41:18.152Z",
+    "at": "2026-11-30T01:46:05.826Z",
     "ok": true,
     "submitted": 0,
     "budgetLeft": 192,
@@ -26,12 +26,11 @@
     ]
   },
   "push": {
-    "at": "2026-11-29T23:41:19.324Z",
+    "at": "2026-11-30T01:46:12.423Z",
     "ok": true,
-    "sent": 0,
-    "quiet": true,
+    "sent": 8,
     "log": [
-      "push-notify: nothing new to send (quiet hours)."
+      "push-notify: 8 sent\n  job district-programme-officer-pratapgarh-anganwadi-2026 en ['s-central' in topics && 'q-12th-pass' in topics && 'l-en' in topics]: ok\n  job district-programme-officer-pratapgarh-anganwadi-2026 hi ['s-central' in topics && 'q-12th-pass' in topics && 'l-hi' in topics]: ok\n  job "
     ]
   },
   "fetch": {
