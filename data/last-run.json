@@ -171,7 +171,7 @@
     ]
   },
   "notify": {
-    "at": "2026-11-30T23:46:13.685Z",
+    "at": "2026-12-01T01:49:11.688Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -182,25 +182,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-11-30T23:46:15.479Z",
+    "at": "2026-12-01T01:49:13.999Z",
     "ok": true,
-    "submitted": 4,
+    "submitted": 6,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 146,
+    "usedToday": 152,
     "log": [
-      "Indexing API: 4 to send (4 updated, 0 deleted); 142/200 used in Google's day 2026-11-30 (Pacific).",
-      "Indexing API: sent 4."
+      "Indexing API: 6 to send (6 updated, 0 deleted); 146/200 used in Google's day 2026-11-30 (Pacific).",
+      "Indexing API: sent 6."
     ]
   },
   "push": {
-    "at": "2026-11-30T23:46:31.372Z",
+    "at": "2026-12-01T01:50:11.212Z",
     "ok": true,
-    "sent": 0,
-    "quiet": true,
+    "sent": 164,
     "log": [
-      "push-notify: nothing new to send (quiet hours)."
+      "push-notify: 164 sent\n  job vmmc-safdarjung-hospital-junior-resident-mbbs-2026 en [('s-delhi' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job vmmc-safdarjung-hospital-junior-resident-mbbs-2026 hi [('s-delhi' in topics || 's-any' in topics) && 'q-graduate' in "
     ]
   },
   "enrich": {

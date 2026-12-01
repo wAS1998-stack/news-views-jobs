@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-11-30",
   "tz": "PT",
-  "used": 146,
+  "used": 152,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -14200,5 +14200,29 @@
  "https://news-views.in/jobs/nit-goa-faculty-civil-engineering-2026/": {
   "sentAt": "2026-11-30T23:46:15.355Z",
   "hash": "3e439213964a"
+ },
+ "https://news-views.in/jobs/abvims-project-associate-level-1-2026/": {
+  "sentAt": "2026-12-01T01:49:12.679Z",
+  "hash": "16fe739068e4"
+ },
+ "https://news-views.in/jobs/child-development-project-officer-mission-poshan-2026/": {
+  "sentAt": "2026-12-01T01:49:12.930Z",
+  "hash": "ea13a2512806"
+ },
+ "https://news-views.in/jobs/ckcl-sector-coordinator-walkin-2026/": {
+  "sentAt": "2026-12-01T01:49:13.151Z",
+  "hash": "a01ade1ca5bd"
+ },
+ "https://news-views.in/jobs/eiacp-programme-assistant-programme-lead-more-2026/": {
+  "sentAt": "2026-12-01T01:49:13.422Z",
+  "hash": "34b4745ac30b"
+ },
+ "https://news-views.in/jobs/jpnatc-aiims-project-research-scientist-2026/": {
+  "sentAt": "2026-12-01T01:49:13.643Z",
+  "hash": "da7775cf9f7e"
+ },
+ "https://news-views.in/jobs/s-k-patil-mahavidyalaya-walkin-chb-2026/": {
+  "sentAt": "2026-12-01T01:49:13.874Z",
+  "hash": "4d19b4cba705"
  }
 }
