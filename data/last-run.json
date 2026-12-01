@@ -171,7 +171,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-01T03:48:18.903Z",
+    "at": "2026-12-01T05:12:02.507Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -182,24 +182,23 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-01T03:48:20.067Z",
+    "at": "2026-12-01T05:12:02.934Z",
     "ok": true,
-    "submitted": 1,
-    "failed": 0,
-    "limited": false,
-    "kept": 4,
+    "submitted": 0,
+    "budgetLeft": 47,
     "usedToday": 153,
+    "kept": 4,
+    "quotaDay": "2026-11-30",
     "log": [
-      "Indexing API: 1 to send (1 updated, 0 deleted); 152/200 used in Google's day 2026-11-30 (Pacific).",
-      "Indexing API: sent 1."
+      "Indexing API: 0 to send (0 updated, 0 deleted); 153/200 used in Google's day 2026-11-30 (Pacific)."
     ]
   },
   "push": {
-    "at": "2026-12-01T03:48:54.242Z",
+    "at": "2026-12-01T05:12:31.582Z",
     "ok": true,
-    "sent": 102,
+    "sent": 8,
     "log": [
-      "push-notify: 102 sent\n  job up-varanasi-ecce-educator-2026 en [('s-uttar-pradesh' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job up-varanasi-ecce-educator-2026 en [('s-uttar-pradesh' in topics || 's-any' in topics) && 'q-engineering-diploma' in topics && 'l-"
+      "push-notify: 8 sent\n  job ponshe-consultant-2026 en ['s-central' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job ponshe-consultant-2026 hi ['s-central' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  follow o-upsssc-cane upsssc-cane-supervisor-mains-answer-key-2026-"
     ]
   },
   "enrich": {
