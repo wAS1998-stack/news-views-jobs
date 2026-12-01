@@ -170,7 +170,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-01T14:39:27.469Z",
+    "at": "2026-12-01T16:41:37.859Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -181,24 +181,25 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-01T14:39:36.472Z",
+    "at": "2026-12-01T16:41:40.244Z",
     "ok": true,
-    "submitted": 37,
+    "submitted": 6,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 71,
+    "usedToday": 77,
     "log": [
-      "Indexing API: 37 to send (37 updated, 0 deleted); 34/200 used in Google's day 2026-12-01 (Pacific).",
-      "Indexing API: sent 37."
+      "Indexing API: 6 to send (6 updated, 0 deleted); 71/200 used in Google's day 2026-12-01 (Pacific).",
+      "Indexing API: sent 6."
     ]
   },
   "push": {
-    "at": "2026-12-01T14:41:03.111Z",
+    "at": "2026-12-01T16:42:10.961Z",
     "ok": true,
-    "sent": 144,
+    "sent": 0,
+    "quiet": true,
     "log": [
-      "push-notify: 144 sent\n  job uksssc-graduate-level-group-c-by-january-2027 en ['s-uttarakhand' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job uksssc-graduate-level-group-c-by-january-2027 hi ['s-uttarakhand' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job aiims-"
+      "push-notify: nothing new to send (quiet hours)."
     ]
   },
   "enrich": {
