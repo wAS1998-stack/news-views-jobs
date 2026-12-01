@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-01",
   "tz": "PT",
-  "used": 110,
+  "used": 117,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -14836,5 +14836,33 @@
  "https://news-views.in/jobs/women-child-development-department-sakti-probation-2026/": {
   "sentAt": "2026-12-01T20:41:28.135Z",
   "hash": "cd77b20b8f2b"
+ },
+ "https://news-views.in/jobs/balmer-lawrie-chief-operating-officer-deputy-2026/": {
+  "sentAt": "2026-12-01T23:19:30.850Z",
+  "hash": "beb0e8d05515"
+ },
+ "https://news-views.in/jobs/balmer-lawrie-deputy-manager-assistant-manager-2026/": {
+  "sentAt": "2026-12-01T23:19:31.070Z",
+  "hash": "060ad619df94"
+ },
+ "https://news-views.in/jobs/dcpu-support-persons-district-child-protection-2026/": {
+  "sentAt": "2026-12-01T23:19:31.324Z",
+  "hash": "29bf7e9687c3"
+ },
+ "https://news-views.in/jobs/icar-cicfr-bhimtal-walk-interview-jrf-2026/": {
+  "sentAt": "2026-12-01T23:19:31.606Z",
+  "hash": "0097258a0a2d"
+ },
+ "https://news-views.in/jobs/janpad-panchayat-usur-gram-rozgar-sahayak-2026/": {
+  "sentAt": "2026-12-01T23:19:31.807Z",
+  "hash": "58ce61fa1302"
+ },
+ "https://news-views.in/jobs/saraswati-law-college-principal-assistant-professor-2026/": {
+  "sentAt": "2026-12-01T23:19:31.998Z",
+  "hash": "bf26c596f190"
+ },
+ "https://news-views.in/jobs/sdau-assistant-professor-2026/": {
+  "sentAt": "2026-12-01T23:19:32.234Z",
+  "hash": "855ebc092497"
  }
 }

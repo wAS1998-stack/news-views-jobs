@@ -2,7 +2,7 @@
   "date": "2026-12-02",
   "runs": {},
   "notify": {
-    "at": "2026-12-01T20:41:24.380Z",
+    "at": "2026-12-01T23:19:29.769Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -14,20 +14,20 @@
   },
   "note": "Written by the automation after each step so run health can be checked without opening Actions logs.",
   "indexing-api": {
-    "at": "2026-12-01T20:41:28.258Z",
+    "at": "2026-12-01T23:19:32.358Z",
     "ok": true,
-    "submitted": 16,
+    "submitted": 7,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 110,
+    "usedToday": 117,
     "log": [
-      "Indexing API: 16 to send (16 updated, 0 deleted); 94/200 used in Google's day 2026-12-01 (Pacific).",
-      "Indexing API: sent 16."
+      "Indexing API: 7 to send (7 updated, 0 deleted); 110/200 used in Google's day 2026-12-01 (Pacific).",
+      "Indexing API: sent 7."
     ]
   },
   "push": {
-    "at": "2026-12-01T20:41:58.860Z",
+    "at": "2026-12-01T23:19:59.036Z",
     "ok": true,
     "sent": 0,
     "quiet": true,
