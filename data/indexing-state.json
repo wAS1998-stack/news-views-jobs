@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-01",
   "tz": "PT",
-  "used": 94,
+  "used": 110,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -14772,5 +14772,69 @@
  "https://news-views.in/jobs/tmc-specialist-senior-resident-senior-resident-advt-56-2026/": {
   "sentAt": "2026-12-01T18:37:53.324Z",
   "hash": "c69ae0b94bd6"
+ },
+ "https://news-views.in/jobs/au-project-assistant-2026/": {
+  "sentAt": "2026-12-01T20:41:25.179Z",
+  "hash": "f7ee3e250f5a"
+ },
+ "https://news-views.in/jobs/au-project-assistant-electrical-electronics-embedded-2026/": {
+  "sentAt": "2026-12-01T20:41:25.398Z",
+  "hash": "b00ae287e9ad"
+ },
+ "https://news-views.in/jobs/drsc-nizamabad-district-road-safety-coordinator-2026/": {
+  "sentAt": "2026-12-01T20:41:25.612Z",
+  "hash": "5ccb752ab2a5"
+ },
+ "https://news-views.in/jobs/edcil-consultant-advt-1-2026/": {
+  "sentAt": "2026-12-01T20:41:25.884Z",
+  "hash": "625c87d187d1"
+ },
+ "https://news-views.in/jobs/edcil-senior-consultant-2026/": {
+  "sentAt": "2026-12-01T20:41:26.121Z",
+  "hash": "9727cf1efc95"
+ },
+ "https://news-views.in/jobs/hbl-chief-financial-officer-manager-more-2026/": {
+  "sentAt": "2026-12-01T20:41:26.316Z",
+  "hash": "4c00db777d53"
+ },
+ "https://news-views.in/jobs/ilbs-clinical-research-coordinator-walkin-2026/": {
+  "sentAt": "2026-12-01T20:41:26.523Z",
+  "hash": "5da0bcc50bb3"
+ },
+ "https://news-views.in/jobs/kmrl-assistant-chief-assistant-2026/": {
+  "sentAt": "2026-12-01T20:41:26.702Z",
+  "hash": "cdc58a2bf813"
+ },
+ "https://news-views.in/jobs/ngt-consultant-2026/": {
+  "sentAt": "2026-12-01T20:41:26.908Z",
+  "hash": "654698da4355"
+ },
+ "https://news-views.in/jobs/nsc-deputy-director-general-assistant-director-2026/": {
+  "sentAt": "2026-12-01T20:41:27.085Z",
+  "hash": "d4a3a4f888ad"
+ },
+ "https://news-views.in/jobs/pwd-superintending-engineer-2027/": {
+  "sentAt": "2026-12-01T20:41:27.261Z",
+  "hash": "2473eb58835b"
+ },
+ "https://news-views.in/jobs/sail-director-charge-2026/": {
+  "sentAt": "2026-12-01T20:41:27.462Z",
+  "hash": "07138d457fc9"
+ },
+ "https://news-views.in/jobs/srhc-senior-resident-walkin-2026/": {
+  "sentAt": "2026-12-01T20:41:27.627Z",
+  "hash": "8e70b2b5a8ad"
+ },
+ "https://news-views.in/jobs/women-child-development-department-sakti-child-2026/": {
+  "sentAt": "2026-12-01T20:41:27.804Z",
+  "hash": "47e25d51b7b6"
+ },
+ "https://news-views.in/jobs/women-child-development-department-sakti-data-2026/": {
+  "sentAt": "2026-12-01T20:41:27.960Z",
+  "hash": "7eac66624c87"
+ },
+ "https://news-views.in/jobs/women-child-development-department-sakti-probation-2026/": {
+  "sentAt": "2026-12-01T20:41:28.135Z",
+  "hash": "cd77b20b8f2b"
  }
 }
