@@ -1,8 +1,8 @@
 {
  "_day": {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "tz": "PT",
-  "used": 195,
+  "used": 18,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -14396,5 +14396,77 @@
  "https://news-views.in/jobs/up-polytechnic-jeecup-2027/": {
   "sentAt": "2026-12-01T07:49:56.468Z",
   "hash": "cecd4fc16faa"
+ },
+ "https://news-views.in/jobs/aiims-bhubaneswar-walkin-project-research-scientist-2026/": {
+  "sentAt": "2026-12-01T09:51:02.478Z",
+  "hash": "bc9884f034e5"
+ },
+ "https://news-views.in/jobs/bbmku-retired-personnel-2026/": {
+  "sentAt": "2026-12-01T09:51:02.741Z",
+  "hash": "a9af8b6fd055"
+ },
+ "https://news-views.in/jobs/ccrh-cmprh-walkin-junior-research-fellow-2026/": {
+  "sentAt": "2026-12-01T09:51:02.947Z",
+  "hash": "042b47c3b979"
+ },
+ "https://news-views.in/jobs/cluj-professor-associate-professor-more-2026/": {
+  "sentAt": "2026-12-01T09:51:03.162Z",
+  "hash": "e2c3fd3274cf"
+ },
+ "https://news-views.in/jobs/cuh-field-investigator-2026/": {
+  "sentAt": "2026-12-01T09:51:03.365Z",
+  "hash": "6e17c547fea9"
+ },
+ "https://news-views.in/jobs/cup-project-fellow-walkin-2026/": {
+  "sentAt": "2026-12-01T09:51:03.567Z",
+  "hash": "c65f47e5535b"
+ },
+ "https://news-views.in/jobs/dg-map-legal-consultant-techno-legal-2026/": {
+  "sentAt": "2026-12-01T09:51:03.764Z",
+  "hash": "fca032a76ddb"
+ },
+ "https://news-views.in/jobs/dic-head-2026/": {
+  "sentAt": "2026-12-01T09:51:03.964Z",
+  "hash": "131897648da3"
+ },
+ "https://news-views.in/jobs/dic-senior-developer-devops-engineer-more-2026/": {
+  "sentAt": "2026-12-01T09:51:04.172Z",
+  "hash": "375c981dbc0c"
+ },
+ "https://news-views.in/jobs/dic-senior-developer-team-lead-2026/": {
+  "sentAt": "2026-12-01T09:51:04.345Z",
+  "hash": "ec2710d1b49d"
+ },
+ "https://news-views.in/jobs/dic-ux-designer-2026/": {
+  "sentAt": "2026-12-01T09:51:04.542Z",
+  "hash": "326f1bb55cf0"
+ },
+ "https://news-views.in/jobs/directorate-prisons-correctional-services-mizoram-2027/": {
+  "sentAt": "2026-12-01T09:51:04.736Z",
+  "hash": "fe1a66e1bd83"
+ },
+ "https://news-views.in/jobs/godda-nhm-scrutiny-list-out-staff-2026/": {
+  "sentAt": "2026-12-01T09:51:04.952Z",
+  "hash": "b753ef87a280"
+ },
+ "https://news-views.in/jobs/icar-nbpgr-walkin-research-associate-senior-2026/": {
+  "sentAt": "2026-12-01T09:51:05.161Z",
+  "hash": "99c2a1f713ba"
+ },
+ "https://news-views.in/jobs/maids-project-research-scientist-ii-2026/": {
+  "sentAt": "2026-12-01T09:51:05.361Z",
+  "hash": "93efefd087d4"
+ },
+ "https://news-views.in/jobs/merb-assistant-professor-grade-2-eligible-list-2026/": {
+  "sentAt": "2026-12-01T09:51:05.560Z",
+  "hash": "946d304c2b3f"
+ },
+ "https://news-views.in/jobs/nims-project-technical-support-2026/": {
+  "sentAt": "2026-12-01T09:51:05.766Z",
+  "hash": "0dc710189a5b"
+ },
+ "https://news-views.in/jobs/rgcb-project-technical-support-iii-chemistry-2026/": {
+  "sentAt": "2026-12-01T09:51:05.985Z",
+  "hash": "ffd392ed65ff"
  }
 }

@@ -177,7 +177,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-01T07:49:47.285Z",
+    "at": "2026-12-01T09:51:01.601Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -188,24 +188,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-01T07:49:56.591Z",
+    "at": "2026-12-01T09:51:06.108Z",
     "ok": true,
-    "submitted": 42,
+    "submitted": 18,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 195,
+    "usedToday": 18,
     "log": [
-      "Indexing API: 42 to send (42 updated, 0 deleted); 153/200 used in Google's day 2026-11-30 (Pacific).",
-      "Indexing API: sent 42."
+      "Indexing API: 18 to send (18 updated, 0 deleted); 0/200 used in Google's day 2026-12-01 (Pacific).",
+      "Indexing API: sent 18."
     ]
   },
   "push": {
-    "at": "2026-12-01T07:50:55.756Z",
+    "at": "2026-12-01T09:52:34.037Z",
     "ok": true,
-    "sent": 98,
+    "sent": 78,
     "log": [
-      "push-notify: 98 sent\n  job esic-walkin-senior-resident-advt-512-12-2026 en ['s-tamil-nadu' in topics && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job esic-walkin-senior-resident-advt-512-12-2026 hi ['s-tamil-nadu' in topics && 'q-post-graduate' in topics && 'l-hi' in topics]: ok\n  job e"
+      "push-notify: 78 sent\n  job cluj-professor-associate-professor-more-2026 en ['s-jammu-kashmir' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job cluj-professor-associate-professor-more-2026 hi ['s-jammu-kashmir' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job aiims"
     ]
   },
   "enrich": {
