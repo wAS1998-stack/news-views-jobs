@@ -177,7 +177,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-01T09:51:01.601Z",
+    "at": "2026-12-01T11:55:30.422Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -188,24 +188,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-01T09:51:06.108Z",
+    "at": "2026-12-01T11:55:34.299Z",
     "ok": true,
-    "submitted": 18,
+    "submitted": 16,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 18,
+    "usedToday": 34,
     "log": [
-      "Indexing API: 18 to send (18 updated, 0 deleted); 0/200 used in Google's day 2026-12-01 (Pacific).",
-      "Indexing API: sent 18."
+      "Indexing API: 16 to send (16 updated, 0 deleted); 18/200 used in Google's day 2026-12-01 (Pacific).",
+      "Indexing API: sent 16."
     ]
   },
   "push": {
-    "at": "2026-12-01T09:52:34.037Z",
+    "at": "2026-12-01T11:56:48.141Z",
     "ok": true,
-    "sent": 78,
+    "sent": 70,
     "log": [
-      "push-notify: 78 sent\n  job cluj-professor-associate-professor-more-2026 en ['s-jammu-kashmir' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job cluj-professor-associate-professor-more-2026 hi ['s-jammu-kashmir' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job aiims"
+      "push-notify: 70 sent\n  job uksssc-draughtsman-other-2026 en ['s-uttarakhand' in topics && 'q-10th-pass' in topics && 'l-en' in topics]: ok\n  job uksssc-draughtsman-other-2026 hi ['s-uttarakhand' in topics && 'q-10th-pass' in topics && 'l-hi' in topics]: ok\n  job kvk-abusar-jhunjhunu-walkin-young-pro"
     ]
   },
   "enrich": {
