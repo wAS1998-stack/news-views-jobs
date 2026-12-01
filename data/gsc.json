@@ -1,20 +1,15 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "property": "https://news-views.in/",
  "range": [
-  "2026-11-01",
-  "2026-11-28"
+  "2026-11-02",
+  "2026-11-29"
  ],
  "totals": {
   "clicks": 14,
-  "impressions": 687
+  "impressions": 718
  },
  "daily": [
-  {
-   "date": "2026-11-01",
-   "clicks": 0,
-   "impressions": 6
-  },
   {
    "date": "2026-11-02",
    "clicks": 0,
@@ -149,19 +144,24 @@
    "date": "2026-11-28",
    "clicks": 0,
    "impressions": 17
+  },
+  {
+   "date": "2026-11-29",
+   "clicks": 0,
+   "impressions": 33
   }
  ],
  "home": {
   "page": "/",
   "clicks": 0,
-  "impressions": 26,
+  "impressions": 27,
   "ctr": 0,
-  "position": 6.8
+  "position": 6.6
  },
  "brand": {
   "range": [
-   "2026-08-31",
-   "2026-11-28"
+   "2026-09-01",
+   "2026-11-29"
   ],
   "rows": []
  },
@@ -232,9 +232,9 @@
   {
    "page": "/",
    "clicks": 0,
-   "impressions": 26,
+   "impressions": 27,
    "ctr": 0,
-   "position": 6.8
+   "position": 6.6
   },
   {
    "page": "/apprentice/",
@@ -288,9 +288,9 @@
   {
    "page": "/jobs/",
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 8,
    "ctr": 0,
-   "position": 14.9
+   "position": 13.1
   },
   {
    "page": "/jobs/aees-teacher-2026/",
@@ -356,13 +356,6 @@
    "position": 2
   },
   {
-   "page": "/jobs/cmrl-manager-assistant-manager-more-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 7
-  },
-  {
    "page": "/jobs/dh-fws-purba-bardhaman-pharmacist-medical-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
    "impressions": 3,
@@ -386,9 +379,9 @@
   {
    "page": "/jobs/esic-hospital-peenya-walkin-senior-resident-2026/",
    "clicks": 0,
-   "impressions": 10,
+   "impressions": 15,
    "ctr": 0,
-   "position": 5.2
+   "position": 5.1
   },
   {
    "page": "/jobs/esic-hospital-tiruppur-walkin-specialist-senior-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
@@ -414,7 +407,7 @@
   {
    "page": "/jobs/gsssb-fso-out-food-safety-officer-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 4,
    "ctr": 0,
    "position": 2
   },
@@ -505,9 +498,9 @@
   {
    "page": "/jobs/maids-dental-hygienist-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
-   "impressions": 8,
+   "impressions": 6,
    "ctr": 0,
-   "position": 3.8
+   "position": 3.7
   },
   {
    "page": "/jobs/manipur-police-constable-si-other-2026/",
@@ -515,6 +508,13 @@
    "impressions": 4,
    "ctr": 0,
    "position": 61.8
+  },
+  {
+   "page": "/jobs/manipur-police-constable-si-other-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 2
   }
  ],
  "topQueries": [
@@ -666,13 +666,6 @@
    "position": 3
   },
   {
-   "query": "delhi srship vacancy",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 4
-  },
-  {
    "query": "dental hygienist job vacancy",
    "clicks": 0,
    "impressions": 1,
@@ -738,19 +731,12 @@
   {
    "query": "esic hospital vacancy 2026",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 3,
    "ctr": 0,
-   "position": 8
+   "position": 6
   },
   {
    "query": "food safety officer gujarat vacancy",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 2
-  },
-  {
-   "query": "food safety officer recruitment gujarat",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
@@ -842,13 +828,6 @@
   },
   {
    "query": "government job vacancy 2026 jharkhand",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
-  },
-  {
-   "query": "government job vacancy 2026 kerala",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
@@ -1217,6 +1196,27 @@
    "impressions": 1,
    "ctr": 0,
    "position": 27
+  },
+  {
+   "query": "manipur police si application form",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 60
+  },
+  {
+   "query": "manipur recruitment 2026",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "query": "master age limit",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 86
   }
  ],
  "opportunities": [
@@ -1272,29 +1272,29 @@
   {
    "page": "/jobs/niepmd-ear-mould-technician-assistant-professor-2026/",
    "clicks": 0,
-   "impressions": 39,
+   "impressions": 66,
    "ctr": 0,
-   "position": 6.1,
+   "position": 6,
    "queries": [
     {
      "q": "niepmd recruitment 2026",
-     "impressions": 16,
+     "impressions": 30,
      "position": 6.1
     },
     {
      "q": "niepmd recruitment",
-     "impressions": 11,
-     "position": 5.5
+     "impressions": 16,
+     "position": 5.7
     },
     {
      "q": "niepmd chennai recruitment 2026",
-     "impressions": 7,
-     "position": 6.6
+     "impressions": 14,
+     "position": 5.9
     },
     {
      "q": "niepmd vacancy 2026",
-     "impressions": 2,
-     "position": 5
+     "impressions": 3,
+     "position": 5.7
     },
     {
      "q": "divyangjan recruitment 2026",
@@ -1350,18 +1350,23 @@
   {
    "page": "/",
    "clicks": 0,
-   "impressions": 26,
+   "impressions": 27,
    "ctr": 0,
-   "position": 6.8,
+   "position": 6.6,
    "queries": []
   },
   {
    "page": "/jobs/esic-hospital-peenya-walkin-senior-resident-2026/",
    "clicks": 0,
-   "impressions": 10,
+   "impressions": 15,
    "ctr": 0,
-   "position": 5.2,
+   "position": 5.1,
    "queries": [
+    {
+     "q": "esic hospital vacancy 2026",
+     "impressions": 3,
+     "position": 6
+    },
     {
      "q": "esic hospital job vacancy 2026",
      "impressions": 1,
@@ -1371,11 +1376,6 @@
      "q": "esic hospital vacancy",
      "impressions": 1,
      "position": 4
-    },
-    {
-     "q": "esic hospital vacancy 2026",
-     "impressions": 1,
-     "position": 8
     }
    ]
   }
@@ -1401,6 +1401,13 @@
    "impressions": 53,
    "ctr": 0,
    "position": 3.2
+  },
+  {
+   "page": "/jobs/niepmd-ear-mould-technician-assistant-professor-2026/",
+   "clicks": 0,
+   "impressions": 66,
+   "ctr": 0,
+   "position": 6
   }
  ]
 }
