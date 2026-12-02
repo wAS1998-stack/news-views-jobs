@@ -2,7 +2,7 @@
   "date": "2026-12-02",
   "runs": {},
   "notify": {
-    "at": "2026-12-02T03:20:27.496Z",
+    "at": "2026-12-02T05:20:48.755Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -14,24 +14,23 @@
   },
   "note": "Written by the automation after each step so run health can be checked without opening Actions logs.",
   "indexing-api": {
-    "at": "2026-12-02T03:20:29.414Z",
+    "at": "2026-12-02T05:20:49.264Z",
     "ok": true,
-    "submitted": 5,
-    "failed": 0,
-    "limited": false,
-    "kept": 4,
+    "submitted": 0,
+    "budgetLeft": 74,
     "usedToday": 126,
+    "kept": 4,
+    "quotaDay": "2026-12-01",
     "log": [
-      "Indexing API: 5 to send (5 updated, 0 deleted); 121/200 used in Google's day 2026-12-01 (Pacific).",
-      "Indexing API: sent 5."
+      "Indexing API: 0 to send (0 updated, 0 deleted); 126/200 used in Google's day 2026-12-01 (Pacific)."
     ]
   },
   "push": {
-    "at": "2026-12-02T03:21:28.143Z",
+    "at": "2026-12-02T05:21:51.498Z",
     "ok": true,
-    "sent": 172,
+    "sent": 146,
     "log": [
-      "push-notify: 172 sent\n  job dshm-pharmacist-medical-officer-more-2026 en [('s-delhi' in topics || 's-any' in topics) && 'q-12th-pass' in topics && 'l-en' in topics]: ok\n  job dshm-pharmacist-medical-officer-more-2026 en [('s-delhi' in topics || 's-any' in topics) && 'q-engineering-diploma' in topics"
+      "push-notify: 146 sent\n  job dcpu-support-persons-district-child-protection-2026 en [('s-tamil-nadu' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job dcpu-support-persons-district-child-protection-2026 hi [('s-tamil-nadu' in topics || 's-any' in topics) && 'q-g"
     ]
   },
   "fetch": {
