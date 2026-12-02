@@ -1,42 +1,8 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "runs": {},
-  "notify": {
-    "at": "2026-12-02T17:05:48.451Z",
-    "ok": true,
-    "websub": 204,
-    "sitemap-latest.xml": 204,
-    "news-sitemap.xml": 204,
-    "feed.xml": 204,
-    "log": [
-      "notify-search: {\"websub\":204,\"sitemap-latest.xml\":204,\"news-sitemap.xml\":204,\"feed.xml\":204}"
-    ]
-  },
-  "note": "Written by the automation after each step so run health can be checked without opening Actions logs.",
-  "indexing-api": {
-    "at": "2026-12-02T17:05:54.030Z",
-    "ok": true,
-    "submitted": 21,
-    "failed": 0,
-    "limited": false,
-    "kept": 4,
-    "usedToday": 115,
-    "log": [
-      "Indexing API: 21 to send (21 updated, 0 deleted); 94/200 used in Google's day 2026-12-02 (Pacific).",
-      "Indexing API: sent 21."
-    ]
-  },
-  "push": {
-    "at": "2026-12-02T17:06:24.449Z",
-    "ok": true,
-    "sent": 0,
-    "quiet": true,
-    "log": [
-      "push-notify: nothing new to send (quiet hours)."
-    ]
-  },
   "fetch": {
-    "at": "2026-12-02T18:15:39.600Z",
+    "at": "2026-12-02T18:56:03.305Z",
     "integrations": {
       "ai": "OpenAI (gpt-4o-mini)",
       "googleIndexing": true,
@@ -45,18 +11,18 @@
     },
     "feeds": 4,
     "ai": "OpenAI (gpt-4o-mini)",
-    "aiStatus": "ok (0 calls; ₹8.5 of ₹10 used in the last 24 h)",
-    "newJobs": 0,
+    "aiStatus": "ok (5 calls; ₹8.7 of ₹10 used in the last 24 h)",
+    "newJobs": 4,
     "newUpdates": 0,
     "feedStatus": {
-      "https://www.freejobalert.com/feed/": "100 items via direct; newest 2026-12-02; 90 already known",
+      "https://www.freejobalert.com/feed/": "100 items via direct; newest 2026-12-02; 88 already known",
       "https://www.sarkariexam.com/feed/": "40 items via direct; newest 2026-12-02; 9 already known",
       "https://www.indgovtjobs.in/feeds/posts/default?alt=rss": "25 items via direct; newest 2026-12-02; 10 already known",
       "https://www.sarkarijobs.com/feed/": "30 items via direct; newest 2026-11-26; 1 already known"
     },
     "updDiag": {
-      "seen": 35,
-      "known": 31,
+      "seen": 33,
+      "known": 29,
       "added": 0,
       "filtered": [
         "Auniati University Time Table 2026 Out - Check UG and PG Exam Date Online @ auni",
@@ -110,43 +76,46 @@
       "   = rejected after reading on an earlier run, skipped: UPPSC RO ARO Recruitment 2026: Applications Open for 501 Posts, Last Date November 26"
     ]
   },
+  "note": "Written by the automation after each step so run health can be checked without opening Actions logs.",
   "watch": {
-    "at": "2026-12-02T18:16:49.631Z",
-    "aiStatus": "ok (0 calls; ₹8.5 of ₹10 used in the last 24 h)",
+    "at": "2026-12-02T18:57:00.007Z",
+    "aiStatus": "ok (1 calls; ₹8.7 of ₹10 used in the last 24 h)",
     "sources": 59,
-    "healthy": 21,
-    "newLinks": 0,
+    "healthy": 23,
+    "newLinks": 1,
     "publishedJobs": 0,
     "publishedUpdates": 0,
-    "skipped": [],
+    "skipped": [
+      "duplicate (same notice): RPSC Raj. State And Sub. Services Comb. Comp Exam Admit Card 2026"
+    ],
     "sources_health": {
       "nvs": "paused (fails 229, geo-blocked)",
-      "rbi": "17 links, 0 new via direct",
+      "rbi": "16 links, 0 new via direct",
       "aiims": "paused (fails 152)",
       "army": "paused (fails 229, geo-blocked)",
       "navy": "paused (fails 229, geo-blocked)",
       "iaf-agniveer": "paused (fails 229, geo-blocked)",
       "rrb-portal": "paused (fails 225, geo-blocked)",
-      "ctet": "6 links, 0 new via news-views.in",
+      "ibps": "12 links, 0 new via news-views.in",
       "ncs": "paused (fails 152)",
-      "ssc": "6 links, 0 new via news-views.in",
-      "kvs": "2 links, 0 new via direct",
+      "dsssb": "5 links, 0 new via news-views.in",
+      "ctet": "6 links, 0 new via news-views.in",
       "indiapost-gds": "142 links, 0 new via news-views.in",
       "mppsc": "paused (fails 149, geo-blocked)",
       "mpsc": "paused (fails 229)",
-      "upsc": "3 links, 0 new via news-views.in",
+      "kvs": "2 links, 0 new via direct",
       "kpsc": "paused (fails 229, geo-blocked)",
       "appsc": "paused (fails 229, geo-blocked)",
-      "nta": "1 links, 0 new via news-views.in",
+      "ssc": "6 links, 0 new via news-views.in",
       "wbpsc": "paused (fails 18, geo-blocked)",
       "opsc": "paused (fails 152, geo-blocked)",
       "hpsc": "paused (fails 229, geo-blocked)",
       "hppsc": "paused (fails 229, geo-blocked)",
       "ukpsc": "paused (fails 229, geo-blocked)",
-      "tgpsc": "4 links, 0 new via news-views.in",
+      "bpsc": "5 links, 0 new via news-views.in",
       "cgpsc": "paused (fails 229, geo-blocked)",
       "gpsc": "paused (fails 229, geo-blocked)",
-      "bpsc": "5 links, 0 new via news-views.in",
+      "tgpsc": "4 links, 0 new via news-views.in",
       "ppsc": "paused (fails 229, geo-blocked)",
       "apsc": "paused (fails 47, geo-blocked)",
       "jkpsc": "paused (fails 229, geo-blocked)",
@@ -154,8 +123,8 @@
       "upsssc": "paused (fails 6, geo-blocked)",
       "rssb": "paused (fails 229, geo-blocked)",
       "esb-mp": "paused (fails 229, geo-blocked)",
-      "uppsc": "1 links, 0 new via news-views.in",
-      "jpsc": "47 links, 0 new via news-views.in",
+      "upsc": "3 links, 0 new via news-views.in",
+      "tnpsc": "34 links, 0 new via news-views.in",
       "hssc": "9 links, 0 new via direct",
       "jssc": "paused (fails 229, geo-blocked)",
       "osssc": "paused (fails 152, geo-blocked)",
@@ -164,31 +133,31 @@
       "hprca": "paused (fails 229, geo-blocked)",
       "jkssb": "paused (fails 43, geo-blocked)",
       "kea": "paused (fails 229, geo-blocked)",
-      "keralapsc": "6 links, 0 new via news-views.in",
+      "jpsc": "47 links, 0 new via news-views.in",
       "dsssb2": "paused (fails 229, geo-blocked)",
-      "uksssc": "26 links, 0 new via direct",
-      "wbssc": "14 links, 0 new via direct",
-      "uppbpb": "5 links, 0 new via direct",
+      "nta": "1 links, 0 new via news-views.in",
+      "uppsc": "1 links, 0 new via news-views.in",
+      "bssc": "796 links, 0 new via news-views.in",
       "tnusrb": "paused (fails 229, geo-blocked)",
       "tslprb": "paused (fails 229, geo-blocked)",
       "slprb-ap": "paused (fails 229, geo-blocked)",
-      "bssc": "796 links, 0 new via news-views.in",
+      "uksssc": "26 links, 0 new via direct",
+      "uppbpb": "5 links, 0 new via direct",
+      "keralapsc": "6 links, 0 new via news-views.in",
       "csbc": "195 links, 0 new via news-views.in",
+      "wbssc": "14 links, 0 new via direct",
       "bpssc": "209 links, 0 new via news-views.in",
-      "dsssb": "5 links, 0 new via news-views.in",
-      "rpsc": "210 links, 0 new via news-views.in",
-      "ibps": "error: news-views.in: HTTP 525 | api.allorigins.win: HTTP 502 | api.codetabs.com: HTTP 522 (fails 1)",
-      "tnpsc": "error: news-views.in: HTTP 502 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP 522 (fails 1)"
+      "rpsc": "211 links, 1 new via news-views.in"
     },
     "log": [
       "Watch: 59 official sources | AI OpenAI (gpt-4o-mini) | pdf on | max publish 25",
-      "Watch: 0 new official notice link(s) (0 retried)."
+      "Watch: 1 new official notice link(s) (0 retried)."
     ]
   },
   "apply": {
-    "at": "2026-12-02T18:16:55.667Z",
+    "at": "2026-12-02T18:57:06.174Z",
     "ok": true,
-    "aiStatus": "paused: AI budget: upkeep wait (₹8.5 of ₹10 used in the last 24 hours; new notices come first)",
+    "aiStatus": "paused: AI budget: upkeep wait (₹8.7 of ₹10 used in the last 24 hours; new notices come first)",
     "checked": 0,
     "found": 0,
     "due": 20,
@@ -197,71 +166,10 @@
     "jobsWithCands": 1,
     "careers": 0,
     "log": [
-      "  (AI budget: upkeep wait (₹8.5 of ₹10 used in the last 24 hours; new notices come first) — the work is kept for a later run)",
+      "  (AI budget: upkeep wait (₹8.7 of ₹10 used in the last 24 hours; new notices come first) — the work is kept for a later run)",
       "apply-links: checked 0, found 0 real application pages (20 due, pdf reader on)",
-      "  stopped: the AI is not answering (AI budget: upkeep wait (₹8.5 of ₹10 used in the last 24 hours; new notices come first))",
+      "  stopped: the AI is not answering (AI budget: upkeep wait (₹8.7 of ₹10 used in the last 24 hours; new notices come first))",
       "  candidates seen 67, passed the rules 1 (in 1 jobs); recruitment pages found: 0"
-    ]
-  },
-  "enrich": {
-    "at": "2026-12-02T17:36:28.150Z",
-    "ai": "OpenAI (gpt-4o-mini)",
-    "factsRead": 0,
-    "factsPending": 112,
-    "linksFixed": 0,
-    "linksPending": 0,
-    "updatesEnriched": 0,
-    "updatesPending": 68,
-    "contentWritten": 0,
-    "contentPending": 572,
-    "hindiJobsPending": 549,
-    "hindiUpdatesPending": 85,
-    "searchFaqPages": 0,
-    "opportunities": 6,
-    "aiStatus": "paused: daily AI budget reached (₹9 of ₹10 in the last 24 hours)",
-    "log": [
-      "Enrich/facts: 112 job(s) without the notice's facts | doing up to 40",
-      "  (daily AI budget reached (₹9 of ₹10 in the last 24 hours) — the work is kept for a later run)",
-      "  (AI extract failed)",
-      "  - the AI is not answering: 112 job(s) wait for a later run",
-      "Enrich/links: 1 job(s) still link to the source blog | doing up to 25",
-      "  - no official link found on source: MPESB Group 2 (Sub Group 1) Recruitment 2026",
-      "Enrich/updates: 68 thin update(s) | doing up to 15",
-      "  - the AI is not answering: thin updates wait for a later run",
-      "Enrich/content: 577 job(s) on template content | doing up to 5",
-      "  - the AI is not answering: content waits for a later run",
-      "Enrich/hindi: 549 job(s) without Hindi | doing up to 25"
-    ]
-  },
-  "news": {
-    "at": "2026-12-02T17:36:29.965Z",
-    "ai": "OpenAI",
-    "aiStatus": "paused: daily AI budget reached (₹9 of ₹10 in the last 24 hours)",
-    "published": 0,
-    "quizzes": 0,
-    "existing": 400,
-    "feeds": {
-      "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3": "20 via direct"
-    },
-    "log": [
-      "News: AI OpenAI (gpt-4o-mini) | feeds 1 | min words 300 | existing 400",
-      "  news feed: 20 items from https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3 (direct)",
-      "  20 source headlines for today's digest",
-      "  (daily AI budget reached (₹9 of ₹10 in the last 24 hours) — the work is kept for a later run)",
-      "  current affairs generation failed."
-    ]
-  },
-  "gsc": {
-    "at": "2026-12-02T00:34:37.560Z",
-    "ok": true,
-    "property": "https://news-views.in/",
-    "clicks28d": 15,
-    "impressions28d": 752,
-    "pages": 78,
-    "opportunities": 6,
-    "sitemap": 204,
-    "log": [
-      "GSC: property https://news-views.in/ | sitemap submit HTTP 204"
     ]
   }
 }
