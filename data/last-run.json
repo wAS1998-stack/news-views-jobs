@@ -2,7 +2,7 @@
   "date": "2026-12-02",
   "runs": {},
   "notify": {
-    "at": "2026-12-02T01:21:06.098Z",
+    "at": "2026-12-02T03:20:27.496Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -14,25 +14,24 @@
   },
   "note": "Written by the automation after each step so run health can be checked without opening Actions logs.",
   "indexing-api": {
-    "at": "2026-12-02T01:21:07.966Z",
+    "at": "2026-12-02T03:20:29.414Z",
     "ok": true,
-    "submitted": 4,
+    "submitted": 5,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 121,
+    "usedToday": 126,
     "log": [
-      "Indexing API: 4 to send (4 updated, 0 deleted); 117/200 used in Google's day 2026-12-01 (Pacific).",
-      "Indexing API: sent 4."
+      "Indexing API: 5 to send (5 updated, 0 deleted); 121/200 used in Google's day 2026-12-01 (Pacific).",
+      "Indexing API: sent 5."
     ]
   },
   "push": {
-    "at": "2026-12-02T01:21:23.555Z",
+    "at": "2026-12-02T03:21:28.143Z",
     "ok": true,
-    "sent": 0,
-    "quiet": true,
+    "sent": 172,
     "log": [
-      "push-notify: nothing new to send (quiet hours)."
+      "push-notify: 172 sent\n  job dshm-pharmacist-medical-officer-more-2026 en [('s-delhi' in topics || 's-any' in topics) && 'q-12th-pass' in topics && 'l-en' in topics]: ok\n  job dshm-pharmacist-medical-officer-more-2026 en [('s-delhi' in topics || 's-any' in topics) && 'q-engineering-diploma' in topics"
     ]
   },
   "fetch": {

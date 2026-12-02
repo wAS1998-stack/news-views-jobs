@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-01",
   "tz": "PT",
-  "used": 121,
+  "used": 126,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -14880,5 +14880,25 @@
  "https://news-views.in/jobs/rcb-project-jrf-walkin-2026/": {
   "sentAt": "2026-12-02T01:21:07.841Z",
   "hash": "af9609fb2eda"
+ },
+ "https://news-views.in/jobs/cris-project-officer-store-2026/": {
+  "sentAt": "2026-12-02T03:20:28.318Z",
+  "hash": "98246b53df21"
+ },
+ "https://news-views.in/jobs/jut-assistant-professor-need-based-assistant-2027/": {
+  "sentAt": "2026-12-02T03:20:28.569Z",
+  "hash": "45bd2e4fe7af"
+ },
+ "https://news-views.in/jobs/north-middle-andaman-eligible-list-out-2026/": {
+  "sentAt": "2026-12-02T03:20:28.806Z",
+  "hash": "99b5bfa92add"
+ },
+ "https://news-views.in/jobs/suoh-visiting-consultant-2026/": {
+  "sentAt": "2026-12-02T03:20:29.045Z",
+  "hash": "b77e65b0541c"
+ },
+ "https://news-views.in/jobs/wbgedcl-project-manager-project-executive-more-2026/": {
+  "sentAt": "2026-12-02T03:20:29.289Z",
+  "hash": "4990ec2b5cb4"
  }
 }
