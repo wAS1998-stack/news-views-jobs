@@ -1,8 +1,8 @@
 {
  "_day": {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "tz": "PT",
-  "used": 126,
+  "used": 6,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -14900,5 +14900,29 @@
  "https://news-views.in/jobs/wbgedcl-project-manager-project-executive-more-2026/": {
   "sentAt": "2026-12-02T03:20:29.289Z",
   "hash": "4990ec2b5cb4"
+ },
+ "https://news-views.in/jobs/ibps-direct-server-administrator-assistant-programming-2026/": {
+  "sentAt": "2026-12-02T08:04:31.300Z",
+  "hash": "9bd981ffb51a"
+ },
+ "https://news-views.in/jobs/konkan-railway-apprentice-trainee-out-2026/": {
+  "sentAt": "2026-12-02T08:04:31.545Z",
+  "hash": "b8f40511415a"
+ },
+ "https://news-views.in/jobs/mayiladuthurai-district-administration-case-worker-2026/": {
+  "sentAt": "2026-12-02T08:04:31.822Z",
+  "hash": "25275b04aea2"
+ },
+ "https://news-views.in/jobs/nhm-balangir-walkin-physician-consultant-medicine-2026/": {
+  "sentAt": "2026-12-02T08:04:32.055Z",
+  "hash": "204dfcf331d0"
+ },
+ "https://news-views.in/jobs/nhm-meghalaya-field-engineer-2026/": {
+  "sentAt": "2026-12-02T08:04:32.288Z",
+  "hash": "a9a320ba7f2e"
+ },
+ "https://news-views.in/jobs/upsssc-exam-calendar-2027/": {
+  "sentAt": "2026-12-02T08:04:32.482Z",
+  "hash": "6f887cb22097"
  }
 }
