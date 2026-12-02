@@ -2,7 +2,7 @@
   "date": "2026-12-02",
   "runs": {},
   "notify": {
-    "at": "2026-12-02T05:20:48.755Z",
+    "at": "2026-12-02T06:03:22.761Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -14,7 +14,7 @@
   },
   "note": "Written by the automation after each step so run health can be checked without opening Actions logs.",
   "indexing-api": {
-    "at": "2026-12-02T05:20:49.264Z",
+    "at": "2026-12-02T06:03:23.268Z",
     "ok": true,
     "submitted": 0,
     "budgetLeft": 74,
@@ -26,11 +26,11 @@
     ]
   },
   "push": {
-    "at": "2026-12-02T05:21:51.498Z",
+    "at": "2026-12-02T06:04:20.926Z",
     "ok": true,
-    "sent": 146,
+    "sent": 64,
     "log": [
-      "push-notify: 146 sent\n  job dcpu-support-persons-district-child-protection-2026 en [('s-tamil-nadu' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job dcpu-support-persons-district-child-protection-2026 hi [('s-tamil-nadu' in topics || 's-any' in topics) && 'q-g"
+      "push-notify: 64 sent\n  job rites-senior-expert-expert-2026 en ['s-central' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job rites-senior-expert-expert-2026 en ['s-central' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job rites-senior-expert-expert-2026 "
     ]
   },
   "fetch": {
