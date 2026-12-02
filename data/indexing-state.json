@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-01",
   "tz": "PT",
-  "used": 117,
+  "used": 121,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -14864,5 +14864,21 @@
  "https://news-views.in/jobs/sdau-assistant-professor-2026/": {
   "sentAt": "2026-12-01T23:19:32.234Z",
   "hash": "855ebc092497"
+ },
+ "https://news-views.in/jobs/atma-latehar-block-technical-manager-assistant-2026/": {
+  "sentAt": "2026-12-02T01:21:07.036Z",
+  "hash": "565dd54bae9f"
+ },
+ "https://news-views.in/jobs/bharathiar-university-student-internship-walkin-2026/": {
+  "sentAt": "2026-12-02T01:21:07.304Z",
+  "hash": "d7978b885a59"
+ },
+ "https://news-views.in/jobs/ccuhm-greater-chennai-corporation-deo-lab-2026/": {
+  "sentAt": "2026-12-02T01:21:07.588Z",
+  "hash": "2fb54ae22ccf"
+ },
+ "https://news-views.in/jobs/rcb-project-jrf-walkin-2026/": {
+  "sentAt": "2026-12-02T01:21:07.841Z",
+  "hash": "af9609fb2eda"
  }
 }
