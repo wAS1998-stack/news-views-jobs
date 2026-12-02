@@ -2,7 +2,7 @@
   "date": "2026-12-02",
   "runs": {},
   "notify": {
-    "at": "2026-12-02T12:29:17.807Z",
+    "at": "2026-12-02T15:02:16.555Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -14,24 +14,24 @@
   },
   "note": "Written by the automation after each step so run health can be checked without opening Actions logs.",
   "indexing-api": {
-    "at": "2026-12-02T12:29:27.160Z",
+    "at": "2026-12-02T15:02:22.092Z",
     "ok": true,
-    "submitted": 39,
+    "submitted": 20,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 74,
+    "usedToday": 94,
     "log": [
-      "Indexing API: 39 to send (39 updated, 0 deleted); 35/200 used in Google's day 2026-12-02 (Pacific).",
-      "Indexing API: sent 39."
+      "Indexing API: 20 to send (20 updated, 0 deleted); 74/200 used in Google's day 2026-12-02 (Pacific).",
+      "Indexing API: sent 20."
     ]
   },
   "push": {
-    "at": "2026-12-02T12:30:43.404Z",
+    "at": "2026-12-02T15:03:53.840Z",
     "ok": true,
-    "sent": 80,
+    "sent": 122,
     "log": [
-      "push-notify: 80 sent\n  job klsgaci-house-physician-2026 en ['s-madhya-pradesh' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job klsgaci-house-physician-2026 hi ['s-madhya-pradesh' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job niepvd-physiotherapist-special-educ"
+      "push-notify: 122 sent\n  follow o-gsssb gsssb-cce-exam-date-2026-27-out-check-december-prelims-schedule-pdf en: ok\n  follow o-gsssb gsssb-cce-exam-date-2026-27-out-check-december-prelims-schedule-pdf hi: ok\n  follow o-rpsc rpsc-assistant-agriculture-engineer-result-2025-out en: ok\n  follow o-rpsc rps"
     ]
   },
   "fetch": {
