@@ -171,5 +171,38 @@
       "  stopped: the AI is not answering (AI budget: upkeep wait (₹8.7 of ₹10 used in the last 24 hours; new notices come first))",
       "  candidates seen 67, passed the rules 1 (in 1 jobs); recruitment pages found: 0"
     ]
+  },
+  "notify": {
+    "at": "2026-12-02T19:04:37.191Z",
+    "ok": true,
+    "websub": 204,
+    "sitemap-latest.xml": 204,
+    "news-sitemap.xml": 204,
+    "feed.xml": 204,
+    "log": [
+      "notify-search: {\"websub\":204,\"sitemap-latest.xml\":204,\"news-sitemap.xml\":204,\"feed.xml\":204}"
+    ]
+  },
+  "indexing-api": {
+    "at": "2026-12-02T19:04:40.276Z",
+    "ok": true,
+    "submitted": 9,
+    "failed": 0,
+    "limited": false,
+    "kept": 4,
+    "usedToday": 124,
+    "log": [
+      "Indexing API: 9 to send (9 updated, 0 deleted); 115/200 used in Google's day 2026-12-02 (Pacific).",
+      "Indexing API: sent 9."
+    ]
+  },
+  "push": {
+    "at": "2026-12-02T19:05:10.749Z",
+    "ok": true,
+    "sent": 0,
+    "quiet": true,
+    "log": [
+      "push-notify: nothing new to send (quiet hours)."
+    ]
   }
 }

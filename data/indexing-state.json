@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-02",
   "tz": "PT",
-  "used": 115,
+  "used": 124,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -15360,5 +15360,41 @@
  "https://news-views.in/jobs/ubkv-research-assistant-walkin-2026/": {
   "sentAt": "2026-12-02T17:05:53.906Z",
   "hash": "51df63f7341b"
+ },
+ "https://news-views.in/jobs/bckv-young-professional-i-2026/": {
+  "sentAt": "2026-12-02T19:04:38.175Z",
+  "hash": "1e39141d553a"
+ },
+ "https://news-views.in/jobs/bfk-site-supervisor-assistant-engineer-more-2026/": {
+  "sentAt": "2026-12-02T19:04:38.407Z",
+  "hash": "2a418ca57cc0"
+ },
+ "https://news-views.in/jobs/goa-university-junior-research-fellow-walkin-2026/": {
+  "sentAt": "2026-12-02T19:04:38.642Z",
+  "hash": "0c807b262ad9"
+ },
+ "https://news-views.in/jobs/jkssb-driver-anm-more-2027/": {
+  "sentAt": "2026-12-02T19:04:38.909Z",
+  "hash": "1e0f738f1505"
+ },
+ "https://news-views.in/jobs/kerala-state-lotteries-panel-artist-2026/": {
+  "sentAt": "2026-12-02T19:04:39.192Z",
+  "hash": "ecb58f710526"
+ },
+ "https://news-views.in/jobs/milit-adjunct-faculty-2026/": {
+  "sentAt": "2026-12-02T19:04:39.429Z",
+  "hash": "7c9fd647dce4"
+ },
+ "https://news-views.in/jobs/national-library-principal-library-information-officer-2027/": {
+  "sentAt": "2026-12-02T19:04:39.667Z",
+  "hash": "7dd931d5c6a6"
+ },
+ "https://news-views.in/jobs/tmc-senior-resident-pathology-walkin-2026/": {
+  "sentAt": "2026-12-02T19:04:39.911Z",
+  "hash": "b38626287720"
+ },
+ "https://news-views.in/jobs/vit-faculty-positions-2026/": {
+  "sentAt": "2026-12-02T19:04:40.152Z",
+  "hash": "bff1aa715d0e"
  }
 }
