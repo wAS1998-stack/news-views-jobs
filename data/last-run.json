@@ -2,7 +2,7 @@
   "date": "2026-12-02",
   "runs": {},
   "notify": {
-    "at": "2026-12-02T08:04:30.374Z",
+    "at": "2026-12-02T10:19:01.670Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -14,24 +14,24 @@
   },
   "note": "Written by the automation after each step so run health can be checked without opening Actions logs.",
   "indexing-api": {
-    "at": "2026-12-02T08:04:32.709Z",
+    "at": "2026-12-02T10:19:09.134Z",
     "ok": true,
-    "submitted": 6,
+    "submitted": 29,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 6,
+    "usedToday": 35,
     "log": [
-      "Indexing API: 6 to send (6 updated, 0 deleted); 0/200 used in Google's day 2026-12-02 (Pacific).",
-      "Indexing API: sent 6."
+      "Indexing API: 29 to send (29 updated, 0 deleted); 6/200 used in Google's day 2026-12-02 (Pacific).",
+      "Indexing API: sent 29."
     ]
   },
   "push": {
-    "at": "2026-12-02T08:05:44.217Z",
+    "at": "2026-12-02T10:20:25.556Z",
     "ok": true,
-    "sent": 62,
+    "sent": 80,
     "log": [
-      "push-notify: 62 sent\n  job nhm-meghalaya-field-engineer-2026 en ['s-meghalaya' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job nhm-meghalaya-field-engineer-2026 hi ['s-meghalaya' in topics && 'q-engineering-diploma' in topics && 'l-hi' in topics]: ok\n  follow o-ssb-hc s"
+      "push-notify: 80 sent\n  job sxcj-coordinator-assistant-coordinator-more-2026 en ['s-rajasthan' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job sxcj-coordinator-assistant-coordinator-more-2026 hi ['s-rajasthan' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job nit-m"
     ]
   },
   "fetch": {
