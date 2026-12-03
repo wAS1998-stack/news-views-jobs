@@ -178,7 +178,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-03T09:10:50.828Z",
+    "at": "2026-12-03T11:12:59.858Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -189,24 +189,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-03T09:10:53.849Z",
+    "at": "2026-12-03T11:13:05.611Z",
     "ok": true,
-    "submitted": 11,
+    "submitted": 25,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 11,
+    "usedToday": 36,
     "log": [
-      "Indexing API: 11 to send (11 updated, 0 deleted); 0/200 used in Google's day 2026-12-03 (Pacific).",
-      "Indexing API: sent 11."
+      "Indexing API: 25 to send (25 updated, 0 deleted); 11/200 used in Google's day 2026-12-03 (Pacific).",
+      "Indexing API: sent 25."
     ]
   },
   "push": {
-    "at": "2026-12-03T09:12:06.684Z",
+    "at": "2026-12-03T11:14:23.125Z",
     "ok": true,
-    "sent": 60,
+    "sent": 78,
     "log": [
-      "push-notify: 60 sent\n  job nsktu-tirupati-udc-group-c-mts-more-2027 en ['s-andhra-pradesh' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job nsktu-tirupati-udc-group-c-mts-more-2027 hi ['s-andhra-pradesh' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  follow o-tgpsc "
+      "push-notify: 78 sent\n  job mizoram-forest-walking-test-out-forester-2026 en ['s-mizoram' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job mizoram-forest-walking-test-out-forester-2026 en ['s-tamil-nadu' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job mizoram-fore"
     ]
   },
   "enrich": {
