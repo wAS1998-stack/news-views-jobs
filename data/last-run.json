@@ -176,7 +176,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-03T13:27:13.036Z",
+    "at": "2026-12-03T16:16:50.325Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -187,24 +187,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-03T13:27:18.370Z",
+    "at": "2026-12-03T16:17:06.668Z",
     "ok": true,
-    "submitted": 18,
+    "submitted": 68,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 54,
+    "usedToday": 122,
     "log": [
-      "Indexing API: 18 to send (18 updated, 0 deleted); 36/200 used in Google's day 2026-12-03 (Pacific).",
-      "Indexing API: sent 18."
+      "Indexing API: 68 to send (68 updated, 0 deleted); 54/200 used in Google's day 2026-12-03 (Pacific).",
+      "Indexing API: sent 68."
     ]
   },
   "push": {
-    "at": "2026-12-03T13:28:34.781Z",
+    "at": "2026-12-03T16:18:13.399Z",
     "ok": true,
-    "sent": 66,
+    "sent": 144,
     "log": [
-      "push-notify: 66 sent\n  job gmc-senior-resident-2026 en ['s-punjab' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job gmc-senior-resident-2026 hi ['s-punjab' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job mdu-rohtak-walkin-prt-tgt-mathematics-2026 en ['s-haryana' "
+      "push-notify: 144 sent\n  job district-collector-supplies-banswara-fair-price-2026 en ['s-rajasthan' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job district-collector-supplies-banswara-fair-price-2026 hi ['s-rajasthan' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  "
     ]
   },
   "enrich": {
