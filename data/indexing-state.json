@@ -1,8 +1,8 @@
 {
  "_day": {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "tz": "PT",
-  "used": 169,
+  "used": 11,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -15576,5 +15576,49 @@
  "https://news-views.in/jobs/iiita-junior-research-assistant-2026/": {
   "sentAt": "2026-12-03T07:12:26.095Z",
   "hash": "bbe0d1199173"
+ },
+ "https://news-views.in/jobs/becil-executive-2026/": {
+  "sentAt": "2026-12-03T09:10:51.619Z",
+  "hash": "ae0c5d2c3e63"
+ },
+ "https://news-views.in/jobs/echs-pulgaon-medical-non-medical-2026/": {
+  "sentAt": "2026-12-03T09:10:51.830Z",
+  "hash": "2b678042b350"
+ },
+ "https://news-views.in/jobs/esic-walkin-full-time-part-time-specialist-senior-2026/": {
+  "sentAt": "2026-12-03T09:10:52.066Z",
+  "hash": "16270c20c8fe"
+ },
+ "https://news-views.in/jobs/gmc-mahabubabad-coding-clerks-electrician-more-2026/": {
+  "sentAt": "2026-12-03T09:10:52.292Z",
+  "hash": "a16076585bed"
+ },
+ "https://news-views.in/jobs/icfre-ifgtb-walkin-senior-project-associate-2026/": {
+  "sentAt": "2026-12-03T09:10:52.504Z",
+  "hash": "85f70fe3d655"
+ },
+ "https://news-views.in/jobs/iit-hyderabad-chief-operating-officer-2026/": {
+  "sentAt": "2026-12-03T09:10:52.724Z",
+  "hash": "fd2fec9a8fb5"
+ },
+ "https://news-views.in/jobs/iit-kharagpur-project-assistant-adm-accts-2026/": {
+  "sentAt": "2026-12-03T09:10:52.916Z",
+  "hash": "8dd43c3e7ff7"
+ },
+ "https://news-views.in/jobs/iit-kharagpur-senior-research-fellow-2026/": {
+  "sentAt": "2026-12-03T09:10:53.136Z",
+  "hash": "d8d47ef02655"
+ },
+ "https://news-views.in/jobs/ncert-dtp-operator-walkin-advt-1-10-2026/": {
+  "sentAt": "2026-12-03T09:10:53.349Z",
+  "hash": "d05333689fe0"
+ },
+ "https://news-views.in/jobs/nsktu-tirupati-udc-group-c-mts-more-2027/": {
+  "sentAt": "2026-12-03T09:10:53.535Z",
+  "hash": "4e13ad873b0b"
+ },
+ "https://news-views.in/jobs/sctimst-scientist-c-medical-non-medical-2026/": {
+  "sentAt": "2026-12-03T09:10:53.726Z",
+  "hash": "bf05904d9adb"
  }
 }
