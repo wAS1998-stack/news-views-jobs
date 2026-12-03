@@ -173,7 +173,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-03T03:08:40.423Z",
+    "at": "2026-12-03T05:10:46.474Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -184,24 +184,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-03T03:08:41.566Z",
+    "at": "2026-12-03T05:10:48.681Z",
     "ok": true,
-    "submitted": 2,
+    "submitted": 5,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 162,
+    "usedToday": 167,
     "log": [
-      "Indexing API: 2 to send (2 updated, 0 deleted); 160/200 used in Google's day 2026-12-02 (Pacific).",
-      "Indexing API: sent 2."
+      "Indexing API: 5 to send (5 updated, 0 deleted); 162/200 used in Google's day 2026-12-02 (Pacific).",
+      "Indexing API: sent 5."
     ]
   },
   "push": {
-    "at": "2026-12-03T03:09:31.153Z",
+    "at": "2026-12-03T05:12:09.680Z",
     "ok": true,
-    "sent": 180,
+    "sent": 144,
     "log": [
-      "push-notify: 180 sent\n  job iocl-pipelines-division-apprentice-2026 en ['s-central' in topics && 'q-12th-pass' in topics && 'l-en' in topics]: ok\n  job iocl-pipelines-division-apprentice-2026 en ['s-central' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job iocl-pipelines"
+      "push-notify: 144 sent\n  job upsc-nda-na-i-out-2027 en ['s-central' in topics && 'q-12th-pass' in topics && 'l-en' in topics]: ok\n  job upsc-nda-na-i-out-2027 hi ['s-central' in topics && 'q-12th-pass' in topics && 'l-hi' in topics]: ok\n  job konkan-railway-apprentice-trainee-out-2026 en ['s-central'"
     ]
   },
   "enrich": {
