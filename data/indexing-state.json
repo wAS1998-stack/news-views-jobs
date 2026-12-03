@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-02",
   "tz": "PT",
-  "used": 152,
+  "used": 160,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -15508,5 +15508,37 @@
  "https://news-views.in/jobs/ubkv-project-fellow-plant-pathology-walkin-2026/": {
   "sentAt": "2026-12-02T23:10:48.723Z",
   "hash": "968d5dfc0b50"
+ },
+ "https://news-views.in/jobs/da-fw-horticulture-specialist-2027/": {
+  "sentAt": "2026-12-03T01:08:31.892Z",
+  "hash": "525e62b5fafb"
+ },
+ "https://news-views.in/jobs/gurugram-university-assistant-walkin-2026/": {
+  "sentAt": "2026-12-03T01:08:32.124Z",
+  "hash": "06b0f5a5c944"
+ },
+ "https://news-views.in/jobs/iifm-assistant-professor-2027/": {
+  "sentAt": "2026-12-03T01:08:32.358Z",
+  "hash": "bcc22649ea22"
+ },
+ "https://news-views.in/jobs/iiit-pune-assistant-professor-walkin-2026/": {
+  "sentAt": "2026-12-03T01:08:32.569Z",
+  "hash": "01f3cef34e4b"
+ },
+ "https://news-views.in/jobs/iit-kharagpur-project-assistant-2026/": {
+  "sentAt": "2026-12-03T01:08:32.795Z",
+  "hash": "51dcd7a11e91"
+ },
+ "https://news-views.in/jobs/klsgaci-dentist-2026/": {
+  "sentAt": "2026-12-03T01:08:33.037Z",
+  "hash": "539f789004bd"
+ },
+ "https://news-views.in/jobs/krcl-walkin-junior-technical-assistant-design-2026/": {
+  "sentAt": "2026-12-03T01:08:33.263Z",
+  "hash": "099c3f2b6c25"
+ },
+ "https://news-views.in/jobs/nalanda-university-female-gym-instructor-2026/": {
+  "sentAt": "2026-12-03T01:08:33.503Z",
+  "hash": "0c5d81c5f255"
  }
 }
