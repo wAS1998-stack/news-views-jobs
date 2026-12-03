@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-02",
   "tz": "PT",
-  "used": 160,
+  "used": 162,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -15540,5 +15540,13 @@
  "https://news-views.in/jobs/nalanda-university-female-gym-instructor-2026/": {
   "sentAt": "2026-12-03T01:08:33.503Z",
   "hash": "0c5d81c5f255"
+ },
+ "https://news-views.in/jobs/assam-university-walkin-conservation-expert-technical-2026/": {
+  "sentAt": "2026-12-03T03:08:41.229Z",
+  "hash": "b21451e5f08d"
+ },
+ "https://news-views.in/jobs/mppgcl-electrician-fitter-more-advt-91-84-2026/": {
+  "sentAt": "2026-12-03T03:08:41.443Z",
+  "hash": "6ca4f2148c8b"
  }
 }

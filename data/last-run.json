@@ -172,7 +172,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-03T01:08:30.747Z",
+    "at": "2026-12-03T03:08:40.423Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -183,25 +183,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-03T01:08:33.627Z",
+    "at": "2026-12-03T03:08:41.566Z",
     "ok": true,
-    "submitted": 8,
+    "submitted": 2,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 160,
+    "usedToday": 162,
     "log": [
-      "Indexing API: 8 to send (8 updated, 0 deleted); 152/200 used in Google's day 2026-12-02 (Pacific).",
-      "Indexing API: sent 8."
+      "Indexing API: 2 to send (2 updated, 0 deleted); 160/200 used in Google's day 2026-12-02 (Pacific).",
+      "Indexing API: sent 2."
     ]
   },
   "push": {
-    "at": "2026-12-03T01:09:04.205Z",
+    "at": "2026-12-03T03:09:31.153Z",
     "ok": true,
-    "sent": 0,
-    "quiet": true,
+    "sent": 180,
     "log": [
-      "push-notify: nothing new to send (quiet hours)."
+      "push-notify: 180 sent\n  job iocl-pipelines-division-apprentice-2026 en ['s-central' in topics && 'q-12th-pass' in topics && 'l-en' in topics]: ok\n  job iocl-pipelines-division-apprentice-2026 en ['s-central' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job iocl-pipelines"
     ]
   },
   "enrich": {
