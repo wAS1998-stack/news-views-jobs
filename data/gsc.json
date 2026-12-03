@@ -1,20 +1,15 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "property": "https://news-views.in/",
  "range": [
-  "2026-11-03",
-  "2026-11-30"
+  "2026-11-04",
+  "2026-12-01"
  ],
  "totals": {
-  "clicks": 15,
-  "impressions": 752
+  "clicks": 14,
+  "impressions": 759
  },
  "daily": [
-  {
-   "date": "2026-11-03",
-   "clicks": 1,
-   "impressions": 19
-  },
   {
    "date": "2026-11-04",
    "clicks": 0,
@@ -148,20 +143,25 @@
   {
    "date": "2026-11-30",
    "clicks": 1,
-   "impressions": 42
+   "impressions": 43
+  },
+  {
+   "date": "2026-12-01",
+   "clicks": 0,
+   "impressions": 26
   }
  ],
  "home": {
   "page": "/",
   "clicks": 0,
-  "impressions": 29,
+  "impressions": 31,
   "ctr": 0,
-  "position": 9.9
+  "position": 12.5
  },
  "brand": {
   "range": [
-   "2026-09-02",
-   "2026-11-30"
+   "2026-09-03",
+   "2026-12-01"
   ],
   "rows": []
  },
@@ -176,8 +176,8 @@
   {
    "page": "/jobs/jhdc-latehar-rural-home-guard-urban-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 3,
-   "impressions": 116,
-   "ctr": 2.59,
+   "impressions": 117,
+   "ctr": 2.56,
    "position": 2.9
   },
   {
@@ -209,13 +209,6 @@
    "position": 3.7
   },
   {
-   "page": "/jobs/kochi-metro-recruit-apprentice/",
-   "clicks": 1,
-   "impressions": 6,
-   "ctr": 16.67,
-   "position": 5.8
-  },
-  {
    "page": "/jobs/rajasthan-safai-karamchari-2026/",
    "clicks": 1,
    "impressions": 37,
@@ -232,9 +225,9 @@
   {
    "page": "/",
    "clicks": 0,
-   "impressions": 29,
+   "impressions": 31,
    "ctr": 0,
-   "position": 9.9
+   "position": 12.5
   },
   {
    "page": "/apprentice/",
@@ -290,7 +283,7 @@
    "clicks": 0,
    "impressions": 9,
    "ctr": 0,
-   "position": 12.3
+   "position": 11.1
   },
   {
    "page": "/jobs/aees-teacher-2026/",
@@ -312,13 +305,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 20
-  },
-  {
-   "page": "/jobs/aud-project-research-scientist-project-technical-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 4
   },
   {
    "page": "/jobs/barc-scientific-assistant-walkin-2026/",
@@ -393,16 +379,9 @@
   {
    "page": "/jobs/gsssb-fso-out-food-safety-officer-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 3,
    "ctr": 0,
    "position": 2
-  },
-  {
-   "page": "/jobs/hpcl-officers-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 4
   },
   {
    "page": "/jobs/igkv-raipur-vice-chancellor-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
@@ -468,13 +447,6 @@
    "position": 3
   },
   {
-   "page": "/jobs/jrhms-specialist-medical-officer-out-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 5
-  },
-  {
    "page": "/jobs/jssh-senior-resident-2026/",
    "clicks": 0,
    "impressions": 1,
@@ -482,11 +454,18 @@
    "position": 5
   },
   {
+   "page": "/jobs/kochi-metro-recruit-apprentice/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 7
+  },
+  {
    "page": "/jobs/maids-dental-hygienist-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 4,
    "ctr": 0,
-   "position": 3.6
+   "position": 4
   },
   {
    "page": "/jobs/manipur-police-constable-si-other-2026/",
@@ -515,6 +494,27 @@
    "impressions": 4,
    "ctr": 0,
    "position": 10
+  },
+  {
+   "page": "/jobs/nam-kasargod-ayurkarma-worker-walkin-2026/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "page": "/jobs/nec-research-officer-2026/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "/jobs/niepmd-ear-mould-technician-assistant-professor-2026/",
+   "clicks": 0,
+   "impressions": 106,
+   "ctr": 0,
+   "position": 5.9
   }
  ],
  "topQueries": [
@@ -535,9 +535,9 @@
   {
    "query": "jharkhand government jobs vacancy 2026",
    "clicks": 1,
-   "impressions": 18,
-   "ctr": 5.56,
-   "position": 2.9
+   "impressions": 19,
+   "ctr": 5.26,
+   "position": 2.8
   },
   {
    "query": "2026 vacancy government",
@@ -576,6 +576,13 @@
   },
   {
    "query": "anesthesia job vacancy",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "query": "any govt job vacancy in west bengal",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
@@ -631,6 +638,13 @@
    "position": 3
   },
   {
+   "query": "chb clerk previous year cut off",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 91
+  },
+  {
    "query": "chennai dcpu recruitment 2026",
    "clicks": 0,
    "impressions": 3,
@@ -671,13 +685,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 4
-  },
-  {
-   "query": "dentist vacancy near me",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 2
   },
   {
    "query": "deo hall ticket download",
@@ -730,13 +737,6 @@
   },
   {
    "query": "food safety officer gujarat vacancy",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 2
-  },
-  {
-   "query": "food safety officer vacancy in gujarat",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
@@ -813,7 +813,7 @@
    "position": 3
   },
   {
-   "query": "government it jobs",
+   "query": "government job india in the last 3 days",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
@@ -834,7 +834,35 @@
    "position": 3
   },
   {
+   "query": "government jobs in west bengal",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "query": "government jobs india in the last 3 days",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "query": "govt job",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
    "query": "govt job in jharkhand",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "query": "govt job in west bengal",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
@@ -862,13 +890,6 @@
    "position": 3
   },
   {
-   "query": "hindustan copper limited recruitment 2026 for freshers",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 4
-  },
-  {
    "query": "homeguard job vacancy",
    "clicks": 0,
    "impressions": 1,
@@ -877,6 +898,13 @@
   },
   {
    "query": "ibps rrb po exam date",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 69
+  },
+  {
+   "query": "icg notification 2026",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
@@ -965,6 +993,13 @@
    "impressions": 1,
    "ctr": 0,
    "position": 7
+  },
+  {
+   "query": "is there any govt jobs vacancy in this month",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
   },
   {
    "query": "jharkhand free job alert",
@@ -1107,32 +1142,11 @@
    "position": 2
   },
   {
-   "query": "jobs near me",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
-  },
-  {
-   "query": "kerala university job vacancy",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
-  },
-  {
    "query": "kmrl internship",
    "clicks": 0,
    "impressions": 2,
    "ctr": 0,
    "position": 7
-  },
-  {
-   "query": "kochi metro internship",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 8
   },
   {
    "query": "lab technician jobs near me",
@@ -1203,20 +1217,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 86
-  },
-  {
-   "query": "mbbs govt jobs",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 3
-  },
-  {
-   "query": "medical officer jobs in west bengal",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 4
   }
  ],
  "opportunities": [
@@ -1272,14 +1272,14 @@
   {
    "page": "/jobs/niepmd-ear-mould-technician-assistant-professor-2026/",
    "clicks": 0,
-   "impressions": 95,
+   "impressions": 106,
    "ctr": 0,
    "position": 5.9,
    "queries": [
     {
      "q": "niepmd recruitment 2026",
-     "impressions": 45,
-     "position": 6.1
+     "impressions": 52,
+     "position": 6
     },
     {
      "q": "niepmd recruitment",
@@ -1288,8 +1288,8 @@
     },
     {
      "q": "niepmd chennai recruitment 2026",
-     "impressions": 18,
-     "position": 5.8
+     "impressions": 19,
+     "position": 5.9
     },
     {
      "q": "niepmd vacancy 2026",
@@ -1350,10 +1350,16 @@
   {
    "page": "/",
    "clicks": 0,
-   "impressions": 29,
+   "impressions": 31,
    "ctr": 0,
-   "position": 9.9,
-   "queries": []
+   "position": 12.5,
+   "queries": [
+    {
+     "q": "chb clerk previous year cut off",
+     "impressions": 1,
+     "position": 91
+    }
+   ]
   },
   {
    "page": "/jobs/esic-hospital-peenya-walkin-senior-resident-2026/",
@@ -1406,7 +1412,7 @@
   {
    "page": "/jobs/niepmd-ear-mould-technician-assistant-professor-2026/",
    "clicks": 0,
-   "impressions": 95,
+   "impressions": 106,
    "ctr": 0,
    "position": 5.9
   }
