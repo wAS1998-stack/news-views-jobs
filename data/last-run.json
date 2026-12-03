@@ -185,7 +185,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-03T11:12:59.858Z",
+    "at": "2026-12-03T13:27:13.036Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -196,24 +196,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-03T11:13:05.611Z",
+    "at": "2026-12-03T13:27:18.370Z",
     "ok": true,
-    "submitted": 25,
+    "submitted": 18,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 36,
+    "usedToday": 54,
     "log": [
-      "Indexing API: 25 to send (25 updated, 0 deleted); 11/200 used in Google's day 2026-12-03 (Pacific).",
-      "Indexing API: sent 25."
+      "Indexing API: 18 to send (18 updated, 0 deleted); 36/200 used in Google's day 2026-12-03 (Pacific).",
+      "Indexing API: sent 18."
     ]
   },
   "push": {
-    "at": "2026-12-03T11:14:23.125Z",
+    "at": "2026-12-03T13:28:34.781Z",
     "ok": true,
-    "sent": 78,
+    "sent": 66,
     "log": [
-      "push-notify: 78 sent\n  job mizoram-forest-walking-test-out-forester-2026 en ['s-mizoram' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job mizoram-forest-walking-test-out-forester-2026 en ['s-tamil-nadu' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job mizoram-fore"
+      "push-notify: 66 sent\n  job gmc-senior-resident-2026 en ['s-punjab' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job gmc-senior-resident-2026 hi ['s-punjab' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job mdu-rohtak-walkin-prt-tgt-mathematics-2026 en ['s-haryana' "
     ]
   },
   "enrich": {
