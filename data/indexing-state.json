@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-02",
   "tz": "PT",
-  "used": 167,
+  "used": 169,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -15568,5 +15568,13 @@
  "https://news-views.in/jobs/tnrd-ramanathapuram-village-panchayat-secretary-2026/": {
   "sentAt": "2026-12-03T05:10:48.556Z",
   "hash": "c39c2db0fa59"
+ },
+ "https://news-views.in/jobs/district-programme-officer-lalitpur-anganwadi-worker-2026/": {
+  "sentAt": "2026-12-03T07:12:25.832Z",
+  "hash": "a1134e3dc027"
+ },
+ "https://news-views.in/jobs/iiita-junior-research-assistant-2026/": {
+  "sentAt": "2026-12-03T07:12:26.095Z",
+  "hash": "bbe0d1199173"
  }
 }

@@ -178,7 +178,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-03T05:52:35.306Z",
+    "at": "2026-12-03T07:12:24.721Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -189,23 +189,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-03T05:52:35.975Z",
+    "at": "2026-12-03T07:12:26.218Z",
     "ok": true,
-    "submitted": 0,
-    "budgetLeft": 33,
-    "usedToday": 167,
+    "submitted": 2,
+    "failed": 0,
+    "limited": false,
     "kept": 4,
-    "quotaDay": "2026-12-02",
+    "usedToday": 169,
     "log": [
-      "Indexing API: 0 to send (0 updated, 0 deleted); 167/200 used in Google's day 2026-12-02 (Pacific)."
+      "Indexing API: 2 to send (2 updated, 0 deleted); 167/200 used in Google's day 2026-12-02 (Pacific).",
+      "Indexing API: sent 2."
     ]
   },
   "push": {
-    "at": "2026-12-03T05:53:32.334Z",
+    "at": "2026-12-03T07:13:40.136Z",
     "ok": true,
-    "sent": 64,
+    "sent": 60,
     "log": [
-      "push-notify: 64 sent\n  job ipa-alhw-junior-engineer-je-2026 en ['s-central' in topics && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job ipa-alhw-junior-engineer-je-2026 en ['s-central' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job ipa-alhw-junior-engineer-"
+      "push-notify: 60 sent\n  follow o-ibps-po ibps-po-interview-admit-card-2026-out-download-crp-po-mt-xvi-call-lett en: ok\n  follow o-ibps-po ibps-po-interview-admit-card-2026-out-download-crp-po-mt-xvi-call-lett hi: ok\n  follow o-dlsa-bhupalpally dlsa-bhupalpally-steno-typist-admit-card-2026-out-downloa"
     ]
   },
   "enrich": {
