@@ -474,19 +474,19 @@
    }
   },
   "2026-12-04": {
-   "calls": 63,
-   "in": 103266,
-   "out": 22495,
-   "usd": 0.029,
-   "inr": 2.6,
+   "calls": 67,
+   "in": 109398,
+   "out": 23890,
+   "usd": 0.03076,
+   "inr": 2.8,
    "by": {
     "extract-job": {
-     "calls": 15,
-     "usd": 0.00726
+     "calls": 18,
+     "usd": 0.00863
     },
     "extract-update": {
-     "calls": 6,
-     "usd": 0.00229
+     "calls": 7,
+     "usd": 0.00268
     },
     "facts": {
      "calls": 41,
@@ -501,7 +501,6 @@
  },
  "note": "Cost of this website's AI calls: per IST day (usd, inr, by purpose) and per UTC hour (the last 48, for the 24-hour budget in config.json aiBudget). See lib.js \"AI cost meter and daily budget\".",
  "hours": {
-  "2026-12-02T08": 0.00989,
   "2026-12-02T09": 0.00778,
   "2026-12-02T10": 0.01081,
   "2026-12-02T11": 0.00274,
@@ -542,13 +541,14 @@
   "2026-12-04T04": 0.00091,
   "2026-12-04T05": 0.00043,
   "2026-12-04T06": 0.00295,
-  "2026-12-04T08": 0.00119
+  "2026-12-04T08": 0.00119,
+  "2026-12-04T09": 0.00176
  },
  "budget": {
   "inrPerDay": 10,
   "inrPerUsd": 90,
   "stopsAtInr": 9,
-  "spentInr24h": 8.9,
-  "spentUsd24h": 0.0992
+  "spentInr24h": 9,
+  "spentUsd24h": 0.1
  }
 }
