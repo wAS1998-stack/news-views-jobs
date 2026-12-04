@@ -1,20 +1,15 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "property": "https://news-views.in/",
  "range": [
-  "2026-11-04",
-  "2026-12-01"
+  "2026-11-05",
+  "2026-12-02"
  ],
  "totals": {
-  "clicks": 14,
-  "impressions": 759
+  "clicks": 15,
+  "impressions": 758
  },
  "daily": [
-  {
-   "date": "2026-11-04",
-   "clicks": 0,
-   "impressions": 9
-  },
   {
    "date": "2026-11-05",
    "clicks": 0,
@@ -149,6 +144,11 @@
    "date": "2026-12-01",
    "clicks": 0,
    "impressions": 26
+  },
+  {
+   "date": "2026-12-02",
+   "clicks": 1,
+   "impressions": 8
   }
  ],
  "home": {
@@ -160,8 +160,8 @@
  },
  "brand": {
   "range": [
-   "2026-09-03",
-   "2026-12-01"
+   "2026-09-04",
+   "2026-12-02"
   ],
   "rows": []
  },
@@ -176,8 +176,8 @@
   {
    "page": "/jobs/jhdc-latehar-rural-home-guard-urban-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 3,
-   "impressions": 117,
-   "ctr": 2.56,
+   "impressions": 116,
+   "ctr": 2.59,
    "position": 2.9
   },
   {
@@ -211,9 +211,16 @@
   {
    "page": "/jobs/rajasthan-safai-karamchari-2026/",
    "clicks": 1,
-   "impressions": 37,
-   "ctr": 2.7,
-   "position": 5
+   "impressions": 35,
+   "ctr": 2.86,
+   "position": 4.9
+  },
+  {
+   "page": "/jobs/rltri-general-duty-medical-officer-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "clicks": 1,
+   "impressions": 15,
+   "ctr": 6.67,
+   "position": 3
   },
   {
    "page": "/updates/tgpsc-deputy-educational-officers-hall-ticket-2026-released/",
@@ -286,13 +293,6 @@
    "position": 11.1
   },
   {
-   "page": "/jobs/aees-teacher-2026/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 4
-  },
-  {
    "page": "/jobs/aees-teacher-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
    "impressions": 2,
@@ -337,7 +337,7 @@
   {
    "page": "/jobs/dh-fws-purba-bardhaman-pharmacist-medical-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0,
    "position": 4
   },
@@ -365,7 +365,7 @@
   {
    "page": "/jobs/esic-walkin-senior-resident-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
    "position": 3
   },
@@ -379,16 +379,9 @@
   {
    "page": "/jobs/gsssb-fso-out-food-safety-officer-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 2
-  },
-  {
-   "page": "/jobs/igkv-raipur-vice-chancellor-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 3
+   "position": 2
   },
   {
    "page": "/jobs/igntu-junior-research-fellow-project-fellow-2026/",
@@ -459,6 +452,13 @@
    "impressions": 2,
    "ctr": 0,
    "position": 7
+  },
+  {
+   "page": "/jobs/lucknow-university-research-assistant-young-professional-202/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 84
   },
   {
    "page": "/jobs/maids-dental-hygienist-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
@@ -538,6 +538,13 @@
    "impressions": 19,
    "ctr": 5.26,
    "position": 2.8
+  },
+  {
+   "query": "sarkari job in the last 3 days",
+   "clicks": 1,
+   "impressions": 1,
+   "ctr": 100,
+   "position": 3
   },
   {
    "query": "2026 vacancy government",
@@ -736,13 +743,6 @@
    "position": 6
   },
   {
-   "query": "food safety officer gujarat vacancy",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 2
-  },
-  {
    "query": "free job alert 2026",
    "clicks": 0,
    "impressions": 5,
@@ -820,6 +820,13 @@
    "position": 3
   },
   {
+   "query": "government job vacancy 2026",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
    "query": "government job vacancy 2026 jharkhand",
    "clicks": 0,
    "impressions": 1,
@@ -863,6 +870,13 @@
   },
   {
    "query": "govt job in west bengal",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "query": "govt job vacancy 2026",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
@@ -1135,13 +1149,6 @@
    "position": 3
   },
   {
-   "query": "jobs in jharkhand",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 2
-  },
-  {
    "query": "kmrl internship",
    "clicks": 0,
    "impressions": 2,
@@ -1210,13 +1217,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 2
-  },
-  {
-   "query": "master age limit",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 86
   }
  ],
  "opportunities": [
@@ -1311,14 +1311,14 @@
   {
    "page": "/jobs/rajasthan-safai-karamchari-2026/",
    "clicks": 1,
-   "impressions": 37,
-   "ctr": 2.7,
-   "position": 5,
+   "impressions": 35,
+   "ctr": 2.86,
+   "position": 4.9,
    "queries": [
     {
      "q": "राजस्थान सफाई कर्मचारी भर्ती 2026",
-     "impressions": 10,
-     "position": 5.6
+     "impressions": 8,
+     "position": 5.5
     },
     {
      "q": "सफाई कर्मचारी भर्ती राजस्थान",
