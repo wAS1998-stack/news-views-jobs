@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-04",
   "tz": "PT",
-  "used": 64,
+  "used": 103,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -16524,5 +16524,161 @@
  "https://news-views.in/jobs/women-child-development-corporation-araria-multi-2026/": {
   "sentAt": "2026-12-04T13:29:12.765Z",
   "hash": "e5e734d62ebd"
+ },
+ "https://news-views.in/jobs/aiims-bhopal-deo-multipurpose-worker-more-2026/": {
+  "sentAt": "2026-12-04T15:30:15.546Z",
+  "hash": "973db2e76a83"
+ },
+ "https://news-views.in/jobs/aiims-bhopal-walkin-consultant-psychiatrist-2026/": {
+  "sentAt": "2026-12-04T15:30:15.789Z",
+  "hash": "5c2dca1e365a"
+ },
+ "https://news-views.in/jobs/aiims-gorakhpur-project-technical-support-i-2026/": {
+  "sentAt": "2026-12-04T15:30:16.045Z",
+  "hash": "5b7f83f240a2"
+ },
+ "https://news-views.in/jobs/aiims-rishikesh-data-entry-operator-physiology-2026/": {
+  "sentAt": "2026-12-04T15:30:16.286Z",
+  "hash": "1067438fe9d8"
+ },
+ "https://news-views.in/jobs/becil-driver-radiotherapy-technician-more-2026/": {
+  "sentAt": "2026-12-04T15:30:16.556Z",
+  "hash": "7193aa95ce3e"
+ },
+ "https://news-views.in/jobs/bsf-deputy-commandant-rotary-wing-2027/": {
+  "sentAt": "2026-12-04T15:30:16.751Z",
+  "hash": "6c53d0ab08e5"
+ },
+ "https://news-views.in/jobs/collectorate-khagaria-pds-dealer-2026/": {
+  "sentAt": "2026-12-04T15:30:16.974Z",
+  "hash": "159b4281b197"
+ },
+ "https://news-views.in/jobs/cris-executive-rfid-2026/": {
+  "sentAt": "2026-12-04T15:30:17.175Z",
+  "hash": "686d2f5ca73d"
+ },
+ "https://news-views.in/jobs/degs-aadhaar-operator-2026/": {
+  "sentAt": "2026-12-04T15:30:17.374Z",
+  "hash": "b33eae52a772"
+ },
+ "https://news-views.in/jobs/dfccil-agm-2027/": {
+  "sentAt": "2026-12-04T15:30:17.573Z",
+  "hash": "7f9d37ba0478"
+ },
+ "https://news-views.in/jobs/dm-khagaria-public-distribution-system-dealer-2026/": {
+  "sentAt": "2026-12-04T15:30:17.804Z",
+  "hash": "f9964777193d"
+ },
+ "https://news-views.in/jobs/dr-ysrhu-teachers-walkin-2026/": {
+  "sentAt": "2026-12-04T15:30:18.031Z",
+  "hash": "b246ae90e01c"
+ },
+ "https://news-views.in/jobs/hsacs-lab-technician-2026/": {
+  "sentAt": "2026-12-04T15:30:18.224Z",
+  "hash": "a4faf7038da0"
+ },
+ "https://news-views.in/jobs/hwb-scientific-officer-nurse-2027/": {
+  "sentAt": "2026-12-04T15:30:18.418Z",
+  "hash": "1498438e3a33"
+ },
+ "https://news-views.in/jobs/iima-research-assistant-research-associate-2026/": {
+  "sentAt": "2026-12-04T15:30:18.613Z",
+  "hash": "008814a5f625"
+ },
+ "https://news-views.in/jobs/iit-delhi-research-associate-i-biochemical-2026/": {
+  "sentAt": "2026-12-04T15:30:18.833Z",
+  "hash": "3c2b8a8f71b6"
+ },
+ "https://news-views.in/jobs/iit-kanpur-project-manager-samtel-centre-2026/": {
+  "sentAt": "2026-12-04T15:30:19.031Z",
+  "hash": "5cecd05a03b5"
+ },
+ "https://news-views.in/jobs/iit-kanpur-project-technical-supervisor-2026/": {
+  "sentAt": "2026-12-04T15:30:19.272Z",
+  "hash": "63d40351d7f2"
+ },
+ "https://news-views.in/jobs/iop-system-engineer-walkin-2026/": {
+  "sentAt": "2026-12-04T15:30:19.470Z",
+  "hash": "7c2e17c46708"
+ },
+ "https://news-views.in/jobs/kendujhar-wildlife-division-gis-technician-2026/": {
+  "sentAt": "2026-12-04T15:30:19.721Z",
+  "hash": "7a15b28800c3"
+ },
+ "https://news-views.in/jobs/ku-assistant-professor-walkin-2026/": {
+  "sentAt": "2026-12-04T15:30:19.922Z",
+  "hash": "8d2459fb0284"
+ },
+ "https://news-views.in/jobs/kv-no-ishapore-walkin-vocational-instructor-2026/": {
+  "sentAt": "2026-12-04T15:30:20.122Z",
+  "hash": "34b2043376d3"
+ },
+ "https://news-views.in/jobs/mea-consultant-cccs-2026/": {
+  "sentAt": "2026-12-04T15:30:20.317Z",
+  "hash": "b246e805d80e"
+ },
+ "https://news-views.in/jobs/mgiri-deputy-director-2027/": {
+  "sentAt": "2026-12-04T15:30:20.523Z",
+  "hash": "78d33c6e90a9"
+ },
+ "https://news-views.in/jobs/mpmmcc-ad-hoc-technician-2026/": {
+  "sentAt": "2026-12-04T15:30:20.724Z",
+  "hash": "204df92e8113"
+ },
+ "https://news-views.in/jobs/mpmmcc-clinical-research-coordinator-2026/": {
+  "sentAt": "2026-12-04T15:30:20.922Z",
+  "hash": "e75335c716b5"
+ },
+ "https://news-views.in/jobs/mpmmcc-data-entry-operator-2026/": {
+  "sentAt": "2026-12-04T15:30:21.120Z",
+  "hash": "e2ffd3be3a40"
+ },
+ "https://news-views.in/jobs/mpmmcc-psychologist-2026/": {
+  "sentAt": "2026-12-04T15:30:21.348Z",
+  "hash": "70eca64ada4c"
+ },
+ "https://news-views.in/jobs/nihe-junior-project-fellow-jpf-2026/": {
+  "sentAt": "2026-12-04T15:30:21.547Z",
+  "hash": "5387109d30bb"
+ },
+ "https://news-views.in/jobs/nit-andhra-pradesh-guest-faculty-2026/": {
+  "sentAt": "2026-12-04T15:30:21.749Z",
+  "hash": "f94014edddef"
+ },
+ "https://news-views.in/jobs/nst-assistant-stenographer-more-2027/": {
+  "sentAt": "2026-12-04T15:30:21.946Z",
+  "hash": "ceb5aff919e3"
+ },
+ "https://news-views.in/jobs/pjtau-teaching-associate-genetics-plant-breeding-2026/": {
+  "sentAt": "2026-12-04T15:30:22.147Z",
+  "hash": "50ae2e3803a9"
+ },
+ "https://news-views.in/jobs/prsu-faculty-2026/": {
+  "sentAt": "2026-12-04T15:30:22.353Z",
+  "hash": "2f35e3e8b8ab"
+ },
+ "https://news-views.in/jobs/punjabi-university-section-officer-auditor-walkin-2026/": {
+  "sentAt": "2026-12-04T15:30:22.550Z",
+  "hash": "b6a799ce5458"
+ },
+ "https://news-views.in/jobs/purabi-dairy-executive-assistant-2026/": {
+  "sentAt": "2026-12-04T15:30:22.749Z",
+  "hash": "59e84bcdad9e"
+ },
+ "https://news-views.in/jobs/rcc-interventional-radiologist-2026/": {
+  "sentAt": "2026-12-04T15:30:22.943Z",
+  "hash": "ee870b3c67f2"
+ },
+ "https://news-views.in/jobs/rgu-teaching-assistant-food-technology-walkin-2026/": {
+  "sentAt": "2026-12-04T15:30:23.144Z",
+  "hash": "725f07991c0d"
+ },
+ "https://news-views.in/jobs/siddharth-university-technical-assistant-2026/": {
+  "sentAt": "2026-12-04T15:30:23.346Z",
+  "hash": "7f104ee4ef7c"
+ },
+ "https://news-views.in/jobs/tmc-actrec-plumber-cum-pump-operator-2026/": {
+  "sentAt": "2026-12-04T15:30:23.545Z",
+  "hash": "be185a0fd149"
  }
 }

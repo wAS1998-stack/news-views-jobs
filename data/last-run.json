@@ -176,7 +176,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-04T13:29:03.222Z",
+    "at": "2026-12-04T15:30:14.529Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -187,24 +187,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-04T13:29:12.890Z",
+    "at": "2026-12-04T15:30:23.669Z",
     "ok": true,
-    "submitted": 45,
+    "submitted": 39,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 64,
+    "usedToday": 103,
     "log": [
-      "Indexing API: 45 to send (45 updated, 0 deleted); 19/200 used in Google's day 2026-12-04 (Pacific).",
-      "Indexing API: sent 45."
+      "Indexing API: 39 to send (39 updated, 0 deleted); 64/200 used in Google's day 2026-12-04 (Pacific).",
+      "Indexing API: sent 39."
     ]
   },
   "push": {
-    "at": "2026-12-04T13:30:37.821Z",
+    "at": "2026-12-04T15:31:26.014Z",
     "ok": true,
-    "sent": 146,
+    "sent": 78,
     "log": [
-      "push-notify: 146 sent\n  job gsphc-graduate-apprentice-civil-electrical-general-2026 en ['s-gujarat' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job gsphc-graduate-apprentice-civil-electrical-general-2026 en ['s-gujarat' in topics && 'q-engineering-diploma' in topics && 'l-en' in t"
+      "push-notify: 78 sent\n  job hwb-scientific-officer-nurse-2027 en ['s-gujarat' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job hwb-scientific-officer-nurse-2027 en ['s-gujarat' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job hwb-scientific-officer-nurse"
     ]
   },
   "enrich": {
