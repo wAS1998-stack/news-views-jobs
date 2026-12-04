@@ -185,7 +185,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-04T06:15:44.369Z",
+    "at": "2026-12-04T06:55:46.633Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -196,24 +196,23 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-04T06:15:45.658Z",
+    "at": "2026-12-04T06:55:47.170Z",
     "ok": true,
-    "submitted": 2,
-    "failed": 0,
-    "limited": false,
-    "kept": 4,
+    "submitted": 0,
+    "budgetLeft": 27,
     "usedToday": 173,
+    "kept": 4,
+    "quotaDay": "2026-12-03",
     "log": [
-      "Indexing API: 2 to send (2 updated, 0 deleted); 171/200 used in Google's day 2026-12-03 (Pacific).",
-      "Indexing API: sent 2."
+      "Indexing API: 0 to send (0 updated, 0 deleted); 173/200 used in Google's day 2026-12-03 (Pacific)."
     ]
   },
   "push": {
-    "at": "2026-12-04T06:16:16.773Z",
+    "at": "2026-12-04T06:56:38.279Z",
     "ok": true,
-    "sent": 32,
+    "sent": 10,
     "log": [
-      "push-notify: 32 sent\n  job iit-ropar-field-assistant-office-attendant-2026 en ['s-central' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job iit-ropar-field-assistant-office-attendant-2026 hi ['s-central' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job iit-mandi-j"
+      "push-notify: 10 sent\n  follow o-bsf-water bsf-water-wing-result-2026-out-download-si-head-constable-other-posts- en: ok\n  follow o-bsf-water bsf-water-wing-result-2026-out-download-si-head-constable-other-posts- hi: ok\n  follow o-dgqa-technician dgqa-technician-ss-result-2026-out-download-provisiona"
     ]
   },
   "enrich": {
