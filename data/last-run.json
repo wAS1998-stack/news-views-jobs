@@ -179,7 +179,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-04T05:02:41.694Z",
+    "at": "2026-12-04T06:15:44.369Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -190,24 +190,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-04T05:02:43.370Z",
+    "at": "2026-12-04T06:15:45.658Z",
     "ok": true,
-    "submitted": 3,
+    "submitted": 2,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 171,
+    "usedToday": 173,
     "log": [
-      "Indexing API: 3 to send (3 updated, 0 deleted); 168/200 used in Google's day 2026-12-03 (Pacific).",
-      "Indexing API: sent 3."
+      "Indexing API: 2 to send (2 updated, 0 deleted); 171/200 used in Google's day 2026-12-03 (Pacific).",
+      "Indexing API: sent 2."
     ]
   },
   "push": {
-    "at": "2026-12-04T05:03:43.373Z",
+    "at": "2026-12-04T06:16:16.773Z",
     "ok": true,
-    "sent": 118,
+    "sent": 32,
     "log": [
-      "push-notify: 118 sent\n  job dcpu-villupuram-support-persons-2026 en [('s-tamil-nadu' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job dcpu-villupuram-support-persons-2026 hi [('s-tamil-nadu' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-hi' i"
+      "push-notify: 32 sent\n  job iit-ropar-field-assistant-office-attendant-2026 en ['s-central' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job iit-ropar-field-assistant-office-attendant-2026 hi ['s-central' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job iit-mandi-j"
     ]
   },
   "enrich": {

@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-03",
   "tz": "PT",
-  "used": 171,
+  "used": 173,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -16260,5 +16260,13 @@
  "https://news-views.in/jobs/svbph-walkin-senior-resident-junior-resident-2026/": {
   "sentAt": "2026-12-04T05:02:43.245Z",
   "hash": "d16acba650f8"
+ },
+ "https://news-views.in/jobs/iit-mandi-junior-research-fellowship-2026/": {
+  "sentAt": "2026-12-04T06:15:45.359Z",
+  "hash": "ea85563ad0bb"
+ },
+ "https://news-views.in/jobs/rrc-nwr-sports-quota-trial-out-2026/": {
+  "sentAt": "2026-12-04T06:15:45.534Z",
+  "hash": "6cd3ca7bec05"
  }
 }
