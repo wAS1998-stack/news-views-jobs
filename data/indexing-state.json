@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-03",
   "tz": "PT",
-  "used": 168,
+  "used": 171,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -16248,5 +16248,17 @@
  "https://news-views.in/jobs/vmmc-sjh-project-nurse-project-technical-2026/": {
   "sentAt": "2026-12-04T02:53:36.724Z",
   "hash": "6f6dc074498b"
+ },
+ "https://news-views.in/jobs/iifm-field-assistant-walkin-2026/": {
+  "sentAt": "2026-12-04T05:02:42.722Z",
+  "hash": "67e5866b50a6"
+ },
+ "https://news-views.in/jobs/mdsu-guest-faculty-english-2026/": {
+  "sentAt": "2026-12-04T05:02:42.974Z",
+  "hash": "b77cb1d5262f"
+ },
+ "https://news-views.in/jobs/svbph-walkin-senior-resident-junior-resident-2026/": {
+  "sentAt": "2026-12-04T05:02:43.245Z",
+  "hash": "d16acba650f8"
  }
 }

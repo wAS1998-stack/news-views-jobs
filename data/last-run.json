@@ -176,7 +176,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-04T02:53:33.853Z",
+    "at": "2026-12-04T05:02:41.694Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -187,24 +187,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-04T02:53:36.848Z",
+    "at": "2026-12-04T05:02:43.370Z",
     "ok": true,
-    "submitted": 9,
+    "submitted": 3,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 168,
+    "usedToday": 171,
     "log": [
-      "Indexing API: 9 to send (9 updated, 0 deleted); 159/200 used in Google's day 2026-12-03 (Pacific).",
-      "Indexing API: sent 9."
+      "Indexing API: 3 to send (3 updated, 0 deleted); 168/200 used in Google's day 2026-12-03 (Pacific).",
+      "Indexing API: sent 3."
     ]
   },
   "push": {
-    "at": "2026-12-04T02:54:40.860Z",
+    "at": "2026-12-04T05:03:43.373Z",
     "ok": true,
-    "sent": 158,
+    "sent": 118,
     "log": [
-      "push-notify: 158 sent\n  job ccl-central-coalfields-apprentice-2026 en [('s-jharkhand' in topics || 's-any' in topics) && 'q-10th-pass' in topics && 'l-en' in topics]: ok\n  job ccl-central-coalfields-apprentice-2026 hi [('s-jharkhand' in topics || 's-any' in topics) && 'q-10th-pass' in topics && 'l-h"
+      "push-notify: 118 sent\n  job dcpu-villupuram-support-persons-2026 en [('s-tamil-nadu' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job dcpu-villupuram-support-persons-2026 hi [('s-tamil-nadu' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-hi' i"
     ]
   },
   "enrich": {
