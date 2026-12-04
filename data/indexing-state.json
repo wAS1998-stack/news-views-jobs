@@ -1,8 +1,8 @@
 {
  "_day": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "tz": "PT",
-  "used": 173,
+  "used": 3,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -16268,5 +16268,17 @@
  "https://news-views.in/jobs/rrc-nwr-sports-quota-trial-out-2026/": {
   "sentAt": "2026-12-04T06:15:45.534Z",
   "hash": "6cd3ca7bec05"
+ },
+ "https://news-views.in/jobs/nidm-administrative-assistant-junior-assistant-2027/": {
+  "sentAt": "2026-12-04T09:21:08.983Z",
+  "hash": "c102bac22edf"
+ },
+ "https://news-views.in/jobs/tnrd-karur-village-panchayat-secretary-36-posts-2026/": {
+  "sentAt": "2026-12-04T09:21:09.255Z",
+  "hash": "f3403d1b4a9d"
+ },
+ "https://news-views.in/jobs/up-police-sub-inspector-si-2026/": {
+  "sentAt": "2026-12-04T09:21:09.494Z",
+  "hash": "4e7000fab597"
  }
 }
