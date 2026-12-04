@@ -223,5 +223,38 @@
       "  (daily AI budget reached (₹9 of ₹10 in the last 24 hours) — the work is kept for a later run)",
       "  current affairs generation failed."
     ]
+  },
+  "notify": {
+    "at": "2026-12-04T19:20:56.227Z",
+    "ok": true,
+    "websub": 204,
+    "sitemap-latest.xml": 204,
+    "news-sitemap.xml": 204,
+    "feed.xml": 204,
+    "log": [
+      "notify-search: {\"websub\":204,\"sitemap-latest.xml\":204,\"news-sitemap.xml\":204,\"feed.xml\":204}"
+    ]
+  },
+  "indexing-api": {
+    "at": "2026-12-04T19:20:58.416Z",
+    "ok": true,
+    "submitted": 5,
+    "failed": 0,
+    "limited": false,
+    "kept": 4,
+    "usedToday": 141,
+    "log": [
+      "Indexing API: 5 to send (5 updated, 0 deleted); 136/200 used in Google's day 2026-12-04 (Pacific).",
+      "Indexing API: sent 5."
+    ]
+  },
+  "push": {
+    "at": "2026-12-04T19:21:21.502Z",
+    "ok": true,
+    "sent": 0,
+    "quiet": true,
+    "log": [
+      "push-notify: nothing new to send (quiet hours)."
+    ]
   }
 }
