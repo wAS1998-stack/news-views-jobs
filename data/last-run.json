@@ -175,7 +175,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-04T00:14:53.608Z",
+    "at": "2026-12-04T02:53:33.853Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -186,25 +186,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-04T00:15:00.330Z",
+    "at": "2026-12-04T02:53:36.848Z",
     "ok": true,
-    "submitted": 13,
+    "submitted": 9,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 159,
+    "usedToday": 168,
     "log": [
-      "Indexing API: 13 to send (13 updated, 0 deleted); 146/200 used in Google's day 2026-12-03 (Pacific).",
-      "Indexing API: sent 13."
+      "Indexing API: 9 to send (9 updated, 0 deleted); 159/200 used in Google's day 2026-12-03 (Pacific).",
+      "Indexing API: sent 9."
     ]
   },
   "push": {
-    "at": "2026-12-04T00:15:30.510Z",
+    "at": "2026-12-04T02:54:40.860Z",
     "ok": true,
-    "sent": 0,
-    "quiet": true,
+    "sent": 158,
     "log": [
-      "push-notify: nothing new to send (quiet hours)."
+      "push-notify: 158 sent\n  job ccl-central-coalfields-apprentice-2026 en [('s-jharkhand' in topics || 's-any' in topics) && 'q-10th-pass' in topics && 'l-en' in topics]: ok\n  job ccl-central-coalfields-apprentice-2026 hi [('s-jharkhand' in topics || 's-any' in topics) && 'q-10th-pass' in topics && 'l-h"
     ]
   },
   "enrich": {

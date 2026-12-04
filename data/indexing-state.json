@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-03",
   "tz": "PT",
-  "used": 159,
+  "used": 168,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -16212,5 +16212,41 @@
  "https://news-views.in/jobs/upsc-specialist-out-2026/": {
   "sentAt": "2026-12-04T00:15:00.205Z",
   "hash": "e1f24cd3712f"
+ },
+ "https://news-views.in/jobs/csir-ceeri-project-assistant-jrf-more-2026/": {
+  "sentAt": "2026-12-04T02:53:34.837Z",
+  "hash": "aa1966ed46a9"
+ },
+ "https://news-views.in/jobs/dgfscdhg-laboratory-technician-grade-1-2027/": {
+  "sentAt": "2026-12-04T02:53:35.094Z",
+  "hash": "2c0a1a1b0944"
+ },
+ "https://news-views.in/jobs/mdsu-guest-faculty-it-2026/": {
+  "sentAt": "2026-12-04T02:53:35.347Z",
+  "hash": "355ec426bcf3"
+ },
+ "https://news-views.in/jobs/tata-memorial-hospital-scientific-officer-2026/": {
+  "sentAt": "2026-12-04T02:53:35.595Z",
+  "hash": "ad94a04eec12"
+ },
+ "https://news-views.in/jobs/tnrd-madurai-village-panchayat-secretary-2026/": {
+  "sentAt": "2026-12-04T02:53:35.845Z",
+  "hash": "57ecd8ee5f15"
+ },
+ "https://news-views.in/jobs/tnrd-nagapattinam-village-panchayat-secretary-2026/": {
+  "sentAt": "2026-12-04T02:53:36.061Z",
+  "hash": "cf5ee8d77b79"
+ },
+ "https://news-views.in/jobs/tnrd-sivaganga-village-panchayat-secretary-2026/": {
+  "sentAt": "2026-12-04T02:53:36.266Z",
+  "hash": "cffa2f6c5689"
+ },
+ "https://news-views.in/jobs/vmmc-safdarjung-hospital-walkin-assistant-professor-2026/": {
+  "sentAt": "2026-12-04T02:53:36.508Z",
+  "hash": "39d15cbebc99"
+ },
+ "https://news-views.in/jobs/vmmc-sjh-project-nurse-project-technical-2026/": {
+  "sentAt": "2026-12-04T02:53:36.724Z",
+  "hash": "6f6dc074498b"
  }
 }
