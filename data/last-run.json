@@ -221,7 +221,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-05T03:42:39.540Z",
+    "at": "2026-12-05T06:07:56.218Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -232,24 +232,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-05T03:42:41.973Z",
+    "at": "2026-12-05T06:07:57.862Z",
     "ok": true,
-    "submitted": 6,
+    "submitted": 3,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 169,
+    "usedToday": 172,
     "log": [
-      "Indexing API: 6 to send (6 updated, 0 deleted); 163/200 used in Google's day 2026-12-04 (Pacific).",
-      "Indexing API: sent 6."
+      "Indexing API: 3 to send (3 updated, 0 deleted); 169/200 used in Google's day 2026-12-04 (Pacific).",
+      "Indexing API: sent 3."
     ]
   },
   "push": {
-    "at": "2026-12-05T03:43:30.893Z",
+    "at": "2026-12-05T06:08:43.269Z",
     "ok": true,
-    "sent": 130,
+    "sent": 64,
     "log": [
-      "push-notify: 130 sent\n  job cihts-ldc-staff-car-driver-more-2027 en ['s-central' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job cihts-ldc-staff-car-driver-more-2027 hi ['s-central' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job tnrd-karur-village-panchayat-sec"
+      "push-notify: 64 sent\n  job hpsebl-apprentice-2026 en ['s-himachal-pradesh' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job hpsebl-apprentice-2026 hi ['s-himachal-pradesh' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job ku-assistant-professor-walkin-2026 en ['s-c"
     ]
   },
   "gsc": {

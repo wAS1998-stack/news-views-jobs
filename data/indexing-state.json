@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-04",
   "tz": "PT",
-  "used": 169,
+  "used": 172,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -16944,5 +16944,17 @@
  "https://news-views.in/jobs/thsti-highly-skilled-walkin-2026/": {
   "sentAt": "2026-12-05T03:42:41.848Z",
   "hash": "368edcba9e04"
+ },
+ "https://news-views.in/jobs/hpsebl-apprentice-2026/": {
+  "sentAt": "2026-12-05T06:07:57.228Z",
+  "hash": "3d4de8a9ad60"
+ },
+ "https://news-views.in/jobs/nlc-nurse-paramedics-male-nursing-assistant-2027/": {
+  "sentAt": "2026-12-05T06:07:57.480Z",
+  "hash": "297c3fb6f1f0"
+ },
+ "https://news-views.in/jobs/nlu-delhi-legal-research-expert-2026/": {
+  "sentAt": "2026-12-05T06:07:57.738Z",
+  "hash": "93985939ba9f"
  }
 }
