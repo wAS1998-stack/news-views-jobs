@@ -1,8 +1,8 @@
 {
  "_day": {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "tz": "PT",
-  "used": 179,
+  "used": 1,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -16984,5 +16984,9 @@
  "https://news-views.in/jobs/tmc-kolkata-project-technical-support-ii-2026/": {
   "sentAt": "2026-12-05T07:29:53.129Z",
   "hash": "a479221c615c"
+ },
+ "https://news-views.in/jobs/uok-vice-chancellor-2027/": {
+  "sentAt": "2026-12-05T10:09:51.615Z",
+  "hash": "2bf3d1ecffa1"
  }
 }
