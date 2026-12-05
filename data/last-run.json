@@ -232,7 +232,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-05T01:36:53.446Z",
+    "at": "2026-12-05T03:42:39.540Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -243,24 +243,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-05T01:36:54.544Z",
+    "at": "2026-12-05T03:42:41.973Z",
     "ok": true,
-    "submitted": 1,
+    "submitted": 6,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 163,
+    "usedToday": 169,
     "log": [
-      "Indexing API: 1 to send (1 updated, 0 deleted); 162/200 used in Google's day 2026-12-04 (Pacific).",
-      "Indexing API: sent 1."
+      "Indexing API: 6 to send (6 updated, 0 deleted); 163/200 used in Google's day 2026-12-04 (Pacific).",
+      "Indexing API: sent 6."
     ]
   },
   "push": {
-    "at": "2026-12-05T01:37:53.677Z",
+    "at": "2026-12-05T03:43:30.893Z",
     "ok": true,
-    "sent": 174,
+    "sent": 130,
     "log": [
-      "push-notify: 174 sent\n  job up-police-sub-inspector-si-2026 en [('s-uttar-pradesh' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job up-police-sub-inspector-si-2026 hi [('s-uttar-pradesh' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-hi' in to"
+      "push-notify: 130 sent\n  job cihts-ldc-staff-car-driver-more-2027 en ['s-central' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job cihts-ldc-staff-car-driver-more-2027 hi ['s-central' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job tnrd-karur-village-panchayat-sec"
     ]
   },
   "gsc": {

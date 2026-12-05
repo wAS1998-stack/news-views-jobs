@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-04",
   "tz": "PT",
-  "used": 163,
+  "used": 169,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -16920,5 +16920,29 @@
  "https://news-views.in/jobs/nsic-notice-out-managerial-freshers-experienced-2027/": {
   "sentAt": "2026-12-05T01:36:54.420Z",
   "hash": "186da13a03af"
+ },
+ "https://news-views.in/jobs/hbch-rc-trial-coordinator-walkin-2026/": {
+  "sentAt": "2026-12-05T03:42:40.569Z",
+  "hash": "f2af8fb77b62"
+ },
+ "https://news-views.in/jobs/hbch-sangrur-senior-resident-walkin-2026/": {
+  "sentAt": "2026-12-05T03:42:40.825Z",
+  "hash": "eca28973d0eb"
+ },
+ "https://news-views.in/jobs/mh-esis-walkin-senior-resident-part-2026/": {
+  "sentAt": "2026-12-05T03:42:41.074Z",
+  "hash": "ff3f67ccfe0b"
+ },
+ "https://news-views.in/jobs/nhm-uttarakhand-senior-consultant-2026/": {
+  "sentAt": "2026-12-05T03:42:41.345Z",
+  "hash": "5a316a140bd4"
+ },
+ "https://news-views.in/jobs/rrc-ser-dv-notice-out-venue-2024/": {
+  "sentAt": "2026-12-05T03:42:41.614Z",
+  "hash": "4a76b1b04688"
+ },
+ "https://news-views.in/jobs/thsti-highly-skilled-walkin-2026/": {
+  "sentAt": "2026-12-05T03:42:41.848Z",
+  "hash": "368edcba9e04"
  }
 }
