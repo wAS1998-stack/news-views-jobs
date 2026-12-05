@@ -224,7 +224,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-05T12:12:09.927Z",
+    "at": "2026-12-05T14:52:27.095Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -235,24 +235,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-05T12:12:14.210Z",
+    "at": "2026-12-05T14:52:30.183Z",
     "ok": true,
-    "submitted": 16,
+    "submitted": 9,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 17,
+    "usedToday": 26,
     "log": [
-      "Indexing API: 16 to send (16 updated, 0 deleted); 1/200 used in Google's day 2026-12-05 (Pacific).",
-      "Indexing API: sent 16."
+      "Indexing API: 9 to send (9 updated, 0 deleted); 17/200 used in Google's day 2026-12-05 (Pacific).",
+      "Indexing API: sent 9."
     ]
   },
   "push": {
-    "at": "2026-12-05T12:13:26.207Z",
+    "at": "2026-12-05T14:53:30.515Z",
     "ok": true,
-    "sent": 72,
+    "sent": 86,
     "log": [
-      "push-notify: 72 sent\n  job sikkim-psc-assistant-engineer-2027 en ['s-sikkim' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job sikkim-psc-assistant-engineer-2027 hi ['s-sikkim' in topics && 'q-engineering-diploma' in topics && 'l-hi' in topics]: ok\n  job hll-walkin-pharma"
+      "push-notify: 86 sent\n  follow o-kerala-psc kerala-psc-junior-assistant-answer-key-2026-out-download-provisional-a en: ok\n  follow o-kerala-psc kerala-psc-junior-assistant-answer-key-2026-out-download-provisional-a hi: ok\n  follow o-acsc-palus arts-commerce-science-college-palus-teacher-2026 en: ok\n "
     ]
   },
   "gsc": {
