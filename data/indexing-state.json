@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-04",
   "tz": "PT",
-  "used": 162,
+  "used": 163,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -16916,5 +16916,9 @@
  "https://news-views.in/jobs/uoh-guest-faculty-hindi-2026/": {
   "sentAt": "2026-12-04T23:20:49.763Z",
   "hash": "a85e8b5919b5"
+ },
+ "https://news-views.in/jobs/nsic-notice-out-managerial-freshers-experienced-2027/": {
+  "sentAt": "2026-12-05T01:36:54.420Z",
+  "hash": "186da13a03af"
  }
 }

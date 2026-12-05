@@ -222,7 +222,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-04T23:20:46.847Z",
+    "at": "2026-12-05T01:36:53.446Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -233,25 +233,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-04T23:20:49.886Z",
+    "at": "2026-12-05T01:36:54.544Z",
     "ok": true,
-    "submitted": 10,
+    "submitted": 1,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 162,
+    "usedToday": 163,
     "log": [
-      "Indexing API: 10 to send (10 updated, 0 deleted); 152/200 used in Google's day 2026-12-04 (Pacific).",
-      "Indexing API: sent 10."
+      "Indexing API: 1 to send (1 updated, 0 deleted); 162/200 used in Google's day 2026-12-04 (Pacific).",
+      "Indexing API: sent 1."
     ]
   },
   "push": {
-    "at": "2026-12-04T23:21:20.909Z",
+    "at": "2026-12-05T01:37:53.677Z",
     "ok": true,
-    "sent": 0,
-    "quiet": true,
+    "sent": 174,
     "log": [
-      "push-notify: nothing new to send (quiet hours)."
+      "push-notify: 174 sent\n  job up-police-sub-inspector-si-2026 en [('s-uttar-pradesh' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job up-police-sub-inspector-si-2026 hi [('s-uttar-pradesh' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-hi' in to"
     ]
   },
   "gsc": {
