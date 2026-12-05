@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-04",
   "tz": "PT",
-  "used": 172,
+  "used": 179,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -16956,5 +16956,33 @@
  "https://news-views.in/jobs/nlu-delhi-legal-research-expert-2026/": {
   "sentAt": "2026-12-05T06:07:57.738Z",
   "hash": "93985939ba9f"
+ },
+ "https://news-views.in/jobs/gu-field-investigator-2026/": {
+  "sentAt": "2026-12-05T07:29:51.829Z",
+  "hash": "7bfaa15cc97d"
+ },
+ "https://news-views.in/jobs/hbch-rc-clinical-trial-coordinator-walkin-2026/": {
+  "sentAt": "2026-12-05T07:29:52.066Z",
+  "hash": "7d1ce1ef960e"
+ },
+ "https://news-views.in/jobs/himtu-vice-chancellor-2026/": {
+  "sentAt": "2026-12-05T07:29:52.294Z",
+  "hash": "0f17fc630144"
+ },
+ "https://news-views.in/jobs/iit-kanpur-project-engineer-2026/": {
+  "sentAt": "2026-12-05T07:29:52.521Z",
+  "hash": "9f86de6e1900"
+ },
+ "https://news-views.in/jobs/kvs-postgraduate-teacher-biotechnology-2025/": {
+  "sentAt": "2026-12-05T07:29:52.730Z",
+  "hash": "9b159ea2e69d"
+ },
+ "https://news-views.in/jobs/mpesb-exam-calendar-released-check-tentative-2027/": {
+  "sentAt": "2026-12-05T07:29:52.936Z",
+  "hash": "a370c4cd75ce"
+ },
+ "https://news-views.in/jobs/tmc-kolkata-project-technical-support-ii-2026/": {
+  "sentAt": "2026-12-05T07:29:53.129Z",
+  "hash": "a479221c615c"
  }
 }

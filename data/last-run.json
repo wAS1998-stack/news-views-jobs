@@ -217,7 +217,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-05T06:07:56.218Z",
+    "at": "2026-12-05T07:29:50.985Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -228,24 +228,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-05T06:07:57.862Z",
+    "at": "2026-12-05T07:29:53.253Z",
     "ok": true,
-    "submitted": 3,
+    "submitted": 7,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 172,
+    "usedToday": 179,
     "log": [
-      "Indexing API: 3 to send (3 updated, 0 deleted); 169/200 used in Google's day 2026-12-04 (Pacific).",
-      "Indexing API: sent 3."
+      "Indexing API: 7 to send (7 updated, 0 deleted); 172/200 used in Google's day 2026-12-04 (Pacific).",
+      "Indexing API: sent 7."
     ]
   },
   "push": {
-    "at": "2026-12-05T06:08:43.269Z",
+    "at": "2026-12-05T07:30:39.894Z",
     "ok": true,
-    "sent": 64,
+    "sent": 54,
     "log": [
-      "push-notify: 64 sent\n  job hpsebl-apprentice-2026 en ['s-himachal-pradesh' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job hpsebl-apprentice-2026 hi ['s-himachal-pradesh' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job ku-assistant-professor-walkin-2026 en ['s-c"
+      "push-notify: 54 sent\n  job mpesb-exam-calendar-released-check-tentative-2027 en ['s-madhya-pradesh' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job mpesb-exam-calendar-released-check-tentative-2027 hi ['s-madhya-pradesh' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok"
     ]
   },
   "gsc": {
