@@ -237,7 +237,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-05T14:52:27.095Z",
+    "at": "2026-12-05T16:47:33.109Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -248,24 +248,25 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-05T14:52:30.183Z",
+    "at": "2026-12-05T16:47:40.516Z",
     "ok": true,
-    "submitted": 9,
+    "submitted": 30,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 26,
+    "usedToday": 56,
     "log": [
-      "Indexing API: 9 to send (9 updated, 0 deleted); 17/200 used in Google's day 2026-12-05 (Pacific).",
-      "Indexing API: sent 9."
+      "Indexing API: 30 to send (30 updated, 0 deleted); 26/200 used in Google's day 2026-12-05 (Pacific).",
+      "Indexing API: sent 30."
     ]
   },
   "push": {
-    "at": "2026-12-05T14:53:30.515Z",
+    "at": "2026-12-05T16:48:14.568Z",
     "ok": true,
-    "sent": 86,
+    "sent": 0,
+    "quiet": true,
     "log": [
-      "push-notify: 86 sent\n  follow o-kerala-psc kerala-psc-junior-assistant-answer-key-2026-out-download-provisional-a en: ok\n  follow o-kerala-psc kerala-psc-junior-assistant-answer-key-2026-out-download-provisional-a hi: ok\n  follow o-acsc-palus arts-commerce-science-college-palus-teacher-2026 en: ok\n "
+      "push-notify: nothing new to send (quiet hours)."
     ]
   },
   "gsc": {
