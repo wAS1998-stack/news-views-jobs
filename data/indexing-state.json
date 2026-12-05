@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-05",
   "tz": "PT",
-  "used": 127,
+  "used": 138,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -17472,5 +17472,49 @@
  "https://news-views.in/jobs/tmc-project-research-scientist-i-2026/": {
   "sentAt": "2026-12-05T21:50:11.057Z",
   "hash": "83cec201e4e7"
+ },
+ "https://news-views.in/jobs/ah-v-veterinary-officer-deo-2026/": {
+  "sentAt": "2026-12-05T23:47:20.746Z",
+  "hash": "5848a68f88c9"
+ },
+ "https://news-views.in/jobs/aiims-deoghar-project-technical-support-ii-2026/": {
+  "sentAt": "2026-12-05T23:47:21.007Z",
+  "hash": "c3d1ca827d05"
+ },
+ "https://news-views.in/jobs/angrau-walkin-teaching-associate-teaching-assistant-2026/": {
+  "sentAt": "2026-12-05T23:47:21.262Z",
+  "hash": "f4348db0b3fb"
+ },
+ "https://news-views.in/jobs/cdm-pho-walkin-paediatrician-paediatrician-deic-2026/": {
+  "sentAt": "2026-12-05T23:47:21.516Z",
+  "hash": "cfb7d3fe98be"
+ },
+ "https://news-views.in/jobs/dp-ar-ldc-2026/": {
+  "sentAt": "2026-12-05T23:47:21.779Z",
+  "hash": "f1d846954402"
+ },
+ "https://news-views.in/jobs/icmr-nihr-junior-consultant-walkin-2026/": {
+  "sentAt": "2026-12-05T23:47:21.982Z",
+  "hash": "2cae20f481ed"
+ },
+ "https://news-views.in/jobs/nims-project-research-scientist-project-technical-2026/": {
+  "sentAt": "2026-12-05T23:47:22.217Z",
+  "hash": "37b808217ffb"
+ },
+ "https://news-views.in/jobs/rgcb-project-associate-i-2026/": {
+  "sentAt": "2026-12-05T23:47:22.456Z",
+  "hash": "5ae5441361cb"
+ },
+ "https://news-views.in/jobs/rgcb-project-research-scientist-ii-life-2026/": {
+  "sentAt": "2026-12-05T23:47:22.660Z",
+  "hash": "b45ebe6a6c94"
+ },
+ "https://news-views.in/jobs/sai-deputy-director-2026/": {
+  "sentAt": "2026-12-05T23:47:22.886Z",
+  "hash": "d59bbc779edf"
+ },
+ "https://news-views.in/jobs/sainik-school-chittorgarh-tgt-2026/": {
+  "sentAt": "2026-12-05T23:47:23.125Z",
+  "hash": "3e3848210093"
  }
 }
