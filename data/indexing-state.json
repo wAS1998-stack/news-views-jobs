@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-05",
   "tz": "PT",
-  "used": 121,
+  "used": 127,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -17448,5 +17448,29 @@
  "https://news-views.in/jobs/yisu-programme-coordinator-2026/": {
   "sentAt": "2026-12-05T19:32:25.400Z",
   "hash": "07c105016254"
+ },
+ "https://news-views.in/jobs/fact-technician-on-temporary-contract-basis-2026/": {
+  "sentAt": "2026-12-05T21:50:09.862Z",
+  "hash": "32786b0e3672"
+ },
+ "https://news-views.in/jobs/igntu-junior-research-fellow-2026/": {
+  "sentAt": "2026-12-05T21:50:10.130Z",
+  "hash": "fed051854a67"
+ },
+ "https://news-views.in/jobs/iocl-visiting-consultant-doctor-2026/": {
+  "sentAt": "2026-12-05T21:50:10.396Z",
+  "hash": "ca836133e5b5"
+ },
+ "https://news-views.in/jobs/ladakh-police-constable-general-cadre-rejected-2026/": {
+  "sentAt": "2026-12-05T21:50:10.626Z",
+  "hash": "9ff238eed1cc"
+ },
+ "https://news-views.in/jobs/nims-fellowship-genetic-diagnostics-2026/": {
+  "sentAt": "2026-12-05T21:50:10.845Z",
+  "hash": "d0cf4d096b2d"
+ },
+ "https://news-views.in/jobs/tmc-project-research-scientist-i-2026/": {
+  "sentAt": "2026-12-05T21:50:11.057Z",
+  "hash": "83cec201e4e7"
  }
 }
