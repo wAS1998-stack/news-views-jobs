@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-05",
   "tz": "PT",
-  "used": 145,
+  "used": 146,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -17544,5 +17544,9 @@
  "https://news-views.in/jobs/vnmkv-junior-research-fellow-2026/": {
   "sentAt": "2026-12-06T01:51:26.867Z",
   "hash": "415bd14e50bd"
+ },
+ "https://news-views.in/jobs/mcgm-blood-transfusion-officer-2026/": {
+  "sentAt": "2026-12-06T04:18:20.770Z",
+  "hash": "ffb71a9b56dc"
  }
 }
