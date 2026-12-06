@@ -1,20 +1,15 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "property": "https://news-views.in/",
  "range": [
-  "2026-11-06",
-  "2026-12-03"
+  "2026-11-07",
+  "2026-12-04"
  ],
  "totals": {
   "clicks": 15,
-  "impressions": 766
+  "impressions": 770
  },
  "daily": [
-  {
-   "date": "2026-11-06",
-   "clicks": 0,
-   "impressions": 5
-  },
   {
    "date": "2026-11-07",
    "clicks": 1,
@@ -149,19 +144,24 @@
    "date": "2026-12-03",
    "clicks": 0,
    "impressions": 15
+  },
+  {
+   "date": "2026-12-04",
+   "clicks": 0,
+   "impressions": 9
   }
  ],
  "home": {
   "page": "/",
   "clicks": 0,
-  "impressions": 32,
+  "impressions": 31,
   "ctr": 0,
-  "position": 12.4
+  "position": 12.6
  },
  "brand": {
   "range": [
-   "2026-09-05",
-   "2026-12-03"
+   "2026-09-06",
+   "2026-12-04"
   ],
   "rows": []
  },
@@ -190,9 +190,9 @@
   {
    "page": "/jobs/esic-hospital-tiruppur-walkin-specialist-senior-2026/",
    "clicks": 1,
-   "impressions": 12,
-   "ctr": 8.33,
-   "position": 3.7
+   "impressions": 11,
+   "ctr": 9.09,
+   "position": 3.3
   },
   {
    "page": "/jobs/esic-medical-college-hospital-beltola-senior-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
@@ -211,15 +211,15 @@
   {
    "page": "/jobs/rajasthan-safai-karamchari-2026/",
    "clicks": 1,
-   "impressions": 35,
-   "ctr": 2.86,
+   "impressions": 34,
+   "ctr": 2.94,
    "position": 4.9
   },
   {
    "page": "/jobs/rltri-general-duty-medical-officer-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 1,
-   "impressions": 17,
-   "ctr": 5.88,
+   "impressions": 20,
+   "ctr": 5,
    "position": 3
   },
   {
@@ -232,9 +232,9 @@
   {
    "page": "/",
    "clicks": 0,
-   "impressions": 32,
+   "impressions": 31,
    "ctr": 0,
-   "position": 12.4
+   "position": 12.6
   },
   {
    "page": "/apprentice/",
@@ -314,13 +314,6 @@
    "position": 2
   },
   {
-   "page": "/jobs/bbau-research-assistant-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 2
-  },
-  {
    "page": "/jobs/bhel-artisan-out-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
    "impressions": 1,
@@ -340,6 +333,13 @@
    "impressions": 1,
    "ctr": 0,
    "position": 10
+  },
+  {
+   "page": "/jobs/djhs-madurai-echo-technician-ayush-medical-2026/",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 4.6
   },
   {
    "page": "/jobs/dlsa-bhojpur-para-legal-volunteer-2026/",
@@ -503,18 +503,18 @@
    "position": 2
   },
   {
-   "page": "/jobs/ongc-apprentice-2026/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 1
-  },
-  {
    "page": "/jobs/pgimer-senior-resident-walkin-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
    "impressions": 4,
    "ctr": 0,
    "position": 5
+  },
+  {
+   "page": "/jobs/railtel-advisor-2026/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
   }
  ],
  "topQueries": [
@@ -603,13 +603,6 @@
    "position": 2
   },
   {
-   "query": "bank job vacancy 2026",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 2
-  },
-  {
    "query": "barauni iocl job vacancy",
    "clicks": 0,
    "impressions": 2,
@@ -636,6 +629,13 @@
    "impressions": 11,
    "ctr": 0,
    "position": 4.7
+  },
+  {
+   "query": "central government jobs in west bengal",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 3
   },
   {
    "query": "cg sarkari job",
@@ -717,9 +717,9 @@
   {
    "query": "epfo apfc exam date",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 94
+   "position": 89
   },
   {
    "query": "esic hospital job vacancy 2026",
@@ -1311,14 +1311,14 @@
   {
    "page": "/jobs/rajasthan-safai-karamchari-2026/",
    "clicks": 1,
-   "impressions": 35,
-   "ctr": 2.86,
+   "impressions": 34,
+   "ctr": 2.94,
    "position": 4.9,
    "queries": [
     {
      "q": "राजस्थान सफाई कर्मचारी भर्ती 2026",
-     "impressions": 8,
-     "position": 5.5
+     "impressions": 7,
+     "position": 5.3
     },
     {
      "q": "सफाई कर्मचारी भर्ती राजस्थान",
@@ -1350,9 +1350,9 @@
   {
    "page": "/",
    "clicks": 0,
-   "impressions": 32,
+   "impressions": 31,
    "ctr": 0,
-   "position": 12.4,
+   "position": 12.6,
    "queries": [
     {
      "q": "chb clerk previous year cut off",
