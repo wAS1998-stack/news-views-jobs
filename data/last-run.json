@@ -209,7 +209,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-06T06:19:35.379Z",
+    "at": "2026-12-06T08:23:15.463Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -220,23 +220,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-06T06:19:35.892Z",
+    "at": "2026-12-06T08:23:16.599Z",
     "ok": true,
-    "submitted": 0,
-    "budgetLeft": 54,
-    "usedToday": 146,
+    "submitted": 1,
+    "failed": 0,
+    "limited": false,
     "kept": 4,
-    "quotaDay": "2026-12-05",
+    "usedToday": 1,
     "log": [
-      "Indexing API: 0 to send (0 updated, 0 deleted); 146/200 used in Google's day 2026-12-05 (Pacific)."
+      "Indexing API: 1 to send (1 updated, 0 deleted); 0/200 used in Google's day 2026-12-06 (Pacific).",
+      "Indexing API: sent 1."
     ]
   },
   "push": {
-    "at": "2026-12-06T06:19:37.600Z",
+    "at": "2026-12-06T08:23:23.393Z",
     "ok": true,
-    "sent": 2,
+    "sent": 6,
     "log": [
-      "push-notify: 2 sent\n  job jipmer-project-research-scientist-ii-walkin-2026 en ['s-central' in topics && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job jipmer-project-research-scientist-ii-walkin-2026 hi ['s-central' in topics && 'q-post-graduate' in topics && 'l-hi' in topics]: ok"
+      "push-notify: 6 sent\n  job iit-ism-dhanbad-project-assistant-walkin-2026 en ['s-jharkhand' in topics && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job iit-ism-dhanbad-project-assistant-walkin-2026 en ['s-jharkhand' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  "
     ]
   },
   "gsc": {
