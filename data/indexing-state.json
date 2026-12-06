@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-05",
   "tz": "PT",
-  "used": 138,
+  "used": 145,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -17516,5 +17516,33 @@
  "https://news-views.in/jobs/sainik-school-chittorgarh-tgt-2026/": {
   "sentAt": "2026-12-05T23:47:23.125Z",
   "hash": "3e3848210093"
+ },
+ "https://news-views.in/jobs/drdo-inmas-under-graduate-internship-graduate-2026/": {
+  "sentAt": "2026-12-06T01:51:25.593Z",
+  "hash": "c3881500d79b"
+ },
+ "https://news-views.in/jobs/hal-degree-apprentices-diploma-apprentices-2026/": {
+  "sentAt": "2026-12-06T01:51:25.826Z",
+  "hash": "374be3186459"
+ },
+ "https://news-views.in/jobs/iima-manager-sap-2026/": {
+  "sentAt": "2026-12-06T01:51:26.049Z",
+  "hash": "76fe42ebe7e5"
+ },
+ "https://news-views.in/jobs/kerala-psc-electrician-peon-watchman-more-2026/": {
+  "sentAt": "2026-12-06T01:51:26.242Z",
+  "hash": "18704db42156"
+ },
+ "https://news-views.in/jobs/rbi-grade-a-out-2026/": {
+  "sentAt": "2026-12-06T01:51:26.467Z",
+  "hash": "8e3f7f4b40b3"
+ },
+ "https://news-views.in/jobs/utkal-university-academic-coordinator-2026/": {
+  "sentAt": "2026-12-06T01:51:26.654Z",
+  "hash": "3eea967d2ee5"
+ },
+ "https://news-views.in/jobs/vnmkv-junior-research-fellow-2026/": {
+  "sentAt": "2026-12-06T01:51:26.867Z",
+  "hash": "415bd14e50bd"
  }
 }

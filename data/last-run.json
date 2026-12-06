@@ -227,7 +227,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-05T23:47:19.789Z",
+    "at": "2026-12-06T01:51:24.673Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -238,25 +238,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-05T23:47:23.250Z",
+    "at": "2026-12-06T01:51:26.992Z",
     "ok": true,
-    "submitted": 11,
+    "submitted": 7,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 138,
+    "usedToday": 145,
     "log": [
-      "Indexing API: 11 to send (11 updated, 0 deleted); 127/200 used in Google's day 2026-12-05 (Pacific).",
-      "Indexing API: sent 11."
+      "Indexing API: 7 to send (7 updated, 0 deleted); 138/200 used in Google's day 2026-12-05 (Pacific).",
+      "Indexing API: sent 7."
     ]
   },
   "push": {
-    "at": "2026-12-05T23:47:53.244Z",
+    "at": "2026-12-06T01:52:27.704Z",
     "ok": true,
-    "sent": 0,
-    "quiet": true,
+    "sent": 166,
     "log": [
-      "push-notify: nothing new to send (quiet hours)."
+      "push-notify: 166 sent\n  job ssc-grade-c-stenographer-ldce-2026 en [('s-delhi' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job ssc-grade-c-stenographer-ldce-2026 hi [('s-delhi' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-hi' in topics]: ok\n"
     ]
   },
   "gsc": {
