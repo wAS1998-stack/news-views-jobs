@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-06",
   "tz": "PT",
-  "used": 12,
+  "used": 13,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -17580,5 +17580,9 @@
  "https://news-views.in/jobs/su-field-investigator-research-assistant-more-2026/": {
   "sentAt": "2026-12-06T19:25:25.464Z",
   "hash": "361311b76e50"
+ },
+ "https://news-views.in/jobs/iit-kharagpur-senior-project-assistant-adm-2026/": {
+  "sentAt": "2026-12-06T21:28:54.850Z",
+  "hash": "421a90119569"
  }
 }
