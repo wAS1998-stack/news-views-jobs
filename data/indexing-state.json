@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-06",
   "tz": "PT",
-  "used": 7,
+  "used": 11,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -13424,8 +13424,8 @@
   "hash": "ae85cd2066f4"
  },
  "https://news-views.in/jobs/rcf-out-technician-trainee-junior-fireman-2026/": {
-  "sentAt": "2026-11-28T12:30:01.705Z",
-  "hash": "27a5eba3dd17"
+  "sentAt": "2026-12-06T17:16:08.739Z",
+  "hash": "b756ee68d4ee"
  },
  "https://news-views.in/jobs/sheohar-district-court-clerk-stenographer-peon-2026/": {
   "sentAt": "2026-11-28T12:30:01.903Z",
@@ -17564,5 +17564,17 @@
  "https://news-views.in/jobs/iim-lucknow-research-assistant-walkin-2026/": {
   "sentAt": "2026-12-06T12:28:34.336Z",
   "hash": "e97facca28d4"
+ },
+ "https://news-views.in/jobs/coa-lalsot-guest-faculty-walkin-2026/": {
+  "sentAt": "2026-12-06T17:16:08.037Z",
+  "hash": "037165b5b948"
+ },
+ "https://news-views.in/jobs/imu-faculty-workshop-instructor-more-2026/": {
+  "sentAt": "2026-12-06T17:16:08.276Z",
+  "hash": "9837757de776"
+ },
+ "https://news-views.in/jobs/kv-nagrota-trained-graduate-teacher-walkin-2026/": {
+  "sentAt": "2026-12-06T17:16:08.505Z",
+  "hash": "d69e9f47d81e"
  }
 }
