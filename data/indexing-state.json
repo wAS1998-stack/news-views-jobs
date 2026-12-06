@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-06",
   "tz": "PT",
-  "used": 2,
+  "used": 4,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -17556,5 +17556,13 @@
  "https://news-views.in/jobs/gmdw-sb-iec-assistant-2026/": {
   "sentAt": "2026-12-06T10:21:29.076Z",
   "hash": "c4607d06ec88"
+ },
+ "https://news-views.in/jobs/district-programme-officer-mahoba-anganwadi-worker-2026/": {
+  "sentAt": "2026-12-06T12:28:34.114Z",
+  "hash": "41c0c229f077"
+ },
+ "https://news-views.in/jobs/iim-lucknow-research-assistant-walkin-2026/": {
+  "sentAt": "2026-12-06T12:28:34.336Z",
+  "hash": "e97facca28d4"
  }
 }
