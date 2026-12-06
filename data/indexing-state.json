@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-06",
   "tz": "PT",
-  "used": 1,
+  "used": 2,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -17552,5 +17552,9 @@
  "https://news-views.in/jobs/iit-ism-dhanbad-project-assistant-walkin-2026/": {
   "sentAt": "2026-12-06T08:23:16.474Z",
   "hash": "3899bbef8382"
+ },
+ "https://news-views.in/jobs/gmdw-sb-iec-assistant-2026/": {
+  "sentAt": "2026-12-06T10:21:29.076Z",
+  "hash": "c4607d06ec88"
  }
 }
