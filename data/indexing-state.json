@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-07",
   "tz": "PT",
-  "used": 36,
+  "used": 38,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -17800,5 +17800,13 @@
  "https://news-views.in/jobs/wcdc-office-assistant-2026/": {
   "sentAt": "2026-12-07T11:02:50.006Z",
   "hash": "635a1ba12810"
+ },
+ "https://news-views.in/jobs/aiims-nagpur-project-technical-support-i-advt-25-26-2026/": {
+  "sentAt": "2026-12-07T13:07:43.914Z",
+  "hash": "5d26998524d3"
+ },
+ "https://news-views.in/jobs/jdsg-college-junior-assistant-assistant-professor-2026/": {
+  "sentAt": "2026-12-07T13:07:44.165Z",
+  "hash": "0e5bcce84136"
  }
 }

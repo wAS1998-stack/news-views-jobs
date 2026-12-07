@@ -229,7 +229,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-07T11:02:46.742Z",
+    "at": "2026-12-07T13:07:42.728Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -240,24 +240,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-07T11:02:50.130Z",
+    "at": "2026-12-07T13:07:44.290Z",
     "ok": true,
-    "submitted": 10,
+    "submitted": 2,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 36,
+    "usedToday": 38,
     "log": [
-      "Indexing API: 10 to send (10 updated, 0 deleted); 26/200 used in Google's day 2026-12-07 (Pacific).",
-      "Indexing API: sent 10."
+      "Indexing API: 2 to send (2 updated, 0 deleted); 36/200 used in Google's day 2026-12-07 (Pacific).",
+      "Indexing API: sent 2."
     ]
   },
   "push": {
-    "at": "2026-12-07T11:03:42.963Z",
+    "at": "2026-12-07T13:08:54.996Z",
     "ok": true,
-    "sent": 46,
+    "sent": 42,
     "log": [
-      "push-notify: 46 sent\n  job india-seeds-various-2026 en ['s-central' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job india-seeds-various-2026 en ['s-central' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job india-seeds-various-2026 hi ['s-central' in to"
+      "push-notify: 42 sent\n  job jdsg-college-junior-assistant-assistant-professor-2026 en ['s-assam' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job jdsg-college-junior-assistant-assistant-professor-2026 en ['s-assam' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]:"
     ]
   },
   "gsc": {
