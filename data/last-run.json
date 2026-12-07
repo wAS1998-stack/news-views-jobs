@@ -227,7 +227,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-07T02:16:32.802Z",
+    "at": "2026-12-07T05:42:04.554Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -238,23 +238,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-07T02:16:33.313Z",
+    "at": "2026-12-07T05:42:10.272Z",
     "ok": true,
-    "submitted": 0,
-    "budgetLeft": 187,
-    "usedToday": 13,
+    "submitted": 23,
+    "failed": 0,
+    "limited": false,
     "kept": 4,
-    "quotaDay": "2026-12-06",
+    "usedToday": 36,
     "log": [
-      "Indexing API: 0 to send (0 updated, 0 deleted); 13/200 used in Google's day 2026-12-06 (Pacific)."
+      "Indexing API: 23 to send (11 updated, 12 deleted); 13/200 used in Google's day 2026-12-06 (Pacific).",
+      "Indexing API: sent 23."
     ]
   },
   "push": {
-    "at": "2026-12-07T02:16:44.107Z",
+    "at": "2026-12-07T05:43:20.619Z",
     "ok": true,
-    "sent": 24,
+    "sent": 66,
     "log": [
-      "push-notify: 24 sent\n  job district-programme-officer-mahoba-anganwadi-worker-2026 en [('s-uttar-pradesh' in topics || 's-any' in topics) && 'q-12th-pass' in topics && 'l-en' in topics]: ok\n  job district-programme-officer-mahoba-anganwadi-worker-2026 hi [('s-uttar-pradesh' in topics || 's-any' in t"
+      "push-notify: 66 sent\n  job nccbm-office-assistant-manager-more-2026 en [('s-haryana' in topics || 's-any' in topics) && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job nccbm-office-assistant-manager-more-2026 en [('s-haryana' in topics || 's-any' in topics) && 'q-engineering-diploma' in t"
     ]
   },
   "gsc": {
