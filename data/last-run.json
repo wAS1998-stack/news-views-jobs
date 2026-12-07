@@ -229,7 +229,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-07T00:10:41.373Z",
+    "at": "2026-12-07T02:16:32.802Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -240,7 +240,7 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-07T00:10:42.052Z",
+    "at": "2026-12-07T02:16:33.313Z",
     "ok": true,
     "submitted": 0,
     "budgetLeft": 187,
@@ -252,12 +252,11 @@
     ]
   },
   "push": {
-    "at": "2026-12-07T00:10:43.210Z",
+    "at": "2026-12-07T02:16:44.107Z",
     "ok": true,
-    "sent": 0,
-    "quiet": true,
+    "sent": 24,
     "log": [
-      "push-notify: nothing new to send (quiet hours)."
+      "push-notify: 24 sent\n  job district-programme-officer-mahoba-anganwadi-worker-2026 en [('s-uttar-pradesh' in topics || 's-any' in topics) && 'q-12th-pass' in topics && 'l-en' in topics]: ok\n  job district-programme-officer-mahoba-anganwadi-worker-2026 hi [('s-uttar-pradesh' in topics || 's-any' in t"
     ]
   },
   "gsc": {
