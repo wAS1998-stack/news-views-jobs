@@ -1,34 +1,27 @@
-11-26 17:54:12.059  3243  3243 I Ads     : JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html:1117)
-11-26 17:54:36.084  5042  5042 I Ads     : JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html:1117)
-11-26 17:54:41.969  5042  5042 I Ads     : JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.js?n=true&lv=sdk_20190107_RC02:1110)
-11-26 17:54:42.883  5042  5333 I Ads     : Ad failed to load : 3
-11-26 17:54:52.006  5042  5042 I Ads     : JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html:1117)
-11-26 17:54:52.086  5042  5042 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
-11-26 17:54:52.105  5042  5312 I Ads     : Ad failed to load : 0
-11-26 17:54:54.971  5042  5042 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
-11-26 17:54:54.979  5042  5277 I Ads     : Ad failed to load : 0
-11-26 17:54:59.570  5042  5042 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
-11-26 17:54:59.576  5042  5318 I Ads     : Ad failed to load : 0
-11-26 17:55:08.180  5042  5042 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
-11-26 17:55:08.186  5042  5277 I Ads     : Ad failed to load : 0
-11-26 17:55:10.896  5042  5042 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
-11-26 17:55:10.901  5042  5386 I Ads     : Ad failed to load : 0
-11-26 17:55:20.652  5042  5317 I Ads     : Ad failed to load : 3
-11-26 17:55:21.794  5042  5042 E Ads     : JS: Error: <svg> attribute viewBox: Expected number, "0 0 300px 169px". (https://googleads.g.doubleclick.net/mads/gma?caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_saiMacro_sai_xSeconds&eid=318484909&format=300x250_as&heap_free=3047144&heap_max=201326592&heap_total=87302424&js=afma-sdk-a-v263305000.263305000.0&msid=in.newsviews.app&preqs=11&seq_num=12&target_api=36#caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_saiMacro_sai_xSeconds&eid=318484909&format=300x250_as&heap_free=3047144&heap_max=201326592&heap_total=87302424&js=afma-sdk-a-v263305000.263305000.0&msid=in.newsviews.app&preqs=11&seq_num=12&target_api=36:1)
-11-26 17:55:22.375  5042  5042 E Ads     : JS: Uncaught TypeError: a is not a function (https://www.gstatic.com/mysidia/772a9825434e9987d329eefb48963891.js?tag=addon/video:200)
-11-26 17:55:30.499  5042  5288 I Ads     : Ad failed to load : 3
-11-26 17:55:37.150  5042  5321 I Ads     : Ad failed to load : 3
-11-26 17:55:37.745  5042  5042 E Ads     : JS: Error: <svg> attribute viewBox: Expected number, "0 0 300px 169px". (https://googleads.g.doubleclick.net/mads/gma?caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_saiMacro_sai_xSeconds&eid=318484909&format=300x250_as&heap_free=15746424&heap_max=201326592&heap_total=103044992&js=afma-sdk-a-v263305000.263305000.0&msid=in.newsviews.app&preqs=13&seq_num=14&target_api=36#caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_saiMacro_sai_xSeconds&eid=318484909&format=300x250_as&heap_free=15746424&heap_max=201326592&heap_total=103044992&js=afma-sdk-a-v263305000.263305000.0&msid=in.newsviews.app&preqs=13&seq_num=14&target_api=36:1)
-11-26 17:55:37.965  5042  5042 E Ads     : JS: Uncaught TypeError: a is not a function (https://www.gstatic.com/mysidia/772a9825434e9987d329eefb48963891.js?tag=addon/video:200)
-11-26 17:55:39.004  5042  5334 I Ads     : Ad failed to load : 3
-11-26 17:55:42.397  5042  5317 I Ads     : Ad failed to load : 3
-11-26 17:55:44.985  5042  5042 E Ads     : JS: Error: <svg> attribute viewBox: Expected number, "0 0 300px 169px". (https://googleads.g.doubleclick.net/mads/gma?caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_saiMacro_sai_xSeconds&eid=318484909&format=300x250_as&heap_free=12993752&heap_max=201326592&heap_total=103044992&js=afma-sdk-a-v263305000.263305000.0&msid=in.newsviews.app&preqs=17&seq_num=18&target_api=36#caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_saiMacro_sai_xSeconds&eid=318484909&format=300x250_as&heap_free=12993752&heap_max=201326592&heap_total=103044992&js=afma-sdk-a-v263305000.263305000.0&msid=in.newsviews.app&preqs=17&seq_num=18&target_api=36:1)
-11-26 17:55:45.063  5042  5042 E Ads     : JS: Uncaught TypeError: a is not a function (https://www.gstatic.com/mysidia/772a9825434e9987d329eefb48963891.js?tag=addon/video:200)
-11-26 17:56:01.514  5042  5042 E Ads     : JS: Error: <svg> attribute viewBox: Expected number, "0 0 300px 169px". (https://googleads.g.doubleclick.net/mads/gma?caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_saiMacro_sai_xSeconds&eid=318484909&format=300x250_as&heap_free=504256&heap_max=201326592&heap_total=103044992&js=afma-sdk-a-v263305000.263305000.0&msid=in.newsviews.app&preqs=18&seq_num=19&target_api=36#caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_saiMacro_sai_xSeconds&eid=318484909&format=300x250_as&heap_free=504256&heap_max=201326592&heap_total=103044992&js=afma-sdk-a-v263305000.263305000.0&msid=in.newsviews.app&preqs=18&seq_num=19&target_api=36:1)
-11-26 17:56:01.584  5042  5042 E Ads     : JS: Uncaught TypeError: a is not a function (https://www.gstatic.com/mysidia/772a9825434e9987d329eefb48963891.js?tag=addon/video:200)
-11-26 17:56:07.994  5042  5334 I Ads     : Ad failed to load : 3
-11-26 17:56:22.139  5042  5042 E Ads     : JS: Error: <svg> attribute viewBox: Expected number, "0 0 300px 169px". (https://googleads.g.doubleclick.net/mads/gma?caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_saiMacro_sai_xSeconds&eid=318484909&format=300x250_as&heap_free=6208856&heap_max=201326592&heap_total=103044992&js=afma-sdk-a-v263305000.263305000.0&msid=in.newsviews.app&preqs=21&seq_num=22&target_api=36#caps=inlineVideo_interactiveVideo_mraid1_mraid2_mraid3_sdkVideo_exo3_th_autoplay_mediation_scroll_av_transparentBackground_sdkAdmobApiForAds_di_aso_sfv_dinm_dim_nav_navc_dinmo_ipdof_gls_saiMacro_sai_xSeconds&eid=318484909&format=300x250_as&heap_free=6208856&heap_max=201326592&heap_total=103044992&js=afma-sdk-a-v263305000.263305000.0&msid=in.newsviews.app&preqs=21&seq_num=22&target_api=36:1)
-11-26 17:56:22.238  5042  5042 E Ads     : JS: Uncaught TypeError: a is not a function (https://www.gstatic.com/mysidia/772a9825434e9987d329eefb48963891.js?tag=addon/video:200)
-11-26 17:56:32.676  5042  5312 I Ads     : Ad failed to load : 3
-11-26 17:56:39.625  5042  5321 I Ads     : Ad failed to load : 3
-11-26 17:56:43.105  5042  5317 I Ads     : Ad failed to load : 3
+12-07 15:14:39.677  5077  5077 I Ads     : JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html:1117)
+12-07 15:14:44.863  5077  5077 I Ads     : JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.js?n=true&lv=sdk_20190107_RC02:1110)
+12-07 15:14:57.714  5077  5077 I Ads     : JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html:1117)
+12-07 15:14:57.935  5077  5077 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
+12-07 15:14:57.939  5077  5357 I Ads     : Ad failed to load : 0
+12-07 15:15:00.780  5077  5077 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
+12-07 15:15:00.824  5077  5506 I Ads     : Ad failed to load : 0
+12-07 15:15:09.970  5077  5077 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit" (https://imasdk.googleapis.com/admob/sdkloader/versioned/nx.554.0/native_video_lima.js:837)
+12-07 15:15:09.996  5077  5077 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit" (https://imasdk.googleapis.com/admob/sdkloader/versioned/nx.554.0/native_video_lima.js:837)
+12-07 15:15:17.771  5077  5077 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
+12-07 15:15:17.792  5077  5357 I Ads     : Ad failed to load : 0
+12-07 15:15:26.350  5077  5077 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
+12-07 15:15:26.382  5077  5327 I Ads     : Ad failed to load : 0
+12-07 15:15:30.997  5077  5077 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
+12-07 15:15:31.013  5077  5354 I Ads     : Ad failed to load : 0
+12-07 15:15:47.238  5077  5077 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
+12-07 15:15:47.256  5077  5332 I Ads     : Ad failed to load : 0
+12-07 15:15:50.508  5077  5077 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
+12-07 15:15:50.512  5077  5356 I Ads     : Ad failed to load : 0
+12-07 15:15:59.378  5077  5077 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
+12-07 15:15:59.386  5077  5332 I Ads     : Ad failed to load : 0
+12-07 15:16:18.786  5077  5077 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
+12-07 15:16:18.795  5077  5353 I Ads     : Ad failed to load : 0
+12-07 15:16:53.260  5077  5077 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
+12-07 15:16:53.269  5077  6419 I Ads     : Ad failed to load : 0
+12-07 15:17:01.583  5077  5077 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
+12-07 15:17:01.586  5077  5498 I Ads     : Ad failed to load : 0
