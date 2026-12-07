@@ -265,5 +265,13 @@ hurting users or breaking Google's policies.
   (/jobs/ was 571 KB), headline-only jobs kept out of sitemap-latest, feed.xml and index-queue.txt, and
   `isGenericList(title, url)` rejects aggregator topic pages re-dated from old years ("/2019/12/Fireman-Jobs.html")
   unless the title names a post count (3 such listings retired).
+- **Weekly check, 7 Dec:** 1 of 85 job pages from the last 14 days indexed (unchanged); GSC 28 days 15 clicks / 772
+  impressions (14 / 687). Fixed: 13 later-stage notices filed as jobs — 6 eligible/scrutiny lists and a certificate
+  verification moved to update pages, 7 KVS selection-panel / deputation date-extension / departmental-exam notices
+  retired to /organization/kvs/; `classify()` now routes "eligible/scrutiny list", "selection panel", "certificate
+  verification", and watch.js skips a "recruitment" with no last date and no post count whose text is a later stage
+  (`LATER_STAGE`). watch-state keeps `lastErr` per source (paused sources show it in sources_health). Shipped: state
+  pages carry a data-driven snapshot (`stateSnapshot()`: open count, posts, new this week, closing in 7 days, top
+  recruiters) in the title, description, an "at a glance" block and a FAQPage — counts only, rebuilt every build.
 - Ideas with the biggest upside: faster coverage of big notifications (SSC, RRB, IBPS, state PSCs), results/admit-card
   pages that rank, Hindi coverage once English pages are indexed, app retention through relevant alerts.

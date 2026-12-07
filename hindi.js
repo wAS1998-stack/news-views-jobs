@@ -314,4 +314,4 @@ function buildHindi(ctx) {
   return { pages, hiBrowse, hiJobIds: new Set(hiJobs.map((j) => j.id)), hiUpdIds: new Set(hiUpd.map((u) => u.id)) };
 }
 
-module.exports = { buildHindi, hiDate };
+module.exports = { buildHindi, hiDate, HI_STATES };

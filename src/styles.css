@@ -953,3 +953,11 @@ h1, h2, h3, .lede { overflow-wrap: break-word; }
 /* A list ad takes a full row of the card grid */
 .ad-li { list-style: none; grid-column: 1 / -1; }
 .ad-slot.ad-responsive { min-height: 120px; }
+
+/* State page "at a glance" snapshot (counts from the listings at build time) */
+.snapshot { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 4px 18px 14px; margin: 18px 0 8px; }
+.snapshot .section-h { font-size: 19px; margin: 14px 0 8px; }
+.snapshot h3 { font-size: 15px; margin: 14px 0 6px; }
+.snap-facts, .snap-list { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
+.snap-list a { overflow-wrap: anywhere; }
+.snap-list { color: var(--muted); font-size: 14.5px; }

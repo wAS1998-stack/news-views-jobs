@@ -171,6 +171,7 @@ function fmtDate(iso) {
 // (The old "ceil of hours left in server time" kept a job "live" until 05:30 IST the next day and showed "Last day"
 // for a whole day after it had closed.)
 const TODAY_IST_MS = Date.parse(IST_DATE + "T00:00:00Z");
+const BUILT_IST_DAY = new Date(TODAY_IST_MS);   // the IST calendar day of this build (read with getUTC*)
 function daysLeft(endIso) {
   if (!endIso) return null;
   const end = Date.parse(String(endIso).slice(0, 10) + "T00:00:00Z");
@@ -1287,15 +1288,73 @@ function buildQualPage(q, list) {
 </main>` + foot();
 }
 
+/* ---- State snapshot: the numbers people search a state for ("jharkhand government jobs vacancy 2026"), counted from
+   the listings on the page at build time — open notifications, posts, new this week, closing within 7 days, the bodies
+   recruiting most, by qualification — plus an FAQ that only restates those counts. Rebuilt with every build. ---- */
+const MONTH_FULL = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+function stateSnapshot(st, list) {
+  const live = list.filter((j) => statusOf(j).cls !== "closed");
+  const nm = st.slug === "all-india" ? "all-India / central" : st.name;
+  const posts = live.reduce((n, j) => n + (Number(j.total_vacancies) > 0 ? Number(j.total_vacancies) : 0), 0);
+  const counted = live.filter((j) => Number(j.total_vacancies) > 0).length;
+  const fresh = live.filter((j) => { const a = ageDays(j.published); return a !== null && a < 7; });
+  const closing = live.filter((j) => { const d = daysLeft(j.application_end); return d !== null && d >= 0 && d <= 7; })
+    .sort((a, b) => String(a.application_end).localeCompare(String(b.application_end)));
+  const orgN = new Map();
+  for (const j of live) { const k = orgKey(j); if (k) orgN.set(k, (orgN.get(k) || 0) + 1); }
+  const topOrgs = [...orgN].filter(([, n]) => n >= 2).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 6);
+  const byQual = QUALS.map((q) => ({ q, n: live.filter((j) => qualsOf(j).some((x) => x.slug === q.slug)).length })).filter((x) => x.n > 0);
+  const walkins = live.filter((j) => /walk[- ]?in/i.test(`${j.title} ${j.apply_mode || ""}`)).length;
+  const asOf = `${BUILT_IST_DAY.getUTCDate()} ${MONTHS[BUILT_IST_DAY.getUTCMonth()]} ${BUILT_IST_DAY.getUTCFullYear()}`;
+  const month = MONTH_FULL[BUILT_IST_DAY.getUTCMonth()];
+  const hiName = st.slug === "all-india" ? "" : (require("./hindi.js").HI_STATES[st.slug] || "");
+  const hindiBelt = hiName && HINDI_BELT.test(st.name);
+  const descParts = live.length
+    ? [`${live.length} open ${nm} government job notification${live.length === 1 ? "" : "s"}${posts ? ` (${inr(posts)}+ posts)` : ""} as of ${asOf}`,
+       fresh.length ? `${fresh.length} new this week` : "", closing.length ? `${closing.length} closing in 7 days` : ""].filter(Boolean).join(", ") + "."
+    : `${nm} government job notifications, updated several times a day.`;
+  const hiTag = hindiBelt ? ` ${hiName} सरकारी नौकरी ${BUILT_IST_DAY.getUTCFullYear()}.` : "";
+  let desc = `${descParts}${hiTag} Eligibility, last dates and official links.`;
+  if (desc.length > 160) desc = `${descParts}${hiTag}`;
+  if (desc.length > 160) desc = desc.slice(0, 157).replace(/\s+\S*$/, "") + "…";
+  const facts = [];
+  if (live.length) {
+    facts.push(`<li><strong>${inr(live.length)}</strong> open notification${live.length === 1 ? "" : "s"}${posts ? ` for at least <strong>${inr(posts)}</strong> posts (post count stated in ${counted} of them)` : ""}</li>`);
+    facts.push(`<li><strong>${fresh.length}</strong> added in the last 7 days</li>`);
+    facts.push(`<li><strong>${closing.length}</strong> closing within 7 days${walkins ? ` &middot; <strong>${walkins}</strong> walk-in interview${walkins === 1 ? "" : "s"}` : ""}</li>`);
+  }
+  const closingHtml = closing.length ? `<h3>Last dates this week</h3><ul class="snap-list">${closing.slice(0, 8).map((j) =>
+    `<li><a href="/jobs/${j.id}/">${esc(j.title)}</a> &mdash; ${esc(fmtDate(j.application_end))}</li>`).join("")}</ul>` : "";
+  const orgHtml = topOrgs.length ? `<h3>Recruiting most right now</h3><p class="chips">${topOrgs.map(([k, n]) =>
+    ORG_PAGES.has(slug(k)) ? `<a class="chip" href="/organization/${slug(k)}/">${esc(k)} <span class="chip-n">${n}</span></a>` : `<span class="chip">${esc(k)} <span class="chip-n">${n}</span></span>`).join("")}</p>` : "";
+  const html = live.length ? `<section class="snapshot" aria-label="${esc(nm)} jobs at a glance">
+    <h2 class="section-h">${esc(st.slug === "all-india" ? "Central government jobs" : st.name + " vacancies")} at a glance (${esc(asOf)})</h2>
+    <ul class="snap-facts">${facts.join("")}</ul>${closingHtml}${orgHtml}
+  </section>` : "";
+  const faqs = [];
+  if (live.length) {
+    faqs.push({ q: `How many government jobs are open ${st.slug === "all-india" ? "at the all-India / central level" : "in " + st.name} right now?`,
+      a: `As of ${asOf}, this page lists ${live.length} open ${nm} government job notification${live.length === 1 ? "" : "s"}${posts ? `, together for at least ${inr(posts)} posts` : ""}. ${fresh.length} of them were added in the last 7 days. The list is updated automatically several times a day from official notices.` });
+    if (closing.length) faqs.push({ q: `Which ${nm} government job applications close this week?`,
+      a: closing.slice(0, 5).map((j) => `${j.title} (last date ${fmtDate(j.application_end)})`).join("; ") + (closing.length > 5 ? `; and ${closing.length - 5} more listed on this page.` : ".") });
+    const lowQ = byQual.filter((x) => /10th|12th|8th/i.test(x.q.name));
+    if (lowQ.length) faqs.push({ q: `Are there ${nm} government jobs for 10th or 12th pass candidates?`,
+      a: `Yes — right now ${lowQ.map((x) => `${x.n} open notification${x.n === 1 ? "" : "s"} accept ${x.q.name}`).join(" and ")}. Check the qualification in each notice before applying.` });
+    if (topOrgs.length) faqs.push({ q: `Which departments are recruiting most ${st.slug === "all-india" ? "centrally" : "in " + st.name} at the moment?`,
+      a: `By number of open notifications on this page: ${topOrgs.map(([k, n]) => `${k} (${n})`).join(", ")}.` });
+  }
+  let title = `${st.slug === "all-india" ? "All India & Central Government Jobs" : st.name + " Government Jobs"} ${BUILT_IST_DAY.getUTCFullYear()}${live.length ? `: ${live.length} Jobs Open (${month.slice(0, 3)})` : " — Latest Notifications"}`;
+  title = (title + ` | ${SITE.name}`).length <= 72 ? `${title} | ${SITE.name}` : title;
+  return { title, desc, html, faqs };
+}
 /* ---- Home ------------------------------------------------------- */
 function buildStatePage(st, list) {
   const canonical = `${SITE.url}/state/${st.slug}/`;
   const sorted = [...list].sort(liveFirst);
   const live = list.filter((j) => statusOf(j).cls !== "closed");
   const h1 = st.slug === "all-india" ? "All India & Central Government Jobs" : `${st.name} Government Jobs`;
-  const desc = st.slug === "all-india"
-    ? "Latest all-India and central government job notifications — open to candidates from every state, with eligibility, dates and how to apply."
-    : `Latest ${st.name} government job notifications — state and central vacancies open to ${st.name} candidates, with eligibility, last dates and how to apply.`;
+  const snap = stateSnapshot(st, list);
+  const desc = snap.desc;
   const intro = st.slug === "all-india"
     ? `These are central government and all-India recruitments that anyone across the country can apply for, regardless of home state. Each listing links to the official notification so you can verify the details before applying.`
     : `This page brings together government job notifications relevant to ${st.name} — both state-level recruitments and all-India posts open to candidates from ${st.name}. Every listing shows the key facts and links to the official notification. New jobs are added automatically several times a day.`;
@@ -1304,8 +1363,9 @@ function buildStatePage(st, list) {
     { "@context": "https://schema.org", "@type": "CollectionPage", name: h1, url: canonical, description: desc,
       mainEntity: { "@type": "ItemList", itemListElement: sorted.slice(0, 50).map((j, i) => ({
         "@type": "ListItem", position: i + 1, url: `${SITE.url}/jobs/${j.id}/`, name: j.title })) } },
+    ...(snap.faqs.length ? [faqLd(snap.faqs)] : []),
   ];
-  return head({ title: `${h1} ${BUILT.getFullYear()} — Latest Notifications | ${SITE.name}`, desc, canonical, ld, ...hiAltFor(`/state/${st.slug}/`) }) + `
+  return head({ title: snap.title, desc, canonical, ld, ...hiAltFor(`/state/${st.slug}/`) }) + `
 <main class="wrap" id="main">
   <p class="crumb"><a href="/">Home</a> &nbsp;&rsaquo;&nbsp; <a href="/state/">States</a> &nbsp;&rsaquo;&nbsp; ${esc(st.name)}</p>
   <section class="cat-head">
@@ -1319,8 +1379,10 @@ function buildStatePage(st, list) {
     return avail.length ? `<nav class="chips" aria-label="By qualification">${avail.map((q) =>
       `<a class="chip" href="/state/${st.slug}/${q.slug}/">${esc(st.name)} jobs for ${esc(q.name)}</a>`).join("")}</nav>` : "";
   })()}
+  ${snap.html}
   ${sorted.length ? jobList(sorted, { ad: "list-inline" })
     : `<p class="empty">No live notifications for ${esc(st.name)} right now — new jobs are added automatically several times a day. Meanwhile, <a href="/state/all-india/">browse all-India jobs</a> open to everyone, or <a href="/">see all current jobs</a>.</p>`}
+  ${faqSection(snap.faqs)}
 </main>` + foot();
 }
 /* Long-tail landing pages: "<State> government jobs for <qualification>".

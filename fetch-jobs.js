@@ -37,8 +37,8 @@ function classify(title) {
   if (/परीक्षा (तिथि|कार्यक्रम)|साक्षात्कार (कार्यक्रम|तिथि)/i.test(s)) return "exam-date";
   if (/admit card|call letter|hall ticket|city intimation|exam city|application status|mock test/i.test(s)) return "admit-card";
   if (/date (change|extended|postponed)|postpone|reschedul|revised (exam )?(date|schedule)|exam.{0,20}date/i.test(s) && !/recruit|advt|advertisement|vacanc/i.test(s)) return "exam-date";
-  if (/result|merit list|rank list|cut[- ]?off|short ?list|marks (obtained|of)|score ?card|marks? list|provisional marks|\bfinal marks\b|\bmarks\b.{0,12}\b(out|released|list|pdf)\b|reserve list|select(ion)? list|final selection|waiting list/i.test(s)) return "result";
-  if (/exam date|exam schedule|exam from|interview schedule|interview date|dv schedule|document verification|\bdv date|walk-?in date|exam city/i.test(s)) return "exam-date";
+  if (/result|merit list|rank list|cut[- ]?off|short ?list|marks (obtained|of)|score ?card|marks? list|provisional marks|\bfinal marks\b|\bmarks\b.{0,12}\b(out|released|list|pdf)\b|reserve list|select(ion)? list|final selection|waiting list|selection panel|eligib(le|ility) (candidates? )?list|(eligible|ineligible) (and|&) (not eligible|ineligible)|scrutiny list/i.test(s)) return "result";
+  if (/exam date|exam schedule|exam from|interview schedule|interview date|dv schedule|document verification|certificate verification|\bdv date|walk-?in date|exam city/i.test(s)) return "exam-date";
   // notices about a recruitment that is already listed, even when the title names it ("… Recruitment 2026 Correction Form")
   if (/correction (form|window|facility|link|date)|application (form )?correction|edit (form|window)|\b(cancel+ed|cancel+ation|postponed|deferred|withdrawn)\b/i.test(s)) return "exam-date";
   // later stages of a recruitment that is already listed (skill/typing/physical tests, document upload, correction window)

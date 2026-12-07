@@ -36,6 +36,7 @@ const CONCURRENCY = 8;
 const today = () => L.todayIST();   // Indian date
 
 const KEEP = /recruit|vacanc|advertis|\badvt\b|notification|\bnoti\b|category no|cat\.? ?no|\bposts?\b|engagement|walk[- ]?in|admit card|hall ?ticket|call letter|e-?admit|result|merit list|rank ?list|short ?list|select(ed|ion) list|provisional list|final list|score ?card|marks|cut[- ]?off|answer key|answer sheet|exam(ination)? (date|schedule|notice|calendar|city)|time ?table|interview|document verification|\bdv\b|written (test|exam)|\bcbt\b|online application|apply online|assistant|officer|teacher|lecturer|professor|constable|clerk|engineer|inspector|nurse|technician|driver|steno|typist|peon|guard|accountant|pharmacist|librarian|भर्ती|विज्ञापन|विज्ञप्ति|परिणाम|प्रवेश पत्र|उत्तर कुंजी|परीक्षा|रिक्ति|साक्षात्कार|मेरिट/i;
+const LATER_STAGE = /\b(selection panel|panel of selected|select(ed|ion) list|scrutiny list|eligible (and|&) not eligible|provisionally selected|extension of (the )?(last |application |closing )?date|date[^.]{0,40}(has been|is|are) (extended|modified)|limited departmental|departmental (competitive )?exam)/i;
 const DROP = /procedure|guideline|instruction|how to|steps to|user manual|\bhelp\b|scheme of exam|syllabus|exam pattern|calendar of|annual (exam )?calendar|citizen charter|organi[sz]ation chart|who.?s who|\bmission\b|\bvision\b|about us|act and rules|service rules|bye-?laws|office order|\bmeetings?\b|\bminutes\b|newsletter|magazine|tender|quotation|auction|e-?procurement|\brti\b|annual report|budget|press release|gallery|photo|video|holiday|transfer|posting order|promotion order|seniority|pension|salary slip|court case|judgment|archive|old (notices|results)|sitemap|log ?in|sign ?in|register here|contact|disclaimer|screen reader|skip to|privacy|copyright|feedback|grievance|faq|help ?desk|home ?page|click here$|^more$|^view all|^read more|^download$|^new$/i;
 
 const hash = (s) => crypto.createHash("sha1").update(s).digest("hex").slice(0, 16);
@@ -148,7 +149,7 @@ async function extractJob(src, link, doc) {
   // facts only, within the daily AI budget (lib.js); see fetch-jobs.js aiExtract
   const prompt = `This is an official recruitment notice on the website of ${src.name} (${src.state}). Extract its facts. Return ONLY a JSON object, null where the notice does not say — never invent numbers, dates or fees. Keys: ` +
     `headline (a clear English headline like "UPPSC Lecturer Recruitment 2026 – 120 Posts": organisation short name, post, year, number of posts if stated), ` +
-    `is_recruitment (true only if it invites applications for posts; false for results, admit cards, corrigenda, schedules, tenders), ` +
+    `is_recruitment (true only if it invites applications for posts from the public; false for results, selection panels / select lists, eligible or scrutiny lists, date-extension notices, departmental exams for serving staff, admit cards, corrigenda, schedules, tenders), ` +
     `is_specific_notice (true only if the text is ONE specific notice; false for a listing, index or section page), ` +
     `advt_no, organization (full name), org_short, post_name, total_vacancies (number), qualification (short), age_min (number), age_max (number), ` +
     `application_start, application_end, exam_date (YYYY-MM-DD), fee (short), salary (short), location, ` +
@@ -193,12 +194,12 @@ async function main() {
   await pool(sources, CONCURRENCY, async (s) => {
     const st = state[s.id] || (state[s.id] = { seen: [], fails: 0 });
     // Sources failing for a long time are retried every 6th run only, so blocked sites don't slow every run.
-    if ((st.fails || 0) >= 6 && runNo % 6) { health[s.id] = `paused (fails ${st.fails}${st.blocked ? ", geo-blocked" : ""})`; return; }
+    if ((st.fails || 0) >= 6 && runNo % 6) { health[s.id] = `paused (fails ${st.fails}${st.blocked ? ", geo-blocked" : ""}${st.lastErr ? "; last: " + st.lastErr.slice(0, 90) : ""})`; return; }
     try {
       const { text, url, via } = await L.fetchText(s.api ? s.api.url : s.url, 12000, { skipDirect: !!st.blocked, proxyMs: 30000 });
       const prevVia = st.via; st.via = via;
       const links = noticeLinks(s.api ? apiToHtml(text, s.api) : text, url);
-      if (!links.length) { st.fails = (st.fails || 0) + 1; health[s.id] = `0 notice links (fails ${st.fails})`; return; }
+      if (!links.length) { st.fails = (st.fails || 0) + 1; st.lastErr = `${today()} 0 notice links via ${via}`; health[s.id] = `0 notice links (fails ${st.fails})`; return; }
       const seen = new Set(st.seen);
       let baseline = !st.seen.length;
       const nu = links.filter((l) => !seen.has(l.key));
@@ -208,12 +209,13 @@ async function main() {
         ? `re-baselined (${nu.length} new after ${prevVia && prevVia !== via ? "route change " + prevVia + "→" + via : "page change"})` : "";
       if (reason) baseline = true;
       st.seen = [...links.map((l) => l.key), ...st.seen.filter((k) => !links.some((l) => l.key === k))].slice(0, Math.max(600, links.length + 200));   // long notice boards (BSSC ~800 links) must fit whole
-      st.fails = 0; st.lastOk = today();
+      st.fails = 0; st.lastOk = today(); delete st.lastErr;
       health[s.id] = (reason || (baseline ? `baseline ${links.length} links` : `${links.length} links, ${nu.length} new`)) + ` via ${via}`;
       if (!baseline) for (const l of nu) fresh.push({ src: s, link: l });
     } catch (e) {
       st.fails = (st.fails || 0) + 1;
       if (/^direct: .*(UND_ERR_CONNECT_TIMEOUT|ETIMEDOUT|ECONNRESET|timeout)/i.test(String(e.message))) st.blocked = true;   // drops non-Indian networks
+      st.lastErr = `${today()} ${String(e.message).slice(0, 160)}`;   // why a paused source keeps failing (the weekly check reads it)
       health[s.id] = `error: ${String(e.message).slice(0, 120)} (fails ${st.fails})`;
     }
   });
@@ -253,6 +255,9 @@ async function main() {
       if (o.headline) o.headline = String(o.headline).replace(/\s*[–—-]?\s*\b(null|undefined|nan)\b(\s+posts?)?/gi, "").replace(/\s*[–—-]\s*0+\s+(posts?|vacanc(y|ies))\b/gi, "").replace(/\s{2,}/g, " ").replace(/\s*[–—-]\s*$/, "").trim();
       if (o.is_recruitment === false || o.is_specific_notice === false || !o.headline || !o.organization || !(o.summary && o.summary.length > 40)) { skipped.push("not a specific recruitment: " + link.text.slice(0, 50)); continue; }
       if (/^\d{4}-\d{2}-\d{2}$/.test(String(o.application_end || "")) && o.application_end < today()) { skipped.push("already closed: " + o.headline); continue; }
+      // a later-stage notice the model still called a recruitment (KVS "selection panel" and date-extension notices of
+      // Dec 2026 became four thin job pages): no last date and no post count, and the text says what it really is
+      if (!o.application_end && !(Number(o.total_vacancies) > 0) && LATER_STAGE.test(`${o.headline} ${o.summary}`)) { skipped.push("later-stage notice: " + link.text.slice(0, 50)); continue; }
       // A job page needs real substance: a post name AND (vacancies, a last date or an advertisement number).
       if (!o.post_name || !(Number(o.total_vacancies) > 0 || /^\d{4}-\d{2}-\d{2}$/.test(String(o.application_end || "")) || o.advt_no)) { skipped.push("too thin: " + link.text.slice(0, 50)); continue; }
       const title = L.cleanTitle(o.headline);
