@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-07",
   "tz": "PT",
-  "used": 38,
+  "used": 43,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -17808,5 +17808,25 @@
  "https://news-views.in/jobs/jdsg-college-junior-assistant-assistant-professor-2026/": {
   "sentAt": "2026-12-07T13:07:44.165Z",
   "hash": "0e5bcce84136"
+ },
+ "https://news-views.in/jobs/amc-dibrugarh-walkin-project-technical-support-2026/": {
+  "sentAt": "2026-12-07T15:45:16.771Z",
+  "hash": "a54ab9134c3c"
+ },
+ "https://news-views.in/jobs/cserc-chairperson-member-2026/": {
+  "sentAt": "2026-12-07T15:45:17.025Z",
+  "hash": "043b2e48650a"
+ },
+ "https://news-views.in/jobs/iiest-shibpur-counselor-2026/": {
+  "sentAt": "2026-12-07T15:45:17.284Z",
+  "hash": "223ae4f8241c"
+ },
+ "https://news-views.in/jobs/mcd-swami-dayanand-hospital-senior-resident-2026/": {
+  "sentAt": "2026-12-07T15:45:17.505Z",
+  "hash": "85c03518eb52"
+ },
+ "https://news-views.in/jobs/ndtl-internship-2026/": {
+  "sentAt": "2026-12-07T15:45:17.730Z",
+  "hash": "f61a7148125b"
  }
 }

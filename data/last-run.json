@@ -231,7 +231,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-07T13:07:42.728Z",
+    "at": "2026-12-07T15:45:15.783Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -242,24 +242,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-07T13:07:44.290Z",
+    "at": "2026-12-07T15:45:17.854Z",
     "ok": true,
-    "submitted": 2,
+    "submitted": 5,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 38,
+    "usedToday": 43,
     "log": [
-      "Indexing API: 2 to send (2 updated, 0 deleted); 36/200 used in Google's day 2026-12-07 (Pacific).",
-      "Indexing API: sent 2."
+      "Indexing API: 5 to send (5 updated, 0 deleted); 38/200 used in Google's day 2026-12-07 (Pacific).",
+      "Indexing API: sent 5."
     ]
   },
   "push": {
-    "at": "2026-12-07T13:08:54.996Z",
+    "at": "2026-12-07T15:46:22.490Z",
     "ok": true,
-    "sent": 42,
+    "sent": 86,
     "log": [
-      "push-notify: 42 sent\n  job jdsg-college-junior-assistant-assistant-professor-2026 en ['s-assam' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job jdsg-college-junior-assistant-assistant-professor-2026 en ['s-assam' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]:"
+      "push-notify: 86 sent\n  job amc-dibrugarh-walkin-project-technical-support-2026 en ['s-assam' in topics && 'q-12th-pass' in topics && 'l-en' in topics]: ok\n  job amc-dibrugarh-walkin-project-technical-support-2026 en ['s-assam' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n "
     ]
   },
   "gsc": {
