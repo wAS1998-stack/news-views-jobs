@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-06",
   "tz": "PT",
-  "used": 36,
+  "used": 38,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -17648,5 +17648,13 @@
  "https://news-views.in/jobs/uppcl-company-secretary-2025/": {
   "sentAt": "2026-12-07T05:42:07.572Z",
   "hash": "d894778760af"
+ },
+ "https://news-views.in/jobs/icar-iari-young-professional-walkin-2026/": {
+  "sentAt": "2026-12-07T06:16:48.255Z",
+  "hash": "4c552d225e8f"
+ },
+ "https://news-views.in/jobs/nit-meghalaya-assistant-technician-lab-attendant-2026/": {
+  "sentAt": "2026-12-07T06:16:48.509Z",
+  "hash": "69eb94b4fb50"
  }
 }

@@ -228,7 +228,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-07T05:42:04.554Z",
+    "at": "2026-12-07T06:16:47.251Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -239,24 +239,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-07T05:42:10.272Z",
+    "at": "2026-12-07T06:16:48.633Z",
     "ok": true,
-    "submitted": 23,
+    "submitted": 2,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 36,
+    "usedToday": 38,
     "log": [
-      "Indexing API: 23 to send (11 updated, 12 deleted); 13/200 used in Google's day 2026-12-06 (Pacific).",
-      "Indexing API: sent 23."
+      "Indexing API: 2 to send (2 updated, 0 deleted); 36/200 used in Google's day 2026-12-06 (Pacific).",
+      "Indexing API: sent 2."
     ]
   },
   "push": {
-    "at": "2026-12-07T05:43:20.619Z",
+    "at": "2026-12-07T06:17:03.832Z",
     "ok": true,
-    "sent": 66,
+    "sent": 14,
     "log": [
-      "push-notify: 66 sent\n  job nccbm-office-assistant-manager-more-2026 en [('s-haryana' in topics || 's-any' in topics) && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job nccbm-office-assistant-manager-more-2026 en [('s-haryana' in topics || 's-any' in topics) && 'q-engineering-diploma' in t"
+      "push-notify: 14 sent\n  job nit-meghalaya-assistant-technician-lab-attendant-2026 en ['s-meghalaya' in topics && 'q-12th-pass' in topics && 'l-en' in topics]: ok\n  job nit-meghalaya-assistant-technician-lab-attendant-2026 en ['s-meghalaya' in topics && 'q-engineering-diploma' in topics && 'l-en' in t"
     ]
   },
   "gsc": {
