@@ -1,5 +1,110 @@
 [
   {
+    "id": "current-affairs-2026-12-07",
+    "type": "current-affairs",
+    "title": "Current Affairs 7 December 2026: Key Government Updates for Exam Aspirants",
+    "date": "2026-12-07",
+    "summary": "Today's digest highlights significant events including the commemoration of Dr. B.R. Ambedkar's 71st Mahaparinirvan Day and the launch of new international flight services from Guwahati. Additionally, it covers achievements in healthcare with Ayushman Bharat reaching a landmark of 50 crore Ayushman cards.",
+    "body": [
+      {
+        "h": "Dr. B.R. Ambedkar's 71st Mahaparinirvan Day",
+        "p": [
+          "The National Commission for Scheduled Castes celebrated the 71st Mahaparinirvan Day of Dr. B.R. Ambedkar at Symbiosis Law School in Nagpur and on the same occasion, the Dr. Ambedkar Foundation marked the day at his inspirational site. These events underscore Dr. Ambedkar's significant contributions towards social justice and equality in India, which are essential topics for examinations regarding Indian polity and social issues."
+        ]
+      },
+      {
+        "h": "International Flight Services from Guwahati",
+        "p": [
+          "The Ministry of Civil Aviation has initiated hub-and-spoke international flight services from Guwahati, enhancing connectivity and accessibility for the northeastern region. This is crucial for economic growth and tourism, making it a relevant development for candidates preparing for sectors related to transportation and regional development."
+        ]
+      },
+      {
+        "h": "Kashi Tamil Sangamam 5.0",
+        "p": [
+          "On the 9th day of Kashi Tamil Sangamam 5.0, representatives of farmers and agricultural students visited spiritual sites in Prayagraj. Such cultural and educational initiatives highlight the importance of agricultural practices and the role of spirituality and education in rural development, important for examinations focusing on agriculture and rural affairs."
+        ]
+      },
+      {
+        "h": "Prime Minister's Visit to Madurai",
+        "p": [
+          "Upon arriving in Madurai, Prime Minister Narendra Modi expressed happiness at being presented with the GI-tagged Madurai Sungudi Pattu and shawl by the girl cadets of Sainik School Vallabha. This visit emphasizes the importance of local craftsmanship and promotes the cultural heritage of India, which candidates should note for questions related to Indian culture and economic development."
+        ]
+      },
+      {
+        "h": "61st All India DGs/IGs Conference",
+        "p": [
+          "Prime Minister Modi chaired the 61st All India Police Directors General/Inspectors General Conference held in Tirupati on December 5-6. This conference plays a crucial role in shaping policing strategies and public safety policies in India, making it significant for aspirants focusing on governance and internal security."
+        ]
+      },
+      {
+        "h": "Ayushman Bharat Records Landmark Achievement",
+        "p": [
+          "The Ayushman Bharat PM-JAY scheme has achieved the historic milestone of creating 50 crore Ayushman cards, reflecting India's commitment to universal health coverage. This achievement is pivotal for understanding healthcare policies and is relevant for competitive examinations focusing on health issues in India."
+        ]
+      },
+      {
+        "h": "International Textile Machinery Exhibition Visit",
+        "p": [
+          "The Union Textiles Minister Giriraj Singh visited the 'India Tex 2027' pavilion at the International Textile Machinery Exhibition (ITME) 2026. This highlights India’s growing role in the global textile sector, which can be a crucial area for candidates preparing for job sectors in textiles and manufacturing."
+        ]
+      },
+      {
+        "h": "National Sports Conclave Announcement",
+        "p": [
+          "Khelo India will host a National Conclave for sports academies on December 8. This initiative aims to promote sports and physical education in the country, which is vital for aspirants looking to understand sports policies and youth engagement."
+        ]
+      }
+    ],
+    "pointers": [
+      "Dr. B.R. Ambedkar's contributions are central to discussions of social justice in Indian polity.",
+      "The launch of international flight services enhances Northeast India's connectivity and economic prospects.",
+      "Ayushman Bharat's achievement of 50 crore cards is a significant milestone for healthcare in India.",
+      "The Khelo India National Conclave emphasizes the government's commitment to enhancing sports and physical education."
+    ],
+    "sources": [
+      {
+        "title": "राष्ट्रीय अनुसूचित जाति आयोग ने नागपुर के सिम्बायोसिस लॉ स्कूल में बाबासाहेब डॉ. बी.आर. अम्बेडकर का 71वां महापरिनिर्वाण दिवस मनाया",
+        "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346368"
+      },
+      {
+        "title": "नागर विमानन मंत्रालय ने गुवाहाटी से हब एंड स्पोक अंतरराष्ट्रीय उड़ान सेवाओं की शुरुआत की",
+        "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346350"
+      },
+      {
+        "title": "काशी तमिल संगमम 5.0 का 9वां दिन: किसानों और कृषि छात्रों वाले चौथे बैच के प्रतिनिधियों ने प्रयागराज में आध्यात्मिक स्थलों का दौरा किया",
+        "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346340"
+      },
+      {
+        "title": "प्रधानमंत्री ने मदुरै पहुंचने पर सैनिक स्कूल वल्लबा की बालिका कैडेटों द्वारा उन्हें जीआई-टैग वाली मदुरै सुंगुडी पगड़ी और शाल भेंट किए जाने पर प्रसन्नता व्यक्त की",
+        "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346356"
+      },
+      {
+        "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने 5-6 दिसंबर को तिरुपति में आयोजित 61वें अखिल भारतीय पुलिस महानिदेशक/पुलिस महानिरीक्षक सम्मेलन की अध्यक्षता की",
+        "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346345"
+      },
+      {
+        "title": "प्रधानमंत्री ने मदुरै में तिरुप्परनकुंद्रम पहाड़ी के ऊपर स्थित पवित्र दीपथून के हवाई दर्शन का अपना दिव्य अनुभव साझा किया",
+        "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346343"
+      },
+      {
+        "title": "प्रधानमंत्री ने मदुरै आगमन पर वहां के लोगों और तमिलनाडु की जनता का अभिवादन किया",
+        "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346354"
+      },
+      {
+        "title": "केन्द्रीय वस्त्र मंत्री श्री गिरिराज सिंह ने ‘इंटरनेशनल टेक्सटाइल मशीनरी एग्जीबिशन (आईटीएमई) 2026’ में ‘भारत टेक्स 2027’ पैवेलियन का दौरा किया",
+        "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346348"
+      },
+      {
+        "title": "राष्ट्र निर्माण का आधार है चरित्र निर्माण : लोकसभा अध्यक्ष",
+        "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346244"
+      },
+      {
+        "title": "खेल अकादमियों के लिए खेलो इंडिया नेशनल कॉन्क्लेव 8 दिसंबर को आयोजित होगा",
+        "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346264"
+      }
+    ]
+  },
+  {
     "id": "current-affairs-2026-12-06",
     "type": "current-affairs",
     "title": "Current Affairs 6 December 2026: Key Government Updates for Exam Aspirants",
@@ -24166,63 +24271,6 @@
       {
         "title": "Uttarakhand Space Application Centre — official notification",
         "link": "https://usac.uk.gov.in/"
-      }
-    ]
-  },
-  {
-    "id": "esic-pune-walkin-professor-assistant-professor-2026-explained",
-    "type": "analysis",
-    "title": "ESIC Pune Opens Walk-In Interviews for 40 Faculty Positions",
-    "date": "2026-10-25",
-    "summary": "The Employees' State Insurance Corporation Medical College & Hospital in Pune is set to conduct walk-in interviews for 40 vacant positions, including Professors and Assistant Professors. These contractual roles are aimed at qualified individuals to support medical education and services at the facility.",
-    "body": [
-      {
-        "h": "Overview of the Recruitment Announcement",
-        "p": [
-          "The Employees' State Insurance Corporation Medical College & Hospital (ESIC) Pune has announced a walk-in interview process to recruit for a total of 40 vacancies that span various faculty positions, including Professors and Assistant Professors. These interviews are scheduled to occur from November 2 to November 4, 2026, at the ESIC Medical College and Hospital located in Bibvewadi, Pune, Maharashtra.",
-          "This recruitment drive represents an important opportunity for medical professionals looking to further their careers in academic medicine and contribute significantly to medical education and practice. The positions will be filled on a contractual basis, which could suit those seeking flexibility or short-term commitments in their careers."
-        ]
-      },
-      {
-        "h": "Eligibility Criteria for Aspirants",
-        "p": [
-          "Candidates interested in applying for these faculty positions must meet the eligibility requirements set forth by the National Medical Commission (NMC), formerly known as the Medical Council of India (MCI). Specifically, candidates applying for certain posts must hold an MBBS degree, which is a basic requirement for many medical roles in India.",
-          "This recruitment effort caters to qualified medical professionals who are not only seeking teaching positions but are also interested in contributing to health care delivery within the educational framework of ESIC. Those who have completed their postgraduate degrees and have experience in medical education are likely to find this opportunity particularly appealing."
-        ]
-      },
-      {
-        "h": "Selection Process and What to Expect",
-        "p": [
-          "The selection of candidates will occur through walk-in interviews, which means that aspirants can directly interact with the selection committee on the assigned dates. Candidates will be assessed based on their qualifications, experience, and performance during the interview, which typically includes questions about their academic background, teaching methods, and overall fit for the role.",
-          "Participants can expect a competitive selection process, as these faculty positions attract a diverse range of applicants. Therefore, strong communication skills, a clear understanding of medical education, and a commitment to teaching will be essential for candidates to make a favorable impression during their interviews."
-        ]
-      },
-      {
-        "h": "Context of the Recruitment for Aspirants",
-        "p": [
-          "This recruitment initiative comes at a critical time when there is a growing demand for qualified medical educators in India. With the healthcare industry continuously evolving along with medical education standards, this is an excellent opportunity for those looking to invest in their teaching careers while also contributing to the healthcare system in a significant manner.",
-          "Moreover, faculty roles often provide avenues for research, mentorship, and collaboration with other professionals in the medical field. This recruitment drive not only facilitates immediate employment opportunities but also plays a vital role in enhancing the overall quality of medical education in India."
-        ]
-      },
-      {
-        "h": "Next Steps for Interested Candidates",
-        "p": [
-          "Interested candidates should thoroughly prepare for the walk-in interview process by reviewing their qualifications and gathering necessary documentation, such as certificates and detailed curriculum vitae, to support their application. They must be ready to present their expertise and interest in the medical education sector effectively.",
-          "It's advisable for candidates to arrive early on the interview days to complete any administrative requirements and alleviate potential stress. For further information, candidates should check the official ESIC notification for updates or specific requirements related to their eligibility and the interview process."
-        ]
-      }
-    ],
-    "pointers": [
-      "Prepare a solid resume and gather all necessary documents before the interview.",
-      "Familiarize yourself with the latest guidelines from the National Medical Commission (NMC).",
-      "Arrive early at the venue to handle any administrative tasks smoothly.",
-      "Consider the implications of a contractual job and how it fits with your career goals."
-    ],
-    "job_id": "esic-pune-walkin-professor-assistant-professor-2026",
-    "sources": [
-      {
-        "title": "Employees' State Insurance Corporation Medical College & Hospital Pune — official notification",
-        "link": "https://esic.gov.in/attachments/recruitmentfile/Walk_in_Interview_for_Recruitment_of_Professor_Associate_Professor_Assistant_Professor_Senior_Resident_3_Year_Senior_Resident_1_Year_Medical_Officer_for_ESIC_DCBOs_and_Part_Time_Ayurvedic_Physician_on_contract_basis_1792756161.pdf"
       }
     ]
   }

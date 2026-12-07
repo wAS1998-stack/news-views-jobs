@@ -1,5 +1,123 @@
 [
   {
+    "id": "current-affairs-quiz-2026-12-07",
+    "date": "2026-12-07",
+    "digest_id": "current-affairs-2026-12-07",
+    "title": "Current Affairs Quiz 7 December 2026",
+    "questions": [
+      {
+        "q": "What significant event was commemorated on December 6, 2026?",
+        "options": [
+          "International Textile Machinery Exhibition",
+          "Kashi Tamil Sangamam 5.0",
+          "Dr. B.R. Ambedkar's 71st Mahaparinirvan Day",
+          "Ayushman Bharat achievement"
+        ],
+        "answer": 2,
+        "why": "The article mentions the commemoration of Dr. B.R. Ambedkar's 71st Mahaparinirvan Day."
+      },
+      {
+        "q": "Where was Dr. B.R. Ambedkar's 71st Mahaparinirvan Day celebrated?",
+        "options": [
+          "Delhi",
+          "Bangalore",
+          "Mumbai",
+          "Nagpur"
+        ],
+        "answer": 3,
+        "why": "The National Commission for Scheduled Castes celebrated the day at Symbiosis Law School in Nagpur."
+      },
+      {
+        "q": "What achievement did the Ayushman Bharat PM-JAY scheme recently reach?",
+        "options": [
+          "50 crore Ayushman cards",
+          "25 crore Ayushman cards",
+          "75 crore Ayushman cards",
+          "100 crore Ayushman cards"
+        ],
+        "answer": 0,
+        "why": "The article states that the Ayushman Bharat scheme has created 50 crore Ayushman cards."
+      },
+      {
+        "q": "Which new service was launched from Guwahati?",
+        "options": [
+          "International flight services",
+          "Domestic flight services",
+          "Cargo services",
+          "Train services"
+        ],
+        "answer": 0,
+        "why": "The Ministry of Civil Aviation launched hub-and-spoke international flight services from Guwahati."
+      },
+      {
+        "q": "What does Kashi Tamil Sangamam 5.0 highlight?",
+        "options": [
+          "Political issues",
+          "Environmental conservation",
+          "Economic policies",
+          "Cultural and educational initiatives"
+        ],
+        "answer": 3,
+        "why": "The article emphasizes that Kashi Tamil Sangamam 5.0 showcases cultural and educational initiatives."
+      },
+      {
+        "q": "In which city did Prime Minister Modi chair the 61st All India DGs/IGs Conference?",
+        "options": [
+          "Guwahati",
+          "Madurai",
+          "Tirupati",
+          "Delhi"
+        ],
+        "answer": 2,
+        "why": "The conference was held in Tirupati as mentioned in the article."
+      },
+      {
+        "q": "What traditional item was presented to PM Modi during his visit to Madurai?",
+        "options": [
+          "A book",
+          "A document",
+          "A sculpture",
+          "A GI-tagged Madurai Sungudi Pattu"
+        ],
+        "answer": 3,
+        "why": "PM Modi was presented with the GI-tagged Madurai Sungudi Pattu and shawl by girl cadets."
+      },
+      {
+        "q": "What is the aim of the National Conclave that Khelo India will host?",
+        "options": [
+          "Promote entrepreneurship",
+          "Promote cultural heritage",
+          "Promote environmental awareness",
+          "Promote sports and physical education"
+        ],
+        "answer": 3,
+        "why": "The initiative aims to promote sports and physical education in the country."
+      },
+      {
+        "q": "Which sector is highlighted by the Union Textiles Minister's visit to 'India Tex 2027'?",
+        "options": [
+          "Agriculture",
+          "Information Technology",
+          "Textile",
+          "Healthcare"
+        ],
+        "answer": 2,
+        "why": "The visit underscores India’s growing role in the global textile sector."
+      },
+      {
+        "q": "Which region's connectivity is enhanced by the new flight services from Guwahati?",
+        "options": [
+          "Northern region",
+          "Northeastern region",
+          "Western region",
+          "Southern region"
+        ],
+        "answer": 1,
+        "why": "The new flight services enhance connectivity for the northeastern region."
+      }
+    ]
+  },
+  {
     "id": "current-affairs-quiz-2026-12-06",
     "date": "2026-12-06",
     "digest_id": "current-affairs-2026-12-06",
