@@ -155,7 +155,7 @@ async function extractJob(src, link, doc) {
     `application_start, application_end, exam_date (YYYY-MM-DD), fee (short), salary (short), location, ` +
     `apply_link (the official online application page, copied ONLY from CANDIDATE LINKS, or null), ` +
     `summary (2 factual sentences), selection_process (array), how_to_apply (array of 3-5 short steps in the way the notice says to apply).\n\n` +
-    `LINK TEXT: ${link.text}\nNOTICE URL: ${link.url}\n\nCANDIDATE LINKS:\n${candList((doc.cands || []).slice(0, 15))}\n\nNOTICE TEXT:\n${doc.text ? String(doc.text).slice(0, 6000) : "(text not readable — use the link text only and leave unknown fields null)"}`;
+    `LINK TEXT: ${link.text}\nNOTICE URL: ${link.url}\n\nCANDIDATE LINKS:\n${candList((doc.cands || []).slice(0, 10))}\n\nNOTICE TEXT:\n${doc.text ? String(doc.text).slice(0, 4000) : "(text not readable — use the link text only and leave unknown fields null)"}`;
   return L.parseJson(await L.askAI(prompt, { maxTokens: 900, essential: true, purpose: "watch-job" }));
 }
 async function extractUpdate(src, link, doc, kind) {
@@ -165,7 +165,7 @@ async function extractUpdate(src, link, doc, kind) {
     `headline (clear English headline like "UPSSSC Junior Assistant Result 2026 Out": organisation short name, exam/post, type, year), ` +
     `organization, org_short, exam_name, event_date (YYYY-MM-DD or null), summary (2-3 factual sentences: what was released, for which exam/post, where to check), ` +
     `steps (array of 3-5 short steps to download/check it on ${new URL(link.url).host}), details (array of 1-2 short paragraphs on what happens next).\n\n` +
-    `LINK TEXT: ${link.text}\nNOTICE URL: ${link.url}\n\nNOTICE TEXT:\n${doc.text ? String(doc.text).slice(0, 4000) : "(text not readable — use the link text only)"}`;
+    `LINK TEXT: ${link.text}\nNOTICE URL: ${link.url}\n\nNOTICE TEXT:\n${doc.text ? String(doc.text).slice(0, 2500) : "(text not readable — use the link text only)"}`;
   return L.parseJson(await L.askAI(prompt, { maxTokens: 700, essential: true, purpose: "watch-update" }));
 }
 

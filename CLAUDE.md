@@ -60,7 +60,7 @@ hurting users or breaking Google's policies.
   dashboard or IST) passes ₹10. Other apps on the OpenAI account are not counted or limited. Priority: reading new notices
   and the daily quiz may use it all; upkeep (apply-link checks, overviews, thin updates) stops at 85%, Hindi and
   search-console FAQ at 55%. A refused call is handled like an outage (work waits, nothing marked). To make it fit
-  (weekdays had cost ₹22–41): notices are read facts-only (6,000 characters, 15 best links; no AI FAQ, tips, about-text or
+  (weekdays had cost ₹22–41): notices are read facts-only (4,000 characters, 10 best links; no AI FAQ, tips, about-text or
   Hindi summary — `faqsBase()` writes the FAQ from the facts, `prepTipList()` the tips, for the page and the app feed),
   the overview is written later from leftover budget (open jobs, most posts first), Hindi covers the short fields only
   (title, summary, post, qualification, place, steps, selection) for open jobs, most posts first, and headline-only pages

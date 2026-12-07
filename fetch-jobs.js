@@ -174,7 +174,7 @@ async function aiExtract(item, src, purpose = "extract-job") {
   // facts by build.js, preparation tips are the site's own, the overview is added later from leftover budget
   // (enrich-jobs.js), and the Hindi text by the Hindi pass. The source text is cut at 6,000 characters (the facts table
   // of an aggregator article comes first) and the candidate links at the 15 best-scored.
-  const pageText = String(src.text || item.summary || "").slice(0, 6000);
+  const pageText = String(src.text || item.summary || "").slice(0, 4000);
   const prompt = `Extract the facts of this Indian government job notice. Return ONLY a JSON object. Use null when the text does not state a value — never guess numbers, dates or fees. Keys: ` +
     `organization (full official name of the recruiting body, not the headline), org_short (its abbreviation, e.g. SSC, RRB, IBPS), advt_no (as printed), post_name, total_vacancies (number), ` +
     `qualification (short), age_min (number), age_max (number), application_start, application_end, exam_date (YYYY-MM-DD), fee (short), salary (short), location, ` +
@@ -182,7 +182,7 @@ async function aiExtract(item, src, purpose = "extract-job") {
     `copy each URL exactly from CANDIDATE LINKS; it must belong to the recruiting body named in the TITLE (its own site or its application portal), never a news, blog or aggregator site; null if none fits. ` +
     `summary (2 factual sentences), selection_process (array of the stages, if stated), ` +
     `how_to_apply (array of 3-5 short steps, in the way this notice says to apply: online, by post, by e-mail or walk-in).\n\n` +
-    `TITLE: ${item.title}\n\nCANDIDATE LINKS:\n${candList(src.cands.slice(0, 15))}\n\nTEXT:\n${pageText}`;
+    `TITLE: ${item.title}\n\nCANDIDATE LINKS:\n${candList(src.cands.slice(0, 10))}\n\nTEXT:\n${pageText}`;
   const obj = L.parseJson(await L.askAI(prompt, { maxTokens: 900, essential: purpose === "extract-job" || purpose === "facts", purpose }));
   if (!obj) { console.log("  (AI extract failed)"); return {}; }
   return Object.fromEntries(Object.entries(obj).filter(([, v]) => v !== null && v !== "" && !(Array.isArray(v) && !v.length)));
@@ -200,7 +200,7 @@ async function aiUpdate(it, kind, src, purpose = "extract-update") {
     `details (array of 1-2 short paragraphs, 50-90 words in total: what happens next for this exam), ` +
     `official_link (the single best official URL for it, copied exactly from CANDIDATE LINKS and belonging to the exam body; null if none fits), ` +
     `official_website (the exam body's homepage from CANDIDATE LINKS, or null). Never pick a news, blog or aggregator site.\n\n` +
-    `TITLE: ${it.title}\n\nCANDIDATE LINKS:\n${candList(src.cands.slice(0, 15))}\n\nSOURCE TEXT:\n${(src.text || it.summary || "").slice(0, 4000)}`;
+    `TITLE: ${it.title}\n\nCANDIDATE LINKS:\n${candList(src.cands.slice(0, 10))}\n\nSOURCE TEXT:\n${(src.text || it.summary || "").slice(0, 2500)}`;
   const obj = L.parseJson(await L.askAI(prompt, { maxTokens: 700, essential: purpose === "extract-update", purpose }));
   return obj || {};
 }
