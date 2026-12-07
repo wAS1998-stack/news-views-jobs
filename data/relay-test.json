@@ -1,21 +1,20 @@
 {
-  "at": "2026-11-09T03:20:56.975Z",
+  "at": "2026-12-07T03:22:14.033Z",
   "sources": 59,
-  "directOk": 18,
-  "relayOk": 23,
+  "directOk": 22,
+  "relayOk": 26,
   "relayOnly": [
+    "bssc",
     "jkssb",
-    "jpsc",
-    "mppsc",
     "osssc",
-    "tgpsc",
-    "upsssc"
+    "rpsc",
+    "tgpsc"
   ],
   "trace": {
-    "colo": "ORD",
+    "colo": "MSP",
     "country": "US",
-    "cloudflare": "fl=397f214\nh=www.cloudflare.com\nip=2a06:98c0:3600::103\nts=1794194267.385\nvisit_scheme=https\nuag=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36\ncolo=ORD\nsliver=010-tier1\nhttp=http/1.1\nloc=US\ntls=TLSv1.3\nsni=plaintext\nwarp=off\ngateway=off\nrbi=off\nkex=X25519MLKEM768\n",
-    "ipinfo": "{\n  \"ip\": \"172.70.126.8\",\n  \"city\": \"Chicago\",\n  \"region\": \"Illinois\",\n  \"country\": \"US\",\n  \"loc\": \"41.8500,-87.6500\",\n  \"org\": \"AS13335 Cloudflare, Inc.\",\n  \"postal\": \"60608\",\n  \"timezone\": \"America/Chicago\",\n  \"readme\": \"https://ipinfo.io/missingauth\"\n}"
+    "cloudflare": "fl=72f220\nh=www.cloudflare.com\nip=2a06:98c0:3600::103\nts=1796613561.502\nvisit_scheme=https\nuag=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36\ncolo=MSP\nsliver=none\nhttp=http/1.1\nloc=US\ntls=TLSv1.3\nsni=plaintext\nwarp=off\ngateway=off\nrbi=off\nkex=X25519MLKEM768\n",
+    "ipinfo": "{\n  \"ip\": \"104.23.201.158\",\n  \"city\": \"Minneapolis\",\n  \"region\": \"Minnesota\",\n  \"country\": \"US\",\n  \"loc\": \"44.9800,-93.2638\",\n  \"org\": \"AS13335 Cloudflare, Inc.\",\n  \"postal\": \"55401\",\n  \"timezone\": \"America/Chicago\",\n  \"readme\": \"https://ipinfo.io/missingauth\"\n}"
   },
   "rows": [
     {
@@ -25,14 +24,14 @@
         "status": 200,
         "bytes": 35278,
         "links": 34,
-        "ms": 785
+        "ms": 1281
       },
       "relay": {
         "status": 200,
         "bytes": 35278,
         "links": 34,
-        "ms": 775,
-        "colo": "ORD",
+        "ms": 943,
+        "colo": "MSP",
         "final": "https://www.aiimsexams.ac.in/"
       },
       "directOk": true,
@@ -43,14 +42,14 @@
       "url": "https://psc.ap.gov.in/",
       "direct": {
         "status": 0,
-        "ms": 10445,
+        "ms": 10010,
         "error": "UND_ERR_CONNECT_TIMEOUT"
       },
       "relay": {
-        "status": 502,
-        "bytes": 6396,
-        "links": 4,
-        "ms": 25096,
+        "status": 522,
+        "bytes": 7235,
+        "links": 5,
+        "ms": 24755,
         "note": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class"
       },
       "directOk": false,
@@ -61,14 +60,14 @@
       "url": "https://apsc.nic.in/",
       "direct": {
         "status": 0,
-        "ms": 10401,
+        "ms": 10102,
         "error": "UND_ERR_CONNECT_TIMEOUT"
       },
       "relay": {
         "status": 522,
-        "bytes": 7229,
+        "bytes": 7235,
         "links": 5,
-        "ms": 21395,
+        "ms": 20568,
         "note": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class"
       },
       "directOk": false,
@@ -79,14 +78,14 @@
       "url": "https://joinindianarmy.nic.in/",
       "direct": {
         "status": 0,
-        "ms": 10342,
+        "ms": 10479,
         "error": "UND_ERR_CONNECT_TIMEOUT"
       },
       "relay": {
         "status": 522,
-        "bytes": 7229,
+        "bytes": 7235,
         "links": 5,
-        "ms": 22790,
+        "ms": 20340,
         "note": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class"
       },
       "directOk": false,
@@ -96,19 +95,21 @@
       "id": "bpsc",
       "url": "https://bpsc.bihar.gov.in/",
       "direct": {
-        "status": 0,
-        "ms": 808,
-        "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+        "status": 200,
+        "bytes": 294147,
+        "links": 130,
+        "ms": 1567
       },
       "relay": {
-        "status": 526,
-        "bytes": 7701,
-        "links": 7,
-        "ms": 1899,
-        "note": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class"
+        "status": 200,
+        "bytes": 294147,
+        "links": 130,
+        "ms": 1492,
+        "colo": "MSP",
+        "final": "https://bpsc.bihar.gov.in/"
       },
-      "directOk": false,
-      "relayOk": false
+      "directOk": true,
+      "relayOk": true
     },
     {
       "id": "bpssc",
@@ -117,14 +118,14 @@
         "status": 200,
         "bytes": 255227,
         "links": 329,
-        "ms": 1589
+        "ms": 1304
       },
       "relay": {
         "status": 200,
         "bytes": 255227,
         "links": 329,
-        "ms": 3668,
-        "colo": "ORD",
+        "ms": 1355,
+        "colo": "MSP",
         "final": "https://bpssc.bihar.gov.in/"
       },
       "directOk": true,
@@ -135,32 +136,33 @@
       "url": "https://bssc.bihar.gov.in/NoticeBoard.htm",
       "direct": {
         "status": 0,
-        "ms": 1268,
-        "error": "CERT_HAS_EXPIRED"
+        "ms": 1354,
+        "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
       },
       "relay": {
-        "status": 526,
-        "bytes": 7701,
-        "links": 7,
-        "ms": 3486,
-        "note": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class"
+        "status": 200,
+        "bytes": 439804,
+        "links": 1074,
+        "ms": 2347,
+        "colo": "MSP",
+        "final": "https://bssc.bihar.gov.in/NoticeBoard.htm"
       },
       "directOk": false,
-      "relayOk": false
+      "relayOk": true
     },
     {
       "id": "cgpsc",
       "url": "https://psc.cg.gov.in/",
       "direct": {
         "status": 0,
-        "ms": 10235,
+        "ms": 10236,
         "error": "UND_ERR_CONNECT_TIMEOUT"
       },
       "relay": {
         "status": 522,
-        "bytes": 7229,
+        "bytes": 7235,
         "links": 5,
-        "ms": 20523,
+        "ms": 20252,
         "note": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class"
       },
       "directOk": false,
@@ -173,14 +175,14 @@
         "status": 200,
         "bytes": 123500,
         "links": 226,
-        "ms": 1270
+        "ms": 1055
       },
       "relay": {
         "status": 200,
         "bytes": 123500,
         "links": 226,
-        "ms": 2707,
-        "colo": "ORD",
+        "ms": 1307,
+        "colo": "MSP",
         "final": "https://csbc.bihar.gov.in/"
       },
       "directOk": true,
@@ -191,16 +193,16 @@
       "url": "https://ctet.nic.in/",
       "direct": {
         "status": 200,
-        "bytes": 92387,
-        "links": 77,
-        "ms": 2086
+        "bytes": 93491,
+        "links": 80,
+        "ms": 2738
       },
       "relay": {
         "status": 200,
-        "bytes": 92387,
-        "links": 77,
-        "ms": 4560,
-        "colo": "ORD",
+        "bytes": 93491,
+        "links": 80,
+        "ms": 4459,
+        "colo": "MSP",
         "final": "https://ctet.nic.in/"
       },
       "directOk": true,
@@ -211,16 +213,16 @@
       "url": "https://dsssb.delhi.gov.in/",
       "direct": {
         "status": 200,
-        "bytes": 78455,
-        "links": 176,
-        "ms": 3038
+        "bytes": 79034,
+        "links": 178,
+        "ms": 2907
       },
       "relay": {
         "status": 200,
-        "bytes": 78455,
-        "links": 176,
-        "ms": 2374,
-        "colo": "ORD",
+        "bytes": 79033,
+        "links": 178,
+        "ms": 4085,
+        "colo": "MSP",
         "final": "https://dsssb.delhi.gov.in/"
       },
       "directOk": true,
@@ -233,15 +235,15 @@
         "status": 404,
         "bytes": 42438,
         "links": 104,
-        "ms": 2099,
+        "ms": 1849,
         "note": "<!DOCTYPE html> <html lang=\"en\" dir=\"ltr\"> <head> <meta charset=\"utf-8\" /> <link rel=\"canonical\" href=\"https://dss"
       },
       "relay": {
         "status": 404,
         "bytes": 42438,
         "links": 104,
-        "ms": 5843,
-        "colo": "ORD",
+        "ms": 2045,
+        "colo": "MSP",
         "final": "https://dsssb.delhi.gov.in/notices-and-results",
         "note": "<!DOCTYPE html> <html lang=\"en\" dir=\"ltr\"> <head> <meta charset=\"utf-8\" /> <link rel=\"canonical\" href=\"https://dss"
       },
@@ -253,14 +255,14 @@
       "url": "https://esb.mp.gov.in/",
       "direct": {
         "status": 0,
-        "ms": 10194,
+        "ms": 10360,
         "error": "UND_ERR_CONNECT_TIMEOUT"
       },
       "relay": {
         "status": 522,
-        "bytes": 7229,
+        "bytes": 7235,
         "links": 5,
-        "ms": 21714,
+        "ms": 20635,
         "note": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class"
       },
       "directOk": false,
@@ -273,15 +275,15 @@
         "status": 403,
         "bytes": 134,
         "links": 0,
-        "ms": 939,
+        "ms": 1563,
         "note": "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title"
       },
       "relay": {
         "status": 403,
         "bytes": 134,
         "links": 0,
-        "ms": 2613,
-        "colo": "ORD",
+        "ms": 2082,
+        "colo": "MSP",
         "final": "https://gpsc.goa.gov.in/",
         "note": "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title"
       },
@@ -293,14 +295,14 @@
       "url": "https://gpsc.gujarat.gov.in/",
       "direct": {
         "status": 0,
-        "ms": 567,
+        "ms": 571,
         "error": "ETIMEDOUT"
       },
       "relay": {
         "status": 502,
-        "bytes": 6396,
+        "bytes": 6402,
         "links": 4,
-        "ms": 25089,
+        "ms": 25031,
         "note": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class"
       },
       "directOk": false,
@@ -311,14 +313,14 @@
       "url": "https://gsssb.gujarat.gov.in/",
       "direct": {
         "status": 0,
-        "ms": 562,
+        "ms": 793,
         "error": "ETIMEDOUT"
       },
       "relay": {
         "status": 502,
-        "bytes": 6396,
+        "bytes": 6402,
         "links": 4,
-        "ms": 25079,
+        "ms": 25027,
         "note": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class"
       },
       "directOk": false,
@@ -329,14 +331,14 @@
       "url": "https://www.hppsc.hp.gov.in/",
       "direct": {
         "status": 0,
-        "ms": 1330,
+        "ms": 3130,
         "error": "ERR_SSL_UNSAFE_LEGACY_RENEGOTIATION_DISABLED"
       },
       "relay": {
         "status": 526,
-        "bytes": 7701,
+        "bytes": 7707,
         "links": 7,
-        "ms": 4473,
+        "ms": 4314,
         "note": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class"
       },
       "directOk": false,
@@ -346,16 +348,17 @@
       "id": "hprca",
       "url": "https://hprca.hp.gov.in/",
       "direct": {
-        "status": 0,
-        "ms": 532,
-        "error": "ETIMEDOUT"
+        "status": 200,
+        "bytes": 35826,
+        "links": 0,
+        "ms": 1331
       },
       "relay": {
         "status": 200,
-        "bytes": 35824,
+        "bytes": 35826,
         "links": 0,
-        "ms": 6000,
-        "colo": "ORD",
+        "ms": 2152,
+        "colo": "MSP",
         "final": "https://hprca.hp.gov.in/"
       },
       "directOk": false,
@@ -366,14 +369,14 @@
       "url": "https://hpsc.gov.in/",
       "direct": {
         "status": 0,
-        "ms": 10069,
+        "ms": 10042,
         "error": "UND_ERR_CONNECT_TIMEOUT"
       },
       "relay": {
         "status": 522,
-        "bytes": 7229,
+        "bytes": 7235,
         "links": 5,
-        "ms": 20641,
+        "ms": 20063,
         "note": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class"
       },
       "directOk": false,
@@ -384,16 +387,16 @@
       "url": "https://hssc.gov.in/",
       "direct": {
         "status": 200,
-        "bytes": 21307,
+        "bytes": 21483,
         "links": 55,
-        "ms": 1283
+        "ms": 1327
       },
       "relay": {
         "status": 200,
-        "bytes": 21307,
+        "bytes": 21483,
         "links": 55,
-        "ms": 1712,
-        "colo": "ORD",
+        "ms": 1785,
+        "colo": "MSP",
         "final": "https://hssc.gov.in/"
       },
       "directOk": true,
@@ -404,15 +407,17 @@
       "url": "https://agnipathvayu.cdac.in/",
       "direct": {
         "status": 0,
-        "ms": 10463,
-        "error": "UND_ERR_CONNECT_TIMEOUT"
+        "ms": 4157,
+        "error": "ENOTFOUND"
       },
       "relay": {
-        "status": 522,
-        "bytes": 7229,
-        "links": 5,
-        "ms": 20157,
-        "note": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class"
+        "status": 530,
+        "bytes": 17,
+        "links": 0,
+        "ms": 561,
+        "colo": "MSP",
+        "final": "https://agnipathvayu.cdac.in/",
+        "note": "error code: 1016 "
       },
       "directOk": false,
       "relayOk": false
@@ -421,21 +426,21 @@
       "id": "ibps",
       "url": "https://www.ibps.in/",
       "direct": {
-        "status": 0,
-        "ms": 1215,
-        "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+        "status": 200,
+        "bytes": 219822,
+        "links": 100,
+        "ms": 2761
       },
       "relay": {
-        "status": 403,
-        "bytes": 17,
-        "links": 0,
-        "ms": 803,
-        "colo": "ORD",
-        "final": "https://www.ibps.in/",
-        "note": "error code: 1000 "
+        "status": 200,
+        "bytes": 219822,
+        "links": 100,
+        "ms": 2837,
+        "colo": "MSP",
+        "final": "https://www.ibps.in/"
       },
-      "directOk": false,
-      "relayOk": false
+      "directOk": true,
+      "relayOk": true
     },
     {
       "id": "indiapost-gds",
@@ -444,14 +449,14 @@
         "status": 200,
         "bytes": 83614,
         "links": 173,
-        "ms": 1856
+        "ms": 1791
       },
       "relay": {
         "status": 200,
         "bytes": 83614,
         "links": 173,
-        "ms": 2464,
-        "colo": "ORD",
+        "ms": 3132,
+        "colo": "MSP",
         "final": "https://indiapostgdsonline.gov.in/"
       },
       "directOk": true,
@@ -462,14 +467,14 @@
       "url": "https://jkpsc.nic.in/",
       "direct": {
         "status": 0,
-        "ms": 10335,
+        "ms": 10411,
         "error": "UND_ERR_CONNECT_TIMEOUT"
       },
       "relay": {
         "status": 522,
-        "bytes": 7229,
+        "bytes": 7235,
         "links": 5,
-        "ms": 20586,
+        "ms": 20078,
         "note": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class"
       },
       "directOk": false,
@@ -480,15 +485,15 @@
       "url": "https://jkssb.nic.in/",
       "direct": {
         "status": 0,
-        "ms": 754,
+        "ms": 761,
         "error": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY"
       },
       "relay": {
         "status": 200,
-        "bytes": 32798,
-        "links": 73,
-        "ms": 3319,
-        "colo": "ORD",
+        "bytes": 34677,
+        "links": 76,
+        "ms": 2061,
+        "colo": "MSP",
         "final": "https://jkssb.nic.in/"
       },
       "directOk": false,
@@ -498,19 +503,20 @@
       "id": "jpsc",
       "url": "https://www.jpsc.gov.in/",
       "direct": {
-        "status": 0,
-        "ms": 10238,
-        "error": "UND_ERR_CONNECT_TIMEOUT"
+        "status": 200,
+        "bytes": 34823,
+        "links": 127,
+        "ms": 3759
       },
       "relay": {
         "status": 200,
         "bytes": 34823,
         "links": 127,
-        "ms": 2128,
-        "colo": "ORD",
+        "ms": 3065,
+        "colo": "MSP",
         "final": "https://www.jpsc.gov.in/"
       },
-      "directOk": false,
+      "directOk": true,
       "relayOk": true
     },
     {
@@ -518,14 +524,14 @@
       "url": "https://jssc.jharkhand.gov.in/",
       "direct": {
         "status": 0,
-        "ms": 10356,
+        "ms": 10284,
         "error": "UND_ERR_CONNECT_TIMEOUT"
       },
       "relay": {
         "status": 522,
-        "bytes": 7229,
+        "bytes": 7235,
         "links": 5,
-        "ms": 22222,
+        "ms": 20931,
         "note": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class"
       },
       "directOk": false,
@@ -536,14 +542,14 @@
       "url": "https://cetonline.karnataka.gov.in/kea/",
       "direct": {
         "status": 0,
-        "ms": 10178,
+        "ms": 10347,
         "error": "UND_ERR_CONNECT_TIMEOUT"
       },
       "relay": {
         "status": 522,
-        "bytes": 7229,
+        "bytes": 7235,
         "links": 5,
-        "ms": 20002,
+        "ms": 20821,
         "note": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class"
       },
       "directOk": false,
@@ -554,16 +560,16 @@
       "url": "https://www.keralapsc.gov.in/",
       "direct": {
         "status": 200,
-        "bytes": 71145,
+        "bytes": 71025,
         "links": 112,
-        "ms": 1815
+        "ms": 3846
       },
       "relay": {
         "status": 200,
-        "bytes": 71145,
+        "bytes": 71025,
         "links": 112,
-        "ms": 5856,
-        "colo": "ORD",
+        "ms": 2270,
+        "colo": "MSP",
         "final": "https://www.keralapsc.gov.in/"
       },
       "directOk": true,
@@ -574,14 +580,14 @@
       "url": "https://kpsc.kar.nic.in/",
       "direct": {
         "status": 0,
-        "ms": 1582,
+        "ms": 1528,
         "error": "Response does not match the HTTP/1.1 protocol (Invalid header token)"
       },
       "relay": {
         "status": 522,
-        "bytes": 7229,
+        "bytes": 7235,
         "links": 5,
-        "ms": 23519,
+        "ms": 22035,
         "note": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class"
       },
       "directOk": false,
@@ -592,16 +598,16 @@
       "url": "https://kvsangathan.nic.in/",
       "direct": {
         "status": 200,
-        "bytes": 212000,
-        "links": 242,
-        "ms": 3744
+        "bytes": 219994,
+        "links": 250,
+        "ms": 4055
       },
       "relay": {
         "status": 200,
-        "bytes": 212000,
-        "links": 242,
-        "ms": 7951,
-        "colo": "ORD",
+        "bytes": 219994,
+        "links": 250,
+        "ms": 5411,
+        "colo": "MSP",
         "final": "https://kvs.gov.in/"
       },
       "directOk": true,
@@ -612,19 +618,18 @@
       "url": "https://mppsc.mp.gov.in/",
       "direct": {
         "status": 0,
-        "ms": 10353,
+        "ms": 10125,
         "error": "UND_ERR_CONNECT_TIMEOUT"
       },
       "relay": {
-        "status": 200,
-        "bytes": 52406,
-        "links": 132,
-        "ms": 20238,
-        "colo": "ORD",
-        "final": "https://mppsc.mp.gov.in/"
+        "status": 522,
+        "bytes": 7235,
+        "links": 5,
+        "ms": 19745,
+        "note": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class"
       },
       "directOk": false,
-      "relayOk": true
+      "relayOk": false
     },
     {
       "id": "mpsc",
@@ -633,14 +638,14 @@
         "status": 200,
         "bytes": 4363,
         "links": 0,
-        "ms": 767
+        "ms": 798
       },
       "relay": {
         "status": 200,
         "bytes": 4363,
         "links": 0,
-        "ms": 835,
-        "colo": "ORD",
+        "ms": 940,
+        "colo": "MSP",
         "final": "https://mpsc.gov.in/"
       },
       "directOk": false,
@@ -651,14 +656,14 @@
       "url": "https://www.joinindiannavy.gov.in/",
       "direct": {
         "status": 0,
-        "ms": 10006,
+        "ms": 10130,
         "error": "UND_ERR_CONNECT_TIMEOUT"
       },
       "relay": {
         "status": 522,
-        "bytes": 7229,
+        "bytes": 7235,
         "links": 5,
-        "ms": 20719,
+        "ms": 20462,
         "note": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class"
       },
       "directOk": false,
@@ -669,16 +674,16 @@
       "url": "https://www.ncs.gov.in/",
       "direct": {
         "status": 200,
-        "bytes": 302316,
+        "bytes": 301311,
         "links": 124,
-        "ms": 2650
+        "ms": 2720
       },
       "relay": {
         "status": 200,
-        "bytes": 302316,
+        "bytes": 301311,
         "links": 124,
-        "ms": 5853,
-        "colo": "ORD",
+        "ms": 7903,
+        "colo": "MSP",
         "final": "https://ncs.gov.in/"
       },
       "directOk": true,
@@ -689,16 +694,16 @@
       "url": "https://nta.ac.in/",
       "direct": {
         "status": 200,
-        "bytes": 724102,
-        "links": 946,
-        "ms": 2481
+        "bytes": 747776,
+        "links": 981,
+        "ms": 2886
       },
       "relay": {
         "status": 200,
-        "bytes": 724102,
-        "links": 946,
-        "ms": 3659,
-        "colo": "ORD",
+        "bytes": 747776,
+        "links": 981,
+        "ms": 2607,
+        "colo": "MSP",
         "final": "https://nta.ac.in/"
       },
       "directOk": true,
@@ -709,14 +714,14 @@
       "url": "https://navodaya.gov.in/",
       "direct": {
         "status": 0,
-        "ms": 899,
+        "ms": 769,
         "error": "ETIMEDOUT"
       },
       "relay": {
         "status": 502,
-        "bytes": 6396,
+        "bytes": 6402,
         "links": 4,
-        "ms": 25098,
+        "ms": 25030,
         "note": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class"
       },
       "directOk": false,
@@ -727,16 +732,16 @@
       "url": "https://www.opsc.gov.in/",
       "direct": {
         "status": 200,
-        "bytes": 43752,
-        "links": 53,
-        "ms": 3372
+        "bytes": 44740,
+        "links": 55,
+        "ms": 3488
       },
       "relay": {
         "status": 200,
-        "bytes": 43752,
-        "links": 53,
-        "ms": 7327,
-        "colo": "ORD",
+        "bytes": 44740,
+        "links": 55,
+        "ms": 6146,
+        "colo": "MSP",
         "final": "https://www.opsc.gov.in/Public/OPSC/Default.aspx"
       },
       "directOk": true,
@@ -747,15 +752,15 @@
       "url": "https://www.osssc.gov.in/",
       "direct": {
         "status": 0,
-        "ms": 1310,
+        "ms": 1169,
         "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
       },
       "relay": {
         "status": 200,
-        "bytes": 67351,
+        "bytes": 67222,
         "links": 59,
-        "ms": 17124,
-        "colo": "ORD",
+        "ms": 6987,
+        "colo": "MSP",
         "final": "https://www.osssc.gov.in/Public/OSSSC/Default.aspx"
       },
       "directOk": false,
@@ -766,14 +771,14 @@
       "url": "https://ppsc.gov.in/",
       "direct": {
         "status": 0,
-        "ms": 10362,
+        "ms": 10037,
         "error": "UND_ERR_CONNECT_TIMEOUT"
       },
       "relay": {
         "status": 502,
-        "bytes": 6396,
+        "bytes": 6402,
         "links": 4,
-        "ms": 25111,
+        "ms": 25066,
         "note": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class"
       },
       "directOk": false,
@@ -784,17 +789,16 @@
       "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
       "direct": {
         "status": 200,
-        "bytes": 111734,
-        "links": 448,
-        "ms": 2216
+        "bytes": 111110,
+        "links": 446,
+        "ms": 2563
       },
       "relay": {
-        "status": 200,
-        "bytes": 48077,
-        "links": 1,
-        "ms": 1514,
-        "colo": "ORD",
-        "final": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx"
+        "status": 502,
+        "bytes": 6402,
+        "links": 4,
+        "ms": 25074,
+        "note": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class"
       },
       "directOk": true,
       "relayOk": false
@@ -804,32 +808,33 @@
       "url": "https://rpsc.rajasthan.gov.in/",
       "direct": {
         "status": 0,
-        "ms": 553,
+        "ms": 509,
         "error": "ETIMEDOUT"
       },
       "relay": {
-        "status": 502,
-        "bytes": 6396,
-        "links": 4,
-        "ms": 25064,
-        "note": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class"
+        "status": 200,
+        "bytes": 286438,
+        "links": 341,
+        "ms": 22604,
+        "colo": "MSP",
+        "final": "https://rpsc.rajasthan.gov.in/"
       },
       "directOk": false,
-      "relayOk": false
+      "relayOk": true
     },
     {
       "id": "rrb-portal",
       "url": "https://rrb.indianrailways.gov.in/secunderabad",
       "direct": {
         "status": 0,
-        "ms": 10259,
+        "ms": 10346,
         "error": "UND_ERR_CONNECT_TIMEOUT"
       },
       "relay": {
         "status": 522,
-        "bytes": 7229,
+        "bytes": 7235,
         "links": 5,
-        "ms": 20692,
+        "ms": 20511,
         "note": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class"
       },
       "directOk": false,
@@ -840,14 +845,14 @@
       "url": "https://rssb.rajasthan.gov.in/",
       "direct": {
         "status": 0,
-        "ms": 10419,
+        "ms": 10046,
         "error": "UND_ERR_CONNECT_TIMEOUT"
       },
       "relay": {
         "status": 522,
-        "bytes": 7229,
+        "bytes": 7235,
         "links": 5,
-        "ms": 21134,
+        "ms": 19991,
         "note": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class"
       },
       "directOk": false,
@@ -858,14 +863,14 @@
       "url": "https://slprb.ap.gov.in/",
       "direct": {
         "status": 0,
-        "ms": 10246,
+        "ms": 10320,
         "error": "UND_ERR_CONNECT_TIMEOUT"
       },
       "relay": {
-        "status": 502,
-        "bytes": 6396,
-        "links": 4,
-        "ms": 25085,
+        "status": 522,
+        "bytes": 7235,
+        "links": 5,
+        "ms": 21586,
         "note": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class"
       },
       "directOk": false,
@@ -878,14 +883,14 @@
         "status": 200,
         "bytes": 80649,
         "links": 0,
-        "ms": 1304
+        "ms": 1578
       },
       "relay": {
         "status": 200,
         "bytes": 80649,
         "links": 0,
-        "ms": 3064,
-        "colo": "ORD",
+        "ms": 2081,
+        "colo": "MSP",
         "final": "https://ssc.gov.in/"
       },
       "directOk": false,
@@ -896,14 +901,14 @@
       "url": "https://sssb.punjab.gov.in/",
       "direct": {
         "status": 0,
-        "ms": 10442,
+        "ms": 10237,
         "error": "UND_ERR_CONNECT_TIMEOUT"
       },
       "relay": {
         "status": 502,
-        "bytes": 6396,
+        "bytes": 6402,
         "links": 4,
-        "ms": 25068,
+        "ms": 25059,
         "note": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class"
       },
       "directOk": false,
@@ -916,15 +921,15 @@
         "status": 403,
         "bytes": 520,
         "links": 0,
-        "ms": 1009,
+        "ms": 1018,
         "note": "<html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> </body> </html> <!"
       },
       "relay": {
         "status": 200,
-        "bytes": 24632,
+        "bytes": 24790,
         "links": 17,
-        "ms": 1498,
-        "colo": "ORD",
+        "ms": 1266,
+        "colo": "MSP",
         "final": "https://www.tgpsc.gov.in/"
       },
       "directOk": false,
@@ -935,16 +940,16 @@
       "url": "https://www.tnpsc.gov.in/",
       "direct": {
         "status": 200,
-        "bytes": 8456,
-        "links": 5,
-        "ms": 1416
+        "bytes": 88248,
+        "links": 192,
+        "ms": 1336
       },
       "relay": {
         "status": 200,
-        "bytes": 8456,
-        "links": 5,
-        "ms": 3249,
-        "colo": "ORD",
+        "bytes": 88248,
+        "links": 192,
+        "ms": 6671,
+        "colo": "MSP",
         "final": "https://www.tnpsc.gov.in/"
       },
       "directOk": true,
@@ -955,14 +960,14 @@
       "url": "https://www.tnusrb.tn.gov.in/",
       "direct": {
         "status": 0,
-        "ms": 10184,
+        "ms": 10113,
         "error": "UND_ERR_CONNECT_TIMEOUT"
       },
       "relay": {
         "status": 522,
-        "bytes": 7229,
+        "bytes": 7235,
         "links": 5,
-        "ms": 22122,
+        "ms": 20257,
         "note": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class"
       },
       "directOk": false,
@@ -975,14 +980,14 @@
         "status": 200,
         "bytes": 2057,
         "links": 0,
-        "ms": 1081
+        "ms": 1032
       },
       "relay": {
         "status": 200,
         "bytes": 2057,
         "links": 0,
-        "ms": 1948,
-        "colo": "ORD",
+        "ms": 1255,
+        "colo": "MSP",
         "final": "https://www.tgprb.in/"
       },
       "directOk": false,
@@ -993,14 +998,14 @@
       "url": "https://psc.uk.gov.in/",
       "direct": {
         "status": 0,
-        "ms": 10198,
+        "ms": 10056,
         "error": "UND_ERR_CONNECT_TIMEOUT"
       },
       "relay": {
         "status": 522,
-        "bytes": 7229,
+        "bytes": 7235,
         "links": 5,
-        "ms": 21501,
+        "ms": 20777,
         "note": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class"
       },
       "directOk": false,
@@ -1011,16 +1016,16 @@
       "url": "https://sssc.uk.gov.in/",
       "direct": {
         "status": 200,
-        "bytes": 119374,
-        "links": 102,
-        "ms": 1730
+        "bytes": 120572,
+        "links": 104,
+        "ms": 1834
       },
       "relay": {
         "status": 200,
-        "bytes": 119374,
-        "links": 102,
-        "ms": 2935,
-        "colo": "ORD",
+        "bytes": 120572,
+        "links": 104,
+        "ms": 2778,
+        "colo": "MSP",
         "final": "https://sssc.uk.gov.in/"
       },
       "directOk": true,
@@ -1031,16 +1036,16 @@
       "url": "https://uppbpb.gov.in/",
       "direct": {
         "status": 200,
-        "bytes": 69734,
-        "links": 90,
-        "ms": 2193
+        "bytes": 67797,
+        "links": 86,
+        "ms": 2286
       },
       "relay": {
         "status": 200,
-        "bytes": 69734,
-        "links": 90,
-        "ms": 3079,
-        "colo": "ORD",
+        "bytes": 67797,
+        "links": 86,
+        "ms": 2490,
+        "colo": "MSP",
         "final": "https://uppbpb.gov.in/"
       },
       "directOk": true,
@@ -1051,16 +1056,16 @@
       "url": "https://uppsc.up.nic.in/",
       "direct": {
         "status": 200,
-        "bytes": 165210,
-        "links": 145,
-        "ms": 2160
+        "bytes": 161362,
+        "links": 142,
+        "ms": 2193
       },
       "relay": {
         "status": 200,
-        "bytes": 165210,
-        "links": 145,
-        "ms": 4812,
-        "colo": "ORD",
+        "bytes": 161362,
+        "links": 142,
+        "ms": 4492,
+        "colo": "MSP",
         "final": "https://uppsc.up.nic.in/"
       },
       "directOk": true,
@@ -1070,52 +1075,53 @@
       "id": "upsc",
       "url": "https://upsc.gov.in/whats-new",
       "direct": {
-        "status": 0,
-        "ms": 10493,
-        "error": "UND_ERR_CONNECT_TIMEOUT"
+        "status": 200,
+        "bytes": 72223,
+        "links": 104,
+        "ms": 2722
       },
       "relay": {
-        "status": 522,
-        "bytes": 7229,
-        "links": 5,
-        "ms": 21110,
-        "note": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class"
+        "status": 200,
+        "bytes": 72214,
+        "links": 104,
+        "ms": 2903,
+        "colo": "MSP",
+        "final": "https://www.upsc.gov.in/whats-new/"
       },
-      "directOk": false,
-      "relayOk": false
+      "directOk": true,
+      "relayOk": true
     },
     {
       "id": "upsssc",
       "url": "https://upsssc.gov.in/",
       "direct": {
         "status": 0,
-        "ms": 10451,
+        "ms": 10221,
         "error": "UND_ERR_CONNECT_TIMEOUT"
       },
       "relay": {
-        "status": 200,
-        "bytes": 113442,
-        "links": 105,
-        "ms": 20028,
-        "colo": "ORD",
-        "final": "https://upsssc.gov.in/"
+        "status": 522,
+        "bytes": 7235,
+        "links": 5,
+        "ms": 20465,
+        "note": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class"
       },
       "directOk": false,
-      "relayOk": true
+      "relayOk": false
     },
     {
       "id": "wbpsc",
       "url": "https://psc.wb.gov.in/",
       "direct": {
         "status": 0,
-        "ms": 10264,
+        "ms": 10348,
         "error": "UND_ERR_CONNECT_TIMEOUT"
       },
       "relay": {
         "status": 522,
-        "bytes": 7229,
+        "bytes": 7235,
         "links": 5,
-        "ms": 22396,
+        "ms": 21444,
         "note": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class"
       },
       "directOk": false,
@@ -1126,16 +1132,16 @@
       "url": "https://www.westbengalssc.com/",
       "direct": {
         "status": 200,
-        "bytes": 81199,
-        "links": 73,
-        "ms": 2096
+        "bytes": 81382,
+        "links": 74,
+        "ms": 1862
       },
       "relay": {
         "status": 200,
-        "bytes": 80838,
-        "links": 73,
-        "ms": 3234,
-        "colo": "ORD",
+        "bytes": 81021,
+        "links": 74,
+        "ms": 913,
+        "colo": "MSP",
         "final": "https://www.westbengalssc.com/otr/recruitment/"
       },
       "directOk": true,
