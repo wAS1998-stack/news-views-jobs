@@ -210,7 +210,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-08T06:53:13.285Z",
+    "at": "2026-12-08T08:52:36.393Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -221,24 +221,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-08T06:53:15.616Z",
+    "at": "2026-12-08T08:52:40.953Z",
     "ok": true,
-    "submitted": 8,
+    "submitted": 18,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 147,
+    "usedToday": 18,
     "log": [
-      "Indexing API: 8 to send (8 updated, 0 deleted); 139/200 used in Google's day 2026-12-07 (Pacific).",
-      "Indexing API: sent 8."
+      "Indexing API: 18 to send (18 updated, 0 deleted); 0/200 used in Google's day 2026-12-08 (Pacific).",
+      "Indexing API: sent 18."
     ]
   },
   "push": {
-    "at": "2026-12-08T06:54:18.415Z",
+    "at": "2026-12-08T08:53:48.490Z",
     "ok": true,
-    "sent": 50,
+    "sent": 64,
     "log": [
-      "push-notify: 50 sent\n  job gsl-director-2026 en ['s-goa' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job gsl-director-2026 en ['s-goa' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job gsl-director-2026 hi ['s-goa' in topics && 'q-graduate' in topics &&"
+      "push-notify: 64 sent\n  job deputy-transport-commissioner-hanumakonda-district-road-2026 en ['s-telangana' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job deputy-transport-commissioner-hanumakonda-district-road-2026 hi ['s-telangana' in topics && 'q-engineering-diploma' "
     ]
   },
   "gsc": {
