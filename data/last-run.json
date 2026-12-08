@@ -231,7 +231,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-08T06:13:09.466Z",
+    "at": "2026-12-08T06:53:13.285Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -242,24 +242,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-08T06:13:12.838Z",
+    "at": "2026-12-08T06:53:15.616Z",
     "ok": true,
-    "submitted": 13,
+    "submitted": 8,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 139,
+    "usedToday": 147,
     "log": [
-      "Indexing API: 13 to send (13 updated, 0 deleted); 126/200 used in Google's day 2026-12-07 (Pacific).",
-      "Indexing API: sent 13."
+      "Indexing API: 8 to send (8 updated, 0 deleted); 139/200 used in Google's day 2026-12-07 (Pacific).",
+      "Indexing API: sent 8."
     ]
   },
   "push": {
-    "at": "2026-12-08T06:14:10.040Z",
+    "at": "2026-12-08T06:54:18.415Z",
     "ok": true,
-    "sent": 82,
+    "sent": 50,
     "log": [
-      "push-notify: 82 sent\n  job mcgmc-senior-resident-2026 en ['s-haryana' in topics && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job mcgmc-senior-resident-2026 en ['s-haryana' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job mcgmc-senior-resident-2026 hi ['s-har"
+      "push-notify: 50 sent\n  job gsl-director-2026 en ['s-goa' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job gsl-director-2026 en ['s-goa' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job gsl-director-2026 hi ['s-goa' in topics && 'q-graduate' in topics &&"
     ]
   },
   "gsc": {
