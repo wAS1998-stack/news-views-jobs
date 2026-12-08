@@ -217,7 +217,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-08T15:50:30.306Z",
+    "at": "2026-12-08T17:47:42.524Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -228,24 +228,25 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-08T15:50:32.778Z",
+    "at": "2026-12-08T17:47:43.990Z",
     "ok": true,
-    "submitted": 6,
+    "submitted": 3,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 68,
+    "usedToday": 71,
     "log": [
-      "Indexing API: 6 to send (6 updated, 0 deleted); 62/200 used in Google's day 2026-12-08 (Pacific).",
-      "Indexing API: sent 6."
+      "Indexing API: 3 to send (3 updated, 0 deleted); 68/200 used in Google's day 2026-12-08 (Pacific).",
+      "Indexing API: sent 3."
     ]
   },
   "push": {
-    "at": "2026-12-08T15:51:42.317Z",
+    "at": "2026-12-08T17:48:14.578Z",
     "ok": true,
-    "sent": 100,
+    "sent": 0,
+    "quiet": true,
     "log": [
-      "push-notify: 100 sent\n  job kav-assistant-professor-lecturer-2026 en ['s-assam' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job kav-assistant-professor-lecturer-2026 hi ['s-assam' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job tsacs-community-champions-2026 en "
+      "push-notify: nothing new to send (quiet hours)."
     ]
   },
   "gsc": {

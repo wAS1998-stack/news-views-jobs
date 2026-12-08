@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-08",
   "tz": "PT",
-  "used": 68,
+  "used": 71,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -18516,5 +18516,17 @@
  "https://news-views.in/jobs/tsacs-community-champions-2026/": {
   "sentAt": "2026-12-08T15:50:32.652Z",
   "hash": "e3b9093def50"
+ },
+ "https://news-views.in/jobs/aiims-project-research-scientist-i-stem-2026/": {
+  "sentAt": "2026-12-08T17:47:43.431Z",
+  "hash": "2f93f9c355b5"
+ },
+ "https://news-views.in/jobs/dpa-aee-atm-from-dec-2026/": {
+  "sentAt": "2026-12-08T17:47:43.643Z",
+  "hash": "ae8a99ddd76d"
+ },
+ "https://news-views.in/jobs/igm-hyderabad-medical-officer-2026/": {
+  "sentAt": "2026-12-08T17:47:43.866Z",
+  "hash": "2ccdb41307fb"
  }
 }
