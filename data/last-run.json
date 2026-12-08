@@ -224,7 +224,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-08T05:32:28.627Z",
+    "at": "2026-12-08T06:13:09.466Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -235,24 +235,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-08T05:32:29.870Z",
+    "at": "2026-12-08T06:13:12.838Z",
     "ok": true,
-    "submitted": 1,
+    "submitted": 13,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 126,
+    "usedToday": 139,
     "log": [
-      "Indexing API: 1 to send (1 updated, 0 deleted); 125/200 used in Google's day 2026-12-07 (Pacific).",
-      "Indexing API: sent 1."
+      "Indexing API: 13 to send (13 updated, 0 deleted); 126/200 used in Google's day 2026-12-07 (Pacific).",
+      "Indexing API: sent 13."
     ]
   },
   "push": {
-    "at": "2026-12-08T05:33:04.304Z",
+    "at": "2026-12-08T06:14:10.040Z",
     "ok": true,
-    "sent": 112,
+    "sent": 82,
     "log": [
-      "push-notify: 112 sent\n  job ccras-ph-d-fellowship-2026 en ['s-central' in topics && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job ccras-ph-d-fellowship-2026 hi ['s-central' in topics && 'q-post-graduate' in topics && 'l-hi' in topics]: ok\n  job c-met-walkin-project-scientist-pa-2026 en "
+      "push-notify: 82 sent\n  job mcgmc-senior-resident-2026 en ['s-haryana' in topics && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job mcgmc-senior-resident-2026 en ['s-haryana' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job mcgmc-senior-resident-2026 hi ['s-har"
     ]
   },
   "gsc": {
