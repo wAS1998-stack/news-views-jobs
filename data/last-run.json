@@ -220,7 +220,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-08T08:52:36.393Z",
+    "at": "2026-12-08T10:59:10.685Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -231,24 +231,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-08T08:52:40.953Z",
+    "at": "2026-12-08T10:59:16.110Z",
     "ok": true,
-    "submitted": 18,
+    "submitted": 20,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 18,
+    "usedToday": 38,
     "log": [
-      "Indexing API: 18 to send (18 updated, 0 deleted); 0/200 used in Google's day 2026-12-08 (Pacific).",
-      "Indexing API: sent 18."
+      "Indexing API: 20 to send (20 updated, 0 deleted); 18/200 used in Google's day 2026-12-08 (Pacific).",
+      "Indexing API: sent 20."
     ]
   },
   "push": {
-    "at": "2026-12-08T08:53:48.490Z",
+    "at": "2026-12-08T11:00:07.120Z",
     "ok": true,
-    "sent": 64,
+    "sent": 58,
     "log": [
-      "push-notify: 64 sent\n  job deputy-transport-commissioner-hanumakonda-district-road-2026 en ['s-telangana' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job deputy-transport-commissioner-hanumakonda-district-road-2026 hi ['s-telangana' in topics && 'q-engineering-diploma' "
+      "push-notify: 58 sent\n  job dm-ho-staff-nurse-anm-more-2026 en ['s-meghalaya' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job dm-ho-staff-nurse-anm-more-2026 hi ['s-meghalaya' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job aims-mohali-project-technical-support-2"
     ]
   },
   "gsc": {
