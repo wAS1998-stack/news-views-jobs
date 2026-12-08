@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-07",
   "tz": "PT",
-  "used": 122,
+  "used": 125,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -18144,5 +18144,17 @@
  "https://news-views.in/jobs/zsi-project-scientist-senior-research-fellow-2026/": {
   "sentAt": "2026-12-08T00:50:04.391Z",
   "hash": "beb16f5991b6"
+ },
+ "https://news-views.in/jobs/calcutta-high-court-district-judge-2027/": {
+  "sentAt": "2026-12-08T03:27:48.343Z",
+  "hash": "6325f6dc1693"
+ },
+ "https://news-views.in/jobs/dibd-engagement-manager-2026/": {
+  "sentAt": "2026-12-08T03:27:48.631Z",
+  "hash": "ebda7cf7c769"
+ },
+ "https://news-views.in/jobs/gbpssi-financial-advisor-2026/": {
+  "sentAt": "2026-12-08T03:27:48.901Z",
+  "hash": "7965136d8b6f"
  }
 }

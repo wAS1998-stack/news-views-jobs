@@ -224,7 +224,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-08T00:49:56.410Z",
+    "at": "2026-12-08T03:27:47.167Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -235,25 +235,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-08T00:50:04.516Z",
+    "at": "2026-12-08T03:27:49.025Z",
     "ok": true,
-    "submitted": 35,
+    "submitted": 3,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 122,
+    "usedToday": 125,
     "log": [
-      "Indexing API: 35 to send (35 updated, 0 deleted); 87/200 used in Google's day 2026-12-07 (Pacific).",
-      "Indexing API: sent 35."
+      "Indexing API: 3 to send (3 updated, 0 deleted); 122/200 used in Google's day 2026-12-07 (Pacific).",
+      "Indexing API: sent 3."
     ]
   },
   "push": {
-    "at": "2026-12-08T00:50:34.791Z",
+    "at": "2026-12-08T03:28:46.142Z",
     "ok": true,
-    "sent": 0,
-    "quiet": true,
+    "sent": 190,
     "log": [
-      "push-notify: nothing new to send (quiet hours)."
+      "push-notify: 190 sent\n  job apsrtc-electrician-fitter-more-advt-1-20-2026 en [('s-andhra-pradesh' in topics || 's-any' in topics) && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job apsrtc-electrician-fitter-more-advt-1-20-2026 hi [('s-andhra-pradesh' in topics || 's-any' in topics) "
     ]
   },
   "gsc": {
