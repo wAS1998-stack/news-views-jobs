@@ -1,20 +1,15 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "property": "https://news-views.in/",
  "range": [
-  "2026-11-08",
-  "2026-12-05"
+  "2026-11-09",
+  "2026-12-06"
  ],
  "totals": {
   "clicks": 15,
-  "impressions": 772
+  "impressions": 763
  },
  "daily": [
-  {
-   "date": "2026-11-08",
-   "clicks": 0,
-   "impressions": 10
-  },
   {
    "date": "2026-11-09",
    "clicks": 2,
@@ -149,6 +144,11 @@
    "date": "2026-12-05",
    "clicks": 1,
    "impressions": 10
+  },
+  {
+   "date": "2026-12-06",
+   "clicks": 0,
+   "impressions": 1
   }
  ],
  "home": {
@@ -160,8 +160,8 @@
  },
  "brand": {
   "range": [
-   "2026-09-07",
-   "2026-12-05"
+   "2026-09-08",
+   "2026-12-06"
   ],
   "rows": []
  },
@@ -183,8 +183,8 @@
   {
    "page": "/jobs/iocl-trade-apprentice-technician-apprentice-more-2026/",
    "clicks": 2,
-   "impressions": 113,
-   "ctr": 1.77,
+   "impressions": 108,
+   "ctr": 1.85,
    "position": 4.5
   },
   {
@@ -218,8 +218,8 @@
   {
    "page": "/jobs/rajasthan-safai-karamchari-2026/",
    "clicks": 1,
-   "impressions": 34,
-   "ctr": 2.94,
+   "impressions": 33,
+   "ctr": 3.03,
    "position": 4.9
   },
   {
@@ -337,9 +337,9 @@
   {
    "page": "/jobs/djhs-madurai-echo-technician-ayush-medical-2026/",
    "clicks": 0,
-   "impressions": 8,
+   "impressions": 9,
    "ctr": 0,
-   "position": 4.3
+   "position": 4.2
   },
   {
    "page": "/jobs/dlsa-bhojpur-para-legal-volunteer-2026/",
@@ -414,7 +414,7 @@
   {
    "page": "/jobs/kochi-metro-recruit-apprentice/",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
    "position": 7
   },
@@ -435,14 +435,14 @@
   {
    "page": "/jobs/manipur-police-constable-si-other-2026/",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 3,
    "ctr": 0,
-   "position": 61.8
+   "position": 55.7
   },
   {
    "page": "/jobs/manipur-police-constable-si-other-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0,
    "position": 2
   },
@@ -521,8 +521,8 @@
   {
    "query": "barauni refinery vacancy 2026",
    "clicks": 1,
-   "impressions": 33,
-   "ctr": 3.03,
+   "impressions": 30,
+   "ctr": 3.33,
    "position": 5.1
   },
   {
@@ -995,13 +995,6 @@
    "position": 6
   },
   {
-   "query": "iocl barauni recruitment",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 4
-  },
-  {
    "query": "iocl barauni refinery vacancy 2026",
    "clicks": 0,
    "impressions": 4,
@@ -1172,7 +1165,7 @@
   {
    "query": "kmrl internship",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
    "position": 7
   },
@@ -1205,31 +1198,38 @@
    "position": 80
   },
   {
-   "query": "manipur police constable result",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 80
-  },
-  {
    "query": "manipur police recruitment",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
    "position": 2
+  },
+  {
+   "query": "manipur police recruitment 2026",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 27
+  },
+  {
+   "query": "manipur police si application form",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 60
   }
  ],
  "opportunities": [
   {
    "page": "/jobs/iocl-trade-apprentice-technician-apprentice-more-2026/",
    "clicks": 2,
-   "impressions": 113,
-   "ctr": 1.77,
+   "impressions": 108,
+   "ctr": 1.85,
    "position": 4.5,
    "queries": [
     {
      "q": "barauni refinery vacancy 2026",
-     "impressions": 35,
+     "impressions": 32,
      "position": 4.8
     },
     {
@@ -1311,13 +1311,13 @@
   {
    "page": "/jobs/rajasthan-safai-karamchari-2026/",
    "clicks": 1,
-   "impressions": 34,
-   "ctr": 2.94,
+   "impressions": 33,
+   "ctr": 3.03,
    "position": 4.9,
    "queries": [
     {
      "q": "राजस्थान सफाई कर्मचारी भर्ती 2026",
-     "impressions": 7,
+     "impressions": 6,
      "position": 5.3
     },
     {
@@ -1413,8 +1413,8 @@
   {
    "page": "/jobs/iocl-trade-apprentice-technician-apprentice-more-2026/",
    "clicks": 2,
-   "impressions": 113,
-   "ctr": 1.77,
+   "impressions": 108,
+   "ctr": 1.85,
    "position": 4.5
   },
   {
