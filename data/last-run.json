@@ -220,7 +220,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-08T10:59:10.685Z",
+    "at": "2026-12-08T13:03:54.956Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -231,24 +231,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-08T10:59:16.110Z",
+    "at": "2026-12-08T13:04:00.391Z",
     "ok": true,
-    "submitted": 20,
+    "submitted": 24,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 38,
+    "usedToday": 62,
     "log": [
-      "Indexing API: 20 to send (20 updated, 0 deleted); 18/200 used in Google's day 2026-12-08 (Pacific).",
-      "Indexing API: sent 20."
+      "Indexing API: 24 to send (24 updated, 0 deleted); 38/200 used in Google's day 2026-12-08 (Pacific).",
+      "Indexing API: sent 24."
     ]
   },
   "push": {
-    "at": "2026-12-08T11:00:07.120Z",
+    "at": "2026-12-08T13:05:19.330Z",
     "ok": true,
-    "sent": 58,
+    "sent": 72,
     "log": [
-      "push-notify: 58 sent\n  job dm-ho-staff-nurse-anm-more-2026 en ['s-meghalaya' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job dm-ho-staff-nurse-anm-more-2026 hi ['s-meghalaya' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job aims-mohali-project-technical-support-2"
+      "push-notify: 72 sent\n  job icar-cicfr-assistant-udc-more-2026 en ['s-uttarakhand' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job icar-cicfr-assistant-udc-more-2026 hi ['s-uttarakhand' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job u-sac-walkin-research-associa"
     ]
   },
   "gsc": {
