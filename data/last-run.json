@@ -219,7 +219,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-08T13:03:54.956Z",
+    "at": "2026-12-08T15:50:30.306Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -230,24 +230,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-08T13:04:00.391Z",
+    "at": "2026-12-08T15:50:32.778Z",
     "ok": true,
-    "submitted": 24,
+    "submitted": 6,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 62,
+    "usedToday": 68,
     "log": [
-      "Indexing API: 24 to send (24 updated, 0 deleted); 38/200 used in Google's day 2026-12-08 (Pacific).",
-      "Indexing API: sent 24."
+      "Indexing API: 6 to send (6 updated, 0 deleted); 62/200 used in Google's day 2026-12-08 (Pacific).",
+      "Indexing API: sent 6."
     ]
   },
   "push": {
-    "at": "2026-12-08T13:05:19.330Z",
+    "at": "2026-12-08T15:51:42.317Z",
     "ok": true,
-    "sent": 72,
+    "sent": 100,
     "log": [
-      "push-notify: 72 sent\n  job icar-cicfr-assistant-udc-more-2026 en ['s-uttarakhand' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job icar-cicfr-assistant-udc-more-2026 hi ['s-uttarakhand' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job u-sac-walkin-research-associa"
+      "push-notify: 100 sent\n  job kav-assistant-professor-lecturer-2026 en ['s-assam' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job kav-assistant-professor-lecturer-2026 hi ['s-assam' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job tsacs-community-champions-2026 en "
     ]
   },
   "gsc": {

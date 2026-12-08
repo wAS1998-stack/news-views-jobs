@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-08",
   "tz": "PT",
-  "used": 62,
+  "used": 68,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -18492,5 +18492,29 @@
  "https://news-views.in/jobs/u-sac-walkin-research-associate-project-2026/": {
   "sentAt": "2026-12-08T13:04:00.267Z",
   "hash": "c847bba25bc2"
+ },
+ "https://news-views.in/jobs/cg-health-pg-bonded-contractual-doctor-2026/": {
+  "sentAt": "2026-12-08T15:50:31.472Z",
+  "hash": "a755ac776ca2"
+ },
+ "https://news-views.in/jobs/csir-cimap-walkin-project-associate-junior-2026/": {
+  "sentAt": "2026-12-08T15:50:31.711Z",
+  "hash": "4abee5a60604"
+ },
+ "https://news-views.in/jobs/dhs-erode-male-therapeutic-assistant-therapeutic-2026/": {
+  "sentAt": "2026-12-08T15:50:31.941Z",
+  "hash": "7af8b8f4102c"
+ },
+ "https://news-views.in/jobs/iit-kanpur-research-associate-i-biological-2026/": {
+  "sentAt": "2026-12-08T15:50:32.200Z",
+  "hash": "df0aebfbe367"
+ },
+ "https://news-views.in/jobs/kav-assistant-professor-lecturer-2026/": {
+  "sentAt": "2026-12-08T15:50:32.433Z",
+  "hash": "3670a82f2f7e"
+ },
+ "https://news-views.in/jobs/tsacs-community-champions-2026/": {
+  "sentAt": "2026-12-08T15:50:32.652Z",
+  "hash": "e3b9093def50"
  }
 }
