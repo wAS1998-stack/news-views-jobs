@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-07",
   "tz": "PT",
-  "used": 125,
+  "used": 126,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -18156,5 +18156,9 @@
  "https://news-views.in/jobs/gbpssi-financial-advisor-2026/": {
   "sentAt": "2026-12-08T03:27:48.901Z",
   "hash": "7965136d8b6f"
+ },
+ "https://news-views.in/jobs/ipgme-r-clinical-research-coordinator-walkin-2026/": {
+  "sentAt": "2026-12-08T05:32:29.746Z",
+  "hash": "24a4ee9df1b2"
  }
 }
