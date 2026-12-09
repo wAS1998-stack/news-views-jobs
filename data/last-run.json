@@ -229,7 +229,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-09T10:55:50.876Z",
+    "at": "2026-12-09T12:59:07.342Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -240,24 +240,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-09T10:55:55.674Z",
+    "at": "2026-12-09T12:59:18.484Z",
     "ok": true,
-    "submitted": 19,
+    "submitted": 36,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 66,
+    "usedToday": 102,
     "log": [
-      "Indexing API: 19 to send (19 updated, 0 deleted); 47/200 used in Google's day 2026-12-09 (Pacific).",
-      "Indexing API: sent 19."
+      "Indexing API: 36 to send (36 updated, 0 deleted); 66/200 used in Google's day 2026-12-09 (Pacific).",
+      "Indexing API: sent 36."
     ]
   },
   "push": {
-    "at": "2026-12-09T10:57:07.536Z",
+    "at": "2026-12-09T13:00:41.209Z",
     "ok": true,
-    "sent": 68,
+    "sent": 86,
     "log": [
-      "push-notify: 68 sent\n  job csir-ihbt-walkin-project-associate-pat-2026 en ['s-himachal-pradesh' in topics && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job csir-ihbt-walkin-project-associate-pat-2026 hi ['s-himachal-pradesh' in topics && 'q-post-graduate' in topics && 'l-hi' in topics]: "
+      "push-notify: 86 sent\n  job mprdc-manager-computer-technician-more-2026 en ['s-madhya-pradesh' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job mprdc-manager-computer-technician-more-2026 en ['s-madhya-pradesh' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n"
     ]
   },
   "gsc": {
