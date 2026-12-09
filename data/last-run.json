@@ -226,7 +226,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-09T06:23:34.288Z",
+    "at": "2026-12-09T08:54:17.847Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -237,23 +237,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-09T06:23:35.033Z",
+    "at": "2026-12-09T08:54:27.713Z",
     "ok": true,
-    "submitted": 0,
-    "budgetLeft": 79,
-    "usedToday": 121,
+    "submitted": 47,
+    "failed": 0,
+    "limited": false,
     "kept": 4,
-    "quotaDay": "2026-12-08",
+    "usedToday": 47,
     "log": [
-      "Indexing API: 0 to send (0 updated, 0 deleted); 121/200 used in Google's day 2026-12-08 (Pacific)."
+      "Indexing API: 47 to send (47 updated, 0 deleted); 0/200 used in Google's day 2026-12-09 (Pacific).",
+      "Indexing API: sent 47."
     ]
   },
   "push": {
-    "at": "2026-12-09T06:23:45.644Z",
+    "at": "2026-12-09T08:55:40.408Z",
     "ok": true,
-    "sent": 8,
+    "sent": 86,
     "log": [
-      "push-notify: 8 sent\n  update rajasthan-rssb-forester-result-2026 en: ok\n  update rajasthan-rssb-forester-result-2026 hi: ok\n  update cisf-constable-gd-withheld-result-2026-out-download-withheld-cases-cle en: ok\n  update cisf-constable-gd-withheld-result-2026-out-download-withheld-cases-cle hi: ok\n  "
+      "push-notify: 86 sent\n  job biada-out-draftsman-manager-more-2026 en ['s-bihar' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job biada-out-draftsman-manager-more-2026 en ['s-bihar' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job biada-out-draftsman-mana"
     ]
   },
   "gsc": {
