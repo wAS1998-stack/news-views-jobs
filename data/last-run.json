@@ -223,7 +223,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-09T12:59:07.342Z",
+    "at": "2026-12-09T15:38:47.508Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -234,24 +234,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-09T12:59:18.484Z",
+    "at": "2026-12-09T15:38:51.755Z",
     "ok": true,
-    "submitted": 36,
+    "submitted": 14,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 102,
+    "usedToday": 116,
     "log": [
-      "Indexing API: 36 to send (36 updated, 0 deleted); 66/200 used in Google's day 2026-12-09 (Pacific).",
-      "Indexing API: sent 36."
+      "Indexing API: 14 to send (14 updated, 0 deleted); 102/200 used in Google's day 2026-12-09 (Pacific).",
+      "Indexing API: sent 14."
     ]
   },
   "push": {
-    "at": "2026-12-09T13:00:41.209Z",
+    "at": "2026-12-09T15:40:05.720Z",
     "ok": true,
-    "sent": 86,
+    "sent": 132,
     "log": [
-      "push-notify: 86 sent\n  job mprdc-manager-computer-technician-more-2026 en ['s-madhya-pradesh' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job mprdc-manager-computer-technician-more-2026 en ['s-madhya-pradesh' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n"
+      "push-notify: 132 sent\n  job mprdc-agm-computer-technician-2026 en ['s-madhya-pradesh' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job mprdc-agm-computer-technician-2026 en ['s-madhya-pradesh' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job mprdc-agm-c"
     ]
   },
   "gsc": {

@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-09",
   "tz": "PT",
-  "used": 102,
+  "used": 116,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -19124,5 +19124,61 @@
  "https://news-views.in/jobs/uoh-laboratory-assistant-2026/": {
   "sentAt": "2026-12-09T12:59:18.095Z",
   "hash": "6e617916f023"
+ },
+ "https://news-views.in/jobs/aiims-nddtc-project-technical-support-ii-2026/": {
+  "sentAt": "2026-12-09T15:38:48.628Z",
+  "hash": "adb878a6d4d2"
+ },
+ "https://news-views.in/jobs/aiims-project-research-scientist-i-nddtc-2026/": {
+  "sentAt": "2026-12-09T15:38:48.905Z",
+  "hash": "ec4b59a824f2"
+ },
+ "https://news-views.in/jobs/district-programme-officer-muzaffarnagar-anganwadi-2026/": {
+  "sentAt": "2026-12-09T15:38:49.153Z",
+  "hash": "e82f63ac2cc4"
+ },
+ "https://news-views.in/jobs/dmi-assistant-director-2026/": {
+  "sentAt": "2026-12-09T15:38:49.413Z",
+  "hash": "1c779f36307c"
+ },
+ "https://news-views.in/jobs/iar-internship-research-staff-2026/": {
+  "sentAt": "2026-12-09T15:38:49.667Z",
+  "hash": "63a4ba86849d"
+ },
+ "https://news-views.in/jobs/iit-roorkee-project-fellow-hydrology-walkin-2026/": {
+  "sentAt": "2026-12-09T15:38:49.923Z",
+  "hash": "e423c811ca8c"
+ },
+ "https://news-views.in/jobs/jnpa-deputy-general-manager-2026/": {
+  "sentAt": "2026-12-09T15:38:50.162Z",
+  "hash": "108ce5ca54fd"
+ },
+ "https://news-views.in/jobs/knc-assistant-professor-walkin-2026/": {
+  "sentAt": "2026-12-09T15:38:50.369Z",
+  "hash": "ac1843f13286"
+ },
+ "https://news-views.in/jobs/lady-irwin-college-assistant-professor-walkin-2026/": {
+  "sentAt": "2026-12-09T15:38:50.574Z",
+  "hash": "f8cd287b2e6e"
+ },
+ "https://news-views.in/jobs/md-sgm-principal-assistant-teacher-2026/": {
+  "sentAt": "2026-12-09T15:38:50.821Z",
+  "hash": "ba7e6641e452"
+ },
+ "https://news-views.in/jobs/mprdc-agm-computer-technician-2026/": {
+  "sentAt": "2026-12-09T15:38:50.989Z",
+  "hash": "487a2759a14d"
+ },
+ "https://news-views.in/jobs/murshidabad-university-guest-teacher-chemistry-walkin-2026/": {
+  "sentAt": "2026-12-09T15:38:51.219Z",
+  "hash": "9387a3258216"
+ },
+ "https://news-views.in/jobs/nrb-office-assistant-domain-expert-more-2026/": {
+  "sentAt": "2026-12-09T15:38:51.417Z",
+  "hash": "ccd0f7bbd18c"
+ },
+ "https://news-views.in/jobs/tmc-actrec-ac-technician-walkin-2026/": {
+  "sentAt": "2026-12-09T15:38:51.630Z",
+  "hash": "48c944c4850b"
  }
 }
