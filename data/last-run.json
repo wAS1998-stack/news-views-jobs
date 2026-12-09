@@ -222,7 +222,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-09T00:22:13.461Z",
+    "at": "2026-12-09T02:58:29.430Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -233,25 +233,23 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-09T00:22:14.884Z",
+    "at": "2026-12-09T02:58:29.947Z",
     "ok": true,
-    "submitted": 2,
-    "failed": 0,
-    "limited": false,
-    "kept": 4,
+    "submitted": 0,
+    "budgetLeft": 90,
     "usedToday": 110,
+    "kept": 4,
+    "quotaDay": "2026-12-08",
     "log": [
-      "Indexing API: 2 to send (2 updated, 0 deleted); 108/200 used in Google's day 2026-12-08 (Pacific).",
-      "Indexing API: sent 2."
+      "Indexing API: 0 to send (0 updated, 0 deleted); 110/200 used in Google's day 2026-12-08 (Pacific)."
     ]
   },
   "push": {
-    "at": "2026-12-09T00:22:20.028Z",
+    "at": "2026-12-09T02:59:07.829Z",
     "ok": true,
-    "sent": 0,
-    "quiet": true,
+    "sent": 164,
     "log": [
-      "push-notify: nothing new to send (quiet hours)."
+      "push-notify: 164 sent\n  job stdd-st-promoter-health-promoter-2026 en [('s-kerala' in topics || 's-any' in topics) && 'q-10th-pass' in topics && 'l-en' in topics]: ok\n  job stdd-st-promoter-health-promoter-2026 hi [('s-kerala' in topics || 's-any' in topics) && 'q-10th-pass' in topics && 'l-hi' in to"
     ]
   },
   "gsc": {
