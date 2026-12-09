@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-08",
   "tz": "PT",
-  "used": 108,
+  "used": 110,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -14864,8 +14864,8 @@
   "hash": "29bf7e9687c3"
  },
  "https://news-views.in/jobs/icar-cicfr-bhimtal-walk-interview-jrf-2026/": {
-  "sentAt": "2026-12-01T23:19:31.606Z",
-  "hash": "0097258a0a2d"
+  "sentAt": "2026-12-09T00:22:14.758Z",
+  "hash": "a689c6ec2140"
  },
  "https://news-views.in/jobs/janpad-panchayat-usur-gram-rozgar-sahayak-2026/": {
   "sentAt": "2026-12-01T23:19:31.807Z",
@@ -18676,5 +18676,9 @@
  "https://news-views.in/jobs/women-child-development-department-sukma-assistant-2026/": {
   "sentAt": "2026-12-08T22:17:28.052Z",
   "hash": "1a8c990c61c1"
+ },
+ "https://news-views.in/jobs/iiit-nagpur-project-engineer-2026/": {
+  "sentAt": "2026-12-09T00:22:14.507Z",
+  "hash": "202c600d0c02"
  }
 }
