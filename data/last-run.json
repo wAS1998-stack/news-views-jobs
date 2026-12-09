@@ -212,7 +212,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-09T05:01:34.545Z",
+    "at": "2026-12-09T05:44:05.501Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -223,23 +223,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-09T05:01:35.200Z",
+    "at": "2026-12-09T05:44:08.807Z",
     "ok": true,
-    "submitted": 0,
-    "budgetLeft": 90,
-    "usedToday": 110,
+    "submitted": 11,
+    "failed": 0,
+    "limited": false,
     "kept": 4,
-    "quotaDay": "2026-12-08",
+    "usedToday": 121,
     "log": [
-      "Indexing API: 0 to send (0 updated, 0 deleted); 110/200 used in Google's day 2026-12-08 (Pacific)."
+      "Indexing API: 11 to send (11 updated, 0 deleted); 110/200 used in Google's day 2026-12-08 (Pacific).",
+      "Indexing API: sent 11."
     ]
   },
   "push": {
-    "at": "2026-12-09T05:01:59.015Z",
+    "at": "2026-12-09T05:45:21.993Z",
     "ok": true,
-    "sent": 66,
+    "sent": 58,
     "log": [
-      "push-notify: 66 sent\n  job aniims-senior-resident-demonstrator-2026 en ['s-central' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job aniims-senior-resident-demonstrator-2026 hi ['s-central' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job csir-cimap-walkin-project"
+      "push-notify: 58 sent\n  job n-police-iti-trade-apprentices-driver-2026 en ['s-central' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job n-police-iti-trade-apprentices-driver-2026 hi ['s-central' in topics && 'q-engineering-diploma' in topics && 'l-hi' in topics]: ok\n  job"
     ]
   },
   "gsc": {

@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-08",
   "tz": "PT",
-  "used": 110,
+  "used": 121,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -18680,5 +18680,49 @@
  "https://news-views.in/jobs/iiit-nagpur-project-engineer-2026/": {
   "sentAt": "2026-12-09T00:22:14.507Z",
   "hash": "202c600d0c02"
+ },
+ "https://news-views.in/jobs/barc-scientific-officer-2027/": {
+  "sentAt": "2026-12-09T05:44:06.512Z",
+  "hash": "ac42dc1fb1c1"
+ },
+ "https://news-views.in/jobs/bel-senior-assistant-engineer-grade-2026/": {
+  "sentAt": "2026-12-09T05:44:06.737Z",
+  "hash": "6605de697b4d"
+ },
+ "https://news-views.in/jobs/bel-senior-assistant-engineer-out-2026/": {
+  "sentAt": "2026-12-09T05:44:06.974Z",
+  "hash": "33eafceb49a9"
+ },
+ "https://news-views.in/jobs/cci-temporary-driver-walkin-2026/": {
+  "sentAt": "2026-12-09T05:44:07.232Z",
+  "hash": "d20a33926fb8"
+ },
+ "https://news-views.in/jobs/csir-iiim-project-associate-ii-2026/": {
+  "sentAt": "2026-12-09T05:44:07.502Z",
+  "hash": "efe8f7b279ad"
+ },
+ "https://news-views.in/jobs/drdo-sag-paid-intern-2026/": {
+  "sentAt": "2026-12-09T05:44:07.689Z",
+  "hash": "0e68c2756ec5"
+ },
+ "https://news-views.in/jobs/iocl-mathura-refinery-apprentice-trade-apprentice-2026/": {
+  "sentAt": "2026-12-09T05:44:07.875Z",
+  "hash": "996715bac73d"
+ },
+ "https://news-views.in/jobs/n-police-iti-trade-apprentices-driver-2026/": {
+  "sentAt": "2026-12-09T05:44:08.063Z",
+  "hash": "1b81180b4e32"
+ },
+ "https://news-views.in/jobs/ncert-senior-research-associate-social-science-2026/": {
+  "sentAt": "2026-12-09T05:44:08.274Z",
+  "hash": "9af0047620a8"
+ },
+ "https://news-views.in/jobs/oil-walkin-pharmacist-public-health-assistant-2026/": {
+  "sentAt": "2026-12-09T05:44:08.456Z",
+  "hash": "583eda07e8d0"
+ },
+ "https://news-views.in/jobs/pfi-specialist-2026/": {
+  "sentAt": "2026-12-09T05:44:08.681Z",
+  "hash": "30449d8b12ca"
  }
 }
