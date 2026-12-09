@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-09",
   "tz": "PT",
-  "used": 116,
+  "used": 121,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -19180,5 +19180,25 @@
  "https://news-views.in/jobs/tmc-actrec-ac-technician-walkin-2026/": {
   "sentAt": "2026-12-09T15:38:51.630Z",
   "hash": "48c944c4850b"
+ },
+ "https://news-views.in/jobs/collector-office-ahmedabad-additional-public-prosecutor-2026/": {
+  "sentAt": "2026-12-09T17:38:14.936Z",
+  "hash": "a4537cbd8b2d"
+ },
+ "https://news-views.in/jobs/ddu-hospital-walk-senior-resident-adhoc-2026/": {
+  "sentAt": "2026-12-09T17:38:15.184Z",
+  "hash": "81b597749d3f"
+ },
+ "https://news-views.in/jobs/iit-goa-nurse-walkin-2026/": {
+  "sentAt": "2026-12-09T17:38:15.472Z",
+  "hash": "60334ca4ce42"
+ },
+ "https://news-views.in/jobs/nitrd-walkin-staff-nurse-field-investigator-2026/": {
+  "sentAt": "2026-12-09T17:38:15.691Z",
+  "hash": "f7c5d0df1a37"
+ },
+ "https://news-views.in/jobs/theni-medical-college-lab-technician-2026/": {
+  "sentAt": "2026-12-09T17:38:15.924Z",
+  "hash": "877aadaaaacc"
  }
 }

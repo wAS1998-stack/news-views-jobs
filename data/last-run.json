@@ -220,7 +220,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-09T15:38:47.508Z",
+    "at": "2026-12-09T17:38:13.830Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -231,24 +231,25 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-09T15:38:51.755Z",
+    "at": "2026-12-09T17:38:16.050Z",
     "ok": true,
-    "submitted": 14,
+    "submitted": 5,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 116,
+    "usedToday": 121,
     "log": [
-      "Indexing API: 14 to send (14 updated, 0 deleted); 102/200 used in Google's day 2026-12-09 (Pacific).",
-      "Indexing API: sent 14."
+      "Indexing API: 5 to send (5 updated, 0 deleted); 116/200 used in Google's day 2026-12-09 (Pacific).",
+      "Indexing API: sent 5."
     ]
   },
   "push": {
-    "at": "2026-12-09T15:40:05.720Z",
+    "at": "2026-12-09T17:38:46.379Z",
     "ok": true,
-    "sent": 132,
+    "sent": 0,
+    "quiet": true,
     "log": [
-      "push-notify: 132 sent\n  job mprdc-agm-computer-technician-2026 en ['s-madhya-pradesh' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job mprdc-agm-computer-technician-2026 en ['s-madhya-pradesh' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job mprdc-agm-c"
+      "push-notify: nothing new to send (quiet hours)."
     ]
   },
   "gsc": {
