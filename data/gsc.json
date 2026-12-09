@@ -1,20 +1,15 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "property": "https://news-views.in/",
  "range": [
-  "2026-11-09",
-  "2026-12-06"
+  "2026-11-10",
+  "2026-12-07"
  ],
  "totals": {
-  "clicks": 15,
-  "impressions": 763
+  "clicks": 14,
+  "impressions": 702
  },
  "daily": [
-  {
-   "date": "2026-11-09",
-   "clicks": 2,
-   "impressions": 38
-  },
   {
    "date": "2026-11-10",
    "clicks": 1,
@@ -149,19 +144,24 @@
    "date": "2026-12-06",
    "clicks": 0,
    "impressions": 1
+  },
+  {
+   "date": "2026-12-07",
+   "clicks": 1,
+   "impressions": 5
   }
  ],
  "home": {
   "page": "/",
   "clicks": 0,
-  "impressions": 30,
+  "impressions": 27,
   "ctr": 0,
-  "position": 13
+  "position": 14.4
  },
  "brand": {
   "range": [
-   "2026-09-08",
-   "2026-12-06"
+   "2026-09-09",
+   "2026-12-07"
   ],
   "rows": []
  },
@@ -181,18 +181,11 @@
    "position": 2.9
   },
   {
-   "page": "/jobs/iocl-trade-apprentice-technician-apprentice-more-2026/",
-   "clicks": 2,
-   "impressions": 108,
-   "ctr": 1.85,
-   "position": 4.5
-  },
-  {
    "page": "/jobs/esic-hospital-peenya-walkin-senior-resident-2026/",
-   "clicks": 1,
-   "impressions": 21,
-   "ctr": 4.76,
-   "position": 5.8
+   "clicks": 2,
+   "impressions": 25,
+   "ctr": 8,
+   "position": 5.6
   },
   {
    "page": "/jobs/esic-hospital-tiruppur-walkin-specialist-senior-2026/",
@@ -202,18 +195,18 @@
    "position": 3.3
   },
   {
-   "page": "/jobs/esic-medical-college-hospital-beltola-senior-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "clicks": 1,
-   "impressions": 4,
-   "ctr": 25,
-   "position": 2
-  },
-  {
    "page": "/jobs/iiser-berhampur-technical-assistant-2026/",
    "clicks": 1,
    "impressions": 6,
    "ctr": 16.67,
    "position": 3.7
+  },
+  {
+   "page": "/jobs/iocl-trade-apprentice-technician-apprentice-more-2026/",
+   "clicks": 1,
+   "impressions": 82,
+   "ctr": 1.22,
+   "position": 4.7
   },
   {
    "page": "/jobs/rajasthan-safai-karamchari-2026/",
@@ -232,23 +225,9 @@
   {
    "page": "/",
    "clicks": 0,
-   "impressions": 30,
+   "impressions": 27,
    "ctr": 0,
-   "position": 13
-  },
-  {
-   "page": "/apprentice/",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 5
-  },
-  {
-   "page": "/guides/",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 8
+   "position": 14.4
   },
   {
    "page": "/guides/how-to-prepare-ssc-cgl/",
@@ -256,13 +235,6 @@
    "impressions": 2,
    "ctr": 0,
    "position": 65
-  },
-  {
-   "page": "/hi/",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 7
   },
   {
    "page": "/hi/exam/india-post-gds/",
@@ -288,9 +260,9 @@
   {
    "page": "/jobs/",
    "clicks": 0,
-   "impressions": 8,
+   "impressions": 5,
    "ctr": 0,
-   "position": 11.8
+   "position": 15.2
   },
   {
    "page": "/jobs/aees-teacher-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
@@ -309,14 +281,7 @@
   {
    "page": "/jobs/barc-scientific-assistant-walkin-2026/",
    "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 2
-  },
-  {
-   "page": "/jobs/bhel-artisan-out-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
    "position": 4
   },
@@ -347,6 +312,13 @@
    "impressions": 2,
    "ctr": 0,
    "position": 5
+  },
+  {
+   "page": "/jobs/esic-medical-college-hospital-beltola-senior-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 2
   },
   {
    "page": "/jobs/esic-walkin-senior-resident-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
@@ -412,25 +384,11 @@
    "position": 5
   },
   {
-   "page": "/jobs/kochi-metro-recruit-apprentice/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 7
-  },
-  {
    "page": "/jobs/lucknow-university-research-assistant-young-professional-202/",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
    "position": 84
-  },
-  {
-   "page": "/jobs/maids-dental-hygienist-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 4
   },
   {
    "page": "/jobs/manipur-police-constable-si-other-2026/",
@@ -442,23 +400,16 @@
   {
    "page": "/jobs/manipur-police-constable-si-other-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
    "position": 2
   },
   {
    "page": "/jobs/mopsw-consultant-2026/",
    "clicks": 0,
-   "impressions": 18,
+   "impressions": 15,
    "ctr": 0,
    "position": 3.9
-  },
-  {
-   "page": "/jobs/mpbou-ombudsperson-2026/",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 10
   },
   {
    "page": "/jobs/nam-kasargod-ayurkarma-worker-walkin-2026/",
@@ -515,15 +466,71 @@
    "impressions": 4,
    "ctr": 0,
    "position": 2
+  },
+  {
+   "page": "/jobs/rltri-general-duty-medical-officer-2026/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "/jobs/smc-faculty-associate-professor-assistant-professor-2026/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "/jobs/supreme-court-india-court-assistant-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "/jobs/supreme-court-india-recruit-court-master/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 85
+  },
+  {
+   "page": "/jobs/swr-goods-train-manager-junior-engineer-2026/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "/jobs/tnpdcl-diploma-apprentice-2026/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "/latest/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
   }
  ],
  "topQueries": [
   {
    "query": "barauni refinery vacancy 2026",
    "clicks": 1,
-   "impressions": 30,
-   "ctr": 3.33,
+   "impressions": 25,
+   "ctr": 4,
    "position": 5.1
+  },
+  {
+   "query": "esic hospital vacancy 2026",
+   "clicks": 1,
+   "impressions": 4,
+   "ctr": 25,
+   "position": 4.8
   },
   {
    "query": "jharkhand government jobs",
@@ -610,32 +617,25 @@
    "position": 2
   },
   {
-   "query": "barauni iocl job vacancy",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 3
-  },
-  {
    "query": "barauni refinery job",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
-   "position": 4.5
+   "position": 5
   },
   {
    "query": "barauni refinery job vacancy 2026",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 3,
    "ctr": 0,
-   "position": 4.5
+   "position": 4.3
   },
   {
    "query": "barauni refinery vacancy",
    "clicks": 0,
-   "impressions": 11,
+   "impressions": 8,
    "ctr": 0,
-   "position": 4.7
+   "position": 4.5
   },
   {
    "query": "central government jobs in west bengal",
@@ -687,20 +687,6 @@
    "position": 3
   },
   {
-   "query": "dental hygienist job vacancy",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 4
-  },
-  {
-   "query": "dental job vacancy near me",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 4
-  },
-  {
    "query": "deo hall ticket download",
    "clicks": 0,
    "impressions": 1,
@@ -748,13 +734,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 4
-  },
-  {
-   "query": "esic hospital vacancy 2026",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 6
   },
   {
    "query": "free job alert 2026",
@@ -997,9 +976,9 @@
   {
    "query": "iocl barauni refinery vacancy 2026",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 3,
    "ctr": 0,
-   "position": 5.5
+   "position": 5.7
   },
   {
    "query": "iocl diploma recruitment 2026",
@@ -1163,13 +1142,6 @@
    "position": 3
   },
   {
-   "query": "kmrl internship",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 7
-  },
-  {
    "query": "lab technician jobs near me",
    "clicks": 0,
    "impressions": 1,
@@ -1198,13 +1170,6 @@
    "position": 80
   },
   {
-   "query": "manipur police recruitment",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 2
-  },
-  {
    "query": "manipur police recruitment 2026",
    "clicks": 0,
    "impressions": 1,
@@ -1217,58 +1182,44 @@
    "impressions": 1,
    "ctr": 0,
    "position": 60
+  },
+  {
+   "query": "master age limit",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 86
+  },
+  {
+   "query": "mbbs govt jobs",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "query": "ministry of ports recruitment 2026 associate",
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 3.8
+  },
+  {
+   "query": "new job alert 2026 odisha",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "query": "new vacancy 2026",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
   }
  ],
  "opportunities": [
-  {
-   "page": "/jobs/iocl-trade-apprentice-technician-apprentice-more-2026/",
-   "clicks": 2,
-   "impressions": 108,
-   "ctr": 1.85,
-   "position": 4.5,
-   "queries": [
-    {
-     "q": "barauni refinery vacancy 2026",
-     "impressions": 32,
-     "position": 4.8
-    },
-    {
-     "q": "barauni refinery vacancy",
-     "impressions": 11,
-     "position": 4.7
-    },
-    {
-     "q": "barauni refinery job vacancy 2026",
-     "impressions": 4,
-     "position": 4.5
-    },
-    {
-     "q": "iocl barauni refinery vacancy 2026",
-     "impressions": 4,
-     "position": 5.5
-    },
-    {
-     "q": "barauni iocl job vacancy",
-     "impressions": 2,
-     "position": 3
-    },
-    {
-     "q": "barauni refinery job",
-     "impressions": 2,
-     "position": 4.5
-    },
-    {
-     "q": "iocl barauni internship",
-     "impressions": 2,
-     "position": 6
-    },
-    {
-     "q": "iocl diploma recruitment 2026",
-     "impressions": 2,
-     "position": 6
-    }
-   ]
-  },
   {
    "page": "/jobs/niepmd-ear-mould-technician-assistant-professor-2026/",
    "clicks": 0,
@@ -1305,6 +1256,55 @@
      "q": "niepmd job vacancy",
      "impressions": 1,
      "position": 13
+    }
+   ]
+  },
+  {
+   "page": "/jobs/iocl-trade-apprentice-technician-apprentice-more-2026/",
+   "clicks": 1,
+   "impressions": 82,
+   "ctr": 1.22,
+   "position": 4.7,
+   "queries": [
+    {
+     "q": "barauni refinery vacancy 2026",
+     "impressions": 27,
+     "position": 4.8
+    },
+    {
+     "q": "barauni refinery vacancy",
+     "impressions": 8,
+     "position": 4.5
+    },
+    {
+     "q": "barauni refinery job vacancy 2026",
+     "impressions": 3,
+     "position": 4.3
+    },
+    {
+     "q": "iocl barauni refinery vacancy 2026",
+     "impressions": 3,
+     "position": 5.7
+    },
+    {
+     "q": "iocl barauni internship",
+     "impressions": 2,
+     "position": 6
+    },
+    {
+     "q": "iocl diploma recruitment 2026",
+     "impressions": 2,
+     "position": 6
+    },
+    {
+     "q": "barauni refinery job",
+     "impressions": 1,
+     "position": 5
+    },
+    {
+     "q": "indian oil job vacancy 2026",
+     "impressions": 1,
+     "position": 3
     }
    ]
   },
@@ -1350,9 +1350,9 @@
   {
    "page": "/",
    "clicks": 0,
-   "impressions": 30,
+   "impressions": 27,
    "ctr": 0,
-   "position": 13,
+   "position": 14.4,
    "queries": [
     {
      "q": "chb clerk previous year cut off",
@@ -1363,20 +1363,20 @@
   },
   {
    "page": "/jobs/esic-hospital-peenya-walkin-senior-resident-2026/",
-   "clicks": 1,
-   "impressions": 21,
-   "ctr": 4.76,
-   "position": 5.8,
+   "clicks": 2,
+   "impressions": 25,
+   "ctr": 8,
+   "position": 5.6,
    "queries": [
+    {
+     "q": "esic hospital vacancy 2026",
+     "impressions": 5,
+     "position": 4.6
+    },
     {
      "q": "part time jobs in peenya",
      "impressions": 3,
      "position": 6.3
-    },
-    {
-     "q": "esic hospital vacancy 2026",
-     "impressions": 3,
-     "position": 6
     },
     {
      "q": "esic hospital recruitment 2026",
@@ -1412,10 +1412,10 @@
  "lowCtr": [
   {
    "page": "/jobs/iocl-trade-apprentice-technician-apprentice-more-2026/",
-   "clicks": 2,
-   "impressions": 108,
-   "ctr": 1.85,
-   "position": 4.5
+   "clicks": 1,
+   "impressions": 82,
+   "ctr": 1.22,
+   "position": 4.7
   },
   {
    "page": "/jobs/igntu-junior-research-fellow-project-fellow-2026/",
