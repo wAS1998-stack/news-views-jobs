@@ -173,7 +173,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-10T06:41:37.433Z",
+    "at": "2026-12-10T08:43:27.415Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -184,24 +184,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-10T06:41:39.811Z",
+    "at": "2026-12-10T08:43:35.391Z",
     "ok": true,
-    "submitted": 8,
+    "submitted": 34,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 166,
+    "usedToday": 34,
     "log": [
-      "Indexing API: 8 to send (8 updated, 0 deleted); 158/200 used in Google's day 2026-12-09 (Pacific).",
-      "Indexing API: sent 8."
+      "Indexing API: 34 to send (34 updated, 0 deleted); 0/200 used in Google's day 2026-12-10 (Pacific).",
+      "Indexing API: sent 34."
     ]
   },
   "push": {
-    "at": "2026-12-10T06:42:45.171Z",
+    "at": "2026-12-10T08:44:49.034Z",
     "ok": true,
-    "sent": 66,
+    "sent": 76,
     "log": [
-      "push-notify: 66 sent\n  job meghalaya-psc-assistant-engineer-assistant-research-2026 en ['s-meghalaya' in topics && 'q-12th-pass' in topics && 'l-en' in topics]: ok\n  job meghalaya-psc-assistant-engineer-assistant-research-2026 en ['s-meghalaya' in topics && 'q-engineering-diploma' in topics && 'l-en"
+      "push-notify: 76 sent\n  job esic-medical-college-hospital-indore-professor-2026 en ['s-madhya-pradesh' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job esic-medical-college-hospital-indore-professor-2026 hi ['s-madhya-pradesh' in topics && 'q-graduate' in topics && 'l-hi' in topics]"
     ]
   },
   "enrich": {
