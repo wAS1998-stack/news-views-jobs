@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-10",
   "tz": "PT",
-  "used": 119,
+  "used": 120,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -19856,5 +19856,9 @@
  "https://news-views.in/jobs/sihfw-midwifery-educator-nurse-practitioner-midwifery-2026/": {
   "sentAt": "2026-12-10T18:16:45.988Z",
   "hash": "6f20a050a44f"
+ },
+ "https://news-views.in/jobs/tiss-senior-executive-guest-house-event-2026/": {
+  "sentAt": "2026-12-10T20:19:49.801Z",
+  "hash": "9202c2573934"
  }
 }
