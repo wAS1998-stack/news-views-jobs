@@ -1,20 +1,15 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "property": "https://news-views.in/",
  "range": [
-  "2026-11-10",
-  "2026-12-07"
+  "2026-11-11",
+  "2026-12-08"
  ],
  "totals": {
-  "clicks": 14,
-  "impressions": 702
+  "clicks": 13,
+  "impressions": 662
  },
  "daily": [
-  {
-   "date": "2026-11-10",
-   "clicks": 1,
-   "impressions": 38
-  },
   {
    "date": "2026-11-11",
    "clicks": 0,
@@ -149,6 +144,11 @@
    "date": "2026-12-07",
    "clicks": 1,
    "impressions": 5
+  },
+  {
+   "date": "2026-12-08",
+   "clicks": 0,
+   "impressions": 0
   }
  ],
  "home": {
@@ -160,8 +160,8 @@
  },
  "brand": {
   "range": [
-   "2026-09-09",
-   "2026-12-07"
+   "2026-09-10",
+   "2026-12-08"
   ],
   "rows": []
  },
@@ -197,22 +197,15 @@
   {
    "page": "/jobs/iiser-berhampur-technical-assistant-2026/",
    "clicks": 1,
-   "impressions": 6,
-   "ctr": 16.67,
-   "position": 3.7
-  },
-  {
-   "page": "/jobs/iocl-trade-apprentice-technician-apprentice-more-2026/",
-   "clicks": 1,
-   "impressions": 82,
-   "ctr": 1.22,
-   "position": 4.7
+   "impressions": 5,
+   "ctr": 20,
+   "position": 3.8
   },
   {
    "page": "/jobs/rajasthan-safai-karamchari-2026/",
    "clicks": 1,
-   "impressions": 33,
-   "ctr": 3.03,
+   "impressions": 31,
+   "ctr": 3.23,
    "position": 4.9
   },
   {
@@ -307,13 +300,6 @@
    "position": 4.2
   },
   {
-   "page": "/jobs/dlsa-bhojpur-para-legal-volunteer-2026/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 5
-  },
-  {
    "page": "/jobs/esic-medical-college-hospital-beltola-senior-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
    "impressions": 3,
@@ -351,9 +337,16 @@
   {
    "page": "/jobs/iit-indore-senior-research-fellow-walkin-2026/",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
    "position": 3
+  },
+  {
+   "page": "/jobs/iocl-trade-apprentice-technician-apprentice-more-2026/",
+   "clicks": 0,
+   "impressions": 61,
+   "ctr": 0,
+   "position": 4.9
   },
   {
    "page": "/jobs/isro-hsfc-medical-officer-sd-2026/",
@@ -407,9 +400,9 @@
   {
    "page": "/jobs/mopsw-consultant-2026/",
    "clicks": 0,
-   "impressions": 15,
+   "impressions": 5,
    "ctr": 0,
-   "position": 3.9
+   "position": 4.4
   },
   {
    "page": "/jobs/nam-kasargod-ayurkarma-worker-walkin-2026/",
@@ -442,16 +435,9 @@
   {
    "page": "/jobs/pgimer-senior-resident-walkin-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 3,
    "ctr": 0,
    "position": 5
-  },
-  {
-   "page": "/jobs/railtel-advisor-2026/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 8
   },
   {
    "page": "/jobs/railway-rrc-nwr-apprentice-2008/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
@@ -515,16 +501,23 @@
    "impressions": 1,
    "ctr": 0,
    "position": 1
+  },
+  {
+   "page": "/news/",
+   "clicks": 0,
+   "impressions": 10,
+   "ctr": 0,
+   "position": 4.2
+  },
+  {
+   "page": "/organization/icg/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 69
   }
  ],
  "topQueries": [
-  {
-   "query": "barauni refinery vacancy 2026",
-   "clicks": 1,
-   "impressions": 25,
-   "ctr": 4,
-   "position": 5.1
-  },
   {
    "query": "esic hospital vacancy 2026",
    "clicks": 1,
@@ -626,16 +619,23 @@
   {
    "query": "barauni refinery job vacancy 2026",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 1,
    "ctr": 0,
-   "position": 4.3
+   "position": 7
   },
   {
    "query": "barauni refinery vacancy",
    "clicks": 0,
-   "impressions": 8,
+   "impressions": 7,
    "ctr": 0,
-   "position": 4.5
+   "position": 4.4
+  },
+  {
+   "query": "barauni refinery vacancy 2026",
+   "clicks": 0,
+   "impressions": 18,
+   "ctr": 0,
+   "position": 5.2
   },
   {
    "query": "central government jobs in west bengal",
@@ -685,13 +685,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 3
-  },
-  {
-   "query": "deo hall ticket download",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 9
   },
   {
    "query": "dgafms group c cut off",
@@ -969,16 +962,9 @@
   {
    "query": "iocl barauni internship",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
    "position": 6
-  },
-  {
-   "query": "iocl barauni refinery vacancy 2026",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 5.7
   },
   {
    "query": "iocl diploma recruitment 2026",
@@ -1200,9 +1186,9 @@
   {
    "query": "ministry of ports recruitment 2026 associate",
    "clicks": 0,
-   "impressions": 11,
+   "impressions": 2,
    "ctr": 0,
-   "position": 3.8
+   "position": 4
   },
   {
    "query": "new job alert 2026 odisha",
@@ -1213,6 +1199,20 @@
   },
   {
    "query": "new vacancy 2026",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "query": "new vacancy in jharkhand 2026",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "query": "new vacancy in west bengal government",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
@@ -1261,35 +1261,20 @@
   },
   {
    "page": "/jobs/iocl-trade-apprentice-technician-apprentice-more-2026/",
-   "clicks": 1,
-   "impressions": 82,
-   "ctr": 1.22,
-   "position": 4.7,
+   "clicks": 0,
+   "impressions": 61,
+   "ctr": 0,
+   "position": 4.9,
    "queries": [
     {
      "q": "barauni refinery vacancy 2026",
-     "impressions": 27,
-     "position": 4.8
+     "impressions": 18,
+     "position": 5.2
     },
     {
      "q": "barauni refinery vacancy",
-     "impressions": 8,
-     "position": 4.5
-    },
-    {
-     "q": "barauni refinery job vacancy 2026",
-     "impressions": 3,
-     "position": 4.3
-    },
-    {
-     "q": "iocl barauni refinery vacancy 2026",
-     "impressions": 3,
-     "position": 5.7
-    },
-    {
-     "q": "iocl barauni internship",
-     "impressions": 2,
-     "position": 6
+     "impressions": 7,
+     "position": 4.4
     },
     {
      "q": "iocl diploma recruitment 2026",
@@ -1302,23 +1287,38 @@
      "position": 5
     },
     {
+     "q": "barauni refinery job vacancy 2026",
+     "impressions": 1,
+     "position": 7
+    },
+    {
      "q": "indian oil job vacancy 2026",
      "impressions": 1,
      "position": 3
+    },
+    {
+     "q": "indian oil vacancy 2026",
+     "impressions": 1,
+     "position": 4
+    },
+    {
+     "q": "iocl barauni internship",
+     "impressions": 1,
+     "position": 6
     }
    ]
   },
   {
    "page": "/jobs/rajasthan-safai-karamchari-2026/",
    "clicks": 1,
-   "impressions": 33,
-   "ctr": 3.03,
+   "impressions": 31,
+   "ctr": 3.23,
    "position": 4.9,
    "queries": [
     {
      "q": "राजस्थान सफाई कर्मचारी भर्ती 2026",
-     "impressions": 6,
-     "position": 5.3
+     "impressions": 5,
+     "position": 5.4
     },
     {
      "q": "सफाई कर्मचारी भर्ती राजस्थान",
@@ -1326,14 +1326,14 @@
      "position": 7
     },
     {
-     "q": "राजस्थान सफाई कर्मचारी भर्ती",
-     "impressions": 3,
-     "position": 5
-    },
-    {
      "q": "lsg rajasthan recruitment",
      "impressions": 2,
      "position": 4.5
+    },
+    {
+     "q": "राजस्थान सफाई कर्मचारी भर्ती",
+     "impressions": 2,
+     "position": 5.5
     },
     {
      "q": "राजस्थान सफाई कर्मचारी भर्ती 2026 form date",
@@ -1411,18 +1411,18 @@
  ],
  "lowCtr": [
   {
-   "page": "/jobs/iocl-trade-apprentice-technician-apprentice-more-2026/",
-   "clicks": 1,
-   "impressions": 82,
-   "ctr": 1.22,
-   "position": 4.7
-  },
-  {
    "page": "/jobs/igntu-junior-research-fellow-project-fellow-2026/",
    "clicks": 0,
    "impressions": 53,
    "ctr": 0,
    "position": 3.2
+  },
+  {
+   "page": "/jobs/iocl-trade-apprentice-technician-apprentice-more-2026/",
+   "clicks": 0,
+   "impressions": 61,
+   "ctr": 0,
+   "position": 4.9
   },
   {
    "page": "/jobs/niepmd-ear-mould-technician-assistant-professor-2026/",
