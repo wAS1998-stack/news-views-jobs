@@ -172,7 +172,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-10T08:43:27.415Z",
+    "at": "2026-12-10T10:50:40.042Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -183,24 +183,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-10T08:43:35.391Z",
+    "at": "2026-12-10T10:50:46.018Z",
     "ok": true,
-    "submitted": 34,
+    "submitted": 21,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 34,
+    "usedToday": 55,
     "log": [
-      "Indexing API: 34 to send (34 updated, 0 deleted); 0/200 used in Google's day 2026-12-10 (Pacific).",
-      "Indexing API: sent 34."
+      "Indexing API: 21 to send (21 updated, 0 deleted); 34/200 used in Google's day 2026-12-10 (Pacific).",
+      "Indexing API: sent 21."
     ]
   },
   "push": {
-    "at": "2026-12-10T08:44:49.034Z",
+    "at": "2026-12-10T10:51:41.462Z",
     "ok": true,
-    "sent": 76,
+    "sent": 66,
     "log": [
-      "push-notify: 76 sent\n  job esic-medical-college-hospital-indore-professor-2026 en ['s-madhya-pradesh' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job esic-medical-college-hospital-indore-professor-2026 hi ['s-madhya-pradesh' in topics && 'q-graduate' in topics && 'l-hi' in topics]"
+      "push-notify: 66 sent\n  job deputy-commissioner-office-east-singhbhum-accountant-2026 en ['s-jharkhand' in topics && 'q-12th-pass' in topics && 'l-en' in topics]: ok\n  job deputy-commissioner-office-east-singhbhum-accountant-2026 en ['s-jharkhand' in topics && 'q-engineering-diploma' in topics && 'l-"
     ]
   },
   "enrich": {
