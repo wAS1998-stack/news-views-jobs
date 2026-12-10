@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-10",
   "tz": "PT",
-  "used": 120,
+  "used": 122,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -19860,5 +19860,13 @@
  "https://news-views.in/jobs/tiss-senior-executive-guest-house-event-2026/": {
   "sentAt": "2026-12-10T20:19:49.801Z",
   "hash": "9202c2573934"
+ },
+ "https://news-views.in/jobs/bbmku-director-2026/": {
+  "sentAt": "2026-12-10T22:56:44.687Z",
+  "hash": "db2dbffd9a31"
+ },
+ "https://news-views.in/jobs/jbu-office-assistant-walkin-2026/": {
+  "sentAt": "2026-12-10T22:56:44.853Z",
+  "hash": "280dce70f27b"
  }
 }
