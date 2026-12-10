@@ -171,7 +171,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-10T00:02:44.977Z",
+    "at": "2026-12-10T02:47:24.348Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -182,25 +182,23 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-10T00:02:47.677Z",
+    "at": "2026-12-10T02:47:25.029Z",
     "ok": true,
-    "submitted": 9,
-    "failed": 0,
-    "limited": false,
-    "kept": 4,
+    "submitted": 0,
+    "budgetLeft": 45,
     "usedToday": 155,
+    "kept": 4,
+    "quotaDay": "2026-12-09",
     "log": [
-      "Indexing API: 9 to send (9 updated, 0 deleted); 146/200 used in Google's day 2026-12-09 (Pacific).",
-      "Indexing API: sent 9."
+      "Indexing API: 0 to send (0 updated, 0 deleted); 155/200 used in Google's day 2026-12-09 (Pacific)."
     ]
   },
   "push": {
-    "at": "2026-12-10T00:03:18.647Z",
+    "at": "2026-12-10T02:48:05.180Z",
     "ok": true,
-    "sent": 0,
-    "quiet": true,
+    "sent": 168,
     "log": [
-      "push-notify: nothing new to send (quiet hours)."
+      "push-notify: 168 sent\n  job district-programme-officer-saharanpur-anganwadi-2026 en [('s-uttar-pradesh' in topics || 's-any' in topics) && 'q-12th-pass' in topics && 'l-en' in topics]: ok\n  job district-programme-officer-saharanpur-anganwadi-2026 hi [('s-uttar-pradesh' in topics || 's-any' in topics"
     ]
   },
   "enrich": {
