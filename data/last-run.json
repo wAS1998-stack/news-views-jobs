@@ -169,7 +169,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-10T12:58:25.398Z",
+    "at": "2026-12-10T15:36:09.387Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -180,24 +180,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-10T12:58:32.703Z",
+    "at": "2026-12-10T15:36:17.846Z",
     "ok": true,
-    "submitted": 29,
+    "submitted": 33,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 84,
+    "usedToday": 117,
     "log": [
-      "Indexing API: 29 to send (29 updated, 0 deleted); 55/200 used in Google's day 2026-12-10 (Pacific).",
-      "Indexing API: sent 29."
+      "Indexing API: 33 to send (33 updated, 0 deleted); 84/200 used in Google's day 2026-12-10 (Pacific).",
+      "Indexing API: sent 33."
     ]
   },
   "push": {
-    "at": "2026-12-10T12:59:43.918Z",
+    "at": "2026-12-10T15:37:26.944Z",
     "ok": true,
-    "sent": 62,
+    "sent": 134,
     "log": [
-      "push-notify: 62 sent\n  job hp-jsv-steno-typist-2026 en ['s-himachal-pradesh' in topics && 'q-12th-pass' in topics && 'l-en' in topics]: ok\n  job hp-jsv-steno-typist-2026 hi ['s-himachal-pradesh' in topics && 'q-12th-pass' in topics && 'l-hi' in topics]: ok\n  follow o-hpsc-recruitment hpsc-recruitmen"
+      "push-notify: 134 sent\n  job dmu-professor-assistant-professor-2026 en ['s-manipur' in topics && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job dmu-professor-assistant-professor-2026 hi ['s-manipur' in topics && 'q-post-graduate' in topics && 'l-hi' in topics]: ok\n  job merb-assistant-pro"
     ]
   },
   "enrich": {
