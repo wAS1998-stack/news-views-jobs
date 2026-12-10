@@ -168,7 +168,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-10T04:42:16.117Z",
+    "at": "2026-12-10T06:41:37.433Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -179,24 +179,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-10T04:42:17.640Z",
+    "at": "2026-12-10T06:41:39.811Z",
     "ok": true,
-    "submitted": 3,
+    "submitted": 8,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 158,
+    "usedToday": 166,
     "log": [
-      "Indexing API: 3 to send (3 updated, 0 deleted); 155/200 used in Google's day 2026-12-09 (Pacific).",
-      "Indexing API: sent 3."
+      "Indexing API: 8 to send (8 updated, 0 deleted); 158/200 used in Google's day 2026-12-09 (Pacific).",
+      "Indexing API: sent 8."
     ]
   },
   "push": {
-    "at": "2026-12-10T04:42:58.561Z",
+    "at": "2026-12-10T06:42:45.171Z",
     "ok": true,
-    "sent": 140,
+    "sent": 66,
     "log": [
-      "push-notify: 140 sent\n  job aiims-raebareli-faculty-professor-associate-professor-2027 en [('s-uttar-pradesh' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job aiims-raebareli-faculty-professor-associate-professor-2027 hi [('s-uttar-pradesh' in topics || 's-any"
+      "push-notify: 66 sent\n  job meghalaya-psc-assistant-engineer-assistant-research-2026 en ['s-meghalaya' in topics && 'q-12th-pass' in topics && 'l-en' in topics]: ok\n  job meghalaya-psc-assistant-engineer-assistant-research-2026 en ['s-meghalaya' in topics && 'q-engineering-diploma' in topics && 'l-en"
     ]
   },
   "enrich": {
