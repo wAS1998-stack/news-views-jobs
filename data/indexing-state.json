@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-09",
   "tz": "PT",
-  "used": 146,
+  "used": 155,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -19300,5 +19300,41 @@
  "https://news-views.in/jobs/mpkv-assistant-professor-entomology-2026/": {
   "sentAt": "2026-12-09T21:40:33.128Z",
   "hash": "7dd842a0c856"
+ },
+ "https://news-views.in/jobs/iit-gandhinagar-junior-research-fellow-civil-2026/": {
+  "sentAt": "2026-12-10T00:02:45.921Z",
+  "hash": "ac3d58f1c28f"
+ },
+ "https://news-views.in/jobs/iit-gandhinagar-project-associate-i-mechanical-2026/": {
+  "sentAt": "2026-12-10T00:02:46.146Z",
+  "hash": "6bc4901a4066"
+ },
+ "https://news-views.in/jobs/iit-gandhinagar-research-associate-i-bse-2026/": {
+  "sentAt": "2026-12-10T00:02:46.345Z",
+  "hash": "072206e59216"
+ },
+ "https://news-views.in/jobs/iit-ism-dhanbad-technical-executive-mechanical-2026/": {
+  "sentAt": "2026-12-10T00:02:46.566Z",
+  "hash": "bb205224cdc9"
+ },
+ "https://news-views.in/jobs/iit-kanpur-program-director-2026/": {
+  "sentAt": "2026-12-10T00:02:46.789Z",
+  "hash": "fbc382a7cf35"
+ },
+ "https://news-views.in/jobs/iit-kharagpur-project-associate-i-mechanical-2026/": {
+  "sentAt": "2026-12-10T00:02:46.994Z",
+  "hash": "c1404fab15b6"
+ },
+ "https://news-views.in/jobs/jipmer-project-nurse-ii-psm-2026/": {
+  "sentAt": "2026-12-10T00:02:47.173Z",
+  "hash": "e074cb3b99ef"
+ },
+ "https://news-views.in/jobs/tiss-senior-accounts-executive-2026/": {
+  "sentAt": "2026-12-10T00:02:47.373Z",
+  "hash": "b968ed06f3fe"
+ },
+ "https://news-views.in/jobs/tripura-university-finance-officer-assistant-engineer-2026/": {
+  "sentAt": "2026-12-10T00:02:47.552Z",
+  "hash": "a136842ed089"
  }
 }
