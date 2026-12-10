@@ -2,7 +2,7 @@
   "date": "2026-12-10",
   "runs": {},
   "fetch": {
-    "at": "2026-12-10T12:01:30.670Z",
+    "at": "2026-12-10T12:42:00.030Z",
     "integrations": {
       "ai": "OpenAI (gpt-4o-mini)",
       "googleIndexing": true,
@@ -11,19 +11,19 @@
     },
     "feeds": 4,
     "ai": "OpenAI (gpt-4o-mini)",
-    "aiStatus": "ok (3 calls; ₹8.7 of ₹10 used in the last 24 h)",
-    "newJobs": 2,
-    "newUpdates": 0,
+    "aiStatus": "paused: daily AI budget reached (₹9 of ₹10 in the last 24 hours) (after 7 calls)",
+    "newJobs": 12,
+    "newUpdates": 1,
     "feedStatus": {
-      "https://www.freejobalert.com/feed/": "100 items via direct; newest 2026-12-10; 75 already known",
-      "https://www.sarkariexam.com/feed/": "40 items via direct; newest 2026-12-10; 9 already known",
+      "https://www.freejobalert.com/feed/": "100 items via direct; newest 2026-12-10; 67 already known",
+      "https://www.sarkariexam.com/feed/": "40 items via direct; newest 2026-12-10; 8 already known",
       "https://www.indgovtjobs.in/feeds/posts/default?alt=rss": "25 items via direct; newest 2026-12-10; 11 already known",
       "https://www.sarkarijobs.com/feed/": "30 items via direct; newest 2026-12-04; 4 already known"
     },
     "updDiag": {
-      "seen": 48,
-      "known": 40,
-      "added": 0,
+      "seen": 47,
+      "known": 38,
+      "added": 1,
       "filtered": [
         "Gurugram University Assistant Professor Admit Card 2026 Out - Download Written T",
         "CLAT 2027 Answer Key",
@@ -31,6 +31,7 @@
         "SAV Bihar Class 6 Mains Admit Card 2027-28"
       ],
       "samples": [
+        "HPSC Recruitment 2026 (Cancelled) - Notification Withdrawn for 26 Section Office",
         "Surguja Gram Panchayat Secretary Provisional Selection List 2026 Out - Download ",
         "RPSC Assistant Agriculture Engineer Final Answer Key 2026 Out - Download Agricul",
         "Hans Raj College Assistant Professor Shortlisted Candidates List 2026 Out - Down",
@@ -44,13 +45,10 @@
         "VSSUT Non-Teaching Exam Date 2026 Postponed - Check CBRE Postponement Notice PDF",
         "IOCL Haldia Refinery Apprentice 3rd DV List 2026 Out - Download Trade & Technici",
         "Punjab Haryana HC Chowkidar Interview Admit Card 2026 - Check Interview Schedule",
-        "NFL Management Trainee Answer Key 2026 Released - Raise Objections by 11 Decembe",
-        "RSSB LDC Typing Test Admit Card 2026 Out - Download Phase 2 Hall Ticket"
+        "NFL Management Trainee Answer Key 2026 Released - Raise Objections by 11 Decembe"
       ]
     },
     "log": [
-      "   = rejected after reading on an earlier run, skipped: SIDBI Officers Recruitment 2027 for 68 Assistant Manager and Manager Posts, Apply by 11 December",
-      "   = rejected after reading on an earlier run, skipped: CGSSB Sub Engineer Recruitment 2027 for 215 Permanent Posts, Written Exam on 14 March 2027",
       "   = rejected after reading on an earlier run, skipped: DRDO NSTL Apprentice Recruitment 2027 for 42 Graduate, Diploma and ITI Posts in Visakhapatnam, Apply by 12 December",
       "   = rejected after reading on an earlier run, skipped: AIIMS Bilaspur Faculty Recruitment 2027 for 73 Posts, Apply Online by 14 December",
       "   = rejected after reading on an earlier run, skipped: BEL IT Recruitment 2027 for 23 Engineer Posts in Uttar Pradesh, Apply by 9 December",
@@ -73,20 +71,27 @@
       "   = rejected after reading on an earlier run, skipped: UPSC Recruitment 2026 Announced: Apply to 13 Dental Surgeon, Physician and Scientist Vacancies Online Through UPSC Online",
       "   = rejected after reading on an earlier run, skipped: Indian Bank Apprentice Recruitment 2026 Announced for 1,500 Training Seats, Apply by 25 November",
       "   = rejected after reading on an earlier run, skipped: SBI Security Officer Recruitment 2026 Announced for 60 Specialist Cadre Posts, Last Date to Apply is 25 November",
-      "   = rejected after reading on an earlier run, skipped: ISRO SAC Apprentice Recruitment 2026: Applications Open for Graduate, Diploma and ITI Training"
+      "   = rejected after reading on an earlier run, skipped: ISRO SAC Apprentice Recruitment 2026: Applications Open for Graduate, Diploma and ITI Training",
+      "Moved 1 older update(s) to data/updates-archive.json.",
+      "Added 1 update(s) (results/admit cards/answer keys)."
     ]
   },
   "note": "Written by the automation after each step so run health can be checked without opening Actions logs.",
   "watch": {
-    "at": "2026-12-10T12:02:04.960Z",
-    "aiStatus": "ok (1 calls; ₹8.8 of ₹10 used in the last 24 h)",
+    "at": "2026-12-10T12:44:54.094Z",
+    "aiStatus": "paused: daily AI budget reached (₹9 of ₹10 in the last 24 hours)",
     "sources": 59,
-    "healthy": 22,
-    "newLinks": 1,
+    "healthy": 23,
+    "newLinks": 6,
     "publishedJobs": 0,
     "publishedUpdates": 0,
     "skipped": [
-      "not a specific recruitment: TGT (P&HE, WE, AE), Librarian, H.M. तथा PRT Music "
+      "AI unavailable, retry later: 10/12/2026 Result Preamble (In compliance of Court",
+      "AI unavailable, retry later: 10/12/2026 Result Preamble and Cutoff Marks (Main ",
+      "AI unavailable, retry later: 10/12/2026 Result Preamble and Cutoff Marks (Main ",
+      "AI unavailable, retry later: 10/12/2026 Result Preamble and Cutoff Marks (Reser",
+      "AI unavailable, retry later: 10/12/2026 Result Preamble and Cutoff Marks (Main ",
+      "AI unavailable, retry later: 10/12/2026 Result Preamble and Cutoff Marks (Reser"
     ],
     "sources_health": {
       "nvs": "paused (fails 277, geo-blocked; last: 2026-12-10 news-views.in: HTTP 500 | api.allorigins.win: HTTP 500 | api.codetabs.com: HTTP)",
@@ -98,24 +103,24 @@
       "rrb-portal": "paused (fails 31, geo-blocked; last: 2026-12-10 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "ssc": "7 links, 0 new via news-views.in",
       "ncs": "paused (fails 26; last: 2026-12-10 0 notice links via direct)",
-      "dsssb": "6 links, 0 new via news-views.in",
+      "nta": "1 links, 0 new via news-views.in",
       "ibps": "15 links, 0 new via news-views.in",
-      "kvs": "5 links, 1 new via direct",
+      "kvs": "5 links, 0 new via direct",
       "mppsc": "paused (fails 197, geo-blocked; last: 2026-12-10 news-views.in: HTTP 522 | api.allorigins.win: HTTP 500 | api.codetabs.com: HTTP)",
       "mpsc": "paused (fails 277; last: 2026-12-10 0 notice links via direct)",
       "ctet": "8 links, 0 new via news-views.in",
       "kpsc": "paused (fails 277, geo-blocked; last: 2026-12-10 news-views.in: HTTP 522 | api.allorigins.win: HTTP 408 | api.codetabs.com: HTTP)",
       "appsc": "paused (fails 277, geo-blocked; last: 2026-12-10 news-views.in: HTTP 502 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
-      "tgpsc": "5 links, 0 new via news-views.in",
+      "indiapost-gds": "142 links, 0 new via news-views.in",
       "wbpsc": "paused (fails 66, geo-blocked; last: 2026-12-10 news-views.in: HTTP 522 | api.allorigins.win: HTTP 408 | api.codetabs.com: HTTP)",
       "opsc": "paused (fails 26, geo-blocked; last: 2026-12-10 0 notice links via news-views.in)",
       "hpsc": "paused (fails 277, geo-blocked; last: 2026-12-10 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "hppsc": "paused (fails 277, geo-blocked; last: 2026-12-10 news-views.in: HTTP 526 | api.allorigins.win: HTTP 520 | api.codetabs.com: HTTP)",
       "ukpsc": "paused (fails 277, geo-blocked; last: 2026-12-10 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
-      "upsc": "3 links, 0 new via news-views.in",
+      "dsssb": "6 links, 0 new via news-views.in",
       "cgpsc": "paused (fails 277, geo-blocked; last: 2026-12-10 news-views.in: HTTP 522 | api.allorigins.win: HTTP 408 | api.codetabs.com: HTTP)",
       "gpsc": "paused (fails 277, geo-blocked; last: 2026-12-10 news-views.in: HTTP 502 | api.allorigins.win: HTTP 408 | api.codetabs.com: HTTP)",
-      "uppsc": "1 links, 0 new via news-views.in",
+      "bpsc": "6 links, 0 new via news-views.in",
       "ppsc": "paused (fails 277, geo-blocked; last: 2026-12-10 news-views.in: HTTP 502 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "apsc": "paused (fails 95, geo-blocked; last: 2026-12-10 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "jkpsc": "paused (fails 277, geo-blocked; last: 2026-12-10 news-views.in: HTTP 502 | api.allorigins.win: The operation was aborted due to )",
@@ -123,9 +128,9 @@
       "upsssc": "paused (fails 24, geo-blocked; last: 2026-12-10 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "rssb": "paused (fails 277, geo-blocked; last: 2026-12-10 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "esb-mp": "paused (fails 277, geo-blocked; last: 2026-12-10 news-views.in: HTTP 522 | api.allorigins.win: HTTP 408 | api.codetabs.com: HTTP)",
-      "bpsc": "6 links, 0 new via news-views.in",
-      "tnpsc": "32 links, 0 new via news-views.in",
+      "tgpsc": "5 links, 0 new via news-views.in",
       "hssc": "9 links, 0 new via direct",
+      "bssc": "798 links, 0 new via news-views.in",
       "jssc": "paused (fails 277, geo-blocked; last: 2026-12-10 news-views.in: HTTP 522 | api.allorigins.win: HTTP 520 | api.codetabs.com: HTTP)",
       "osssc": "paused (fails 26, geo-blocked; last: 2026-12-10 0 notice links via news-views.in)",
       "gsssb": "paused (fails 277, geo-blocked; last: 2026-12-10 news-views.in: HTTP 502 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
@@ -133,41 +138,41 @@
       "hprca": "paused (fails 277, geo-blocked; last: 2026-12-10 0 notice links via news-views.in)",
       "jkssb": "paused (fails 26, geo-blocked; last: 2026-12-10 0 notice links via news-views.in)",
       "kea": "paused (fails 277, geo-blocked; last: 2026-12-10 news-views.in: HTTP 522 | api.allorigins.win: HTTP 408 | api.codetabs.com: HTTP)",
-      "bssc": "798 links, 0 new via news-views.in",
+      "tnpsc": "32 links, 0 new via news-views.in",
       "dsssb2": "paused (fails 277, geo-blocked; last: 2026-12-10 news-views.in: HTTP 404 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
-      "jpsc": "47 links, 0 new via news-views.in",
-      "nta": "1 links, 0 new via news-views.in",
+      "keralapsc": "6 links, 0 new via news-views.in",
       "uksssc": "27 links, 0 new via direct",
+      "uppsc": "1 links, 0 new via news-views.in",
       "tnusrb": "paused (fails 277, geo-blocked; last: 2026-12-10 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "tslprb": "paused (fails 277, geo-blocked; last: 2026-12-10 0 notice links via news-views.in)",
       "slprb-ap": "paused (fails 277, geo-blocked; last: 2026-12-10 news-views.in: HTTP 530 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
+      "jpsc": "47 links, 0 new via news-views.in",
       "uppbpb": "6 links, 0 new via direct",
-      "bpssc": "209 links, 0 new via news-views.in",
-      "csbc": "195 links, 0 new via news-views.in",
+      "upsc": "3 links, 0 new via news-views.in",
       "wbssc": "14 links, 0 new via direct",
-      "keralapsc": "6 links, 0 new via news-views.in",
-      "indiapost-gds": "error: news-views.in: HTTP 530 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP 521 (fails 1)",
-      "rpsc": "317 links, 0 new via news-views.in"
+      "csbc": "195 links, 0 new via news-views.in",
+      "bpssc": "209 links, 0 new via news-views.in",
+      "rpsc": "323 links, 6 new via news-views.in"
     },
     "log": [
       "Watch: 59 official sources | AI OpenAI (gpt-4o-mini) | pdf on | max publish 25",
-      "Watch: 1 new official notice link(s) (0 retried).",
-      "Warning: TT: undefined function: 21"
+      "Watch: 6 new official notice link(s) (0 retried).",
+      "  (daily AI budget reached (₹9 of ₹10 in the last 24 hours) — the work is kept for a later run)"
     ]
   },
   "apply": {
-    "at": "2026-12-10T12:02:05.493Z",
+    "at": "2026-12-10T12:44:55.934Z",
     "ok": true,
-    "aiStatus": "ok (0 calls; ₹8.8 of ₹10 used in the last 24 h)",
-    "checked": 0,
+    "aiStatus": "ok (0 calls; ₹9 of ₹10 used in the last 24 h)",
+    "checked": 1,
     "found": 0,
-    "due": 0,
+    "due": 1,
     "cands": 0,
     "passed": 0,
     "jobsWithCands": 0,
     "careers": 0,
     "log": [
-      "apply-links: checked 0, found 0 real application pages (0 due, pdf reader on)",
+      "apply-links: checked 1, found 0 real application pages (1 due, pdf reader on)",
       "  candidates seen 0, passed the rules 0 (in 0 jobs); recruitment pages found: 0"
     ]
   },
