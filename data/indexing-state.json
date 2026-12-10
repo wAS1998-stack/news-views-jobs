@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-09",
   "tz": "PT",
-  "used": 155,
+  "used": 158,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -19336,5 +19336,17 @@
  "https://news-views.in/jobs/tripura-university-finance-officer-assistant-engineer-2026/": {
   "sentAt": "2026-12-10T00:02:47.552Z",
   "hash": "a136842ed089"
+ },
+ "https://news-views.in/jobs/aiims-madurai-personal-assistant-medical-superintendent-2026/": {
+  "sentAt": "2026-12-10T04:42:17.039Z",
+  "hash": "bd1d192969ff"
+ },
+ "https://news-views.in/jobs/apcrda-assistant-manager-legal-2026/": {
+  "sentAt": "2026-12-10T04:42:17.297Z",
+  "hash": "ae10a7301a3d"
+ },
+ "https://news-views.in/jobs/cmoh-purulia-medical-officer-ayush-rbsk-2026/": {
+  "sentAt": "2026-12-10T04:42:17.514Z",
+  "hash": "5f6b3331a5de"
  }
 }
