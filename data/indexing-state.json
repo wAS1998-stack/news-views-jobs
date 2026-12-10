@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-10",
   "tz": "PT",
-  "used": 117,
+  "used": 119,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -19848,5 +19848,13 @@
  "https://news-views.in/jobs/ufd-research-assistant-2026/": {
   "sentAt": "2026-12-10T15:36:17.721Z",
   "hash": "eb3de5534367"
+ },
+ "https://news-views.in/jobs/nihe-ldc-tech-group-4-technical-assistant-2026/": {
+  "sentAt": "2026-12-10T18:16:45.776Z",
+  "hash": "33da0d9954f4"
+ },
+ "https://news-views.in/jobs/sihfw-midwifery-educator-nurse-practitioner-midwifery-2026/": {
+  "sentAt": "2026-12-10T18:16:45.988Z",
+  "hash": "6f20a050a44f"
  }
 }

@@ -169,7 +169,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-10T15:36:09.387Z",
+    "at": "2026-12-10T18:16:44.867Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -180,24 +180,25 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-10T15:36:17.846Z",
+    "at": "2026-12-10T18:16:46.200Z",
     "ok": true,
-    "submitted": 33,
+    "submitted": 2,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 117,
+    "usedToday": 119,
     "log": [
-      "Indexing API: 33 to send (33 updated, 0 deleted); 84/200 used in Google's day 2026-12-10 (Pacific).",
-      "Indexing API: sent 33."
+      "Indexing API: 2 to send (2 updated, 0 deleted); 117/200 used in Google's day 2026-12-10 (Pacific).",
+      "Indexing API: sent 2."
     ]
   },
   "push": {
-    "at": "2026-12-10T15:37:26.944Z",
+    "at": "2026-12-10T18:16:55.036Z",
     "ok": true,
-    "sent": 134,
+    "sent": 0,
+    "quiet": true,
     "log": [
-      "push-notify: 134 sent\n  job dmu-professor-assistant-professor-2026 en ['s-manipur' in topics && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job dmu-professor-assistant-professor-2026 hi ['s-manipur' in topics && 'q-post-graduate' in topics && 'l-hi' in topics]: ok\n  job merb-assistant-pro"
+      "push-notify: nothing new to send (quiet hours)."
     ]
   },
   "enrich": {
