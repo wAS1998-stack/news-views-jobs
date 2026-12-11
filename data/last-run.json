@@ -208,7 +208,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-11T08:53:26.728Z",
+    "at": "2026-12-11T10:54:31.951Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -219,24 +219,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-11T08:53:34.591Z",
+    "at": "2026-12-11T10:54:36.803Z",
     "ok": true,
-    "submitted": 31,
+    "submitted": 21,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 31,
+    "usedToday": 52,
     "log": [
-      "Indexing API: 31 to send (31 updated, 0 deleted); 0/200 used in Google's day 2026-12-11 (Pacific).",
-      "Indexing API: sent 31."
+      "Indexing API: 21 to send (21 updated, 0 deleted); 31/200 used in Google's day 2026-12-11 (Pacific).",
+      "Indexing API: sent 21."
     ]
   },
   "push": {
-    "at": "2026-12-11T08:55:03.688Z",
+    "at": "2026-12-11T10:55:24.669Z",
     "ok": true,
-    "sent": 80,
+    "sent": 70,
     "log": [
-      "push-notify: 80 sent\n  job manipur-ssc-special-primary-teacher-2026 en ['s-manipur' in topics && 'q-12th-pass' in topics && 'l-en' in topics]: ok\n  job manipur-ssc-special-primary-teacher-2026 hi ['s-manipur' in topics && 'q-12th-pass' in topics && 'l-hi' in topics]: ok\n  job iim-amritsar-professor-"
+      "push-notify: 70 sent\n  job women-child-development-department-kabirdham-case-2026 en ['s-chhattisgarh' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job women-child-development-department-kabirdham-case-2026 hi ['s-chhattisgarh' in topics && 'q-graduate' in topics && 'l-hi' in topic"
     ]
   },
   "gsc": {
