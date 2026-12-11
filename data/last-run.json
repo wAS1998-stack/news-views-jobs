@@ -2,7 +2,7 @@
   "date": "2026-12-11",
   "runs": {},
   "fetch": {
-    "at": "2026-12-11T08:42:56.741Z",
+    "at": "2026-12-11T09:23:59.242Z",
     "integrations": {
       "ai": "OpenAI (gpt-4o-mini)",
       "googleIndexing": true,
@@ -11,28 +11,31 @@
     },
     "feeds": 4,
     "ai": "OpenAI (gpt-4o-mini)",
-    "aiStatus": "ok (0 calls; ₹7.7 of ₹10 used in the last 24 h)",
-    "newJobs": 0,
-    "newUpdates": 0,
+    "aiStatus": "ok (10 calls; ₹7.7 of ₹10 used in the last 24 h)",
+    "newJobs": 9,
+    "newUpdates": 1,
     "feedStatus": {
-      "https://www.freejobalert.com/feed/": "100 items via direct; newest 2026-12-11; 74 already known",
+      "https://www.freejobalert.com/feed/": "100 items via direct; newest 2026-12-11; 63 already known",
       "https://www.sarkariexam.com/feed/": "40 items via direct; newest 2026-12-11; 8 already known",
       "https://www.indgovtjobs.in/feeds/posts/default?alt=rss": "25 items via direct; newest 2026-12-11; 11 already known",
       "https://www.sarkarijobs.com/feed/": "30 items via direct; newest 2026-12-04; 4 already known"
     },
     "updDiag": {
-      "seen": 52,
+      "seen": 54,
       "known": 43,
-      "added": 0,
+      "added": 1,
       "filtered": [
+        "ICSI CS December 2026 Admit Card Out - Download Executive and Professional Hall ",
         "CLAT 2027 Answer Key",
         "SSC CHSL 10+2 Admit Card 2026",
         "SAV Bihar Class 6 Mains Admit Card 2027-28"
       ],
       "samples": [
+        "NMDC Kirandul Apprentice Recruitment 2026 - Walk-in Interview Postponed for 240 ",
+        "ICSI CS December 2026 Admit Card Out - Download Executive and Professional Hall ",
+        "UPSC EPFO APFC Admit Card 2026 Out - Download e-Admit Card for December 20 Exam",
         "UPSC EPFO APFC Admit Card 2026",
         "RPSC AAE Merit List with Marks 2026",
-        "UPSC EPFO APFC Admit Card 2026 Out - Download e-Admit Card for December 20 Exam",
         "AKTU REC Assistant Professor Answer Key 2026 Out - Download PDF",
         "ISRO ICRB Interview Shortlist 2026 Out - Download Scientist Engineer SC Computer",
         "UKPSC Various Post Result 2026 Out - Download Lecturer Hindi DV List, RO/ARO Sel",
@@ -42,14 +45,10 @@
         "Kerala PSC Various Post Answer Key 2026 Out - Download Child Development Project",
         "Kerala PSC Various Post Result 2026 Released - Download Welfare Officer Gr II & ",
         "Kerala PSC Lecturer in Tool & Die Engineering Interview Date 2026 Out - Download",
-        "RSSB LDC Clerk Gr-II/ Junior Assistant Typing Test Admit Card Notice 2026",
-        "Sakti One Stop Centre Eligible List 2026 Out - Download Multi-Purpose Worker, Ca",
-        "BLW Apprentice Document Verification List 2026 Out - Download Engineering Gradua"
+        "RSSB LDC Clerk Gr-II/ Junior Assistant Typing Test Admit Card Notice 2026"
       ]
     },
     "log": [
-      "   = rejected after reading on an earlier run, skipped: SIDBI Officers Recruitment 2027 for 68 Assistant Manager and Manager Posts, Apply by 11 December",
-      "   = rejected after reading on an earlier run, skipped: CGSSB Sub Engineer Recruitment 2027 for 215 Permanent Posts, Written Exam on 14 March 2027",
       "   = rejected after reading on an earlier run, skipped: DRDO NSTL Apprentice Recruitment 2027 for 42 Graduate, Diploma and ITI Posts in Visakhapatnam, Apply by 12 December",
       "   = rejected after reading on an earlier run, skipped: AIIMS Bilaspur Faculty Recruitment 2027 for 73 Posts, Apply Online by 14 December",
       "   = rejected after reading on an earlier run, skipped: BEL IT Recruitment 2027 for 23 Engineer Posts in Uttar Pradesh, Apply by 9 December",
@@ -72,15 +71,17 @@
       "   = rejected after reading on an earlier run, skipped: UPSC Recruitment 2026 Announced: Apply to 13 Dental Surgeon, Physician and Scientist Vacancies Online Through UPSC Online",
       "   = rejected after reading on an earlier run, skipped: Indian Bank Apprentice Recruitment 2026 Announced for 1,500 Training Seats, Apply by 25 November",
       "   = rejected after reading on an earlier run, skipped: SBI Security Officer Recruitment 2026 Announced for 60 Specialist Cadre Posts, Last Date to Apply is 25 November",
-      "   = rejected after reading on an earlier run, skipped: ISRO SAC Apprentice Recruitment 2026: Applications Open for Graduate, Diploma and ITI Training"
+      "   = rejected after reading on an earlier run, skipped: ISRO SAC Apprentice Recruitment 2026: Applications Open for Graduate, Diploma and ITI Training",
+      "Moved 1 older update(s) to data/updates-archive.json.",
+      "Added 1 update(s) (results/admit cards/answer keys)."
     ]
   },
   "note": "Written by the automation after each step so run health can be checked without opening Actions logs.",
   "watch": {
-    "at": "2026-12-11T08:43:25.724Z",
+    "at": "2026-12-11T09:24:30.785Z",
     "aiStatus": "ok (0 calls; ₹7.7 of ₹10 used in the last 24 h)",
     "sources": 59,
-    "healthy": 23,
+    "healthy": 21,
     "newLinks": 0,
     "publishedJobs": 0,
     "publishedUpdates": 0,
@@ -96,14 +97,14 @@
       "rbi": "15 links, 0 new via direct",
       "ncs": "paused (fails 31; last: 2026-12-11 0 notice links via direct)",
       "ibps": "13 links, 0 new via news-views.in",
-      "ctet": "8 links, 0 new via news-views.in",
       "dsssb": "7 links, 0 new via news-views.in",
+      "upsc": "3 links, 0 new via news-views.in",
       "mppsc": "paused (fails 202, geo-blocked; last: 2026-12-11 news-views.in: HTTP 522 | api.allorigins.win: HTTP 520 | api.codetabs.com: HTTP)",
       "mpsc": "paused (fails 282; last: 2026-12-11 0 notice links via direct)",
-      "indiapost-gds": "142 links, 0 new via news-views.in",
+      "ctet": "8 links, 0 new via news-views.in",
       "kpsc": "paused (fails 282, geo-blocked; last: 2026-12-11 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "appsc": "paused (fails 282, geo-blocked; last: 2026-12-11 news-views.in: HTTP 522 | api.allorigins.win: HTTP 520 | api.codetabs.com: HTTP)",
-      "nta": "1 links, 0 new via news-views.in",
+      "indiapost-gds": "142 links, 0 new via news-views.in",
       "wbpsc": "paused (fails 71, geo-blocked; last: 2026-12-11 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "opsc": "paused (fails 31, geo-blocked; last: 2026-12-11 0 notice links via news-views.in)",
       "hpsc": "paused (fails 282, geo-blocked; last: 2026-12-11 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
@@ -122,7 +123,7 @@
       "esb-mp": "paused (fails 282, geo-blocked; last: 2026-12-11 news-views.in: HTTP 522 | api.allorigins.win: HTTP 408 | api.codetabs.com: HTTP)",
       "tgpsc": "5 links, 0 new via news-views.in",
       "uppsc": "1 links, 0 new via news-views.in",
-      "upsc": "3 links, 0 new via news-views.in",
+      "hssc": "9 links, 0 new via direct",
       "jssc": "paused (fails 282, geo-blocked; last: 2026-12-11 news-views.in: HTTP 523 | api.allorigins.win: HTTP 500 | api.codetabs.com: HTTP)",
       "osssc": "paused (fails 31, geo-blocked; last: 2026-12-11 0 notice links via news-views.in)",
       "gsssb": "paused (fails 282, geo-blocked; last: 2026-12-11 news-views.in: HTTP 502 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
@@ -132,19 +133,19 @@
       "kea": "paused (fails 282, geo-blocked; last: 2026-12-11 news-views.in: HTTP 522 | api.allorigins.win: HTTP 520 | api.codetabs.com: HTTP)",
       "bssc": "798 links, 0 new via news-views.in",
       "dsssb2": "paused (fails 282, geo-blocked; last: 2026-12-11 news-views.in: HTTP 404 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
-      "tnpsc": "32 links, 0 new via news-views.in",
-      "hssc": "9 links, 0 new via direct",
       "jpsc": "47 links, 0 new via news-views.in",
+      "tnpsc": "32 links, 0 new via news-views.in",
+      "csbc": "195 links, 0 new via news-views.in",
       "tnusrb": "paused (fails 282, geo-blocked; last: 2026-12-11 news-views.in: HTTP 522 | api.allorigins.win: HTTP 408 | api.codetabs.com: HTTP)",
       "tslprb": "paused (fails 282, geo-blocked; last: 2026-12-11 0 notice links via news-views.in)",
       "slprb-ap": "paused (fails 282, geo-blocked; last: 2026-12-11 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "uksssc": "27 links, 0 new via direct",
+      "bpssc": "209 links, 0 new via news-views.in",
       "uppbpb": "6 links, 0 new via direct",
       "wbssc": "14 links, 0 new via direct",
-      "bpssc": "209 links, 0 new via news-views.in",
-      "csbc": "195 links, 0 new via news-views.in",
-      "keralapsc": "6 links, 0 new via news-views.in",
-      "rpsc": "323 links, 0 new via news-views.in"
+      "nta": "error: news-views.in: HTTP 530 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP 521 (fails 1)",
+      "rpsc": "323 links, 0 new via news-views.in",
+      "keralapsc": "error: news-views.in: HTTP 530 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP 521 (fails 1)"
     },
     "log": [
       "Watch: 59 official sources | AI OpenAI (gpt-4o-mini) | pdf on | max publish 25",
@@ -152,7 +153,7 @@
     ]
   },
   "apply": {
-    "at": "2026-12-11T08:43:42.616Z",
+    "at": "2026-12-11T09:24:39.543Z",
     "ok": true,
     "aiStatus": "paused: AI budget: upkeep wait (₹7.7 of ₹10 used in the last 24 hours; new notices come first)",
     "checked": 0,
@@ -170,7 +171,7 @@
     ]
   },
   "enrich": {
-    "at": "2026-12-11T07:27:26.177Z",
+    "at": "2026-12-11T09:24:43.246Z",
     "ai": "OpenAI (gpt-4o-mini)",
     "factsRead": 0,
     "factsPending": 0,
@@ -179,26 +180,26 @@
     "updatesEnriched": 0,
     "updatesPending": 0,
     "contentWritten": 0,
-    "contentPending": 1422,
-    "hindiJobsPending": 1477,
-    "hindiUpdatesPending": 442,
+    "contentPending": 1449,
+    "hindiJobsPending": 1504,
+    "hindiUpdatesPending": 443,
     "searchFaqPages": 0,
     "opportunities": 6,
-    "aiStatus": "paused: AI budget: upkeep wait (₹8.2 of ₹10 used in the last 24 hours; new notices come first)",
+    "aiStatus": "paused: AI budget: upkeep wait (₹7.7 of ₹10 used in the last 24 hours; new notices come first)",
     "log": [
       "Enrich/facts: 0 job(s) without the notice's facts | doing up to 40",
       "Enrich/links: 1 job(s) still link to the source blog | doing up to 25",
       "  - no official link found on source: MPESB Group 2 (Sub Group 1) Recruitment 2026",
       "Enrich/updates: 0 thin update(s) | doing up to 15",
-      "Enrich/content: 1427 job(s) on template content | doing up to 5",
-      "  (AI budget: upkeep wait (₹8.2 of ₹10 used in the last 24 hours; new notices come first) — the work is kept for a later run)",
-      "Enrich/hindi: 1477 job(s) without Hindi | doing up to 25"
+      "Enrich/content: 1454 job(s) on template content | doing up to 5",
+      "  (AI budget: upkeep wait (₹7.7 of ₹10 used in the last 24 hours; new notices come first) — the work is kept for a later run)",
+      "Enrich/hindi: 1504 job(s) without Hindi | doing up to 25"
     ]
   },
   "news": {
-    "at": "2026-12-11T07:27:26.826Z",
+    "at": "2026-12-11T09:24:43.912Z",
     "ai": "OpenAI",
-    "aiStatus": "ok (0 calls; ₹8.2 of ₹10 used in the last 24 h)",
+    "aiStatus": "ok (0 calls; ₹7.7 of ₹10 used in the last 24 h)",
     "published": 0,
     "quizzes": 0,
     "existing": 400,
