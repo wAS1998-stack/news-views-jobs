@@ -215,7 +215,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-11T02:56:45.513Z",
+    "at": "2026-12-11T04:10:15.574Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -226,7 +226,7 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-11T02:56:46.157Z",
+    "at": "2026-12-11T04:10:16.073Z",
     "ok": true,
     "submitted": 0,
     "budgetLeft": 78,
@@ -238,11 +238,11 @@
     ]
   },
   "push": {
-    "at": "2026-12-11T02:57:25.360Z",
+    "at": "2026-12-11T04:10:36.614Z",
     "ok": true,
-    "sent": 144,
+    "sent": 74,
     "log": [
-      "push-notify: 144 sent\n  job up-police-constable-out-2026 en [('s-uttar-pradesh' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job up-police-constable-out-2026 hi [('s-uttar-pradesh' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-hi' in topics]:"
+      "push-notify: 74 sent\n  job dhs-tiruvannamalai-deo-anm-more-2026 en [('s-tamil-nadu' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job dhs-tiruvannamalai-deo-anm-more-2026 hi [('s-tamil-nadu' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-hi' in"
     ]
   },
   "gsc": {
