@@ -213,7 +213,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-11T15:42:09.112Z",
+    "at": "2026-12-11T18:18:31.045Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -224,24 +224,25 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-11T15:42:21.711Z",
+    "at": "2026-12-11T18:18:34.296Z",
     "ok": true,
-    "submitted": 53,
+    "submitted": 10,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 150,
+    "usedToday": 160,
     "log": [
-      "Indexing API: 53 to send (53 updated, 0 deleted); 97/200 used in Google's day 2026-12-11 (Pacific).",
-      "Indexing API: sent 53."
+      "Indexing API: 10 to send (10 updated, 0 deleted); 150/200 used in Google's day 2026-12-11 (Pacific).",
+      "Indexing API: sent 10."
     ]
   },
   "push": {
-    "at": "2026-12-11T15:43:42.400Z",
+    "at": "2026-12-11T18:19:04.333Z",
     "ok": true,
-    "sent": 142,
+    "sent": 0,
+    "quiet": true,
     "log": [
-      "push-notify: 142 sent\n  job ansi-senior-secretariat-assistant-2026 en ['s-jharkhand' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job ansi-senior-secretariat-assistant-2026 en ['s-karnataka' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job ansi-senior-secretariat-"
+      "push-notify: nothing new to send (quiet hours)."
     ]
   },
   "gsc": {
