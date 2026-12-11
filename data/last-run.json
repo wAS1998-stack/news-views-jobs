@@ -214,7 +214,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-11T04:53:14.357Z",
+    "at": "2026-12-11T06:52:51.219Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -225,24 +225,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-11T04:53:15.966Z",
+    "at": "2026-12-11T06:52:54.597Z",
     "ok": true,
-    "submitted": 4,
+    "submitted": 12,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 126,
+    "usedToday": 138,
     "log": [
-      "Indexing API: 4 to send (4 updated, 0 deleted); 122/200 used in Google's day 2026-12-10 (Pacific).",
-      "Indexing API: sent 4."
+      "Indexing API: 12 to send (12 updated, 0 deleted); 126/200 used in Google's day 2026-12-10 (Pacific).",
+      "Indexing API: sent 12."
     ]
   },
   "push": {
-    "at": "2026-12-11T04:53:42.642Z",
+    "at": "2026-12-11T06:54:02.183Z",
     "ok": true,
-    "sent": 18,
+    "sent": 46,
     "log": [
-      "push-notify: 18 sent\n  job dst-scientific-attache-2026 en ['s-central' in topics && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job dst-scientific-attache-2026 hi ['s-central' in topics && 'q-post-graduate' in topics && 'l-hi' in topics]: ok\n  job sihfw-midwifery-educator-2026 en ['s-raja"
+      "push-notify: 46 sent\n  job pdtc-mpmkvvcl-apprentice-graduate-diploma-technical-2026 en ['s-madhya-pradesh' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job pdtc-mpmkvvcl-apprentice-graduate-diploma-technical-2026 en ['s-madhya-pradesh' in topics && 'q-engineering-diploma' in topics"
     ]
   },
   "gsc": {
