@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-10",
   "tz": "PT",
-  "used": 122,
+  "used": 126,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -19868,5 +19868,21 @@
  "https://news-views.in/jobs/jbu-office-assistant-walkin-2026/": {
   "sentAt": "2026-12-10T22:56:44.853Z",
   "hash": "280dce70f27b"
+ },
+ "https://news-views.in/jobs/deendayal-port-authority-engineer-2026/": {
+  "sentAt": "2026-12-11T04:53:15.160Z",
+  "hash": "556301e56353"
+ },
+ "https://news-views.in/jobs/nit-andhra-pradesh-faculty-professor-associate-2026/": {
+  "sentAt": "2026-12-11T04:53:15.398Z",
+  "hash": "318af28cbaef"
+ },
+ "https://news-views.in/jobs/sihfw-midwifery-educator-2026/": {
+  "sentAt": "2026-12-11T04:53:15.621Z",
+  "hash": "ebfcf2e2b4fb"
+ },
+ "https://news-views.in/jobs/sihfw-nurse-practitioner-midwifery-2026/": {
+  "sentAt": "2026-12-11T04:53:15.842Z",
+  "hash": "4655cca19570"
  }
 }

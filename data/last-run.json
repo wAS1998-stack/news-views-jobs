@@ -213,7 +213,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-11T04:10:15.574Z",
+    "at": "2026-12-11T04:53:14.357Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -224,23 +224,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-11T04:10:16.073Z",
+    "at": "2026-12-11T04:53:15.966Z",
     "ok": true,
-    "submitted": 0,
-    "budgetLeft": 78,
-    "usedToday": 122,
+    "submitted": 4,
+    "failed": 0,
+    "limited": false,
     "kept": 4,
-    "quotaDay": "2026-12-10",
+    "usedToday": 126,
     "log": [
-      "Indexing API: 0 to send (0 updated, 0 deleted); 122/200 used in Google's day 2026-12-10 (Pacific)."
+      "Indexing API: 4 to send (4 updated, 0 deleted); 122/200 used in Google's day 2026-12-10 (Pacific).",
+      "Indexing API: sent 4."
     ]
   },
   "push": {
-    "at": "2026-12-11T04:10:36.614Z",
+    "at": "2026-12-11T04:53:42.642Z",
     "ok": true,
-    "sent": 74,
+    "sent": 18,
     "log": [
-      "push-notify: 74 sent\n  job dhs-tiruvannamalai-deo-anm-more-2026 en [('s-tamil-nadu' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job dhs-tiruvannamalai-deo-anm-more-2026 hi [('s-tamil-nadu' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-hi' in"
+      "push-notify: 18 sent\n  job dst-scientific-attache-2026 en ['s-central' in topics && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job dst-scientific-attache-2026 hi ['s-central' in topics && 'q-post-graduate' in topics && 'l-hi' in topics]: ok\n  job sihfw-midwifery-educator-2026 en ['s-raja"
     ]
   },
   "gsc": {
