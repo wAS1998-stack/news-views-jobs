@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-11",
   "tz": "PT",
-  "used": 160,
+  "used": 162,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -20568,5 +20568,13 @@
  "https://news-views.in/jobs/ncrpb-young-professional-2026/": {
   "sentAt": "2026-12-11T18:18:34.170Z",
   "hash": "8636c152335b"
+ },
+ "https://news-views.in/jobs/apsu-lecturer-assistant-professor-lecturer-2026/": {
+  "sentAt": "2026-12-11T20:49:04.421Z",
+  "hash": "e63cd6a50f1b"
+ },
+ "https://news-views.in/jobs/bmc-pharmacist-medical-officer-more-2026/": {
+  "sentAt": "2026-12-11T20:49:04.651Z",
+  "hash": "6c889389e079"
  }
 }
