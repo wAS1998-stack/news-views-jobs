@@ -218,7 +218,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-11T00:56:50.935Z",
+    "at": "2026-12-11T02:56:45.513Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -229,7 +229,7 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-11T00:56:51.627Z",
+    "at": "2026-12-11T02:56:46.157Z",
     "ok": true,
     "submitted": 0,
     "budgetLeft": 78,
@@ -241,12 +241,11 @@
     ]
   },
   "push": {
-    "at": "2026-12-11T00:56:52.824Z",
+    "at": "2026-12-11T02:57:25.360Z",
     "ok": true,
-    "sent": 0,
-    "quiet": true,
+    "sent": 144,
     "log": [
-      "push-notify: nothing new to send (quiet hours)."
+      "push-notify: 144 sent\n  job up-police-constable-out-2026 en [('s-uttar-pradesh' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job up-police-constable-out-2026 hi [('s-uttar-pradesh' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-hi' in topics]:"
     ]
   },
   "gsc": {
