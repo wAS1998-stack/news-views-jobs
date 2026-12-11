@@ -221,7 +221,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-11T10:54:31.951Z",
+    "at": "2026-12-11T12:59:43.600Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -232,24 +232,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-11T10:54:36.803Z",
+    "at": "2026-12-11T12:59:53.032Z",
     "ok": true,
-    "submitted": 21,
+    "submitted": 45,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 52,
+    "usedToday": 97,
     "log": [
-      "Indexing API: 21 to send (21 updated, 0 deleted); 31/200 used in Google's day 2026-12-11 (Pacific).",
-      "Indexing API: sent 21."
+      "Indexing API: 45 to send (45 updated, 0 deleted); 52/200 used in Google's day 2026-12-11 (Pacific).",
+      "Indexing API: sent 45."
     ]
   },
   "push": {
-    "at": "2026-12-11T10:55:24.669Z",
+    "at": "2026-12-11T13:01:07.542Z",
     "ok": true,
-    "sent": 70,
+    "sent": 78,
     "log": [
-      "push-notify: 70 sent\n  job women-child-development-department-kabirdham-case-2026 en ['s-chhattisgarh' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job women-child-development-department-kabirdham-case-2026 hi ['s-chhattisgarh' in topics && 'q-graduate' in topics && 'l-hi' in topic"
+      "push-notify: 78 sent\n  job aiims-bhubaneswar-senior-resident-2026 en ['s-odisha' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job aiims-bhubaneswar-senior-resident-2026 hi ['s-odisha' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job fmu-walkin-assistant-professor-"
     ]
   },
   "gsc": {
