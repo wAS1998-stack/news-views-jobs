@@ -769,15 +769,15 @@
    }
   },
   "2026-12-11": {
-   "calls": 35,
-   "in": 18430,
-   "out": 8722,
-   "usd": 0.008,
-   "inr": 0.7,
+   "calls": 41,
+   "in": 25327,
+   "out": 10659,
+   "usd": 0.01019,
+   "inr": 0.9,
    "by": {
     "extract-job": {
-     "calls": 4,
-     "usd": 0.0016
+     "calls": 8,
+     "usd": 0.00319
     },
     "update-enrich": {
      "calls": 8,
@@ -798,6 +798,10 @@
     "watch-update": {
      "calls": 1,
      "usd": 0.00019
+    },
+    "extract-update": {
+     "calls": 2,
+     "usd": 0.0006
     }
    }
   }
@@ -844,13 +848,13 @@
   "2026-12-10T23": 0.00069,
   "2026-12-11T01": 0.00193,
   "2026-12-11T03": 0.0007,
-  "2026-12-11T04": 0.00062
+  "2026-12-11T04": 0.00281
  },
  "budget": {
   "inrPerDay": 10,
   "inrPerUsd": 90,
   "stopsAtInr": 9,
-  "spentInr24h": 6.7,
-  "spentUsd24h": 0.0749
+  "spentInr24h": 6.9,
+  "spentUsd24h": 0.0771
  }
 }
