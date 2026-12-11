@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-11",
   "tz": "PT",
-  "used": 162,
+  "used": 166,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -20576,5 +20576,21 @@
  "https://news-views.in/jobs/bmc-pharmacist-medical-officer-more-2026/": {
   "sentAt": "2026-12-11T20:49:04.651Z",
   "hash": "6c889389e079"
+ },
+ "https://news-views.in/jobs/dgms-young-professional-2026/": {
+  "sentAt": "2026-12-11T22:49:54.955Z",
+  "hash": "d143f5495d01"
+ },
+ "https://news-views.in/jobs/dm-ho-asha-worker-2026/": {
+  "sentAt": "2026-12-11T22:49:55.165Z",
+  "hash": "1e07f18cb9e3"
+ },
+ "https://news-views.in/jobs/iiit-kota-junior-assistant-junior-technician-2026/": {
+  "sentAt": "2026-12-11T22:49:55.416Z",
+  "hash": "b6da7cd84ed8"
+ },
+ "https://news-views.in/jobs/sjhifm-assistant-2026/": {
+  "sentAt": "2026-12-11T22:49:55.652Z",
+  "hash": "de89e9da53b8"
  }
 }
