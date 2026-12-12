@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-12",
   "tz": "PT",
-  "used": 24,
+  "used": 26,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -20784,5 +20784,13 @@
  "https://news-views.in/jobs/tmc-hbch-varanasi-senior-resident-fellowship-2026/": {
   "sentAt": "2026-12-12T12:43:04.280Z",
   "hash": "c3630624ab14"
+ },
+ "https://news-views.in/jobs/aiims-jodhpur-walkin-deo-mts-more-2026/": {
+  "sentAt": "2026-12-12T13:24:33.458Z",
+  "hash": "be634296a898"
+ },
+ "https://news-views.in/jobs/bbmku-dean-charge-2026/": {
+  "sentAt": "2026-12-12T13:24:33.680Z",
+  "hash": "83c7f3d8daa7"
  }
 }

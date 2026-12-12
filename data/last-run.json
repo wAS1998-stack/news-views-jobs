@@ -211,7 +211,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-12T12:43:00.372Z",
+    "at": "2026-12-12T13:24:32.690Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -222,24 +222,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-12T12:43:04.405Z",
+    "at": "2026-12-12T13:24:33.803Z",
     "ok": true,
-    "submitted": 12,
+    "submitted": 2,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 24,
+    "usedToday": 26,
     "log": [
-      "Indexing API: 12 to send (12 updated, 0 deleted); 12/200 used in Google's day 2026-12-12 (Pacific).",
-      "Indexing API: sent 12."
+      "Indexing API: 2 to send (2 updated, 0 deleted); 24/200 used in Google's day 2026-12-12 (Pacific).",
+      "Indexing API: sent 2."
     ]
   },
   "push": {
-    "at": "2026-12-12T12:43:44.376Z",
+    "at": "2026-12-12T13:25:03.577Z",
     "ok": true,
-    "sent": 28,
+    "sent": 14,
     "log": [
-      "push-notify: 28 sent\n  job sainik-school-tilaiya-tgt-hindi-walkin-2026 en ['s-jharkhand' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job sainik-school-tilaiya-tgt-hindi-walkin-2026 hi ['s-jharkhand' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  follow o-psssb psss"
+      "push-notify: 14 sent\n  follow o-rrb rrb-ntpc-undergraduate-application-status-2026-check-accepted-or-rejec en: ok\n  follow o-rrb rrb-ntpc-undergraduate-application-status-2026-check-accepted-or-rejec hi: ok\n  follow o-rrb rrb-ntpc-graduate-level-mock-test-2026-updated-cbt-1-mock-test-link en: ok\n  f"
     ]
   },
   "gsc": {
