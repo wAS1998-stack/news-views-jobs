@@ -226,7 +226,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-12T15:27:25.093Z",
+    "at": "2026-12-12T18:03:18.344Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -237,24 +237,25 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-12T15:27:27.608Z",
+    "at": "2026-12-12T18:03:19.598Z",
     "ok": true,
-    "submitted": 4,
+    "submitted": 2,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 30,
+    "usedToday": 32,
     "log": [
-      "Indexing API: 4 to send (4 updated, 0 deleted); 26/200 used in Google's day 2026-12-12 (Pacific).",
-      "Indexing API: sent 4."
+      "Indexing API: 2 to send (2 updated, 0 deleted); 30/200 used in Google's day 2026-12-12 (Pacific).",
+      "Indexing API: sent 2."
     ]
   },
   "push": {
-    "at": "2026-12-12T15:27:56.427Z",
+    "at": "2026-12-12T18:03:27.958Z",
     "ok": true,
-    "sent": 74,
+    "sent": 0,
+    "quiet": true,
     "log": [
-      "push-notify: 74 sent\n  job maa-manikeshwari-university-walkin-assistant-professor-2026 en ['s-odisha' in topics && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job maa-manikeshwari-university-walkin-assistant-professor-2026 hi ['s-odisha' in topics && 'q-post-graduate' in topics && 'l-hi' "
+      "push-notify: nothing new to send (quiet hours)."
     ]
   },
   "gsc": {

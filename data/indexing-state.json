@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-12",
   "tz": "PT",
-  "used": 30,
+  "used": 32,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -20808,5 +20808,13 @@
  "https://news-views.in/jobs/maa-manikeshwari-university-walkin-assistant-professor-2026/": {
   "sentAt": "2026-12-12T15:27:27.484Z",
   "hash": "dd192fc3c77b"
+ },
+ "https://news-views.in/jobs/iiit-pune-npdf-senior-research-fellow-2026/": {
+  "sentAt": "2026-12-12T18:03:19.212Z",
+  "hash": "96c9b2cc5cfe"
+ },
+ "https://news-views.in/jobs/iit-mandi-senior-research-fellow-2026/": {
+  "sentAt": "2026-12-12T18:03:19.474Z",
+  "hash": "22b16d5a6434"
  }
 }
