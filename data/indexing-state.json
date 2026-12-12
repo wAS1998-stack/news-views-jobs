@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-12",
   "tz": "PT",
-  "used": 34,
+  "used": 35,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -20824,5 +20824,9 @@
  "https://news-views.in/jobs/iit-mandi-assistant-professor-2026/": {
   "sentAt": "2026-12-12T18:46:22.000Z",
   "hash": "cd92d6b5309f"
+ },
+ "https://news-views.in/jobs/mnnit-allahabad-junior-research-assistant-2026/": {
+  "sentAt": "2026-12-12T20:46:24.143Z",
+  "hash": "d563e310b89e"
  }
 }
