@@ -1,8 +1,8 @@
 {
  "_day": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "tz": "PT",
-  "used": 190,
+  "used": 9,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -20688,5 +20688,41 @@
  "https://news-views.in/jobs/ucms-senior-resident-senior-demonstrator-2026/": {
   "sentAt": "2026-12-12T07:34:48.215Z",
   "hash": "9d9673044108"
+ },
+ "https://news-views.in/jobs/aiims-delhi-project-research-scientist-i-2026/": {
+  "sentAt": "2026-12-12T08:12:55.432Z",
+  "hash": "74f4dd01b7ed"
+ },
+ "https://news-views.in/jobs/aiims-new-delhi-project-technical-support-advt-1-1805-2026/": {
+  "sentAt": "2026-12-12T08:12:55.690Z",
+  "hash": "675704acb5ec"
+ },
+ "https://news-views.in/jobs/amu-assistant-professor-economics-2026/": {
+  "sentAt": "2026-12-12T08:12:55.952Z",
+  "hash": "45fa84ac9ebe"
+ },
+ "https://news-views.in/jobs/ansi-junior-administrative-officer-2026/": {
+  "sentAt": "2026-12-12T08:12:56.162Z",
+  "hash": "b3470902dadf"
+ },
+ "https://news-views.in/jobs/dgms-young-professional-legal-2026/": {
+  "sentAt": "2026-12-12T08:12:56.364Z",
+  "hash": "cac57147e282"
+ },
+ "https://news-views.in/jobs/si-met-associate-professor-2026/": {
+  "sentAt": "2026-12-12T08:12:56.549Z",
+  "hash": "46ed9dd9e530"
+ },
+ "https://news-views.in/jobs/si-met-associate-professor-nursing-2026/": {
+  "sentAt": "2026-12-12T08:12:56.795Z",
+  "hash": "215025a58166"
+ },
+ "https://news-views.in/jobs/svbp-hospital-senior-resident-walkin-2026/": {
+  "sentAt": "2026-12-12T08:12:56.976Z",
+  "hash": "8cb5e2b51bff"
+ },
+ "https://news-views.in/jobs/vellore-district-case-worker-2026/": {
+  "sentAt": "2026-12-12T08:12:57.157Z",
+  "hash": "16a780cf97b6"
  }
 }
