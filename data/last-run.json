@@ -211,7 +211,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-12T10:12:46.764Z",
+    "at": "2026-12-12T12:43:00.372Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -222,24 +222,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-12T10:12:48.209Z",
+    "at": "2026-12-12T12:43:04.405Z",
     "ok": true,
-    "submitted": 3,
+    "submitted": 12,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 12,
+    "usedToday": 24,
     "log": [
-      "Indexing API: 3 to send (3 updated, 0 deleted); 9/200 used in Google's day 2026-12-12 (Pacific).",
-      "Indexing API: sent 3."
+      "Indexing API: 12 to send (12 updated, 0 deleted); 12/200 used in Google's day 2026-12-12 (Pacific).",
+      "Indexing API: sent 12."
     ]
   },
   "push": {
-    "at": "2026-12-12T10:13:02.006Z",
+    "at": "2026-12-12T12:43:44.376Z",
     "ok": true,
-    "sent": 8,
+    "sent": 28,
     "log": [
-      "push-notify: 8 sent\n  job hbch-rc-punjab-medical-officer-walkin-2026 en ['s-punjab' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job hbch-rc-punjab-medical-officer-walkin-2026 hi ['s-punjab' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  follow o-hbch-rc-punjab hbch"
+      "push-notify: 28 sent\n  job sainik-school-tilaiya-tgt-hindi-walkin-2026 en ['s-jharkhand' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job sainik-school-tilaiya-tgt-hindi-walkin-2026 hi ['s-jharkhand' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  follow o-psssb psss"
     ]
   },
   "gsc": {

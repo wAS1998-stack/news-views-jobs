@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-12",
   "tz": "PT",
-  "used": 12,
+  "used": 24,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -20736,5 +20736,53 @@
  "https://news-views.in/jobs/rnsb-office-assistant-trainee-2026/": {
   "sentAt": "2026-12-12T10:12:48.085Z",
   "hash": "a4fc2e3fdc68"
+ },
+ "https://news-views.in/jobs/aiims-kalyani-mts-laboratory-technician-more-2026/": {
+  "sentAt": "2026-12-12T12:43:01.546Z",
+  "hash": "106ded69ad60"
+ },
+ "https://news-views.in/jobs/cdpo-basohli-anganwadi-worker-anganwadi-helper-2026/": {
+  "sentAt": "2026-12-12T12:43:01.876Z",
+  "hash": "10238f1db6b3"
+ },
+ "https://news-views.in/jobs/cuk-junior-engineer-2026/": {
+  "sentAt": "2026-12-12T12:43:02.143Z",
+  "hash": "0440db18321f"
+ },
+ "https://news-views.in/jobs/district-court-ernakulam-office-attendant-peon-2026/": {
+  "sentAt": "2026-12-12T12:43:02.378Z",
+  "hash": "c96a0efde223"
+ },
+ "https://news-views.in/jobs/gail-walkin-medical-officer-medical-consultant-2026/": {
+  "sentAt": "2026-12-12T12:43:02.655Z",
+  "hash": "d78e50d3ee7c"
+ },
+ "https://news-views.in/jobs/iiitdm-jabalpur-project-assistant-me-2026/": {
+  "sentAt": "2026-12-12T12:43:02.872Z",
+  "hash": "b571ea29583e"
+ },
+ "https://news-views.in/jobs/iti-budgam-guest-faculty-2026/": {
+  "sentAt": "2026-12-12T12:43:03.134Z",
+  "hash": "aaeb2e700187"
+ },
+ "https://news-views.in/jobs/nims-system-administrator-2026/": {
+  "sentAt": "2026-12-12T12:43:03.383Z",
+  "hash": "2b5cc17b1750"
+ },
+ "https://news-views.in/jobs/niper-hyderabad-assistant-registrar-more-2026/": {
+  "sentAt": "2026-12-12T12:43:03.599Z",
+  "hash": "510a653589b9"
+ },
+ "https://news-views.in/jobs/sainik-school-tilaiya-tgt-hindi-walkin-2026/": {
+  "sentAt": "2026-12-12T12:43:03.799Z",
+  "hash": "a4ee15a5cd94"
+ },
+ "https://news-views.in/jobs/tmc-application-support-engineer-2026/": {
+  "sentAt": "2026-12-12T12:43:04.082Z",
+  "hash": "dfe5d5020758"
+ },
+ "https://news-views.in/jobs/tmc-hbch-varanasi-senior-resident-fellowship-2026/": {
+  "sentAt": "2026-12-12T12:43:04.280Z",
+  "hash": "c3630624ab14"
  }
 }
