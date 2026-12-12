@@ -217,7 +217,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-12T00:50:06.508Z",
+    "at": "2026-12-12T02:50:11.737Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -228,25 +228,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-12T00:50:08.422Z",
+    "at": "2026-12-12T02:50:13.177Z",
     "ok": true,
-    "submitted": 4,
+    "submitted": 2,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 170,
+    "usedToday": 172,
     "log": [
-      "Indexing API: 4 to send (4 updated, 0 deleted); 166/200 used in Google's day 2026-12-11 (Pacific).",
-      "Indexing API: sent 4."
+      "Indexing API: 2 to send (2 updated, 0 deleted); 170/200 used in Google's day 2026-12-11 (Pacific).",
+      "Indexing API: sent 2."
     ]
   },
   "push": {
-    "at": "2026-12-12T00:50:31.431Z",
+    "at": "2026-12-12T02:51:00.728Z",
     "ok": true,
-    "sent": 0,
-    "quiet": true,
+    "sent": 176,
     "log": [
-      "push-notify: nothing new to send (quiet hours)."
+      "push-notify: 176 sent\n  job lhmc-junior-senior-resident-2026 en [('s-delhi' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job lhmc-junior-senior-resident-2026 hi [('s-delhi' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  jo"
     ]
   },
   "gsc": {

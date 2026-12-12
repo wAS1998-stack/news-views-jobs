@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-11",
   "tz": "PT",
-  "used": 170,
+  "used": 172,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -20608,5 +20608,13 @@
  "https://news-views.in/jobs/upsrlm-retainer-consultant-2026/": {
   "sentAt": "2026-12-12T00:50:08.297Z",
   "hash": "430e5fd43023"
+ },
+ "https://news-views.in/jobs/icgeb-programme-assistant-2026/": {
+  "sentAt": "2026-12-12T02:50:12.572Z",
+  "hash": "347d60187f5f"
+ },
+ "https://news-views.in/jobs/icgeb-programme-specialist-2026/": {
+  "sentAt": "2026-12-12T02:50:13.053Z",
+  "hash": "97fc38c5d37a"
  }
 }
