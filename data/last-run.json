@@ -214,7 +214,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-12T08:12:54.352Z",
+    "at": "2026-12-12T10:12:46.764Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -225,24 +225,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-12T08:12:57.283Z",
+    "at": "2026-12-12T10:12:48.209Z",
     "ok": true,
-    "submitted": 9,
+    "submitted": 3,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 9,
+    "usedToday": 12,
     "log": [
-      "Indexing API: 9 to send (9 updated, 0 deleted); 0/200 used in Google's day 2026-12-12 (Pacific).",
-      "Indexing API: sent 9."
+      "Indexing API: 3 to send (3 updated, 0 deleted); 9/200 used in Google's day 2026-12-12 (Pacific).",
+      "Indexing API: sent 3."
     ]
   },
   "push": {
-    "at": "2026-12-12T08:13:45.409Z",
+    "at": "2026-12-12T10:13:02.006Z",
     "ok": true,
-    "sent": 40,
+    "sent": 8,
     "log": [
-      "push-notify: 40 sent\n  job dgms-young-professional-legal-2026 en ['s-jharkhand' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job dgms-young-professional-legal-2026 hi ['s-jharkhand' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  follow o-cgssb cgssb-forest-guard-exa"
+      "push-notify: 8 sent\n  job hbch-rc-punjab-medical-officer-walkin-2026 en ['s-punjab' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job hbch-rc-punjab-medical-officer-walkin-2026 hi ['s-punjab' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  follow o-hbch-rc-punjab hbch"
     ]
   },
   "gsc": {

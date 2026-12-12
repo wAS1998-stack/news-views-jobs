@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-12",
   "tz": "PT",
-  "used": 9,
+  "used": 12,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -20724,5 +20724,17 @@
  "https://news-views.in/jobs/vellore-district-case-worker-2026/": {
   "sentAt": "2026-12-12T08:12:57.157Z",
   "hash": "16a780cf97b6"
+ },
+ "https://news-views.in/jobs/aiims-bhopal-project-research-scientist-ii-2026/": {
+  "sentAt": "2026-12-12T10:12:47.610Z",
+  "hash": "94a2e673999a"
+ },
+ "https://news-views.in/jobs/hbch-rc-punjab-medical-officer-walkin-2026/": {
+  "sentAt": "2026-12-12T10:12:47.862Z",
+  "hash": "c6811ec20f03"
+ },
+ "https://news-views.in/jobs/rnsb-office-assistant-trainee-2026/": {
+  "sentAt": "2026-12-12T10:12:48.085Z",
+  "hash": "a4fc2e3fdc68"
  }
 }
