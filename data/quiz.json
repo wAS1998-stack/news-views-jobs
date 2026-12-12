@@ -1,5 +1,123 @@
 [
   {
+    "id": "current-affairs-quiz-2026-12-12",
+    "date": "2026-12-12",
+    "digest_id": "current-affairs-2026-12-12",
+    "title": "Current Affairs Quiz 12 December 2026",
+    "questions": [
+      {
+        "q": "Who inaugurated the Khelo India Youth Games 2026?",
+        "options": [
+          "A) Rajesh Kumar Singh",
+          "B) Amit Shah",
+          "D) National Human Rights Commission",
+          "C) Narendra Modi"
+        ],
+        "answer": 3,
+        "why": "The article states that Prime Minister Narendra Modi inaugurated the Khelo India Youth Games 2026."
+      },
+      {
+        "q": "What initiative aims to foster sports culture among youth?",
+        "options": [
+          "A) Defense Secretary's Quiz",
+          "B) Khelo India Youth Games",
+          "C) Jodhpur Skill Festival",
+          "D) Pollution Control Review"
+        ],
+        "answer": 1,
+        "why": "The Khelo India Youth Games initiative is specifically aimed at fostering sports culture among youth."
+      },
+      {
+        "q": "What was reviewed by the Central Industrial Security Force in Ghaziabad and Hapur?",
+        "options": [
+          "A) Drug Trafficking Measures",
+          "B) Pollution Control Implementation",
+          "C) National Security Strategies",
+          "D) Youth Job Opportunities"
+        ],
+        "answer": 1,
+        "why": "The article notes that the CISF reviewed the implementation of the Winter Action Plan, focusing on pollution control."
+      },
+      {
+        "q": "Who participated in the All India DAD Quiz Competition 2026?",
+        "options": [
+          "C) Rajesh Kumar Singh",
+          "B) Amit Shah",
+          "A) Narendra Modi",
+          "D) Jodhpur Skill Festival Organizers"
+        ],
+        "answer": 0,
+        "why": "The article mentions that Defense Secretary Rajesh Kumar Singh participated in the All India DAD Quiz Competition."
+      },
+      {
+        "q": "What action was taken by the Directorate of Revenue Intelligence in the Northeast?",
+        "options": [
+          "A) Job Opportunities Creation",
+          "D) School Safety Review",
+          "C) Sports Promotion",
+          "B) Narcotics Seizures"
+        ],
+        "answer": 3,
+        "why": "The DRI seized over 22 kilograms of narcotics, as highlighted in the article."
+      },
+      {
+        "q": "What significant event is related to job creation in Jodhpur?",
+        "options": [
+          "A) Khelo India Youth Games",
+          "B) Jodhpur Skill Festival",
+          "C) Challenge for Drug Traffickers",
+          "D) National Human Rights Meeting"
+        ],
+        "answer": 1,
+        "why": "The Jodhpur Skill Festival is set to provide over 5,000 job opportunities to youth."
+      },
+      {
+        "q": "What did the National Human Rights Commission take cognizance of?",
+        "options": [
+          "A) Sports Injury Cases",
+          "B) Skills Development",
+          "D) Defense Quizzes",
+          "C) Deaths of Two Students"
+        ],
+        "answer": 3,
+        "why": "The NHRC took suo moto cognizance of the suspicious deaths of two students in Odisha."
+      },
+      {
+        "q": "What does the government’s stance on drug cartels signify?",
+        "options": [
+          "B) Aggressive Anti-Drug Measures",
+          "A) Increased Sports Event Funding",
+          "C) Economic Growth Initiatives",
+          "D) Enhanced Education Policies"
+        ],
+        "answer": 0,
+        "why": "Amit Shah's statement highlights the government's aggressive stance against drug trafficking."
+      },
+      {
+        "q": "What event showcased innovations developed by Indian Army soldiers?",
+        "options": [
+          "C) Inno-Yoddha 2026-27",
+          "B) Khelo India Youth Games",
+          "A) Jodhpur Skill Festival",
+          "D) Defense Secretary Quiz"
+        ],
+        "answer": 0,
+        "why": "The article highlights the innovations showcased during the 'Inno-Yoddha 2026-27' event."
+      },
+      {
+        "q": "Which ministry is associated with the review of drug trafficking measures?",
+        "options": [
+          "A) Ministry of Sports",
+          "C) Ministry of Human Rights",
+          "B) Ministry of Home and Cooperation",
+          "D) Ministry of Defense"
+        ],
+        "answer": 2,
+        "why": "Amit Shah, as the Union Home and Cooperation Minister, addressed issues related to drug cartels."
+      }
+    ]
+  },
+  {
     "id": "current-affairs-quiz-2026-12-11",
     "date": "2026-12-11",
     "digest_id": "current-affairs-2026-12-11",
