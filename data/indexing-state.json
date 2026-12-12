@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-12",
   "tz": "PT",
-  "used": 32,
+  "used": 34,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -20816,5 +20816,13 @@
  "https://news-views.in/jobs/iit-mandi-senior-research-fellow-2026/": {
   "sentAt": "2026-12-12T18:03:19.474Z",
   "hash": "22b16d5a6434"
+ },
+ "https://news-views.in/jobs/bau-sabour-young-professional-i-2026/": {
+  "sentAt": "2026-12-12T18:46:21.779Z",
+  "hash": "b6c39668c204"
+ },
+ "https://news-views.in/jobs/iit-mandi-assistant-professor-2026/": {
+  "sentAt": "2026-12-12T18:46:22.000Z",
+  "hash": "cd92d6b5309f"
  }
 }
