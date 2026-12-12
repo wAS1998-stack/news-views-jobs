@@ -209,7 +209,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-12T05:31:13.654Z",
+    "at": "2026-12-12T07:34:45.028Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -220,24 +220,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-12T05:31:16.276Z",
+    "at": "2026-12-12T07:34:48.339Z",
     "ok": true,
-    "submitted": 7,
+    "submitted": 11,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 179,
+    "usedToday": 190,
     "log": [
-      "Indexing API: 7 to send (7 updated, 0 deleted); 172/200 used in Google's day 2026-12-11 (Pacific).",
-      "Indexing API: sent 7."
+      "Indexing API: 11 to send (11 updated, 0 deleted); 179/200 used in Google's day 2026-12-11 (Pacific).",
+      "Indexing API: sent 11."
     ]
   },
   "push": {
-    "at": "2026-12-12T05:32:16.741Z",
+    "at": "2026-12-12T07:35:45.926Z",
     "ok": true,
-    "sent": 150,
+    "sent": 64,
     "log": [
-      "push-notify: 150 sent\n  job ihbas-faculty-professor-associate-professor-more-2026 en [('s-delhi' in topics || 's-any' in topics) && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job ihbas-faculty-professor-associate-professor-more-2026 hi [('s-delhi' in topics || 's-any' in topics) && 'q-po"
+      "push-notify: 64 sent\n  job isi-apprentice-administrative-services-apprentice-2026 en ['s-central' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job isi-apprentice-administrative-services-apprentice-2026 hi ['s-central' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  j"
     ]
   },
   "gsc": {

@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-11",
   "tz": "PT",
-  "used": 179,
+  "used": 190,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -20644,5 +20644,49 @@
  "https://news-views.in/jobs/tifr-hyderabad-project-clerk-engineer-scientific-2026/": {
   "sentAt": "2026-12-12T05:31:16.150Z",
   "hash": "aa2981b79ed5"
+ },
+ "https://news-views.in/jobs/aiims-nagpur-faculty-professor-associate-professor-2026/": {
+  "sentAt": "2026-12-12T07:34:45.903Z",
+  "hash": "09c48ff27aa5"
+ },
+ "https://news-views.in/jobs/asmc-bahraich-senior-resident-2026/": {
+  "sentAt": "2026-12-12T07:34:46.153Z",
+  "hash": "37555d37f0a7"
+ },
+ "https://news-views.in/jobs/hyderabad-university-guest-faculty-2026/": {
+  "sentAt": "2026-12-12T07:34:46.366Z",
+  "hash": "082790e9734c"
+ },
+ "https://news-views.in/jobs/iim-mumbai-doctoral-fellow-2026/": {
+  "sentAt": "2026-12-12T07:34:46.616Z",
+  "hash": "8468e4058b1c"
+ },
+ "https://news-views.in/jobs/iim-mumbai-facility-administrator-2026/": {
+  "sentAt": "2026-12-12T07:34:46.878Z",
+  "hash": "beb06305beb5"
+ },
+ "https://news-views.in/jobs/iit-bhu-jrf-jrf-srf-more-2026/": {
+  "sentAt": "2026-12-12T07:34:47.130Z",
+  "hash": "2355544ff46d"
+ },
+ "https://news-views.in/jobs/isi-apprentice-administrative-services-apprentice-2026/": {
+  "sentAt": "2026-12-12T07:34:47.330Z",
+  "hash": "8f5599864eca"
+ },
+ "https://news-views.in/jobs/nielit-delhi-system-analyst-programmer-more-2026/": {
+  "sentAt": "2026-12-12T07:34:47.530Z",
+  "hash": "b012fe64c1bf"
+ },
+ "https://news-views.in/jobs/niper-guwahati-director-2026/": {
+  "sentAt": "2026-12-12T07:34:47.766Z",
+  "hash": "a71dd81df1a6"
+ },
+ "https://news-views.in/jobs/rml-hospital-assistant-professor-assistant-professor-2026/": {
+  "sentAt": "2026-12-12T07:34:47.980Z",
+  "hash": "2ecfb68c4b3d"
+ },
+ "https://news-views.in/jobs/ucms-senior-resident-senior-demonstrator-2026/": {
+  "sentAt": "2026-12-12T07:34:48.215Z",
+  "hash": "9d9673044108"
  }
 }
