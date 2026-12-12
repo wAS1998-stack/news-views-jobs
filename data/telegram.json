@@ -1,10 +1,10 @@
 {
- "at": "2026-12-11T06:02:55.762Z",
+ "at": "2026-12-12T06:41:58.339Z",
  "tokenLength": 10,
  "tokenLooksLike": "unexpected format",
  "chatLooksLike": "unexpected format",
  "checks": {
-  "raw": "HTTP 404 Not Found",
+  "raw": "error fetch failed",
   "trimmed": "HTTP 404 Not Found",
   "unquoted": "HTTP 404 Not Found",
   "noBotPrefix": "HTTP 404 Not Found",
