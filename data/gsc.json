@@ -1,20 +1,15 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "property": "https://news-views.in/",
  "range": [
-  "2026-11-12",
-  "2026-12-09"
+  "2026-11-13",
+  "2026-12-10"
  ],
  "totals": {
-  "clicks": 13,
-  "impressions": 652
+  "clicks": 11,
+  "impressions": 625
  },
  "daily": [
-  {
-   "date": "2026-11-12",
-   "clicks": 2,
-   "impressions": 32
-  },
   {
    "date": "2026-11-13",
    "clicks": 0,
@@ -149,19 +144,24 @@
    "date": "2026-12-09",
    "clicks": 0,
    "impressions": 12
+  },
+  {
+   "date": "2026-12-10",
+   "clicks": 0,
+   "impressions": 2
   }
  ],
  "home": {
   "page": "/",
   "clicks": 0,
-  "impressions": 27,
+  "impressions": 28,
   "ctr": 0,
-  "position": 14.4
+  "position": 13.9
  },
  "brand": {
   "range": [
-   "2026-09-11",
-   "2026-12-09"
+   "2026-09-12",
+   "2026-12-10"
   ],
   "rows": []
  },
@@ -195,20 +195,6 @@
    "position": 3.3
   },
   {
-   "page": "/jobs/iiser-berhampur-technical-assistant-2026/",
-   "clicks": 1,
-   "impressions": 4,
-   "ctr": 25,
-   "position": 4
-  },
-  {
-   "page": "/jobs/rajasthan-safai-karamchari-2026/",
-   "clicks": 1,
-   "impressions": 27,
-   "ctr": 3.7,
-   "position": 4.7
-  },
-  {
    "page": "/jobs/rltri-general-duty-medical-officer-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 1,
    "impressions": 23,
@@ -218,9 +204,9 @@
   {
    "page": "/",
    "clicks": 0,
-   "impressions": 27,
+   "impressions": 28,
    "ctr": 0,
-   "position": 14.4
+   "position": 13.9
   },
   {
    "page": "/guides/how-to-prepare-ssc-cgl/",
@@ -246,16 +232,16 @@
   {
    "page": "/jobs-without-exam/",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 1
+   "position": 4
   },
   {
    "page": "/jobs/",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 6,
    "ctr": 0,
-   "position": 15.2
+   "position": 13.2
   },
   {
    "page": "/jobs/aees-teacher-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
@@ -342,6 +328,13 @@
    "position": 3.2
   },
   {
+   "page": "/jobs/iiser-berhampur-technical-assistant-2026/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
    "page": "/jobs/iit-delhi-walkin-senior-project-engineer-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
    "impressions": 9,
@@ -349,16 +342,9 @@
    "position": 3.9
   },
   {
-   "page": "/jobs/iit-indore-senior-research-fellow-walkin-2026/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
-  },
-  {
    "page": "/jobs/iocl-trade-apprentice-technician-apprentice-more-2026/",
    "clicks": 0,
-   "impressions": 54,
+   "impressions": 38,
    "ctr": 0,
    "position": 4.8
   },
@@ -398,13 +384,6 @@
    "position": 80
   },
   {
-   "page": "/jobs/manipur-police-constable-si-other-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 2
-  },
-  {
    "page": "/jobs/mopsw-consultant-2026/",
    "clicks": 0,
    "impressions": 2,
@@ -442,7 +421,7 @@
   {
    "page": "/jobs/pgimer-senior-resident-walkin-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0,
    "position": 5
   },
@@ -454,9 +433,16 @@
    "position": 7
   },
   {
+   "page": "/jobs/rajasthan-safai-karamchari-2026/",
+   "clicks": 0,
+   "impressions": 19,
+   "ctr": 0,
+   "position": 5
+  },
+  {
    "page": "/jobs/rlda-joint-general-manager-manager-assistant-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 1,
    "ctr": 0,
    "position": 2
   },
@@ -484,7 +470,7 @@
   {
    "page": "/jobs/supreme-court-india-court-assistant-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
    "position": 6
   },
@@ -512,9 +498,23 @@
   {
    "page": "/latest/",
    "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "page": "/news/",
+   "clicks": 0,
+   "impressions": 10,
+   "ctr": 0,
+   "position": 4.2
+  },
+  {
+   "page": "/organization/icg/",
+   "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 1
+   "position": 69
   }
  ],
  "topQueries": [
@@ -610,13 +610,6 @@
    "position": 2
   },
   {
-   "query": "barauni refinery job",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 5
-  },
-  {
    "query": "barauni refinery job vacancy 2026",
    "clicks": 0,
    "impressions": 1,
@@ -626,16 +619,16 @@
   {
    "query": "barauni refinery vacancy",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 3,
    "ctr": 0,
-   "position": 4.2
+   "position": 4.3
   },
   {
    "query": "barauni refinery vacancy 2026",
    "clicks": 0,
-   "impressions": 14,
+   "impressions": 9,
    "ctr": 0,
-   "position": 5.3
+   "position": 5.2
   },
   {
    "query": "central government jobs in west bengal",
@@ -1177,13 +1170,6 @@
    "position": 4.5
   },
   {
-   "query": "manipur job vacancy 2026",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 2
-  },
-  {
    "query": "manipur police constable notification",
    "clicks": 0,
    "impressions": 1,
@@ -1213,6 +1199,20 @@
   },
   {
    "query": "new vacancy 2026",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "query": "new vacancy in jharkhand 2026",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "query": "new vacancy in west bengal government",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
@@ -1262,24 +1262,19 @@
   {
    "page": "/jobs/iocl-trade-apprentice-technician-apprentice-more-2026/",
    "clicks": 0,
-   "impressions": 54,
+   "impressions": 38,
    "ctr": 0,
    "position": 4.8,
    "queries": [
     {
      "q": "barauni refinery vacancy 2026",
-     "impressions": 14,
-     "position": 5.3
+     "impressions": 9,
+     "position": 5.2
     },
     {
      "q": "barauni refinery vacancy",
-     "impressions": 5,
-     "position": 4.2
-    },
-    {
-     "q": "barauni refinery job",
-     "impressions": 1,
-     "position": 5
+     "impressions": 3,
+     "position": 4.3
     },
     {
      "q": "barauni refinery job vacancy 2026",
@@ -1305,6 +1300,25 @@
      "q": "iocl diploma recruitment 2026",
      "impressions": 1,
      "position": 6
+    },
+    {
+     "q": "iocl recruitment 2026 without exam",
+     "impressions": 1,
+     "position": 7
+    }
+   ]
+  },
+  {
+   "page": "/",
+   "clicks": 0,
+   "impressions": 28,
+   "ctr": 0,
+   "position": 13.9,
+   "queries": [
+    {
+     "q": "chb clerk previous year cut off",
+     "impressions": 1,
+     "position": 91
     }
    ]
   },
@@ -1349,10 +1363,10 @@
   },
   {
    "page": "/jobs/rajasthan-safai-karamchari-2026/",
-   "clicks": 1,
-   "impressions": 27,
-   "ctr": 3.7,
-   "position": 4.7,
+   "clicks": 0,
+   "impressions": 19,
+   "ctr": 0,
+   "position": 5,
    "queries": [
     {
      "q": "राजस्थान सफाई कर्मचारी भर्ती 2026",
@@ -1361,8 +1375,8 @@
     },
     {
      "q": "सफाई कर्मचारी भर्ती राजस्थान",
-     "impressions": 4,
-     "position": 6.8
+     "impressions": 3,
+     "position": 6.3
     },
     {
      "q": "lsg rajasthan recruitment",
@@ -1373,25 +1387,6 @@
      "q": "राजस्थान सफाई कर्मचारी भर्ती 2026 form date",
      "impressions": 1,
      "position": 5
-    },
-    {
-     "q": "राजस्थान सफाई कर्मचारी भर्ती 2026 last date",
-     "impressions": 1,
-     "position": 9
-    }
-   ]
-  },
-  {
-   "page": "/",
-   "clicks": 0,
-   "impressions": 27,
-   "ctr": 0,
-   "position": 14.4,
-   "queries": [
-    {
-     "q": "chb clerk previous year cut off",
-     "impressions": 1,
-     "position": 91
     }
    ]
   },
@@ -1411,13 +1406,6 @@
    "impressions": 53,
    "ctr": 0,
    "position": 3.2
-  },
-  {
-   "page": "/jobs/iocl-trade-apprentice-technician-apprentice-more-2026/",
-   "clicks": 0,
-   "impressions": 54,
-   "ctr": 0,
-   "position": 4.8
   },
   {
    "page": "/jobs/niepmd-ear-mould-technician-assistant-professor-2026/",
