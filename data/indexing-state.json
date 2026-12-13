@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-13",
   "tz": "PT",
-  "used": 5,
+  "used": 6,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -20852,5 +20852,9 @@
  "https://news-views.in/jobs/nit-durgapur-senior-research-fellow-2026/": {
   "sentAt": "2026-12-13T10:26:12.665Z",
   "hash": "d7db63c9a904"
+ },
+ "https://news-views.in/jobs/rims-imphal-research-scientist-lab-technician-2026/": {
+  "sentAt": "2026-12-13T12:28:56.632Z",
+  "hash": "298f789ade13"
  }
 }
