@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-13",
   "tz": "PT",
-  "used": 6,
+  "used": 10,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -20856,5 +20856,21 @@
  "https://news-views.in/jobs/rims-imphal-research-scientist-lab-technician-2026/": {
   "sentAt": "2026-12-13T12:28:56.632Z",
   "hash": "298f789ade13"
+ },
+ "https://news-views.in/jobs/sanskrit-mahavidyalaya-rampur-principal-2026/": {
+  "sentAt": "2026-12-13T14:30:08.639Z",
+  "hash": "a3c85cca21fd"
+ },
+ "https://news-views.in/jobs/shri-sangved-adarsh-sanskrit-mahavidyalaya-assistant-2026/": {
+  "sentAt": "2026-12-13T14:30:08.858Z",
+  "hash": "bfa78db24347"
+ },
+ "https://news-views.in/jobs/ssvv-guest-lecturer-walkin-2026/": {
+  "sentAt": "2026-12-13T14:30:09.087Z",
+  "hash": "55edcff05ca1"
+ },
+ "https://news-views.in/jobs/uhf-project-assistant-office-assistant-deo-2026/": {
+  "sentAt": "2026-12-13T14:30:09.299Z",
+  "hash": "f55ba314f8c4"
  }
 }
