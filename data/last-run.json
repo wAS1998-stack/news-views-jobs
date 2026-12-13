@@ -167,7 +167,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-13T04:24:54.057Z",
+    "at": "2026-12-13T06:23:28.767Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -178,24 +178,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-13T04:24:55.191Z",
+    "at": "2026-12-13T06:23:29.489Z",
     "ok": true,
-    "submitted": 1,
-    "failed": 0,
-    "limited": false,
-    "kept": 4,
+    "submitted": 0,
+    "budgetLeft": 164,
     "usedToday": 36,
+    "kept": 4,
+    "quotaDay": "2026-12-12",
     "log": [
-      "Indexing API: 1 to send (1 updated, 0 deleted); 35/200 used in Google's day 2026-12-12 (Pacific).",
-      "Indexing API: sent 1."
+      "Indexing API: 0 to send (0 updated, 0 deleted); 36/200 used in Google's day 2026-12-12 (Pacific)."
     ]
   },
   "push": {
-    "at": "2026-12-13T04:25:08.421Z",
+    "at": "2026-12-13T06:23:30.655Z",
     "ok": true,
-    "sent": 38,
+    "sent": 0,
+    "quiet": false,
     "log": [
-      "push-notify: 38 sent\n  job ucms-senior-resident-senior-demonstrator-2026 en [('s-delhi' in topics || 's-any' in topics) && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job ucms-senior-resident-senior-demonstrator-2026 en [('s-delhi' in topics || 's-any' in topics) && 'q-engineering-diploma"
+      "push-notify: nothing new to send."
     ]
   },
   "enrich": {
