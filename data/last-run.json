@@ -167,7 +167,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-13T02:06:38.556Z",
+    "at": "2026-12-13T04:24:54.057Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -178,23 +178,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-13T02:06:39.270Z",
+    "at": "2026-12-13T04:24:55.191Z",
     "ok": true,
-    "submitted": 0,
-    "budgetLeft": 165,
-    "usedToday": 35,
+    "submitted": 1,
+    "failed": 0,
+    "limited": false,
     "kept": 4,
-    "quotaDay": "2026-12-12",
+    "usedToday": 36,
     "log": [
-      "Indexing API: 0 to send (0 updated, 0 deleted); 35/200 used in Google's day 2026-12-12 (Pacific)."
+      "Indexing API: 1 to send (1 updated, 0 deleted); 35/200 used in Google's day 2026-12-12 (Pacific).",
+      "Indexing API: sent 1."
     ]
   },
   "push": {
-    "at": "2026-12-13T02:07:07.617Z",
+    "at": "2026-12-13T04:25:08.421Z",
     "ok": true,
-    "sent": 90,
+    "sent": 38,
     "log": [
-      "push-notify: 90 sent\n  job aiims-nagpur-faculty-professor-associate-professor-2026 en [('s-maharashtra' in topics || 's-any' in topics) && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job aiims-nagpur-faculty-professor-associate-professor-2026 hi [('s-maharashtra' in topics || 's-any' in t"
+      "push-notify: 38 sent\n  job ucms-senior-resident-senior-demonstrator-2026 en [('s-delhi' in topics || 's-any' in topics) && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job ucms-senior-resident-senior-demonstrator-2026 en [('s-delhi' in topics || 's-any' in topics) && 'q-engineering-diploma"
     ]
   },
   "enrich": {

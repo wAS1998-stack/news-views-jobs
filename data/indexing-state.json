@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-12",
   "tz": "PT",
-  "used": 35,
+  "used": 36,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -20828,5 +20828,9 @@
  "https://news-views.in/jobs/mnnit-allahabad-junior-research-assistant-2026/": {
   "sentAt": "2026-12-12T20:46:24.143Z",
   "hash": "d563e310b89e"
+ },
+ "https://news-views.in/jobs/upsc-advertisement-no-assistant-legislative-counsel-2026/": {
+  "sentAt": "2026-12-13T04:24:55.066Z",
+  "hash": "e9aa97115298"
  }
 }
