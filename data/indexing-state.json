@@ -1,8 +1,8 @@
 {
  "_day": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "tz": "PT",
-  "used": 36,
+  "used": 2,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -20832,5 +20832,13 @@
  "https://news-views.in/jobs/upsc-advertisement-no-assistant-legislative-counsel-2026/": {
   "sentAt": "2026-12-13T04:24:55.066Z",
   "hash": "e9aa97115298"
+ },
+ "https://news-views.in/jobs/chengalpattu-dhs-deo-lab-technician-more-2026/": {
+  "sentAt": "2026-12-13T08:27:56.301Z",
+  "hash": "313241ec0d91"
+ },
+ "https://news-views.in/jobs/mandi-samiti-sakti-assistant-grade-3-2026/": {
+  "sentAt": "2026-12-13T08:27:56.512Z",
+  "hash": "55314fef6090"
  }
 }

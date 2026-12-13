@@ -167,7 +167,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-13T06:23:28.767Z",
+    "at": "2026-12-13T08:27:55.547Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -178,24 +178,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-13T06:23:29.489Z",
+    "at": "2026-12-13T08:27:56.635Z",
     "ok": true,
-    "submitted": 0,
-    "budgetLeft": 164,
-    "usedToday": 36,
+    "submitted": 2,
+    "failed": 0,
+    "limited": false,
     "kept": 4,
-    "quotaDay": "2026-12-12",
+    "usedToday": 2,
     "log": [
-      "Indexing API: 0 to send (0 updated, 0 deleted); 36/200 used in Google's day 2026-12-12 (Pacific)."
+      "Indexing API: 2 to send (2 updated, 0 deleted); 0/200 used in Google's day 2026-12-13 (Pacific).",
+      "Indexing API: sent 2."
     ]
   },
   "push": {
-    "at": "2026-12-13T06:23:30.655Z",
+    "at": "2026-12-13T08:28:08.386Z",
     "ok": true,
-    "sent": 0,
-    "quiet": false,
+    "sent": 14,
     "log": [
-      "push-notify: nothing new to send."
+      "push-notify: 14 sent\n  job chengalpattu-dhs-deo-lab-technician-more-2026 en ['s-tamil-nadu' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job chengalpattu-dhs-deo-lab-technician-more-2026 hi ['s-tamil-nadu' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job mandi-sam"
     ]
   },
   "enrich": {
