@@ -167,7 +167,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-13T08:27:55.547Z",
+    "at": "2026-12-13T10:26:11.094Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -178,24 +178,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-13T08:27:56.635Z",
+    "at": "2026-12-13T10:26:12.791Z",
     "ok": true,
-    "submitted": 2,
+    "submitted": 3,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 2,
+    "usedToday": 5,
     "log": [
-      "Indexing API: 2 to send (2 updated, 0 deleted); 0/200 used in Google's day 2026-12-13 (Pacific).",
-      "Indexing API: sent 2."
+      "Indexing API: 3 to send (3 updated, 0 deleted); 2/200 used in Google's day 2026-12-13 (Pacific).",
+      "Indexing API: sent 3."
     ]
   },
   "push": {
-    "at": "2026-12-13T08:28:08.386Z",
+    "at": "2026-12-13T10:26:27.877Z",
     "ok": true,
-    "sent": 14,
+    "sent": 10,
     "log": [
-      "push-notify: 14 sent\n  job chengalpattu-dhs-deo-lab-technician-more-2026 en ['s-tamil-nadu' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job chengalpattu-dhs-deo-lab-technician-more-2026 hi ['s-tamil-nadu' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job mandi-sam"
+      "push-notify: 10 sent\n  job iit-gandhinagar-program-associate-assistant-2026 en ['s-gujarat' in topics && 'q-10th-pass' in topics && 'l-en' in topics]: ok\n  job iit-gandhinagar-program-associate-assistant-2026 hi ['s-gujarat' in topics && 'q-10th-pass' in topics && 'l-hi' in topics]: ok\n  job nit-dur"
     ]
   },
   "enrich": {

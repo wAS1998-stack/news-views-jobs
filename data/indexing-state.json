@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-13",
   "tz": "PT",
-  "used": 2,
+  "used": 5,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -20840,5 +20840,17 @@
  "https://news-views.in/jobs/mandi-samiti-sakti-assistant-grade-3-2026/": {
   "sentAt": "2026-12-13T08:27:56.512Z",
   "hash": "55314fef6090"
+ },
+ "https://news-views.in/jobs/drsc-karimnagar-district-road-safety-coordinator-2026/": {
+  "sentAt": "2026-12-13T10:26:12.208Z",
+  "hash": "2b48cfba9aa8"
+ },
+ "https://news-views.in/jobs/iit-gandhinagar-program-associate-assistant-2026/": {
+  "sentAt": "2026-12-13T10:26:12.416Z",
+  "hash": "2bfd011aaa32"
+ },
+ "https://news-views.in/jobs/nit-durgapur-senior-research-fellow-2026/": {
+  "sentAt": "2026-12-13T10:26:12.665Z",
+  "hash": "d7db63c9a904"
  }
 }
