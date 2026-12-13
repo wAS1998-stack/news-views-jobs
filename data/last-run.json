@@ -167,7 +167,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-12T23:29:01.087Z",
+    "at": "2026-12-13T02:06:38.556Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -178,7 +178,7 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-12T23:29:01.839Z",
+    "at": "2026-12-13T02:06:39.270Z",
     "ok": true,
     "submitted": 0,
     "budgetLeft": 165,
@@ -190,12 +190,11 @@
     ]
   },
   "push": {
-    "at": "2026-12-12T23:29:03.123Z",
+    "at": "2026-12-13T02:07:07.617Z",
     "ok": true,
-    "sent": 0,
-    "quiet": true,
+    "sent": 90,
     "log": [
-      "push-notify: nothing new to send (quiet hours)."
+      "push-notify: 90 sent\n  job aiims-nagpur-faculty-professor-associate-professor-2026 en [('s-maharashtra' in topics || 's-any' in topics) && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job aiims-nagpur-faculty-professor-associate-professor-2026 hi [('s-maharashtra' in topics || 's-any' in t"
     ]
   },
   "enrich": {
