@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-13",
   "tz": "PT",
-  "used": 10,
+  "used": 12,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -20872,5 +20872,13 @@
  "https://news-views.in/jobs/uhf-project-assistant-office-assistant-deo-2026/": {
   "sentAt": "2026-12-13T14:30:09.299Z",
   "hash": "f55ba314f8c4"
+ },
+ "https://news-views.in/jobs/biada-general-manager-deputy-general-manager-2026/": {
+  "sentAt": "2026-12-13T16:27:53.296Z",
+  "hash": "771fa7f9eb10"
+ },
+ "https://news-views.in/jobs/kau-assistant-professor-floriculture-landscaping-walkin-2026/": {
+  "sentAt": "2026-12-13T16:27:53.558Z",
+  "hash": "d3ff2b09af2f"
  }
 }

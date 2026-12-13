@@ -167,7 +167,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-13T14:30:07.625Z",
+    "at": "2026-12-13T16:27:52.255Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -178,24 +178,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-13T14:30:09.424Z",
+    "at": "2026-12-13T16:27:53.683Z",
     "ok": true,
-    "submitted": 4,
+    "submitted": 2,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 10,
+    "usedToday": 12,
     "log": [
-      "Indexing API: 4 to send (4 updated, 0 deleted); 6/200 used in Google's day 2026-12-13 (Pacific).",
-      "Indexing API: sent 4."
+      "Indexing API: 2 to send (2 updated, 0 deleted); 10/200 used in Google's day 2026-12-13 (Pacific).",
+      "Indexing API: sent 2."
     ]
   },
   "push": {
-    "at": "2026-12-13T14:30:38.494Z",
+    "at": "2026-12-13T16:28:04.966Z",
     "ok": true,
-    "sent": 74,
+    "sent": 8,
     "log": [
-      "push-notify: 74 sent\n  job uhf-project-assistant-office-assistant-deo-2026 en ['s-himachal-pradesh' in topics && 'q-12th-pass' in topics && 'l-en' in topics]: ok\n  job uhf-project-assistant-office-assistant-deo-2026 en ['s-himachal-pradesh' in topics && 'q-engineering-diploma' in topics && 'l-en' in"
+      "push-notify: 8 sent\n  job biada-general-manager-deputy-general-manager-2026 en ['s-bihar' in topics && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job biada-general-manager-deputy-general-manager-2026 en ['s-bihar' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  "
     ]
   },
   "enrich": {
