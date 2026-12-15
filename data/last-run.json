@@ -216,5 +216,37 @@
       "News: AI OpenAI (gpt-4o-mini) | feeds 1 | min words 300 | existing 400",
       "  current affairs for today already exists."
     ]
+  },
+  "notify": {
+    "at": "2026-12-15T19:53:06.975Z",
+    "ok": true,
+    "websub": 204,
+    "sitemap-latest.xml": 204,
+    "news-sitemap.xml": 204,
+    "feed.xml": 204,
+    "log": [
+      "notify-search: {\"websub\":204,\"sitemap-latest.xml\":204,\"news-sitemap.xml\":204,\"feed.xml\":204}"
+    ]
+  },
+  "indexing-api": {
+    "at": "2026-12-15T19:53:07.570Z",
+    "ok": true,
+    "submitted": 0,
+    "budgetLeft": 147,
+    "usedToday": 53,
+    "kept": 4,
+    "quotaDay": "2026-12-15",
+    "log": [
+      "Indexing API: 0 to send (0 updated, 0 deleted); 53/200 used in Google's day 2026-12-15 (Pacific)."
+    ]
+  },
+  "push": {
+    "at": "2026-12-15T19:53:08.574Z",
+    "ok": true,
+    "sent": 0,
+    "quiet": true,
+    "log": [
+      "push-notify: nothing new to send (quiet hours)."
+    ]
   }
 }
