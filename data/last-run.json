@@ -225,7 +225,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-15T07:06:03.424Z",
+    "at": "2026-12-15T09:04:37.696Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -236,24 +236,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-15T07:06:07.640Z",
+    "at": "2026-12-15T09:04:46.902Z",
     "ok": true,
-    "submitted": 16,
+    "submitted": 43,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 105,
+    "usedToday": 43,
     "log": [
-      "Indexing API: 16 to send (16 updated, 0 deleted); 89/200 used in Google's day 2026-12-14 (Pacific).",
-      "Indexing API: sent 16."
+      "Indexing API: 43 to send (43 updated, 0 deleted); 0/200 used in Google's day 2026-12-15 (Pacific).",
+      "Indexing API: sent 43."
     ]
   },
   "push": {
-    "at": "2026-12-15T07:07:06.920Z",
+    "at": "2026-12-15T09:06:05.453Z",
     "ok": true,
-    "sent": 92,
+    "sent": 96,
     "log": [
-      "push-notify: 92 sent\n  job samagra-shiksha-kalahandi-secondary-stage-resource-2026 en ['s-odisha' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job samagra-shiksha-kalahandi-secondary-stage-resource-2026 hi ['s-odisha' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  j"
+      "push-notify: 96 sent\n  job pspcl-walkin-lineman-sub-station-attendant-2026 en ['s-punjab' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job pspcl-walkin-lineman-sub-station-attendant-2026 hi ['s-punjab' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job janpad-pancha"
     ]
   }
 }
