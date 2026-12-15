@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-15",
   "tz": "PT",
-  "used": 43,
+  "used": 53,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -21476,5 +21476,45 @@
  "https://news-views.in/jobs/wb-home-hill-affairs-department-consultant-2026/": {
   "sentAt": "2026-12-15T09:04:46.776Z",
   "hash": "dbd663b6799c"
+ },
+ "https://news-views.in/jobs/aiims-raipur-data-entry-operator-walkin-2026/": {
+  "sentAt": "2026-12-15T11:12:06.141Z",
+  "hash": "4655bc0fc73c"
+ },
+ "https://news-views.in/jobs/aiims-rajkot-project-technical-support-ii-2026/": {
+  "sentAt": "2026-12-15T11:12:06.402Z",
+  "hash": "6338c277eec5"
+ },
+ "https://news-views.in/jobs/bsfcl-company-secretary-2026/": {
+  "sentAt": "2026-12-15T11:12:06.660Z",
+  "hash": "09d4cbac11db"
+ },
+ "https://news-views.in/jobs/gssc-food-safety-officer-veterinary-assistant-2026/": {
+  "sentAt": "2026-12-15T11:12:06.873Z",
+  "hash": "fc3a4c831cd1"
+ },
+ "https://news-views.in/jobs/iit-delhi-project-attendant-centre-biomedical-2026/": {
+  "sentAt": "2026-12-15T11:12:07.100Z",
+  "hash": "3fa6848cd51b"
+ },
+ "https://news-views.in/jobs/iit-jammu-jrf-srf-more-2026/": {
+  "sentAt": "2026-12-15T11:12:07.330Z",
+  "hash": "2db0d9c64a74"
+ },
+ "https://news-views.in/jobs/nhm-thiruvananthapuram-specialist-doctor-medical-2026/": {
+  "sentAt": "2026-12-15T11:12:07.540Z",
+  "hash": "e0788b3d8ce1"
+ },
+ "https://news-views.in/jobs/rcc-administrative-medical-officer-2026/": {
+  "sentAt": "2026-12-15T11:12:07.743Z",
+  "hash": "ace747da78ff"
+ },
+ "https://news-views.in/jobs/seb-tet-i-english-medium-2026/": {
+  "sentAt": "2026-12-15T11:12:07.944Z",
+  "hash": "dfdb320911be"
+ },
+ "https://news-views.in/jobs/seb-tet-i-hindi-medium-2026/": {
+  "sentAt": "2026-12-15T11:12:08.167Z",
+  "hash": "830f79fe84d7"
  }
 }
