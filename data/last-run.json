@@ -231,7 +231,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-15T15:48:36.861Z",
+    "at": "2026-12-15T17:48:21.345Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -242,7 +242,7 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-15T15:48:37.456Z",
+    "at": "2026-12-15T17:48:21.949Z",
     "ok": true,
     "submitted": 0,
     "budgetLeft": 147,
@@ -254,11 +254,12 @@
     ]
   },
   "push": {
-    "at": "2026-12-15T15:49:31.729Z",
+    "at": "2026-12-15T17:48:26.810Z",
     "ok": true,
-    "sent": 60,
+    "sent": 0,
+    "quiet": true,
     "log": [
-      "push-notify: 60 sent\n  follow o-ssc-cpo ssc-cpo-si-capf-answer-key-2026 en: ok\n  follow o-ssc-cpo ssc-cpo-si-capf-answer-key-2026 hi: ok\n  follow o-upsssc-pet upsssc-pet-final-answer-key-2026-out en: ok\n  follow o-upsssc-pet upsssc-pet-final-answer-key-2026-out hi: ok\n  follow o-dr-rmlims dr-rmlims-"
+      "push-notify: nothing new to send (quiet hours)."
     ]
   }
 }
