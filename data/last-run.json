@@ -240,7 +240,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-16T02:28:13.502Z",
+    "at": "2026-12-16T03:23:26.350Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -251,23 +251,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-16T02:28:14.106Z",
+    "at": "2026-12-16T03:23:34.024Z",
     "ok": true,
-    "submitted": 0,
-    "budgetLeft": 147,
-    "usedToday": 53,
+    "submitted": 32,
+    "failed": 0,
+    "limited": false,
     "kept": 4,
-    "quotaDay": "2026-12-15",
+    "usedToday": 85,
     "log": [
-      "Indexing API: 0 to send (0 updated, 0 deleted); 53/200 used in Google's day 2026-12-15 (Pacific)."
+      "Indexing API: 32 to send (32 updated, 0 deleted); 53/200 used in Google's day 2026-12-15 (Pacific).",
+      "Indexing API: sent 32."
     ]
   },
   "push": {
-    "at": "2026-12-16T02:28:32.554Z",
+    "at": "2026-12-16T03:24:49.286Z",
     "ok": true,
-    "sent": 68,
+    "sent": 124,
     "log": [
-      "push-notify: 68 sent\n  job mahatransco-short-notice-out-assistant-engineer-2026 en [('s-maharashtra' in topics || 's-any' in topics) && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job mahatransco-short-notice-out-assistant-engineer-2026 hi [('s-maharashtra' in topics || 's-any' in t"
+      "push-notify: 124 sent\n  job bgssl-field-collection-sales-officer-manager-2027 en ['s-central' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job bgssl-field-collection-sales-officer-manager-2027 hi ['s-central' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job bgssl-"
     ]
   },
   "gsc": {
