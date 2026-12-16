@@ -1,20 +1,15 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "property": "https://news-views.in/",
  "range": [
-  "2026-11-16",
-  "2026-12-13"
+  "2026-11-17",
+  "2026-12-14"
  ],
  "totals": {
   "clicks": 11,
-  "impressions": 575
+  "impressions": 554
  },
  "daily": [
-  {
-   "date": "2026-11-16",
-   "clicks": 0,
-   "impressions": 24
-  },
   {
    "date": "2026-11-17",
    "clicks": 0,
@@ -149,6 +144,11 @@
    "date": "2026-12-13",
    "clicks": 0,
    "impressions": 2
+  },
+  {
+   "date": "2026-12-14",
+   "clicks": 0,
+   "impressions": 3
   }
  ],
  "home": {
@@ -160,8 +160,8 @@
  },
  "brand": {
   "range": [
-   "2026-09-15",
-   "2026-12-13"
+   "2026-09-16",
+   "2026-12-14"
   ],
   "rows": []
  },
@@ -176,8 +176,8 @@
   {
    "page": "/jobs/jhdc-latehar-rural-home-guard-urban-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 3,
-   "impressions": 116,
-   "ctr": 2.59,
+   "impressions": 111,
+   "ctr": 2.7,
    "position": 2.9
   },
   {
@@ -190,8 +190,8 @@
   {
    "page": "/jobs/esic-hospital-tiruppur-walkin-specialist-senior-2026/",
    "clicks": 1,
-   "impressions": 11,
-   "ctr": 9.09,
+   "impressions": 9,
+   "ctr": 11.11,
    "position": 3.3
   },
   {
@@ -323,16 +323,16 @@
   {
    "page": "/jobs/igntu-junior-research-fellow-project-fellow-2026/",
    "clicks": 0,
-   "impressions": 51,
+   "impressions": 50,
    "ctr": 0,
    "position": 3.2
   },
   {
    "page": "/jobs/iit-delhi-walkin-senior-project-engineer-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
-   "impressions": 9,
+   "impressions": 3,
    "ctr": 0,
-   "position": 3.9
+   "position": 3.7
   },
   {
    "page": "/jobs/isro-hsfc-medical-officer-sd-2026/",
@@ -356,6 +356,13 @@
    "position": 5
   },
   {
+   "page": "/jobs/lhmc-junior-senior-resident-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
    "page": "/jobs/lucknow-university-research-assistant-young-professional-202/",
    "clicks": 0,
    "impressions": 1,
@@ -368,13 +375,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 5
-  },
-  {
-   "page": "/jobs/nam-kasargod-ayurkarma-worker-walkin-2026/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
   },
   {
    "page": "/jobs/nec-research-officer-2026/",
@@ -393,16 +393,16 @@
   {
    "page": "/jobs/oavs-teacher-out-principals-teachers-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 2,
    "ctr": 0,
    "position": 2
   },
   {
    "page": "/jobs/rajasthan-safai-karamchari-2026/",
    "clicks": 0,
-   "impressions": 17,
+   "impressions": 16,
    "ctr": 0,
-   "position": 5
+   "position": 5.3
   },
   {
    "page": "/jobs/rlda-joint-general-manager-manager-assistant-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
@@ -449,9 +449,16 @@
   {
    "page": "/jobs/supreme-court-india-recruit-court-master/",
    "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 84
+  },
+  {
+   "page": "/jobs/swr-goods-train-manager-junior-engineer-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "clicks": 0,
    "impressions": 2,
    "ctr": 0,
-   "position": 85
+   "position": 2
   },
   {
    "page": "/jobs/tnpdcl-diploma-apprentice-2026/",
@@ -470,7 +477,7 @@
   {
    "page": "/news/",
    "clicks": 0,
-   "impressions": 8,
+   "impressions": 4,
    "ctr": 0,
    "position": 4.3
   },
@@ -508,13 +515,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 8
-  },
-  {
-   "page": "/salary/pay-level-13a/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 74
   }
  ],
  "topQueries": [
@@ -559,27 +559,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 3
-  },
-  {
-   "query": "aiims delhi recruitment",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 4
-  },
-  {
-   "query": "aiims recruitment",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 4
-  },
-  {
-   "query": "aiims vacancy",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 4
   },
   {
    "query": "amarkantak university recruitment",
@@ -636,6 +615,13 @@
    "impressions": 1,
    "ctr": 0,
    "position": 84
+  },
+  {
+   "query": "daily wages",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
   },
   {
    "query": "dcpu chennai recruitment 2026",
@@ -696,7 +682,7 @@
   {
    "query": "free job alert 2026",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 4,
    "ctr": 0,
    "position": 2.8
   },
@@ -778,13 +764,6 @@
    "position": 3
   },
   {
-   "query": "government job vacancy 2026 jharkhand",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
-  },
-  {
    "query": "government jobs for female in jharkhand",
    "clicks": 0,
    "impressions": 1,
@@ -853,13 +832,6 @@
    "impressions": 2,
    "ctr": 0,
    "position": 2
-  },
-  {
-   "query": "govt vacancy 2026",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
   },
   {
    "query": "homeguard job vacancy",
@@ -1100,20 +1072,6 @@
    "position": 4.5
   },
   {
-   "query": "master age limit",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 86
-  },
-  {
-   "query": "mbbs govt jobs",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 3
-  },
-  {
    "query": "new job alert 2026 odisha",
    "clicks": 0,
    "impressions": 1,
@@ -1177,13 +1135,6 @@
    "position": 5.5
   },
   {
-   "query": "odisha adarsha vidyalaya job vacancy",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 2
-  },
-  {
    "query": "part time jobs peenya",
    "clicks": 0,
    "impressions": 1,
@@ -1198,13 +1149,6 @@
    "position": 3
   },
   {
-   "query": "project assistant",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 4
-  },
-  {
    "query": "recruitment supreme court of india",
    "clicks": 0,
    "impressions": 1,
@@ -1217,6 +1161,62 @@
    "impressions": 1,
    "ctr": 0,
    "position": 5
+  },
+  {
+   "query": "sarkari vacancy 2026 jharkhand",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "query": "sd recruitment",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "query": "surat municipal corporation in the last 3 days",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "query": "things to carry for ssc cgl exam 2026",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 83
+  },
+  {
+   "query": "university of lucknow recruitment",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 84
+  },
+  {
+   "query": "upsc apfc exam date",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 89
+  },
+  {
+   "query": "upsc apfc exam dates",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 71
+  },
+  {
+   "query": "upsc epfo apfc exam date",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 89
   }
  ],
  "opportunities": [
@@ -1315,9 +1315,9 @@
   {
    "page": "/jobs/rajasthan-safai-karamchari-2026/",
    "clicks": 0,
-   "impressions": 17,
+   "impressions": 16,
    "ctr": 0,
-   "position": 5,
+   "position": 5.3,
    "queries": [
     {
      "q": "राजस्थान सफाई कर्मचारी भर्ती 2026",
@@ -1346,7 +1346,7 @@
   {
    "page": "/jobs/igntu-junior-research-fellow-project-fellow-2026/",
    "clicks": 0,
-   "impressions": 51,
+   "impressions": 50,
    "ctr": 0,
    "position": 3.2
   },
