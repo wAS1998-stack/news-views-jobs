@@ -223,7 +223,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-16T10:52:07.536Z",
+    "at": "2026-12-16T12:55:29.794Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -234,24 +234,23 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-16T10:52:16.121Z",
+    "at": "2026-12-16T12:55:30.529Z",
     "ok": true,
-    "submitted": 35,
-    "failed": 0,
-    "limited": false,
-    "kept": 4,
+    "submitted": 0,
+    "budgetLeft": 104,
     "usedToday": 96,
+    "kept": 4,
+    "quotaDay": "2026-12-16",
     "log": [
-      "Indexing API: 35 to send (35 updated, 0 deleted); 61/200 used in Google's day 2026-12-16 (Pacific).",
-      "Indexing API: sent 35."
+      "Indexing API: 0 to send (0 updated, 0 deleted); 96/200 used in Google's day 2026-12-16 (Pacific)."
     ]
   },
   "push": {
-    "at": "2026-12-16T10:53:20.082Z",
+    "at": "2026-12-16T12:56:42.129Z",
     "ok": true,
-    "sent": 68,
+    "sent": 60,
     "log": [
-      "push-notify: 68 sent\n  job district-magistrate-office-udham-singh-nagar-2026 en ['s-uttarakhand' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job district-magistrate-office-udham-singh-nagar-2026 en ['s-uttarakhand' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics"
+      "push-notify: 60 sent\n  follow o-gpssb-female gpssb-female-health-worker-answer-key-2026-out-download-fhw-response-s en: ok\n  follow o-gpssb-female gpssb-female-health-worker-answer-key-2026-out-download-fhw-response-s hi: ok\n  follow o-tnusrb-si tnusrb-si-revised-final-answer-key-2026-out-download-m"
     ]
   },
   "gsc": {
