@@ -1,8 +1,8 @@
 {
  "_day": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "tz": "PT",
-  "used": 170,
+  "used": 61,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -21878,8 +21878,8 @@
   "hash": "41df8fb64099"
  },
  "https://news-views.in/jobs/pcu-web-developer-2026/": {
-  "sentAt": "2026-12-16T06:37:31.833Z",
-  "hash": "df1c98ee761e"
+  "sentAt": "2026-12-16T08:31:37.985Z",
+  "hash": "7dd39b8b5da4"
  },
  "https://news-views.in/jobs/pgich-noida-faculty-professor-associate-assistant-2026/": {
   "sentAt": "2026-12-16T06:37:32.042Z",
@@ -21980,5 +21980,245 @@
  "https://news-views.in/jobs/women-child-welfare-department-kurnool-ayah-2026/": {
   "sentAt": "2026-12-16T06:37:37.003Z",
   "hash": "056bbdf4c8a8"
+ },
+ "https://news-views.in/jobs/aiims-bhopal-project-nurse-project-technical-2026/": {
+  "sentAt": "2026-12-16T08:31:26.387Z",
+  "hash": "51107a92d336"
+ },
+ "https://news-views.in/jobs/aiims-deoghar-junior-resident-walkin-2026/": {
+  "sentAt": "2026-12-16T08:31:26.630Z",
+  "hash": "ebd314cb07bb"
+ },
+ "https://news-views.in/jobs/alagappa-university-registrar-controller-examinations-2026/": {
+  "sentAt": "2026-12-16T08:31:26.879Z",
+  "hash": "0ae5be39b8d3"
+ },
+ "https://news-views.in/jobs/bnu-walkin-guest-lecturer-faculty-2026/": {
+  "sentAt": "2026-12-16T08:31:27.077Z",
+  "hash": "d88e55342c34"
+ },
+ "https://news-views.in/jobs/cbi-special-public-prosecutor-2026/": {
+  "sentAt": "2026-12-16T08:31:27.297Z",
+  "hash": "7a33985ee537"
+ },
+ "https://news-views.in/jobs/ccryn-driver-walkin-2026/": {
+  "sentAt": "2026-12-16T08:31:27.481Z",
+  "hash": "a3ce57b8c5b5"
+ },
+ "https://news-views.in/jobs/cdpo-kunzer-sanginis-anganwadi-workers-2026/": {
+  "sentAt": "2026-12-16T08:31:27.716Z",
+  "hash": "62f166ffa615"
+ },
+ "https://news-views.in/jobs/cmd-accounts-assistant-2026/": {
+  "sentAt": "2026-12-16T08:31:27.946Z",
+  "hash": "a15713d630fd"
+ },
+ "https://news-views.in/jobs/collector-district-magistrate-khammam-district-road-2026/": {
+  "sentAt": "2026-12-16T08:31:28.241Z",
+  "hash": "f4a4fc2e9c2e"
+ },
+ "https://news-views.in/jobs/collector-office-ahilyanagar-revenue-sevak-2026/": {
+  "sentAt": "2026-12-16T08:31:28.426Z",
+  "hash": "9b75184330cf"
+ },
+ "https://news-views.in/jobs/collector-office-mancherial-district-mali-junior-2026/": {
+  "sentAt": "2026-12-16T08:31:28.625Z",
+  "hash": "6c843b9cde2d"
+ },
+ "https://news-views.in/jobs/collector-office-palghar-revenue-servant-2026/": {
+  "sentAt": "2026-12-16T08:31:28.806Z",
+  "hash": "da41dbd01440"
+ },
+ "https://news-views.in/jobs/copa-deputy-chief-mechanical-engineer-2026/": {
+  "sentAt": "2026-12-16T08:31:28.993Z",
+  "hash": "bc81f23cb567"
+ },
+ "https://news-views.in/jobs/custom-house-cochin-clerk-canteen-attendant-2026/": {
+  "sentAt": "2026-12-16T08:31:29.179Z",
+  "hash": "252cfe4730ab"
+ },
+ "https://news-views.in/jobs/district-commissioner-nagaon-co-ordinator-mis-2026/": {
+  "sentAt": "2026-12-16T08:31:29.360Z",
+  "hash": "387623fc1614"
+ },
+ "https://news-views.in/jobs/district-health-society-tiruchirappalli-male-treatment-2026/": {
+  "sentAt": "2026-12-16T08:31:29.627Z",
+  "hash": "8d0961771838"
+ },
+ "https://news-views.in/jobs/district-project-office-samagra-shiksha-mahasamund-2026/": {
+  "sentAt": "2026-12-16T08:31:29.830Z",
+  "hash": "368b74d8e863"
+ },
+ "https://news-views.in/jobs/dtc-chief-medical-officer-2026/": {
+  "sentAt": "2026-12-16T08:31:30.058Z",
+  "hash": "27e96d6e79e5"
+ },
+ "https://news-views.in/jobs/eflu-guest-faculty-chinese-2026/": {
+  "sentAt": "2026-12-16T08:31:30.308Z",
+  "hash": "55dd043f59f1"
+ },
+ "https://news-views.in/jobs/esic-mch-faridabad-faculty-walkin-professor-2026/": {
+  "sentAt": "2026-12-16T08:31:30.490Z",
+  "hash": "970dc6ec0b31"
+ },
+ "https://news-views.in/jobs/esic-mch-fbd-senior-resident-walkin-2026/": {
+  "sentAt": "2026-12-16T08:31:30.671Z",
+  "hash": "3505a3208b8c"
+ },
+ "https://news-views.in/jobs/hpl-consultant-2026/": {
+  "sentAt": "2026-12-16T08:31:30.850Z",
+  "hash": "cb8f78b55ada"
+ },
+ "https://news-views.in/jobs/icmr-nirdh-young-professional-i-young-2026/": {
+  "sentAt": "2026-12-16T08:31:31.054Z",
+  "hash": "76a675cfb7c7"
+ },
+ "https://news-views.in/jobs/igims-senior-resident-surgical-gastroenterology-walk-2026/": {
+  "sentAt": "2026-12-16T08:31:31.233Z",
+  "hash": "c4f1c599f4d6"
+ },
+ "https://news-views.in/jobs/iih-consultant-museology-walkin-2026/": {
+  "sentAt": "2026-12-16T08:31:31.415Z",
+  "hash": "da31ee8eabe3"
+ },
+ "https://news-views.in/jobs/iim-bodh-gaya-faculty-professor-associate-2026/": {
+  "sentAt": "2026-12-16T08:31:31.598Z",
+  "hash": "447cfd67e1d0"
+ },
+ "https://news-views.in/jobs/iiser-kolkata-junior-research-fellow-field-2026/": {
+  "sentAt": "2026-12-16T08:31:31.777Z",
+  "hash": "c1bb9969aa2f"
+ },
+ "https://news-views.in/jobs/iit-kanpur-project-scientist-project-engineer-2026/": {
+  "sentAt": "2026-12-16T08:31:31.960Z",
+  "hash": "edc3d91779c8"
+ },
+ "https://news-views.in/jobs/inst-project-technical-support-iii-walkin-2026/": {
+  "sentAt": "2026-12-16T08:31:32.143Z",
+  "hash": "b85462f28757"
+ },
+ "https://news-views.in/jobs/kancheepuram-rural-development-panchayat-raj-department-2026/": {
+  "sentAt": "2026-12-16T08:31:32.322Z",
+  "hash": "162ab7f309ba"
+ },
+ "https://news-views.in/jobs/keshav-mahavidyalaya-counsellor-2026/": {
+  "sentAt": "2026-12-16T08:31:32.506Z",
+  "hash": "0b457b9ea989"
+ },
+ "https://news-views.in/jobs/krcl-chief-project-manager-civil-engineering-2026/": {
+  "sentAt": "2026-12-16T08:31:32.692Z",
+  "hash": "4783d790fb18"
+ },
+ "https://news-views.in/jobs/kudumbashree-office-secretarial-staff-2026/": {
+  "sentAt": "2026-12-16T08:31:32.872Z",
+  "hash": "facbb17867ea"
+ },
+ "https://news-views.in/jobs/mamc-senior-resident-pharmacology-walkin-2026/": {
+  "sentAt": "2026-12-16T08:31:33.059Z",
+  "hash": "7d56138ac76b"
+ },
+ "https://news-views.in/jobs/mcc-bank-junior-assistant-senior-manager-2026/": {
+  "sentAt": "2026-12-16T08:31:33.240Z",
+  "hash": "7767cb4ef3be"
+ },
+ "https://news-views.in/jobs/mjpru-guest-faculty-walkin-2026/": {
+  "sentAt": "2026-12-16T08:31:33.420Z",
+  "hash": "854b2af71e4d"
+ },
+ "https://news-views.in/jobs/nanded-collector-office-revenue-servant-2026/": {
+  "sentAt": "2026-12-16T08:31:33.603Z",
+  "hash": "0e298204a790"
+ },
+ "https://news-views.in/jobs/nhm-kerala-walkin-team-leader-public-2026/": {
+  "sentAt": "2026-12-16T08:31:33.787Z",
+  "hash": "13f56df7e430"
+ },
+ "https://news-views.in/jobs/nims-lab-technician-lab-assistant-more-2026/": {
+  "sentAt": "2026-12-16T08:31:33.973Z",
+  "hash": "d45276d634d5"
+ },
+ "https://news-views.in/jobs/ouat-young-professional-i-walkin-2026/": {
+  "sentAt": "2026-12-16T08:31:34.155Z",
+  "hash": "30d4375b7207"
+ },
+ "https://news-views.in/jobs/pcu-language-teacher-german-2026/": {
+  "sentAt": "2026-12-16T08:31:34.338Z",
+  "hash": "4f5ecc490d19"
+ },
+ "https://news-views.in/jobs/pcu-ph-d-research-coordinator-2026/": {
+  "sentAt": "2026-12-16T08:31:34.519Z",
+  "hash": "0e863347f353"
+ },
+ "https://news-views.in/jobs/ppv-fra-chairperson-2026/": {
+  "sentAt": "2026-12-16T08:31:34.700Z",
+  "hash": "ae7762a8e1fa"
+ },
+ "https://news-views.in/jobs/raja-shivchhatrapati-arts-commerce-college-director-2026/": {
+  "sentAt": "2026-12-16T08:31:34.882Z",
+  "hash": "323cd4637eda"
+ },
+ "https://news-views.in/jobs/rmc-ex-serviceman-2026/": {
+  "sentAt": "2026-12-16T08:31:35.065Z",
+  "hash": "b61507e2ebed"
+ },
+ "https://news-views.in/jobs/rrc-eastern-railway-apprentices-fitter-electrician-2026/": {
+  "sentAt": "2026-12-16T08:31:35.246Z",
+  "hash": "0577dc43b5e2"
+ },
+ "https://news-views.in/jobs/rrih-agartala-junior-research-fellow-walkin-2026/": {
+  "sentAt": "2026-12-16T08:31:35.431Z",
+  "hash": "2e4d04759cbc"
+ },
+ "https://news-views.in/jobs/rtv-registrar-2026/": {
+  "sentAt": "2026-12-16T08:31:35.614Z",
+  "hash": "54ba0908fe8e"
+ },
+ "https://news-views.in/jobs/samagra-shiksha-mahasamund-part-time-yoga-2026/": {
+  "sentAt": "2026-12-16T08:31:35.800Z",
+  "hash": "6356fbb15b6d"
+ },
+ "https://news-views.in/jobs/samagra-shiksha-mahasamund-physiotherapist-speech-2026/": {
+  "sentAt": "2026-12-16T08:31:35.978Z",
+  "hash": "9bf23f367c5a"
+ },
+ "https://news-views.in/jobs/samrat-vikramaditya-vishwavidyalaya-visiting-vidwan-2026/": {
+  "sentAt": "2026-12-16T08:31:36.159Z",
+  "hash": "3b81d75406ee"
+ },
+ "https://news-views.in/jobs/sh-college-student-development-officer-2026/": {
+  "sentAt": "2026-12-16T08:31:36.344Z",
+  "hash": "f518bcde3b61"
+ },
+ "https://news-views.in/jobs/spa-new-delhi-visiting-professor-visiting-2026/": {
+  "sentAt": "2026-12-16T08:31:36.526Z",
+  "hash": "ae43accccc57"
+ },
+ "https://news-views.in/jobs/svp-npa-assistant-director-2026/": {
+  "sentAt": "2026-12-16T08:31:36.710Z",
+  "hash": "9417e8ac5694"
+ },
+ "https://news-views.in/jobs/tahsil-office-selu-revenue-servant-2026/": {
+  "sentAt": "2026-12-16T08:31:36.895Z",
+  "hash": "fa584689e042"
+ },
+ "https://news-views.in/jobs/tahsildar-wardha-kotwal-2026/": {
+  "sentAt": "2026-12-16T08:31:37.077Z",
+  "hash": "ceb9061e0eb3"
+ },
+ "https://news-views.in/jobs/taluka-selection-committee-nilanga-revenue-servant-2026/": {
+  "sentAt": "2026-12-16T08:31:37.259Z",
+  "hash": "a5198df524ce"
+ },
+ "https://news-views.in/jobs/uoc-assistant-professor-2026/": {
+  "sentAt": "2026-12-16T08:31:37.438Z",
+  "hash": "52b9436a091e"
+ },
+ "https://news-views.in/jobs/west-bengal-government-asha-2026/": {
+  "sentAt": "2026-12-16T08:31:37.620Z",
+  "hash": "ca92f2663a63"
+ },
+ "https://news-views.in/jobs/yoga-mdniy-walk-interview-multiple-2026/": {
+  "sentAt": "2026-12-16T08:31:37.801Z",
+  "hash": "8cf1f46b81f4"
  }
 }

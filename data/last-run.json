@@ -226,7 +226,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-16T06:37:18.644Z",
+    "at": "2026-12-16T08:31:25.297Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -237,24 +237,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-16T06:37:37.128Z",
+    "at": "2026-12-16T08:31:38.109Z",
     "ok": true,
-    "submitted": 83,
+    "submitted": 61,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 170,
+    "usedToday": 61,
     "log": [
-      "Indexing API: 83 to send (83 updated, 0 deleted); 87/200 used in Google's day 2026-12-15 (Pacific).",
-      "Indexing API: sent 83."
+      "Indexing API: 61 to send (61 updated, 0 deleted); 0/200 used in Google's day 2026-12-16 (Pacific).",
+      "Indexing API: sent 61."
     ]
   },
   "push": {
-    "at": "2026-12-16T06:38:48.676Z",
+    "at": "2026-12-16T08:33:09.420Z",
     "ok": true,
-    "sent": 114,
+    "sent": 98,
     "log": [
-      "push-notify: 114 sent\n  job jkssb-out-application-electrician-plumber-more-2027 en ['s-jammu-kashmir' in topics && 'q-12th-pass' in topics && 'l-en' in topics]: ok\n  job jkssb-out-application-electrician-plumber-more-2027 en ['s-jammu-kashmir' in topics && 'q-engineering-diploma' in topics && 'l-en'"
+      "push-notify: 98 sent\n  job aiims-deoghar-junior-resident-walkin-2026 en ['s-jharkhand' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job aiims-deoghar-junior-resident-walkin-2026 hi ['s-jharkhand' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job collector-office-ma"
     ]
   },
   "gsc": {
