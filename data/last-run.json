@@ -225,7 +225,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-16T03:53:54.952Z",
+    "at": "2026-12-16T06:37:18.644Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -236,24 +236,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-16T03:53:56.233Z",
+    "at": "2026-12-16T06:37:37.128Z",
     "ok": true,
-    "submitted": 2,
+    "submitted": 83,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 87,
+    "usedToday": 170,
     "log": [
-      "Indexing API: 2 to send (2 updated, 0 deleted); 85/200 used in Google's day 2026-12-15 (Pacific).",
-      "Indexing API: sent 2."
+      "Indexing API: 83 to send (83 updated, 0 deleted); 87/200 used in Google's day 2026-12-15 (Pacific).",
+      "Indexing API: sent 83."
     ]
   },
   "push": {
-    "at": "2026-12-16T03:54:08.667Z",
+    "at": "2026-12-16T06:38:48.676Z",
     "ok": true,
-    "sent": 14,
+    "sent": 114,
     "log": [
-      "push-notify: 14 sent\n  job rrc-eastern-railway-apprentice-iti-training-2027 en ['s-west-bengal' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job rrc-eastern-railway-apprentice-iti-training-2027 hi ['s-west-bengal' in topics && 'q-engineering-diploma' in topics && 'l-hi' "
+      "push-notify: 114 sent\n  job jkssb-out-application-electrician-plumber-more-2027 en ['s-jammu-kashmir' in topics && 'q-12th-pass' in topics && 'l-en' in topics]: ok\n  job jkssb-out-application-electrician-plumber-more-2027 en ['s-jammu-kashmir' in topics && 'q-engineering-diploma' in topics && 'l-en'"
     ]
   },
   "gsc": {
