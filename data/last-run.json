@@ -235,7 +235,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-16T03:23:26.350Z",
+    "at": "2026-12-16T03:53:54.952Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -246,24 +246,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-16T03:23:34.024Z",
+    "at": "2026-12-16T03:53:56.233Z",
     "ok": true,
-    "submitted": 32,
+    "submitted": 2,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 85,
+    "usedToday": 87,
     "log": [
-      "Indexing API: 32 to send (32 updated, 0 deleted); 53/200 used in Google's day 2026-12-15 (Pacific).",
-      "Indexing API: sent 32."
+      "Indexing API: 2 to send (2 updated, 0 deleted); 85/200 used in Google's day 2026-12-15 (Pacific).",
+      "Indexing API: sent 2."
     ]
   },
   "push": {
-    "at": "2026-12-16T03:24:49.286Z",
+    "at": "2026-12-16T03:54:08.667Z",
     "ok": true,
-    "sent": 124,
+    "sent": 14,
     "log": [
-      "push-notify: 124 sent\n  job bgssl-field-collection-sales-officer-manager-2027 en ['s-central' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job bgssl-field-collection-sales-officer-manager-2027 hi ['s-central' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job bgssl-"
+      "push-notify: 14 sent\n  job rrc-eastern-railway-apprentice-iti-training-2027 en ['s-west-bengal' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job rrc-eastern-railway-apprentice-iti-training-2027 hi ['s-west-bengal' in topics && 'q-engineering-diploma' in topics && 'l-hi' "
     ]
   },
   "gsc": {

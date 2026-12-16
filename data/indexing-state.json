@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-15",
   "tz": "PT",
-  "used": 85,
+  "used": 87,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -21640,5 +21640,13 @@
  "https://news-views.in/jobs/thsti-walkin-data-manager-project-assistant-2026/": {
   "sentAt": "2026-12-16T03:23:33.703Z",
   "hash": "43479faf0e3f"
+ },
+ "https://news-views.in/jobs/goa-staff-selection-commission-food-safety-2027/": {
+  "sentAt": "2026-12-16T03:53:55.825Z",
+  "hash": "fb9e0032d82d"
+ },
+ "https://news-views.in/jobs/rrc-eastern-railway-apprentice-iti-training-2027/": {
+  "sentAt": "2026-12-16T03:53:56.108Z",
+  "hash": "08238321da22"
  }
 }
