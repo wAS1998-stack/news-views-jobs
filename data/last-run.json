@@ -212,7 +212,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-16T08:31:25.297Z",
+    "at": "2026-12-16T10:52:07.536Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -223,24 +223,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-16T08:31:38.109Z",
+    "at": "2026-12-16T10:52:16.121Z",
     "ok": true,
-    "submitted": 61,
+    "submitted": 35,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 61,
+    "usedToday": 96,
     "log": [
-      "Indexing API: 61 to send (61 updated, 0 deleted); 0/200 used in Google's day 2026-12-16 (Pacific).",
-      "Indexing API: sent 61."
+      "Indexing API: 35 to send (35 updated, 0 deleted); 61/200 used in Google's day 2026-12-16 (Pacific).",
+      "Indexing API: sent 35."
     ]
   },
   "push": {
-    "at": "2026-12-16T08:33:09.420Z",
+    "at": "2026-12-16T10:53:20.082Z",
     "ok": true,
-    "sent": 98,
+    "sent": 68,
     "log": [
-      "push-notify: 98 sent\n  job aiims-deoghar-junior-resident-walkin-2026 en ['s-jharkhand' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job aiims-deoghar-junior-resident-walkin-2026 hi ['s-jharkhand' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job collector-office-ma"
+      "push-notify: 68 sent\n  job district-magistrate-office-udham-singh-nagar-2026 en ['s-uttarakhand' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job district-magistrate-office-udham-singh-nagar-2026 en ['s-uttarakhand' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics"
     ]
   },
   "gsc": {
