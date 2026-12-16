@@ -237,7 +237,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-16T14:56:17.168Z",
+    "at": "2026-12-16T17:34:39.153Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -248,7 +248,7 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-16T14:56:17.801Z",
+    "at": "2026-12-16T17:34:39.768Z",
     "ok": true,
     "submitted": 0,
     "budgetLeft": 104,
@@ -260,11 +260,12 @@
     ]
   },
   "push": {
-    "at": "2026-12-16T14:57:31.999Z",
+    "at": "2026-12-16T17:35:10.207Z",
     "ok": true,
-    "sent": 122,
+    "sent": 0,
+    "quiet": true,
     "log": [
-      "push-notify: 122 sent\n  follow o-railway-rrb railway-rrb-station-master-exam-date-2026 en: ok\n  follow o-railway-rrb railway-rrb-station-master-exam-date-2026 hi: ok\n  follow o-railway-rrb railway-rrb-alp-cen-01-2025-cbat-result-2026 en: ok\n  follow o-railway-rrb railway-rrb-alp-cen-01-2025-cbat-res"
+      "push-notify: nothing new to send (quiet hours)."
     ]
   },
   "gsc": {
