@@ -1,5 +1,33 @@
 [
   {
+    "id": "ssc-annual-departmental-typing-stenographer-skill-test-2026-date-announced",
+    "type": "exam-date",
+    "title": "SSC Annual Departmental Typing & Stenographer Skill Test 2026 Date Announced",
+    "organization": "Staff Selection Commission (WR)",
+    "org_short": "SSC (WR)",
+    "exam_name": "Annual Departmental Typing & Stenographer Skill Test",
+    "event_date": "2027-03-01",
+    "date": "2026-12-16",
+    "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Dept_2026_Notice_from_SSC_WR_15142026.pdf",
+    "official_link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Dept_2026_Notice_from_SSC_WR_15142026.pdf",
+    "official_website": "https://ssc.gov.in/",
+    "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Dept_2026_Notice_from_SSC_WR_15142026.pdf",
+    "via": "official",
+    "summary": "The Staff Selection Commission has announced the date for the Annual Departmental Typing (English/Hindi) & Stenographer Skill Test for the year 2026. The examination will be held in the 1st week of March 2027. Candidates can check the detailed notice on the official SSC website.",
+    "steps": [
+      "Visit the official SSC website at ssc.gov.in.",
+      "Navigate to the 'Notices' section.",
+      "Look for the notice regarding the Annual Departmental Typing & Stenographer Skill Test 2026.",
+      "Download the PDF for detailed information.",
+      "Prepare according to the guidelines provided in the notice."
+    ],
+    "details": [
+      "Once the examination is conducted, results will be published on the official website. Candidates should stay updated with any further announcements related to the exam.",
+      "It is important for candidates to prepare accordingly and check the eligibility and requirements specified in the exam notice."
+    ],
+    "enriched": "2026-12-16"
+  },
+  {
     "id": "upsssc-computer-operator-exam-city-details-2026",
     "type": "admit-card",
     "title": "UPSSSC Computer Operator Exam City Details 2026",
@@ -34128,89 +34156,6 @@
         {
           "q": "परीक्षा के दिन मुझे कौन से दस्तावेज़ ले जाने चाहिए?",
           "a": "आपको परीक्षा केंद्र पर अपना एडमिट कार्ड और एक वैध फोटो ID प्रमाण पत्र ले जाना होगा।"
-        }
-      ],
-      "at": "2026-11-21"
-    }
-  },
-  {
-    "id": "ssc-je-telecom-city-intimation-slip-2026-out-check-paper-1-exam-city-a",
-    "type": "admit-card",
-    "title": "SSC JE Telecom City Intimation Slip 2026 Out - Check Paper 1 Exam City at ssc.gov.in",
-    "organization": "Staff Selection Commission",
-    "org_short": "SSC",
-    "date": "2026-11-21",
-    "link": "https://ssc.gov.in/login",
-    "summary": "The SSC JE Telecom City Intimation Slip 2026 has been released for candidates appearing in the Junior Engineer (Telecommunication) Paper 1 examination. The city intimation details became available on 20 November 2026 for candidates scheduled to appear on 30 November and on 21 November 2026 for those appearing on 1 December. Candidates can check their allotted examination city and details on the official SSC website at ssc.gov.in using their login credentials.",
-    "exam_name": "Junior Engineer (Telecommunication) Examination 2026",
-    "event_date": "2026-11-20",
-    "summary_hi": "SSC JE टेलीकॉम सिटी सूचना स्लिप 2026 उन उम्मीदवारों के लिए जारी की गई है जो जूनियर इंजीनियर (टेलीकम्युनिकेशन) पेपर 1 परीक्षा में बैठने वाले हैं। शहर की सूचना की जानकारी 20 नवंबर 2026 को 30 नवंबर को परीक्षा देने के लिए और 21 नवंबर 2026 को 1 दिसंबर को परीक्षा देने वालों के लिए उपलब्ध कराई गई। उम्मीदवार अपने आवंटित परीक्षा शहर और विवरणों की जानकारी आधिकारिक SSC वेबसाइट ssc.gov.in पर अपनी लॉगिन क्रेडेंशियल्स का उपयोग करके देख सकते हैं।",
-    "steps": [
-      "Visit the Staff Selection Commission website at ssc.gov.in.",
-      "Click the Login or Register option on the homepage.",
-      "Enter your registered SSC username or registration number and password.",
-      "Complete any verification requested by the login page.",
-      "Open the candidate dashboard after logging in.",
-      "Find the Junior Engineer Examination 2026 Paper 1 city intimation or admission certificate section and check the details."
-    ],
-    "details": [
-      "Candidates are advised to check their exam city details now and prepare accordingly, as admit cards will be made available approximately two to three days before the respective examination date. Candidates scheduled to appear on 30 November should check around 27-28 November, while those for 1 December should look for their admission certificates around 28-29 November.",
-      "It is essential for candidates to carry the admission certificate, along with a valid photo ID, on the day of the examination. The admission certificate will provide important information including the examination center’s address, reporting time, and other instructions needed to appear for Paper 1. Ensure to check all details carefully once the admit card is available."
-    ],
-    "faq": [
-      {
-        "q": "How can I check my exam city for the SSC JE Telecom exam?",
-        "a": "You can check your exam city by logging into the SSC official website at ssc.gov.in with your registration number and password."
-      },
-      {
-        "q": "What should I bring to the exam center?",
-        "a": "You should bring your admission certificate along with a valid photo ID to the exam center."
-      },
-      {
-        "q": "When will the admit card be released?",
-        "a": "The admit card is expected to be released approximately two to three days before the exam date."
-      },
-      {
-        "q": "What if I forget my login credentials?",
-        "a": "If you forget your credentials, you can use the 'Forgot Password' option on the SSC login page to reset it."
-      }
-    ],
-    "official_link": "https://ssc.gov.in/login",
-    "official_website": "https://ssc.gov.in/",
-    "source": "https://www.freejobalert.com/articles/ssc-je-telecom-city-intimation-slip-2026-3083479",
-    "hi": {
-      "title": "SSC JE टेलीकॉम सिटी सूचना स्लिप 2026 जारी - ssc.gov.in पर पेपर 1 परीक्षा सिटी चेक करें",
-      "organization": "स्टाफ सेलेक्शन कमीशन",
-      "exam_name": "जूनियर इंजीनियर (टेलीकम्यूनिकेशन) परीक्षा 2026",
-      "summary": "जूनियर इंजीनियर (टेलीकम्यूनिकेशन) पेपर 1 परीक्षा में शामिल होने वाले उम्मीदवारों के लिए SSC JE टेलीकॉम सिटी सूचना स्लिप 2026 जारी कर दी गई है। शहर की जानकारी 20 नवंबर 2026 को उन उम्मीदवारों के लिए उपलब्ध कराई गई है जो 30 नवंबर को परीक्षा देंगे और 21 नवंबर 2026 को उन लोगों के लिए जिन्होंने 1 दिसंबर को परीक्षा देनी है। उम्मीदवार अपने निर्धारित परीक्षा शहर और विवरणों को ssc.gov.in पर अपने लॉगिन क्रेडेंशियल का उपयोग करके चेक कर सकते हैं।",
-      "steps": [
-        "स्टाफ सेलेक्शन कमीशन की वेबसाइट ssc.gov.in पर जाएं।",
-        "होमपेज पर लॉगिन या रजिस्टर विकल्प पर क्लिक करें।",
-        "अपना पंजीकृत SSC उपयोगकर्ता नाम या पंजीकरण नंबर और पासवर्ड दर्ज करें।",
-        "लॉगिन पेज द्वारा मांगी गई कोई भी सत्यापन प्रक्रिया पूरी करें।",
-        "लॉगिन करने के बाद उम्मीदवार डैशबोर्ड खोलें।",
-        "जूनियर इंजीनियर परीक्षा 2026 पेपर 1 सिटी सूचना या एडमिशन सर्टिफिकेट सेक्शन खोजें और विवरण जांचें।"
-      ],
-      "details": [
-        "उम्मीदवारों को सलाह दी जाती है कि वे अब अपने परीक्षा शहर के विवरण चेक करें और उसके अनुसार तैयारी करें, क्योंकि एडमिट कार्ड संबंधित परीक्षा दिनांक से लगभग दो से तीन दिन पहले उपलब्ध कराया जाएगा। 30 नवंबर को परीक्षा देने वाले उम्मीदवारों को लगभग 27-28 नवंबर के आसपास चेक करना चाहिए, जबकि 1 दिसंबर के लिए उन्होंने जिनका एडमिशन सर्टिफिकेट 28-29 नवंबर के आसपास देखना चाहिए।",
-        "उम्मीदवारों के लिए परीक्षा के दिन एडमिशन सर्टिफिकेट के साथ एक वैध फोटो ID ले जाना आवश्यक है। एडमिशन सर्टिफिकेट महत्वपूर्ण जानकारी देगा जिसमें परीक्षा केंद्र का पता, रिपोर्टिंग समय, और पेपर 1 में उपस्थित होने के लिए अन्य निर्देश शामिल हैं। सुनिश्चित करें कि आप एडमिट कार्ड उपलब्ध होने पर सभी विवरण ध्यान से चेक करें।"
-      ],
-      "faq": [
-        {
-          "q": "मैं SSC JE टेलीकॉम परीक्षा के लिए अपना परीक्षा शहर कैसे चेक कर सकता हूँ?",
-          "a": "आप अपने परीक्षा शहर को अपना पंजीकरण नंबर और पासवर्ड के साथ SSC आधिकारिक वेबसाइट ssc.gov.in पर लॉगिन करके चेक कर सकते हैं।"
-        },
-        {
-          "q": "मुझे परीक्षा केंद्र पर क्या लाना चाहिए?",
-          "a": "आपको परीक्षा केंद्र पर अपने एडमिशन सर्टिफिकेट के साथ एक वैध फोटो ID लानी चाहिए।"
-        },
-        {
-          "q": "एडमिट कार्ड कब जारी किया जाएगा?",
-          "a": "एडमिट कार्ड परीक्षा तिथि से लगभग दो से तीन दिन पहले जारी किए जाने की उम्मीद है।"
-        },
-        {
-          "q": "अगर मैं अपने लॉगिन क्रेडेंशियल्स भूल जाऊं तो क्या होगा?",
-          "a": "अगर आप अपने क्रेडेंशियल्स भूल गए हैं, तो आप SSC लॉगिन पेज पर 'पासवर्ड भूल गए' विकल्प का उपयोग करके इसे रीसेट कर सकते हैं।"
         }
       ],
       "at": "2026-11-21"

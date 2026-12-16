@@ -1,5 +1,123 @@
 [
   {
+    "id": "current-affairs-quiz-2026-12-16",
+    "date": "2026-12-16",
+    "digest_id": "current-affairs-2026-12-16",
+    "title": "Current Affairs Quiz 16 December 2026",
+    "questions": [
+      {
+        "q": "What was the theme of session 2 at the G20 summit where the Prime Minister made remarks?",
+        "options": [
+          "Sustainable Agriculture",
+          "Energy Abundance",
+          "Climate Change",
+          "Economic Growth"
+        ],
+        "answer": 1,
+        "why": "The article specifies that the theme of session 2 was 'Energy Abundance'."
+      },
+      {
+        "q": "Which commission instructed municipal corporations in specific cities to reduce air pollution?",
+        "options": [
+          "National Environmental Commission",
+          "Health and Air Quality Commission",
+          "Air Quality Management Commission",
+          "Urban Development Commission"
+        ],
+        "answer": 2,
+        "why": "The article mentions that the Air Quality Management Commission issued directives regarding air pollution."
+      },
+      {
+        "q": "Where was the first ACITI Leaders Summit hosted by India?",
+        "options": [
+          "New Delhi",
+          "Swaraj Island",
+          "Miami",
+          "Mumbai"
+        ],
+        "answer": 2,
+        "why": "The article states that India hosted the first ACITI Leaders Summit in Miami."
+      },
+      {
+        "q": "What initiative is associated with the national seminar focusing on urban local bodies?",
+        "options": [
+          "Mapping 2024",
+          "Mapping 2026",
+          "Urban Development Vision",
+          "City Revitalization Program"
+        ],
+        "answer": 1,
+        "why": "The article refers to a national seminar under Mapping 2026 aimed at urban local bodies."
+      },
+      {
+        "q": "Which important topic was discussed in the media workshop organized by IMD?",
+        "options": [
+          "El Nino and Weather Risks",
+          "Pollution Control",
+          "Urban Planning",
+          "Public Health Management"
+        ],
+        "answer": 0,
+        "why": "The article indicates that the workshop focused on El Nino and its potential weather risks."
+      },
+      {
+        "q": "What was inaugurated by Union Minister Sarbananda Sonowal on Swaraj Island?",
+        "options": [
+          "Health Center",
+          "New Railway Station",
+          "Modern Sea Port Terminal",
+          "Cultural Park"
+        ],
+        "answer": 2,
+        "why": "The article states that a modern sea port terminal was inaugurated on Swaraj Island."
+      },
+      {
+        "q": "How many special train trips have been arranged by Indian Railways?",
+        "options": [
+          "10",
+          "30",
+          "15",
+          "22"
+        ],
+        "answer": 3,
+        "why": "According to the article, Indian Railways arranged 22 special train trips on major routes."
+      },
+      {
+        "q": "What aspect of healthcare was reviewed by Union Health Minister J.P. Nadda?",
+        "options": [
+          "Healthcare Funding",
+          "Public Health Policies",
+          "AIIMS Progress",
+          "Medical Research Innovations"
+        ],
+        "answer": 2,
+        "why": "The article indicates that J.P. Nadda reviewed the progress at AIIMS in New Delhi."
+      },
+      {
+        "q": "What type of cycling journey is mentioned in the article?",
+        "options": [
+          "Cycling for Adventure",
+          "Cycling for Environmental Awareness",
+          "Cycling Journey for Humanitarian Purpose",
+          "Cycling in National Parks"
+        ],
+        "answer": 2,
+        "why": "The article highlights a cycling journey transformed into a national inspiration emphasizing humanitarian initiatives."
+      },
+      {
+        "q": "What critical area does effective air quality management reflect for competitive exams?",
+        "options": [
+          "Infrastructure Development",
+          "Urban Planning",
+          "Public Health",
+          "Economic Policies"
+        ],
+        "answer": 2,
+        "why": "The article mentions that air quality management is essential for public health related topics in exams."
+      }
+    ]
+  },
+  {
     "id": "current-affairs-quiz-2026-12-15",
     "date": "2026-12-15",
     "digest_id": "current-affairs-2026-12-15",
