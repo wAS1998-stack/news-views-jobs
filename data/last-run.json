@@ -223,7 +223,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-16T00:27:07.341Z",
+    "at": "2026-12-16T02:28:13.502Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -234,7 +234,7 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-16T00:27:07.898Z",
+    "at": "2026-12-16T02:28:14.106Z",
     "ok": true,
     "submitted": 0,
     "budgetLeft": 147,
@@ -246,12 +246,11 @@
     ]
   },
   "push": {
-    "at": "2026-12-16T00:27:42.163Z",
+    "at": "2026-12-16T02:28:32.554Z",
     "ok": true,
-    "sent": 0,
-    "quiet": true,
+    "sent": 68,
     "log": [
-      "push-notify: nothing new to send (quiet hours)."
+      "push-notify: 68 sent\n  job mahatransco-short-notice-out-assistant-engineer-2026 en [('s-maharashtra' in topics || 's-any' in topics) && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job mahatransco-short-notice-out-assistant-engineer-2026 hi [('s-maharashtra' in topics || 's-any' in t"
     ]
   },
   "gsc": {
