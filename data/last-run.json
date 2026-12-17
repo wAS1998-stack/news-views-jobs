@@ -242,7 +242,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-17T00:11:45.326Z",
+    "at": "2026-12-17T02:21:39.751Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -253,7 +253,7 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-17T00:11:46.057Z",
+    "at": "2026-12-17T02:21:40.298Z",
     "ok": true,
     "submitted": 0,
     "budgetLeft": 104,
@@ -265,12 +265,11 @@
     ]
   },
   "push": {
-    "at": "2026-12-17T00:11:47.276Z",
+    "at": "2026-12-17T02:22:11.779Z",
     "ok": true,
-    "sent": 0,
-    "quiet": true,
+    "sent": 76,
     "log": [
-      "push-notify: nothing new to send (quiet hours)."
+      "push-notify: 76 sent\n  job kptcl-junior-station-attendant-junior-powerman-2027 en [('s-karnataka' in topics || 's-any' in topics) && 'q-10th-pass' in topics && 'l-en' in topics]: ok\n  job kptcl-junior-station-attendant-junior-powerman-2027 hi [('s-karnataka' in topics || 's-any' in topics) && 'q-10t"
     ]
   },
   "gsc": {
