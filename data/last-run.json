@@ -244,7 +244,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-17T04:58:08.127Z",
+    "at": "2026-12-17T05:45:58.308Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -255,23 +255,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-17T04:58:08.674Z",
+    "at": "2026-12-17T05:46:06.778Z",
     "ok": true,
-    "submitted": 0,
-    "budgetLeft": 103,
-    "usedToday": 97,
+    "submitted": 42,
+    "failed": 0,
+    "limited": false,
     "kept": 4,
-    "quotaDay": "2026-12-16",
+    "usedToday": 139,
     "log": [
-      "Indexing API: 0 to send (0 updated, 0 deleted); 97/200 used in Google's day 2026-12-16 (Pacific)."
+      "Indexing API: 42 to send (42 updated, 0 deleted); 97/200 used in Google's day 2026-12-16 (Pacific).",
+      "Indexing API: sent 42."
     ]
   },
   "push": {
-    "at": "2026-12-17T04:58:15.049Z",
+    "at": "2026-12-17T05:47:28.168Z",
     "ok": true,
-    "sent": 4,
+    "sent": 90,
     "log": [
-      "push-notify: 4 sent\n  job nit-puducherry-project-associate-i-ece-2026 en ['s-central' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job nit-puducherry-project-associate-i-ece-2026 hi ['s-central' in topics && 'q-engineering-diploma' in topics && 'l-hi' in topics]: ok\n  fo"
+      "push-notify: 90 sent\n  job bseidc-civil-ae-je-by-december-2026 en ['s-bihar' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job bseidc-civil-ae-je-by-december-2026 en ['s-bihar' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job bseidc-civil-ae-je-by-decemb"
     ]
   },
   "gsc": {

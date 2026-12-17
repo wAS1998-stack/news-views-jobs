@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-16",
   "tz": "PT",
-  "used": 97,
+  "used": 139,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -19490,8 +19490,8 @@
   "hash": "4881927e0b36"
  },
  "https://news-views.in/jobs/nit-kurukshetra-junior-research-fellow-environmental-2026/": {
-  "sentAt": "2026-12-10T08:43:34.102Z",
-  "hash": "40cca440e29a"
+  "sentAt": "2026-12-17T05:46:06.653Z",
+  "hash": "c8ec8ad23c1d"
  },
  "https://news-views.in/jobs/pathanamthitta-district-court-confidential-assistant-2026/": {
   "sentAt": "2026-12-10T08:43:34.296Z",
@@ -22142,12 +22142,12 @@
   "hash": "30d4375b7207"
  },
  "https://news-views.in/jobs/pcu-language-teacher-german-2026/": {
-  "sentAt": "2026-12-16T08:31:34.338Z",
-  "hash": "4f5ecc490d19"
+  "sentAt": "2026-12-17T05:46:06.479Z",
+  "hash": "d3858d7f7157"
  },
  "https://news-views.in/jobs/pcu-ph-d-research-coordinator-2026/": {
-  "sentAt": "2026-12-16T08:31:34.519Z",
-  "hash": "0e863347f353"
+  "sentAt": "2026-12-17T05:46:06.298Z",
+  "hash": "570b15c32e65"
  },
  "https://news-views.in/jobs/ppv-fra-chairperson-2026/": {
   "sentAt": "2026-12-16T08:31:34.700Z",
@@ -22218,8 +22218,8 @@
   "hash": "ca92f2663a63"
  },
  "https://news-views.in/jobs/yoga-mdniy-walk-interview-multiple-2026/": {
-  "sentAt": "2026-12-16T08:31:37.801Z",
-  "hash": "8cf1f46b81f4"
+  "sentAt": "2026-12-17T05:46:06.121Z",
+  "hash": "8d83442a60af"
  },
  "https://news-views.in/jobs/berhampur-university-project-associate-2026/": {
   "sentAt": "2026-12-16T10:52:08.680Z",
@@ -22364,5 +22364,157 @@
  "https://news-views.in/jobs/kptcl-junior-station-attendant-junior-powerman-advt-16-65753-2027/": {
   "sentAt": "2026-12-17T04:22:48.018Z",
   "hash": "04b3a9fc0630"
+ },
+ "https://news-views.in/jobs/bhel-fitter-machinist-more-2026/": {
+  "sentAt": "2026-12-17T05:45:59.214Z",
+  "hash": "204eb2c44e3f"
+ },
+ "https://news-views.in/jobs/bseidc-civil-ae-je-by-december-2026/": {
+  "sentAt": "2026-12-17T05:45:59.406Z",
+  "hash": "1c783956163f"
+ },
+ "https://news-views.in/jobs/c-dit-content-developer-digital-media-2026/": {
+  "sentAt": "2026-12-17T05:45:59.630Z",
+  "hash": "9904bc5ecd2b"
+ },
+ "https://news-views.in/jobs/cec-matron-walkin-2026/": {
+  "sentAt": "2026-12-17T05:45:59.837Z",
+  "hash": "c58611801cf3"
+ },
+ "https://news-views.in/jobs/collector-office-gondia-kotwal-2026/": {
+  "sentAt": "2026-12-17T05:46:00.030Z",
+  "hash": "9b8bc362e329"
+ },
+ "https://news-views.in/jobs/concor-group-general-manager-e-grade-2026/": {
+  "sentAt": "2026-12-17T05:46:00.175Z",
+  "hash": "a425f9d49f21"
+ },
+ "https://news-views.in/jobs/dlsa-udham-singh-nagar-receptionist-cum-2026/": {
+  "sentAt": "2026-12-17T05:46:00.371Z",
+  "hash": "25adb9192cd7"
+ },
+ "https://news-views.in/jobs/etawah-district-court-driver-2026/": {
+  "sentAt": "2026-12-17T05:46:00.597Z",
+  "hash": "f200ceeef8e6"
+ },
+ "https://news-views.in/jobs/hbch-punjab-technician-electrical-walkin-2026/": {
+  "sentAt": "2026-12-17T05:46:00.800Z",
+  "hash": "e760f296aacc"
+ },
+ "https://news-views.in/jobs/icar-crri-young-professional-ii-yp-2026/": {
+  "sentAt": "2026-12-17T05:46:00.997Z",
+  "hash": "52db0eea055e"
+ },
+ "https://news-views.in/jobs/iiser-kolkata-research-associate-ii-centre-2026/": {
+  "sentAt": "2026-12-17T05:46:01.194Z",
+  "hash": "63207da099cf"
+ },
+ "https://news-views.in/jobs/iiser-thiruvananthapuram-junior-research-fellow-2026/": {
+  "sentAt": "2026-12-17T05:46:01.394Z",
+  "hash": "c1e3bb9d89e4"
+ },
+ "https://news-views.in/jobs/iit-delhi-project-assistant-project-consultant-2026/": {
+  "sentAt": "2026-12-17T05:46:01.542Z",
+  "hash": "90205812a7b3"
+ },
+ "https://news-views.in/jobs/iit-delhi-research-manager-senior-project-2026/": {
+  "sentAt": "2026-12-17T05:46:01.715Z",
+  "hash": "e41c5e9658b5"
+ },
+ "https://news-views.in/jobs/iit-ism-dhanbad-institute-doctoral-fellowship-2026/": {
+  "sentAt": "2026-12-17T05:46:01.892Z",
+  "hash": "8453b112cef7"
+ },
+ "https://news-views.in/jobs/iit-tirupati-junior-executive-senior-executive-2026/": {
+  "sentAt": "2026-12-17T05:46:02.067Z",
+  "hash": "a6a271412df6"
+ },
+ "https://news-views.in/jobs/jamia-hamdard-associate-professor-2026/": {
+  "sentAt": "2026-12-17T05:46:02.240Z",
+  "hash": "739e6b5cd93b"
+ },
+ "https://news-views.in/jobs/jkdfc-management-executive-executive-assistant-by-2027/": {
+  "sentAt": "2026-12-17T05:46:02.419Z",
+  "hash": "644cf159d37d"
+ },
+ "https://news-views.in/jobs/jkssb-machineman-binder-head-weaver-other-2027/": {
+  "sentAt": "2026-12-17T05:46:02.592Z",
+  "hash": "70d97d232e08"
+ },
+ "https://news-views.in/jobs/mnnit-allahabad-jra-sra-ra-computer-2026/": {
+  "sentAt": "2026-12-17T05:46:02.800Z",
+  "hash": "c590a971ade9"
+ },
+ "https://news-views.in/jobs/nit-rourkela-ad-hoc-faculty-mathematics-2026/": {
+  "sentAt": "2026-12-17T05:46:02.975Z",
+  "hash": "a804edb6f34c"
+ },
+ "https://news-views.in/jobs/nit-rourkela-ad-hoc-faculty-walkin-2026/": {
+  "sentAt": "2026-12-17T05:46:03.154Z",
+  "hash": "92095f2fe605"
+ },
+ "https://news-views.in/jobs/nlc-india-general-manager-chief-general-2027/": {
+  "sentAt": "2026-12-17T05:46:03.330Z",
+  "hash": "6f69e26b583f"
+ },
+ "https://news-views.in/jobs/nlc-india-junior-engineer-trainee-electrical-2027/": {
+  "sentAt": "2026-12-17T05:46:03.508Z",
+  "hash": "919076d158ec"
+ },
+ "https://news-views.in/jobs/poshan-project-barnoti-anganwadi-helper-2026/": {
+  "sentAt": "2026-12-17T05:46:03.652Z",
+  "hash": "1007770cb8de"
+ },
+ "https://news-views.in/jobs/sdau-field-investigator-walkin-2026/": {
+  "sentAt": "2026-12-17T05:46:03.828Z",
+  "hash": "c0dc21a85b93"
+ },
+ "https://news-views.in/jobs/secr-bilaspur-sports-quota-group-c-d-2027/": {
+  "sentAt": "2026-12-17T05:46:04.001Z",
+  "hash": "29d024c49369"
+ },
+ "https://news-views.in/jobs/tahsil-office-kalamb-revenue-servant-2026/": {
+  "sentAt": "2026-12-17T05:46:04.176Z",
+  "hash": "0d743910ad90"
+ },
+ "https://news-views.in/jobs/tahsil-office-mahagaon-revenue-servant-2026/": {
+  "sentAt": "2026-12-17T05:46:04.379Z",
+  "hash": "4adeb1eff20b"
+ },
+ "https://news-views.in/jobs/tahsil-office-ner-revenue-servant-2026/": {
+  "sentAt": "2026-12-17T05:46:04.558Z",
+  "hash": "c8a870b70c90"
+ },
+ "https://news-views.in/jobs/tahsil-office-wani-revenue-servant-2026/": {
+  "sentAt": "2026-12-17T05:46:04.754Z",
+  "hash": "9e2dd2754a76"
+ },
+ "https://news-views.in/jobs/taluka-selection-committee-bhum-revenue-servant-2026/": {
+  "sentAt": "2026-12-17T05:46:04.926Z",
+  "hash": "1f6a06350d42"
+ },
+ "https://news-views.in/jobs/taluka-selection-committee-dharashiv-revenue-sevak-2026/": {
+  "sentAt": "2026-12-17T05:46:05.100Z",
+  "hash": "2e9b2a8f9e37"
+ },
+ "https://news-views.in/jobs/taluka-selection-committee-lohara-revenue-sevak-2026/": {
+  "sentAt": "2026-12-17T05:46:05.276Z",
+  "hash": "128281bfaa33"
+ },
+ "https://news-views.in/jobs/taluka-selection-committee-umarga-mahsul-sevak-2026/": {
+  "sentAt": "2026-12-17T05:46:05.453Z",
+  "hash": "49d75e900d9f"
+ },
+ "https://news-views.in/jobs/taluka-selection-committee-washi-revenue-sevak-2026/": {
+  "sentAt": "2026-12-17T05:46:05.628Z",
+  "hash": "6d1ea2240cce"
+ },
+ "https://news-views.in/jobs/upsc-cbi-dsp-ldce-out-2027/": {
+  "sentAt": "2026-12-17T05:46:05.801Z",
+  "hash": "9c7cd51f34c0"
+ },
+ "https://news-views.in/jobs/uttarakhand-lokayukta-chairperson-judicial-member-more-2026/": {
+  "sentAt": "2026-12-17T05:46:05.975Z",
+  "hash": "23124f053f2a"
  }
 }
