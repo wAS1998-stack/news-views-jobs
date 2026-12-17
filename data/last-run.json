@@ -227,7 +227,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-17T07:51:59.253Z",
+    "at": "2026-12-17T09:52:56.593Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -238,24 +238,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-17T07:52:11.415Z",
+    "at": "2026-12-17T09:53:08.437Z",
     "ok": true,
-    "submitted": 48,
+    "submitted": 60,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 187,
+    "usedToday": 60,
     "log": [
-      "Indexing API: 48 to send (48 updated, 0 deleted); 139/200 used in Google's day 2026-12-16 (Pacific).",
-      "Indexing API: sent 48."
+      "Indexing API: 60 to send (60 updated, 0 deleted); 0/200 used in Google's day 2026-12-17 (Pacific).",
+      "Indexing API: sent 60."
     ]
   },
   "push": {
-    "at": "2026-12-17T07:53:33.803Z",
+    "at": "2026-12-17T09:54:11.761Z",
     "ok": true,
-    "sent": 88,
+    "sent": 98,
     "log": [
-      "push-notify: 88 sent\n  job hprca-sub-fire-officer-fireman-2026 en ['s-himachal-pradesh' in topics && 'q-12th-pass' in topics && 'l-en' in topics]: ok\n  job hprca-sub-fire-officer-fireman-2026 en ['s-himachal-pradesh' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job hprca"
+      "push-notify: 98 sent\n  job mpsc-high-school-teacher-2026 en ['s-mizoram' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job mpsc-high-school-teacher-2026 hi ['s-mizoram' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job siddipet-district-junior-assistant-typist-more-"
     ]
   },
   "gsc": {
