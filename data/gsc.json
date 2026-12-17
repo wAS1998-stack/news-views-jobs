@@ -1,20 +1,15 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "property": "https://news-views.in/",
  "range": [
-  "2026-11-17",
-  "2026-12-14"
+  "2026-11-18",
+  "2026-12-15"
  ],
  "totals": {
   "clicks": 11,
-  "impressions": 554
+  "impressions": 545
  },
  "daily": [
-  {
-   "date": "2026-11-17",
-   "clicks": 0,
-   "impressions": 12
-  },
   {
    "date": "2026-11-18",
    "clicks": 1,
@@ -149,6 +144,11 @@
    "date": "2026-12-14",
    "clicks": 0,
    "impressions": 3
+  },
+  {
+   "date": "2026-12-15",
+   "clicks": 0,
+   "impressions": 3
   }
  ],
  "home": {
@@ -160,8 +160,8 @@
  },
  "brand": {
   "range": [
-   "2026-09-16",
-   "2026-12-14"
+   "2026-09-17",
+   "2026-12-15"
   ],
   "rows": []
  },
@@ -295,16 +295,16 @@
   {
    "page": "/jobs/esic-walkin-senior-resident-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
    "position": 3
   },
   {
    "page": "/jobs/goa-samagra-shiksha-walkin-instructor-advt-99-27-2026/",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0,
-   "position": 3
+   "position": 3.5
   },
   {
    "page": "/jobs/icsil-walkin-attendant-kitchen-helper-2026/",
@@ -323,16 +323,16 @@
   {
    "page": "/jobs/igntu-junior-research-fellow-project-fellow-2026/",
    "clicks": 0,
-   "impressions": 50,
+   "impressions": 47,
    "ctr": 0,
    "position": 3.2
   },
   {
    "page": "/jobs/iit-delhi-walkin-senior-project-engineer-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 1,
    "ctr": 0,
-   "position": 3.7
+   "position": 3
   },
   {
    "page": "/jobs/isro-hsfc-medical-officer-sd-2026/",
@@ -358,7 +358,7 @@
   {
    "page": "/jobs/lhmc-junior-senior-resident-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 4,
    "ctr": 0,
    "position": 3
   },
@@ -391,16 +391,9 @@
    "position": 5.9
   },
   {
-   "page": "/jobs/oavs-teacher-out-principals-teachers-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 2
-  },
-  {
    "page": "/jobs/rajasthan-safai-karamchari-2026/",
    "clicks": 0,
-   "impressions": 16,
+   "impressions": 15,
    "ctr": 0,
    "position": 5.3
   },
@@ -477,9 +470,9 @@
   {
    "page": "/news/",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 3,
    "ctr": 0,
-   "position": 4.3
+   "position": 3.3
   },
   {
    "page": "/organization/icg/",
@@ -515,6 +508,13 @@
    "impressions": 1,
    "ctr": 0,
    "position": 8
+  },
+  {
+   "page": "/salary/pay-level-13a/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 74
   }
  ],
  "topQueries": [
@@ -563,9 +563,9 @@
   {
    "query": "amarkantak university recruitment",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 4,
    "ctr": 0,
-   "position": 3
+   "position": 2.5
   },
   {
    "query": "any govt job vacancy in west bengal",
@@ -820,13 +820,6 @@
    "position": 3
   },
   {
-   "query": "govt job vacancy 2026 odisha apply online",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 2
-  },
-  {
    "query": "govt jobs for 45 years and above",
    "clicks": 0,
    "impressions": 2,
@@ -839,13 +832,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 3
-  },
-  {
-   "query": "ibps rrb po exam date",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 69
   },
   {
    "query": "icg notification 2026",
@@ -1065,18 +1051,18 @@
    "position": 2
   },
   {
+   "query": "jr vacancy in delhi",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
    "query": "lsg rajasthan recruitment",
    "clicks": 0,
    "impressions": 2,
    "ctr": 0,
    "position": 4.5
-  },
-  {
-   "query": "new job alert 2026 odisha",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 2
   },
   {
    "query": "new vacancy 2026",
@@ -1217,6 +1203,20 @@
    "impressions": 1,
    "ctr": 0,
    "position": 89
+  },
+  {
+   "query": "vacancy 2026 jharkhand",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "query": "vacancy in jharkhand 2026",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 3
   }
  ],
  "opportunities": [
@@ -1315,7 +1315,7 @@
   {
    "page": "/jobs/rajasthan-safai-karamchari-2026/",
    "clicks": 0,
-   "impressions": 16,
+   "impressions": 15,
    "ctr": 0,
    "position": 5.3,
    "queries": [
@@ -1343,13 +1343,6 @@
   }
  ],
  "lowCtr": [
-  {
-   "page": "/jobs/igntu-junior-research-fellow-project-fellow-2026/",
-   "clicks": 0,
-   "impressions": 50,
-   "ctr": 0,
-   "position": 3.2
-  },
   {
    "page": "/jobs/niepmd-ear-mould-technician-assistant-professor-2026/",
    "clicks": 0,
