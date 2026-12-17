@@ -225,7 +225,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-17T09:52:56.593Z",
+    "at": "2026-12-17T12:26:14.342Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -236,24 +236,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-17T09:53:08.437Z",
+    "at": "2026-12-17T12:26:22.713Z",
     "ok": true,
-    "submitted": 60,
+    "submitted": 33,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 60,
+    "usedToday": 93,
     "log": [
-      "Indexing API: 60 to send (60 updated, 0 deleted); 0/200 used in Google's day 2026-12-17 (Pacific).",
-      "Indexing API: sent 60."
+      "Indexing API: 33 to send (33 updated, 0 deleted); 60/200 used in Google's day 2026-12-17 (Pacific).",
+      "Indexing API: sent 33."
     ]
   },
   "push": {
-    "at": "2026-12-17T09:54:11.761Z",
+    "at": "2026-12-17T12:27:27.334Z",
     "ok": true,
-    "sent": 98,
+    "sent": 84,
     "log": [
-      "push-notify: 98 sent\n  job mpsc-high-school-teacher-2026 en ['s-mizoram' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job mpsc-high-school-teacher-2026 hi ['s-mizoram' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job siddipet-district-junior-assistant-typist-more-"
+      "push-notify: 84 sent\n  job nmdc-maintenance-assistant-junior-engineer-junior-2026 en ['s-chhattisgarh' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job nmdc-maintenance-assistant-junior-engineer-junior-2026 hi ['s-chhattisgarh' in topics && 'q-engineering-diploma' in top"
     ]
   },
   "gsc": {
