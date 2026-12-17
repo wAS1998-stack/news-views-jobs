@@ -188,5 +188,37 @@
       "apply-links: checked 20, found 0 real application pages (20 due, pdf reader on)",
       "  candidates seen 14, passed the rules 0 (in 0 jobs); recruitment pages found: 0"
     ]
+  },
+  "notify": {
+    "at": "2026-12-17T18:59:43.846Z",
+    "ok": true,
+    "websub": 204,
+    "sitemap-latest.xml": 204,
+    "news-sitemap.xml": 204,
+    "feed.xml": 204,
+    "log": [
+      "notify-search: {\"websub\":204,\"sitemap-latest.xml\":204,\"news-sitemap.xml\":204,\"feed.xml\":204}"
+    ]
+  },
+  "indexing-api": {
+    "at": "2026-12-17T18:59:44.576Z",
+    "ok": true,
+    "submitted": 0,
+    "budgetLeft": 107,
+    "usedToday": 93,
+    "kept": 4,
+    "quotaDay": "2026-12-17",
+    "log": [
+      "Indexing API: 0 to send (0 updated, 0 deleted); 93/200 used in Google's day 2026-12-17 (Pacific)."
+    ]
+  },
+  "push": {
+    "at": "2026-12-17T18:59:49.855Z",
+    "ok": true,
+    "sent": 0,
+    "quiet": true,
+    "log": [
+      "push-notify: nothing new to send (quiet hours)."
+    ]
   }
 }
