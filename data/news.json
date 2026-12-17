@@ -1,5 +1,116 @@
 [
   {
+    "id": "current-affairs-2026-12-17",
+    "type": "current-affairs",
+    "title": "Current Affairs 17 December 2026: Key Government Updates for Exam Aspirants",
+    "date": "2026-12-17",
+    "summary": "Today's digest covers significant outcomes from Prime Minister Narendra Modi’s recent Brussels visit, highlighting key international and domestic events. Additionally, it addresses India's achievement in poverty alleviation and various governmental initiatives aimed at social welfare and infrastructure development.",
+    "body": [
+      {
+        "h": "Outcomes of PM Modi's Brussels Visit",
+        "p": [
+          "Prime Minister Narendra Modi’s trip to Brussels yielded important results, including meetings with leaders from the European Union. This visit is crucial as it strengthens India's relationships with European nations, which can impact trade agreements and international policies relevant for competitive exams."
+        ]
+      },
+      {
+        "h": "Joint Press Release Post India-EU Leaders Meeting",
+        "p": [
+          "Following the meeting between Indian and European Union leaders, a joint press release was issued detailing collaborative initiatives. Such collaborations highlight the importance of diplomacy in global politics, a key point that candidates preparing for UPSC should recognize."
+        ]
+      },
+      {
+        "h": "PM Modi Meets European Parliament President",
+        "p": [
+          "During his Brussels visit, PM Modi met with the President of the European Parliament, emphasizing India’s role in global governance. Understanding these international relations put candidates in a better position for questions related to foreign policy in government exams."
+        ]
+      },
+      {
+        "h": "Condolences for Asansol Accident Victims",
+        "p": [
+          "The Prime Minister expressed sorrow over the deaths in an accident in Asansol, West Bengal. This response shows the government's engagement with citizen welfare, an important area of focus for exams related to public administration."
+        ]
+      },
+      {
+        "h": "India-EU Business Roundtable",
+        "p": [
+          "PM Modi participated in the India-European Union business roundtable alongside Ursula von der Leyen. This conference highlights ongoing economic initiatives and trade relations, relevant for candidates focused on economic policies for SSC and Banking exams."
+        ]
+      },
+      {
+        "h": "India's Achievement in Alleviating Poverty",
+        "p": [
+          "The Ministry for Development of North Eastern Region celebrated India's significant milestone of lifting nearly 500 million citizens out of poverty. This achievement is a critical example of effective governance and policy impact, a notable topic for all competitive exam candidates."
+        ]
+      },
+      {
+        "h": "CSIR-CRRI Wins National Project Excellence Award",
+        "p": [
+          "CSIR-CRRI has been awarded the ECOFIX National Project Excellence Award for converting steel industry waste into road repair solutions. Understanding such innovations is valuable for candidates as they reflect India's advancements in sustainable development."
+        ]
+      },
+      {
+        "h": "Legislative Framework to Enhance Investment",
+        "p": [
+          "The Speaker of the Lok Sabha asserted that strong democratic institutions and stable policies enhance India’s investment capability. This statement is pivotal for aspirants preparing for exams emphasizing Governance and Economics."
+        ]
+      },
+      {
+        "h": "Commitment to a Drug-Free India",
+        "p": [
+          "Union Health Minister Jagat Prakash Nadda reaffirmed the government's commitment to a drug-free India during his visit to the Institute of Mental Health in Chennai. This focus on public health initiatives is crucial for candidates aiming for posts in health and social sectors."
+        ]
+      }
+    ],
+    "pointers": [
+      "PM Modi's Brussels visit strengthens India-EU relations.",
+      "India's achievement of lifting 500 million citizens out of poverty is a landmark milestone.",
+      "CSIR-CRRI's award-winning project showcases innovation in sustainable development.",
+      "The government's commitment to public health and welfare initiatives is critical for effective governance."
+    ],
+    "sources": [
+      {
+        "title": "प्रधानमंत्री श्री नरेन्द्र मोदी की ब्रुसेल्स (यूरोपीय संघ) दौरे के परिणामों की सूची",
+        "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350750"
+      },
+      {
+        "title": "भारत-यूरोपीय संघ नेताओं की बैठक के बाद संयुक्त प्रेस विज्ञप्ति",
+        "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350767"
+      },
+      {
+        "title": "प्रधानमंत्री ने यूरोपीय संसद की अध्यक्ष से मुलाकात की",
+        "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350730"
+      },
+      {
+        "title": "प्रधानमंत्री ने पश्चिम बंगाल के आसनसोल में हुई दुर्घटना में लोगों की मृत्यु पर शोक व्यक्त किया",
+        "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350743"
+      },
+      {
+        "title": "प्रधानमंत्री श्री नरेन्द्र मोदी और यूरोपीय आयोग की अध्यक्ष महामहिम उर्सुला वॉन डेर लेयेन ब्रसेल्स में भारत-यूरोपीय संघ व्यापार गोलमेज सम्मेलन में शामिल हुए",
+        "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350742"
+      },
+      {
+        "title": "पूर्वोत्तर क्षेत्र विकास मंत्रालय ने लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकालने की भारत की ऐतिहासिक उपलब्धि का उत्सव मनाया",
+        "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350744"
+      },
+      {
+        "title": "सीएसआईआर-सीआरआरआई को ईकोफिक्स (ECOFIX) के लिए राष्ट्रीय परियोजना उत्कृष्टता पुरस्कार 2026 मिला: इस्पात उद्योग के कचरे को देशभर में सड़क मरम्मत के समाधान में बदलने की पहल",
+        "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350741"
+      },
+      {
+        "title": "मजबूत लोकतांत्रिक संस्थाएँ, स्थिर नीतियाँ और निरंतर संवाद भारत की निवेश क्षमता को सुदृढ़ करते हैं: लोक सभा अध्यक्ष",
+        "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350704"
+      },
+      {
+        "title": "यूरोपीय परिषद के प्रेसीडेंट और यूरोपीय आयोग के प्रेसीडेंट के साथ संयुक्त प्रेस वक्तव्य के दौरान प्रधान मंत्री का प्रेस वक्तव्य",
+        "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350659"
+      },
+      {
+        "title": "प्रधानमंत्री की बेल्जियम साम्राज्य के प्रधानमंत्री के साथ बैठक",
+        "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350737"
+      }
+    ]
+  },
+  {
     "id": "current-affairs-2026-12-16",
     "type": "current-affairs",
     "title": "Current Affairs 16 December 2026: Key Government Updates for Exam Aspirants",
@@ -24531,64 +24642,6 @@
       {
         "title": "Dr. B. R. Ambedkar University Delhi — official notification",
         "link": "https://aud.delhi.gov.in/"
-      }
-    ]
-  },
-  {
-    "id": "mumbai-port-authority-class-i-ii-2026-explained",
-    "type": "analysis",
-    "title": "Mumbai Port Authority Announces Recruitment for Class I & II Posts with 25 Vacancies",
-    "date": "2026-10-27",
-    "summary": "Mumbai Port Authority is set to recruit 25 candidates for various positions in Class I and II categories, inviting applications from eligible professionals. The application window opens on September 29, 2026, and closes on October 28, 2026, with a focus on candidates holding relevant degrees and experience.",
-    "body": [
-      {
-        "h": "Recruitment Overview",
-        "p": [
-          "The Mumbai Port Authority has issued a recruitment notification for Class I and II posts, offering a total of 25 vacancies aimed at qualified applicants. This opportunity is particularly noteworthy for individuals seeking stable and rewarding employment in the maritime and logistics sector, which plays a crucial role in India's economy."
-        ]
-      },
-      {
-        "h": "Eligibility Criteria",
-        "p": [
-          "Candidates interested in applying for these positions must possess a Bachelor’s degree, Chartered Accountancy (CA), or Cost and Works Accountancy (ICWA) qualifications along with relevant post-qualification experience that varies by job title. This recruitment is ideally suited for professionals looking to advance their careers in administrative, accounting, or technical roles in a prestigious organization like the Mumbai Port Authority."
-        ]
-      },
-      {
-        "h": "Selection Process and Expectations",
-        "p": [
-          "While the official notification does not detail the selection process, candidates can generally expect a rigorous evaluation based on their qualifications and experience. It is common in such recruitment drives to have multiple stages, including a preliminary assessment, followed by interviews or skill assessments to gauge the candidates’ competencies and suitability for the roles."
-        ]
-      },
-      {
-        "h": "Significance of This Recruitment",
-        "p": [
-          "This recruitment initiative by the Mumbai Port Authority presents a valuable opportunity for job seekers, especially in the wake of the current competitive job market. By filling these Class I and II posts, the Authority not only reinforces its workforce but also enhances its operational efficiency, significantly contributing to the economic landscape of Mumbai, a major commercial hub."
-        ]
-      },
-      {
-        "h": "Next Steps for Candidates",
-        "p": [
-          "Interested candidates should prepare to apply online starting from September 29, 2026, ensuring they meet the eligibility requirements detailed in the official notification. To secure their consideration, applicants must submit their applications before the deadline of October 28, 2026, and may want to gather additional information about their roles and responsibilities from the official Mumbai Port Authority website."
-        ]
-      },
-      {
-        "h": "Salary and Benefits",
-        "p": [
-          "The posts offer a competitive salary range of ₹40,000 to ₹1,60,000, which can be a major draw for job applicants in this segment. Besides the monetary benefits, candidates working with the Mumbai Port Authority can look forward to job security, career advancement opportunities, and the prestige that comes with serving in a vital public-sector organization."
-        ]
-      }
-    ],
-    "pointers": [
-      "Ensure you check the official Mumbai Port Authority website for the latest updates on the application process.",
-      "Prepare your documents, including proof of qualifications and experience, ahead of the application start date.",
-      "Familiarize yourself with typical selection processes in government recruitment to be ready for interviews.",
-      "Stay updated on any announcements regarding exam dates or other requirements after the application window closes."
-    ],
-    "job_id": "mumbai-port-authority-class-i-ii-2026",
-    "sources": [
-      {
-        "title": "Mumbai Port Authority — official notification",
-        "link": "https://ibpsreg.ibps.in/mpajul26/"
       }
     ]
   }
