@@ -228,7 +228,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-17T12:26:14.342Z",
+    "at": "2026-12-17T14:53:10.934Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -239,24 +239,23 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-17T12:26:22.713Z",
+    "at": "2026-12-17T14:53:11.643Z",
     "ok": true,
-    "submitted": 33,
-    "failed": 0,
-    "limited": false,
-    "kept": 4,
+    "submitted": 0,
+    "budgetLeft": 107,
     "usedToday": 93,
+    "kept": 4,
+    "quotaDay": "2026-12-17",
     "log": [
-      "Indexing API: 33 to send (33 updated, 0 deleted); 60/200 used in Google's day 2026-12-17 (Pacific).",
-      "Indexing API: sent 33."
+      "Indexing API: 0 to send (0 updated, 0 deleted); 93/200 used in Google's day 2026-12-17 (Pacific)."
     ]
   },
   "push": {
-    "at": "2026-12-17T12:27:27.334Z",
+    "at": "2026-12-17T14:54:45.269Z",
     "ok": true,
-    "sent": 84,
+    "sent": 124,
     "log": [
-      "push-notify: 84 sent\n  job nmdc-maintenance-assistant-junior-engineer-junior-2026 en ['s-chhattisgarh' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job nmdc-maintenance-assistant-junior-engineer-junior-2026 hi ['s-chhattisgarh' in topics && 'q-engineering-diploma' in top"
+      "push-notify: 124 sent\n  job rari-senior-research-fellow-ayurveda-walk-2026 en ['s-arunachal-pradesh' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job rari-senior-research-fellow-ayurveda-walk-2026 hi ['s-arunachal-pradesh' in topics && 'q-graduate' in topics && 'l-hi' in topics]: o"
     ]
   },
   "gsc": {
