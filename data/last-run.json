@@ -242,7 +242,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-17T02:21:39.751Z",
+    "at": "2026-12-17T04:22:46.814Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -253,23 +253,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-17T02:21:40.298Z",
+    "at": "2026-12-17T04:22:48.143Z",
     "ok": true,
-    "submitted": 0,
-    "budgetLeft": 104,
-    "usedToday": 96,
+    "submitted": 1,
+    "failed": 0,
+    "limited": false,
     "kept": 4,
-    "quotaDay": "2026-12-16",
+    "usedToday": 97,
     "log": [
-      "Indexing API: 0 to send (0 updated, 0 deleted); 96/200 used in Google's day 2026-12-16 (Pacific)."
+      "Indexing API: 1 to send (1 updated, 0 deleted); 96/200 used in Google's day 2026-12-16 (Pacific).",
+      "Indexing API: sent 1."
     ]
   },
   "push": {
-    "at": "2026-12-17T02:22:11.779Z",
+    "at": "2026-12-17T04:23:17.449Z",
     "ok": true,
-    "sent": 76,
+    "sent": 48,
     "log": [
-      "push-notify: 76 sent\n  job kptcl-junior-station-attendant-junior-powerman-2027 en [('s-karnataka' in topics || 's-any' in topics) && 'q-10th-pass' in topics && 'l-en' in topics]: ok\n  job kptcl-junior-station-attendant-junior-powerman-2027 hi [('s-karnataka' in topics || 's-any' in topics) && 'q-10t"
+      "push-notify: 48 sent\n  job kptcl-junior-station-attendant-junior-powerman-advt-16-65753-2027 en [('s-karnataka' in topics || 's-any' in topics) && 'q-10th-pass' in topics && 'l-en' in topics]: ok\n  job kptcl-junior-station-attendant-junior-powerman-advt-16-65753-2027 hi [('s-karnataka' in topics || "
     ]
   },
   "gsc": {

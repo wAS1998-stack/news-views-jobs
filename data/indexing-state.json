@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-16",
   "tz": "PT",
-  "used": 96,
+  "used": 97,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -22360,5 +22360,9 @@
  "https://news-views.in/jobs/wanaparthy-district-typist-lab-attendant-more-2026/": {
   "sentAt": "2026-12-16T10:52:15.996Z",
   "hash": "df670c6e8bae"
+ },
+ "https://news-views.in/jobs/kptcl-junior-station-attendant-junior-powerman-advt-16-65753-2027/": {
+  "sentAt": "2026-12-17T04:22:48.018Z",
+  "hash": "04b3a9fc0630"
  }
 }
