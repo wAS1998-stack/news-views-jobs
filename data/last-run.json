@@ -228,7 +228,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-17T14:53:10.934Z",
+    "at": "2026-12-17T16:56:04.191Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -239,7 +239,7 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-17T14:53:11.643Z",
+    "at": "2026-12-17T16:56:04.931Z",
     "ok": true,
     "submitted": 0,
     "budgetLeft": 107,
@@ -251,11 +251,12 @@
     ]
   },
   "push": {
-    "at": "2026-12-17T14:54:45.269Z",
+    "at": "2026-12-17T16:56:17.336Z",
     "ok": true,
-    "sent": 124,
+    "sent": 0,
+    "quiet": true,
     "log": [
-      "push-notify: 124 sent\n  job rari-senior-research-fellow-ayurveda-walk-2026 en ['s-arunachal-pradesh' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job rari-senior-research-fellow-ayurveda-walk-2026 hi ['s-arunachal-pradesh' in topics && 'q-graduate' in topics && 'l-hi' in topics]: o"
+      "push-notify: nothing new to send (quiet hours)."
     ]
   },
   "gsc": {
