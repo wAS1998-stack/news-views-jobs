@@ -224,7 +224,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-17T05:45:58.308Z",
+    "at": "2026-12-17T07:51:59.253Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -235,24 +235,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-17T05:46:06.778Z",
+    "at": "2026-12-17T07:52:11.415Z",
     "ok": true,
-    "submitted": 42,
+    "submitted": 48,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 139,
+    "usedToday": 187,
     "log": [
-      "Indexing API: 42 to send (42 updated, 0 deleted); 97/200 used in Google's day 2026-12-16 (Pacific).",
-      "Indexing API: sent 42."
+      "Indexing API: 48 to send (48 updated, 0 deleted); 139/200 used in Google's day 2026-12-16 (Pacific).",
+      "Indexing API: sent 48."
     ]
   },
   "push": {
-    "at": "2026-12-17T05:47:28.168Z",
+    "at": "2026-12-17T07:53:33.803Z",
     "ok": true,
-    "sent": 90,
+    "sent": 88,
     "log": [
-      "push-notify: 90 sent\n  job bseidc-civil-ae-je-by-december-2026 en ['s-bihar' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job bseidc-civil-ae-je-by-december-2026 en ['s-bihar' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job bseidc-civil-ae-je-by-decemb"
+      "push-notify: 88 sent\n  job hprca-sub-fire-officer-fireman-2026 en ['s-himachal-pradesh' in topics && 'q-12th-pass' in topics && 'l-en' in topics]: ok\n  job hprca-sub-fire-officer-fireman-2026 en ['s-himachal-pradesh' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job hprca"
     ]
   },
   "gsc": {
