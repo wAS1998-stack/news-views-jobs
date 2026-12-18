@@ -171,7 +171,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-18T05:48:32.193Z",
+    "at": "2026-12-18T07:48:28.897Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -182,24 +182,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-18T05:48:34.799Z",
+    "at": "2026-12-18T07:48:39.702Z",
     "ok": true,
-    "submitted": 7,
+    "submitted": 54,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 100,
+    "usedToday": 154,
     "log": [
-      "Indexing API: 7 to send (7 updated, 0 deleted); 93/200 used in Google's day 2026-12-17 (Pacific).",
-      "Indexing API: sent 7."
+      "Indexing API: 54 to send (54 updated, 0 deleted); 100/200 used in Google's day 2026-12-17 (Pacific).",
+      "Indexing API: sent 54."
     ]
   },
   "push": {
-    "at": "2026-12-18T05:49:34.248Z",
+    "at": "2026-12-18T07:49:58.967Z",
     "ok": true,
-    "sent": 38,
+    "sent": 92,
     "log": [
-      "push-notify: 38 sent\n  job iim-sambalpur-non-teaching-office-assistant-2026 en ['s-odisha' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job iim-sambalpur-non-teaching-office-assistant-2026 en ['s-odisha' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job "
+      "push-notify: 92 sent\n  job ukmssb-tutor-2026 en ['s-uttarakhand' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job ukmssb-tutor-2026 hi ['s-uttarakhand' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job hprca-junior-coach-2026 en ['s-himachal-pradesh' in topics && '"
     ]
   },
   "enrich": {
