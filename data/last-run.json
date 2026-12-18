@@ -166,7 +166,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-18T07:48:28.897Z",
+    "at": "2026-12-18T10:22:34.833Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -177,24 +177,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-18T07:48:39.702Z",
+    "at": "2026-12-18T10:22:47.393Z",
     "ok": true,
-    "submitted": 54,
+    "submitted": 62,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 154,
+    "usedToday": 62,
     "log": [
-      "Indexing API: 54 to send (54 updated, 0 deleted); 100/200 used in Google's day 2026-12-17 (Pacific).",
-      "Indexing API: sent 54."
+      "Indexing API: 62 to send (62 updated, 0 deleted); 0/200 used in Google's day 2026-12-18 (Pacific).",
+      "Indexing API: sent 62."
     ]
   },
   "push": {
-    "at": "2026-12-18T07:49:58.967Z",
+    "at": "2026-12-18T10:23:54.050Z",
     "ok": true,
     "sent": 92,
     "log": [
-      "push-notify: 92 sent\n  job ukmssb-tutor-2026 en ['s-uttarakhand' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job ukmssb-tutor-2026 hi ['s-uttarakhand' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job hprca-junior-coach-2026 en ['s-himachal-pradesh' in topics && '"
+      "push-notify: 92 sent\n  job nmdc-announced-jr-engineer-jr-associate-2027 en ['s-chhattisgarh' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job nmdc-announced-jr-engineer-jr-associate-2027 hi ['s-chhattisgarh' in topics && 'q-engineering-diploma' in topics && 'l-hi' in top"
     ]
   },
   "enrich": {
