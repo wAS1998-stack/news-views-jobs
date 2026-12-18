@@ -183,7 +183,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-18T03:45:10.582Z",
+    "at": "2026-12-18T05:06:39.880Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -194,7 +194,7 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-18T03:45:11.204Z",
+    "at": "2026-12-18T05:06:40.476Z",
     "ok": true,
     "submitted": 0,
     "budgetLeft": 107,
@@ -206,11 +206,11 @@
     ]
   },
   "push": {
-    "at": "2026-12-18T03:46:07.588Z",
+    "at": "2026-12-18T05:07:04.273Z",
     "ok": true,
-    "sent": 98,
+    "sent": 56,
     "log": [
-      "push-notify: 98 sent\n  job aiims-delhi-junior-resident-advt-1-2026 en [('s-delhi' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job aiims-delhi-junior-resident-advt-1-2026 hi [('s-delhi' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-hi' in top"
+      "push-notify: 56 sent\n  job upsrlm-deo-account-assistant-more-2026 en [('s-uttar-pradesh' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job upsrlm-deo-account-assistant-more-2026 hi [('s-uttar-pradesh' in topics || 's-any' in topics) && 'q-graduate' in topics &&"
     ]
   },
   "enrich": {
