@@ -175,7 +175,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-18T14:24:19.179Z",
+    "at": "2026-12-18T16:30:00.946Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -186,24 +186,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-18T14:24:24.567Z",
+    "at": "2026-12-18T16:30:01.496Z",
     "ok": true,
-    "submitted": 21,
-    "failed": 0,
-    "limited": false,
-    "kept": 4,
+    "submitted": 0,
+    "budgetLeft": 63,
     "usedToday": 137,
+    "kept": 4,
+    "quotaDay": "2026-12-18",
     "log": [
-      "Indexing API: 21 to send (21 updated, 0 deleted); 116/200 used in Google's day 2026-12-18 (Pacific).",
-      "Indexing API: sent 21."
+      "Indexing API: 0 to send (0 updated, 0 deleted); 137/200 used in Google's day 2026-12-18 (Pacific)."
     ]
   },
   "push": {
-    "at": "2026-12-18T14:25:56.480Z",
+    "at": "2026-12-18T16:30:38.973Z",
     "ok": true,
-    "sent": 126,
+    "sent": 0,
+    "quiet": true,
     "log": [
-      "push-notify: 126 sent\n  job cip-ranchi-senior-resident-consultant-2026 en ['s-jharkhand' in topics && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job cip-ranchi-senior-resident-consultant-2026 en ['s-jharkhand' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job "
+      "push-notify: nothing new to send (quiet hours)."
     ]
   },
   "enrich": {
