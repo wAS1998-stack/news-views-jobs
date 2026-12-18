@@ -2,7 +2,7 @@
   "date": "2026-12-19",
   "runs": {},
   "push": {
-    "at": "2026-12-18T18:30:26.605Z",
+    "at": "2026-12-18T19:14:26.510Z",
     "ok": true,
     "sent": 0,
     "quiet": true,
@@ -230,6 +230,29 @@
       "  10 source headlines for today's digest",
       "  (daily AI budget reached (₹9 of ₹10 in the last 24 hours) — the work is kept for a later run)",
       "  current affairs generation failed."
+    ]
+  },
+  "notify": {
+    "at": "2026-12-18T19:14:13.408Z",
+    "ok": true,
+    "websub": 204,
+    "sitemap-latest.xml": 204,
+    "news-sitemap.xml": 204,
+    "feed.xml": 204,
+    "log": [
+      "notify-search: {\"websub\":204,\"sitemap-latest.xml\":204,\"news-sitemap.xml\":204,\"feed.xml\":204}"
+    ]
+  },
+  "indexing-api": {
+    "at": "2026-12-18T19:14:14.113Z",
+    "ok": true,
+    "submitted": 0,
+    "budgetLeft": 63,
+    "usedToday": 137,
+    "kept": 4,
+    "quotaDay": "2026-12-18",
+    "log": [
+      "Indexing API: 0 to send (0 updated, 0 deleted); 137/200 used in Google's day 2026-12-18 (Pacific)."
     ]
   }
 }
