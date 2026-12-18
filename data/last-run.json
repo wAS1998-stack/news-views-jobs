@@ -183,7 +183,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-18T05:06:39.880Z",
+    "at": "2026-12-18T05:48:32.193Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -194,23 +194,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-18T05:06:40.476Z",
+    "at": "2026-12-18T05:48:34.799Z",
     "ok": true,
-    "submitted": 0,
-    "budgetLeft": 107,
-    "usedToday": 93,
+    "submitted": 7,
+    "failed": 0,
+    "limited": false,
     "kept": 4,
-    "quotaDay": "2026-12-17",
+    "usedToday": 100,
     "log": [
-      "Indexing API: 0 to send (0 updated, 0 deleted); 93/200 used in Google's day 2026-12-17 (Pacific)."
+      "Indexing API: 7 to send (7 updated, 0 deleted); 93/200 used in Google's day 2026-12-17 (Pacific).",
+      "Indexing API: sent 7."
     ]
   },
   "push": {
-    "at": "2026-12-18T05:07:04.273Z",
+    "at": "2026-12-18T05:49:34.248Z",
     "ok": true,
-    "sent": 56,
+    "sent": 38,
     "log": [
-      "push-notify: 56 sent\n  job upsrlm-deo-account-assistant-more-2026 en [('s-uttar-pradesh' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job upsrlm-deo-account-assistant-more-2026 hi [('s-uttar-pradesh' in topics || 's-any' in topics) && 'q-graduate' in topics &&"
+      "push-notify: 38 sent\n  job iim-sambalpur-non-teaching-office-assistant-2026 en ['s-odisha' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job iim-sambalpur-non-teaching-office-assistant-2026 en ['s-odisha' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job "
     ]
   },
   "enrich": {
