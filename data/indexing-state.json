@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-19",
   "tz": "PT",
-  "used": 116,
+  "used": 166,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -24274,8 +24274,8 @@
   "hash": "872156390c8e"
  },
  "https://news-views.in/jobs/iiser-mohali-project-associate-ii-2026/": {
-  "sentAt": "2026-12-19T11:26:06.150Z",
-  "hash": "83681373ebae"
+  "sentAt": "2026-12-19T13:55:14.495Z",
+  "hash": "5dd37920ce5e"
  },
  "https://news-views.in/jobs/iit-indore-ipr-chair-humanities-social-2026/": {
   "sentAt": "2026-12-19T11:26:06.332Z",
@@ -24376,5 +24376,201 @@
  "https://news-views.in/jobs/uoh-research-associate-project-associate-2026/": {
   "sentAt": "2026-12-19T11:26:10.596Z",
   "hash": "57f4c5679743"
+ },
+ "https://news-views.in/jobs/basu-young-professional-i-2026/": {
+  "sentAt": "2026-12-19T13:55:05.467Z",
+  "hash": "14e3ea8e9efd"
+ },
+ "https://news-views.in/jobs/bsf-deputy-commandant-pilot-by-january-2027/": {
+  "sentAt": "2026-12-19T13:55:05.688Z",
+  "hash": "be97ddccf9cd"
+ },
+ "https://news-views.in/jobs/cgpsc-subedar-sub-inspector-cadre-platoon-2026/": {
+  "sentAt": "2026-12-19T13:55:05.876Z",
+  "hash": "9cbf8e9ab3d1"
+ },
+ "https://news-views.in/jobs/cmoh-purulia-community-health-assistant-block-2026/": {
+  "sentAt": "2026-12-19T13:55:06.098Z",
+  "hash": "a09212e11e4a"
+ },
+ "https://news-views.in/jobs/csir-neist-project-associate-i-2026/": {
+  "sentAt": "2026-12-19T13:55:06.304Z",
+  "hash": "e6e397ca1ed3"
+ },
+ "https://news-views.in/jobs/dhqh-narayanpet-doctor-2026/": {
+  "sentAt": "2026-12-19T13:55:06.482Z",
+  "hash": "0e5e2a1be0bf"
+ },
+ "https://news-views.in/jobs/esic-professor-assistant-professor-more-2026/": {
+  "sentAt": "2026-12-19T13:55:06.681Z",
+  "hash": "6995dc9065dd"
+ },
+ "https://news-views.in/jobs/gbpuat-junior-research-fellow-2026/": {
+  "sentAt": "2026-12-19T13:55:06.881Z",
+  "hash": "40bc1e4203eb"
+ },
+ "https://news-views.in/jobs/ggh-kakinada-cardiologist-walkin-2026/": {
+  "sentAt": "2026-12-19T13:55:07.078Z",
+  "hash": "22c25ffc47c7"
+ },
+ "https://news-views.in/jobs/gmc-ambikapur-walkin-professor-assistant-professor-2026/": {
+  "sentAt": "2026-12-19T13:55:07.255Z",
+  "hash": "b0053baf7659"
+ },
+ "https://news-views.in/jobs/hansraj-college-research-associate-2026/": {
+  "sentAt": "2026-12-19T13:55:07.430Z",
+  "hash": "d12e312bd372"
+ },
+ "https://news-views.in/jobs/hprca-assistant-forest-guards-2027/": {
+  "sentAt": "2026-12-19T13:55:07.628Z",
+  "hash": "90a9fa6484e6"
+ },
+ "https://news-views.in/jobs/icar-ctcri-field-lab-assistant-walkin-2026/": {
+  "sentAt": "2026-12-19T13:55:07.828Z",
+  "hash": "f4d4b9f3d6e8"
+ },
+ "https://news-views.in/jobs/iim-kashipur-project-associate-walkin-2026/": {
+  "sentAt": "2026-12-19T13:55:08.006Z",
+  "hash": "93a025738535"
+ },
+ "https://news-views.in/jobs/iiser-berhampur-doctoral-research-fellow-chemical-2026/": {
+  "sentAt": "2026-12-19T13:55:08.183Z",
+  "hash": "15452e945bda"
+ },
+ "https://news-views.in/jobs/iit-delhi-walkin-project-scientist-senior-2026/": {
+  "sentAt": "2026-12-19T13:55:08.387Z",
+  "hash": "5dd2f83b08ef"
+ },
+ "https://news-views.in/jobs/iit-gandhinagar-project-associate-ii-biological-2026/": {
+  "sentAt": "2026-12-19T13:55:08.561Z",
+  "hash": "235b1c1038dc"
+ },
+ "https://news-views.in/jobs/ippb-assistant-manager-junior-associate-2026/": {
+  "sentAt": "2026-12-19T13:55:08.738Z",
+  "hash": "174c56c893fd"
+ },
+ "https://news-views.in/jobs/jipmer-senior-project-assistant-2026/": {
+  "sentAt": "2026-12-19T13:55:08.911Z",
+  "hash": "3e70c29d46d7"
+ },
+ "https://news-views.in/jobs/jipmer-walkin-project-research-scientist-project-2026/": {
+  "sentAt": "2026-12-19T13:55:09.085Z",
+  "hash": "4d704963e398"
+ },
+ "https://news-views.in/jobs/kannur-university-assistant-engineer-2026/": {
+  "sentAt": "2026-12-19T13:55:09.262Z",
+  "hash": "f58b4f5574b9"
+ },
+ "https://news-views.in/jobs/khammam-district-typist-junior-assistant-more-2026/": {
+  "sentAt": "2026-12-19T13:55:09.453Z",
+  "hash": "8e0f2b972cbc"
+ },
+ "https://news-views.in/jobs/krcl-walkin-senior-technical-assistant-junior-2026/": {
+  "sentAt": "2026-12-19T13:55:09.628Z",
+  "hash": "76c499caebd9"
+ },
+ "https://news-views.in/jobs/mgu-co-ordinator-food-science-technology-2026/": {
+  "sentAt": "2026-12-19T13:55:09.801Z",
+  "hash": "feb0ff997a87"
+ },
+ "https://news-views.in/jobs/mnnit-allahabad-jra-computer-science-engineering-2026/": {
+  "sentAt": "2026-12-19T13:55:09.980Z",
+  "hash": "b82a9abaca0c"
+ },
+ "https://news-views.in/jobs/nalsar-consultant-2026/": {
+  "sentAt": "2026-12-19T13:55:10.194Z",
+  "hash": "74ddea68ca1d"
+ },
+ "https://news-views.in/jobs/national-ayush-mission-beed-dietician-ayush-2026/": {
+  "sentAt": "2026-12-19T13:55:10.389Z",
+  "hash": "5c1eda9ef50c"
+ },
+ "https://news-views.in/jobs/nccs-research-associate-2026/": {
+  "sentAt": "2026-12-19T13:55:10.565Z",
+  "hash": "bc4aeb64a36c"
+ },
+ "https://news-views.in/jobs/nfsu-deputy-registrar-2026/": {
+  "sentAt": "2026-12-19T13:55:10.746Z",
+  "hash": "4f0a32478650"
+ },
+ "https://news-views.in/jobs/nibmg-project-associate-i-2026/": {
+  "sentAt": "2026-12-19T13:55:10.920Z",
+  "hash": "6bb101060f49"
+ },
+ "https://news-views.in/jobs/office-tahsildar-dhanora-kotwal-revenue-servant-2026/": {
+  "sentAt": "2026-12-19T13:55:11.095Z",
+  "hash": "78a7e9f6eead"
+ },
+ "https://news-views.in/jobs/ouat-medical-officer-2026/": {
+  "sentAt": "2026-12-19T13:55:11.273Z",
+  "hash": "3e1f2f804e25"
+ },
+ "https://news-views.in/jobs/pu-registrar-controller-examinations-more-2026/": {
+  "sentAt": "2026-12-19T13:55:11.449Z",
+  "hash": "da3e4fc928f2"
+ },
+ "https://news-views.in/jobs/rgu-office-assistant-mts-more-2026/": {
+  "sentAt": "2026-12-19T13:55:11.623Z",
+  "hash": "dbc015341737"
+ },
+ "https://news-views.in/jobs/rites-site-engineer-section-engineer-more-2026/": {
+  "sentAt": "2026-12-19T13:55:11.797Z",
+  "hash": "f40e95bb1bc4"
+ },
+ "https://news-views.in/jobs/sndt-women-s-university-assistant-professor-2026/": {
+  "sentAt": "2026-12-19T13:55:11.969Z",
+  "hash": "068b1a1f9556"
+ },
+ "https://news-views.in/jobs/tahsil-office-bhiwapur-revenue-servant-2026/": {
+  "sentAt": "2026-12-19T13:55:12.142Z",
+  "hash": "a74a927c2d3f"
+ },
+ "https://news-views.in/jobs/tahsil-office-katol-kotwal-2026/": {
+  "sentAt": "2026-12-19T13:55:12.322Z",
+  "hash": "0366e55fa1a0"
+ },
+ "https://news-views.in/jobs/tahsil-office-manora-mahsul-sevak-2026/": {
+  "sentAt": "2026-12-19T13:55:12.500Z",
+  "hash": "6616fa45576a"
+ },
+ "https://news-views.in/jobs/tahsil-office-nagpur-rural-revenue-servant-2026/": {
+  "sentAt": "2026-12-19T13:55:12.680Z",
+  "hash": "7ebd790f080e"
+ },
+ "https://news-views.in/jobs/tahsildar-nagpur-city-revenue-servant-2026/": {
+  "sentAt": "2026-12-19T13:55:12.872Z",
+  "hash": "f2c508372b8b"
+ },
+ "https://news-views.in/jobs/tahsildar-office-karanja-revenue-servant-2026/": {
+  "sentAt": "2026-12-19T13:55:13.050Z",
+  "hash": "07eb991d1cd0"
+ },
+ "https://news-views.in/jobs/tahsildar-saoner-kotwal-2026/": {
+  "sentAt": "2026-12-19T13:55:13.230Z",
+  "hash": "d42e540840df"
+ },
+ "https://news-views.in/jobs/tmc-actrec-occupational-therapist-walkin-2026/": {
+  "sentAt": "2026-12-19T13:55:13.409Z",
+  "hash": "eff05d8d8040"
+ },
+ "https://news-views.in/jobs/tmc-manager-2026/": {
+  "sentAt": "2026-12-19T13:55:13.584Z",
+  "hash": "4d005d98f465"
+ },
+ "https://news-views.in/jobs/uas-dharwad-assistant-professor-agril-extension-2026/": {
+  "sentAt": "2026-12-19T13:55:13.762Z",
+  "hash": "904a963bd1c7"
+ },
+ "https://news-views.in/jobs/uas-dharwad-walkin-senior-research-fellow-2026/": {
+  "sentAt": "2026-12-19T13:55:13.941Z",
+  "hash": "e6476aee38bd"
+ },
+ "https://news-views.in/jobs/upsc-nda-na-i-army-navy-2027/": {
+  "sentAt": "2026-12-19T13:55:14.141Z",
+  "hash": "285c6cf557de"
+ },
+ "https://news-views.in/jobs/wcdc-data-entry-operator-2026/": {
+  "sentAt": "2026-12-19T13:55:14.313Z",
+  "hash": "35fc02980de6"
  }
 }
