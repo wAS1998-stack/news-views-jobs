@@ -2,11 +2,12 @@
   "date": "2026-12-19",
   "runs": {},
   "push": {
-    "at": "2026-12-19T13:56:46.984Z",
+    "at": "2026-12-19T16:35:18.305Z",
     "ok": true,
-    "sent": 136,
+    "sent": 0,
+    "quiet": true,
     "log": [
-      "push-notify: 136 sent\n  job hprca-assistant-forest-guards-2027 en ['s-himachal-pradesh' in topics && 'q-12th-pass' in topics && 'l-en' in topics]: ok\n  job hprca-assistant-forest-guards-2027 hi ['s-himachal-pradesh' in topics && 'q-12th-pass' in topics && 'l-hi' in topics]: ok\n  job cgpsc-subedar-su"
+      "push-notify: nothing new to send (quiet hours)."
     ]
   },
   "note": "Written by the automation after each step so run health can be checked without opening Actions logs.",
@@ -218,7 +219,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-19T13:55:04.586Z",
+    "at": "2026-12-19T16:34:43.484Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -229,16 +230,16 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-19T13:55:14.621Z",
+    "at": "2026-12-19T16:34:47.815Z",
     "ok": true,
-    "submitted": 50,
+    "submitted": 16,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 166,
+    "usedToday": 182,
     "log": [
-      "Indexing API: 50 to send (50 updated, 0 deleted); 116/200 used in Google's day 2026-12-19 (Pacific).",
-      "Indexing API: sent 50."
+      "Indexing API: 16 to send (16 updated, 0 deleted); 166/200 used in Google's day 2026-12-19 (Pacific).",
+      "Indexing API: sent 16."
     ]
   },
   "gsc": {
