@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-19",
   "tz": "PT",
-  "used": 183,
+  "used": 186,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -24640,5 +24640,17 @@
  "https://news-views.in/jobs/abvmu-professor-associate-professor-more-2026/": {
   "sentAt": "2026-12-19T18:50:47.884Z",
   "hash": "5773fd5d1e25"
+ },
+ "https://news-views.in/jobs/aic-stpinext-chief-operating-officer-2026/": {
+  "sentAt": "2026-12-19T21:30:42.250Z",
+  "hash": "d29bc692af55"
+ },
+ "https://news-views.in/jobs/gmc-multi-purpose-assistant-2026/": {
+  "sentAt": "2026-12-19T21:30:42.498Z",
+  "hash": "46f2ee823efe"
+ },
+ "https://news-views.in/jobs/gmc-office-assistant-2026/": {
+  "sentAt": "2026-12-19T21:30:42.752Z",
+  "hash": "3b2c8debff2f"
  }
 }
