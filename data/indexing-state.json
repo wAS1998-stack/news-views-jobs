@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-18",
   "tz": "PT",
-  "used": 137,
+  "used": 148,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -23872,5 +23872,49 @@
  "https://news-views.in/jobs/tahsil-office-hingoli-revenue-servant-2026/": {
   "sentAt": "2026-12-18T14:24:24.442Z",
   "hash": "8c2836623c0c"
+ },
+ "https://news-views.in/jobs/aau-walkin-junior-research-fellow-field-advt-3-5837-2026/": {
+  "sentAt": "2026-12-19T06:59:59.703Z",
+  "hash": "1f3e812e9acf"
+ },
+ "https://news-views.in/jobs/aiims-rishikesh-project-research-scientist-project-2026/": {
+  "sentAt": "2026-12-19T06:59:59.919Z",
+  "hash": "1b0d1496395b"
+ },
+ "https://news-views.in/jobs/dlsa-para-legal-volunteers-advt-1155-2026/": {
+  "sentAt": "2026-12-19T07:00:00.188Z",
+  "hash": "5ce6b4e14f09"
+ },
+ "https://news-views.in/jobs/iit-kharagpur-senior-project-assistant-2026/": {
+  "sentAt": "2026-12-19T07:00:00.406Z",
+  "hash": "010792d0a391"
+ },
+ "https://news-views.in/jobs/iust-assistant-professor-revised-screening-report-2026/": {
+  "sentAt": "2026-12-19T07:00:00.624Z",
+  "hash": "c47fb81c279c"
+ },
+ "https://news-views.in/jobs/jjb-tamil-nadu-social-worker-member-2026/": {
+  "sentAt": "2026-12-19T07:00:00.804Z",
+  "hash": "2e20f2f86cdc"
+ },
+ "https://news-views.in/jobs/maharashtra-cultural-affairs-department-assistant-2026/": {
+  "sentAt": "2026-12-19T07:00:01.030Z",
+  "hash": "f64d024f2f4e"
+ },
+ "https://news-views.in/jobs/niftem-kundli-professional-executive-2026/": {
+  "sentAt": "2026-12-19T07:00:01.230Z",
+  "hash": "88fa84d06732"
+ },
+ "https://news-views.in/jobs/tahsil-office-kalamnuri-revenue-sevak-2026/": {
+  "sentAt": "2026-12-19T07:00:01.401Z",
+  "hash": "d4164898d639"
+ },
+ "https://news-views.in/jobs/tehsil-office-chandur-railway-revenue-servant-2026/": {
+  "sentAt": "2026-12-19T07:00:01.581Z",
+  "hash": "62b853b0ce54"
+ },
+ "https://news-views.in/jobs/tgpsc-assistant-executive-engineer-electrical-2026/": {
+  "sentAt": "2026-12-19T07:00:01.762Z",
+  "hash": "c3d6541288bf"
  }
 }
