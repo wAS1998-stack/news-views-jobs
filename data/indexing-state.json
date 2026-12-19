@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-19",
   "tz": "PT",
-  "used": 182,
+  "used": 183,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -24636,5 +24636,9 @@
  "https://news-views.in/jobs/zila-parishad-munger-head-clerk-2026/": {
   "sentAt": "2026-12-19T16:34:47.690Z",
   "hash": "df476ff32bee"
+ },
+ "https://news-views.in/jobs/abvmu-professor-associate-professor-more-2026/": {
+  "sentAt": "2026-12-19T18:50:47.884Z",
+  "hash": "5773fd5d1e25"
  }
 }
