@@ -1,20 +1,15 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "property": "https://news-views.in/",
  "range": [
-  "2026-11-20",
-  "2026-12-17"
+  "2026-11-21",
+  "2026-12-18"
  ],
  "totals": {
   "clicks": 9,
-  "impressions": 502
+  "impressions": 459
  },
  "daily": [
-  {
-   "date": "2026-11-20",
-   "clicks": 0,
-   "impressions": 45
-  },
   {
    "date": "2026-11-21",
    "clicks": 0,
@@ -149,19 +144,24 @@
    "date": "2026-12-17",
    "clicks": 0,
    "impressions": 2
+  },
+  {
+   "date": "2026-12-18",
+   "clicks": 0,
+   "impressions": 2
   }
  ],
  "home": {
   "page": "/",
   "clicks": 0,
-  "impressions": 30,
+  "impressions": 26,
   "ctr": 0,
-  "position": 13.6
+  "position": 14.5
  },
  "brand": {
   "range": [
-   "2026-09-19",
-   "2026-12-17"
+   "2026-09-20",
+   "2026-12-18"
   ],
   "rows": []
  },
@@ -176,15 +176,15 @@
   {
    "page": "/jobs/esic-hospital-peenya-walkin-senior-resident-2026/",
    "clicks": 2,
-   "impressions": 36,
-   "ctr": 5.56,
+   "impressions": 34,
+   "ctr": 5.88,
    "position": 5.5
   },
   {
    "page": "/jobs/jhdc-latehar-rural-home-guard-urban-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 2,
-   "impressions": 89,
-   "ctr": 2.25,
+   "impressions": 76,
+   "ctr": 2.63,
    "position": 2.9
   },
   {
@@ -197,9 +197,9 @@
   {
    "page": "/",
    "clicks": 0,
-   "impressions": 30,
+   "impressions": 26,
    "ctr": 0,
-   "position": 13.6
+   "position": 14.5
   },
   {
    "page": "/guides/how-to-prepare-ssc-cgl/",
@@ -230,13 +230,6 @@
    "position": 13.6
   },
   {
-   "page": "/jobs/aees-teacher-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 4
-  },
-  {
    "page": "/jobs/as-cfms-consultant-it-expert-project-2026/",
    "clicks": 0,
    "impressions": 1,
@@ -249,13 +242,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 6
-  },
-  {
-   "page": "/jobs/central-railway-act-apprentice-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 2
   },
   {
    "page": "/jobs/district-panchayat-kondagaon-accountant-program-officer-2026/",
@@ -316,9 +302,9 @@
   {
    "page": "/jobs/igntu-junior-research-fellow-project-fellow-2026/",
    "clicks": 0,
-   "impressions": 41,
+   "impressions": 36,
    "ctr": 0,
-   "position": 3.3
+   "position": 3.2
   },
   {
    "page": "/jobs/iit-delhi-walkin-senior-project-engineer-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
@@ -342,13 +328,6 @@
    "position": 3
   },
   {
-   "page": "/jobs/jssh-senior-resident-2026/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 5
-  },
-  {
    "page": "/jobs/lhmc-junior-senior-resident-2026/",
    "clicks": 0,
    "impressions": 1,
@@ -365,16 +344,9 @@
   {
    "page": "/jobs/lucknow-university-research-assistant-young-professional-202/",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 84
-  },
-  {
-   "page": "/jobs/mopsw-consultant-2026/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 5
+   "position": 85
   },
   {
    "page": "/jobs/nec-research-officer-2026/",
@@ -393,9 +365,9 @@
   {
    "page": "/jobs/rajasthan-safai-karamchari-2026/",
    "clicks": 0,
-   "impressions": 13,
+   "impressions": 9,
    "ctr": 0,
-   "position": 5.4
+   "position": 5.7
   },
   {
    "page": "/jobs/rlda-joint-general-manager-manager-assistant-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
@@ -403,13 +375,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 2
-  },
-  {
-   "page": "/jobs/rltri-general-duty-medical-officer-2026/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 5
   },
   {
    "page": "/jobs/rrc-nr-act-apprentice-2026/",
@@ -498,9 +463,9 @@
   {
    "page": "/qualification/graduate/",
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 8,
    "ctr": 0,
-   "position": 9.9
+   "position": 9.5
   },
   {
    "page": "/qualification/post-graduate/",
@@ -515,6 +480,20 @@
    "impressions": 1,
    "ctr": 0,
    "position": 1
+  },
+  {
+   "page": "/updates/upsc-epfo-apfc-exam-date-2026-check-exam-dates-at-upsc-gov-in/",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 86.6
+  },
+  {
+   "page": "/updates/wbssc-group-c-and-d-cut-off-2026-check-region-category-and-qualifying-/",
+   "clicks": 0,
+   "impressions": 35,
+   "ctr": 0,
+   "position": 57
   }
  ],
  "topQueries": [
@@ -528,8 +507,8 @@
   {
    "query": "jharkhand government jobs vacancy 2026",
    "clicks": 1,
-   "impressions": 16,
-   "ctr": 6.25,
+   "impressions": 15,
+   "ctr": 6.67,
    "position": 2.8
   },
   {
@@ -556,9 +535,9 @@
   {
    "query": "amarkantak university recruitment",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 3,
    "ctr": 0,
-   "position": 2.5
+   "position": 2
   },
   {
    "query": "any govt job vacancy in west bengal",
@@ -578,13 +557,6 @@
    "query": "central government jobs in west bengal",
    "clicks": 0,
    "impressions": 2,
-   "ctr": 0,
-   "position": 3
-  },
-  {
-   "query": "cg sarkari job",
-   "clicks": 0,
-   "impressions": 1,
    "ctr": 0,
    "position": 3
   },
@@ -633,9 +605,9 @@
   {
    "query": "dgafms group c cut off",
    "clicks": 0,
-   "impressions": 8,
+   "impressions": 7,
    "ctr": 0,
-   "position": 53
+   "position": 53.1
   },
   {
    "query": "divyangjan recruitment 2026",
@@ -654,9 +626,9 @@
   {
    "query": "esic hospital job vacancy 2026",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0,
-   "position": 3.7
+   "position": 3
   },
   {
    "query": "esic hospital recruitment 2026",
@@ -703,7 +675,7 @@
   {
    "query": "free job alert jharkhand",
    "clicks": 0,
-   "impressions": 9,
+   "impressions": 6,
    "ctr": 0,
    "position": 3
   },
@@ -711,13 +683,6 @@
    "query": "free job alert jharkhand 2026",
    "clicks": 0,
    "impressions": 3,
-   "ctr": 0,
-   "position": 3
-  },
-  {
-   "query": "free job alert jharkhand 2026 pdf",
-   "clicks": 0,
-   "impressions": 1,
    "ctr": 0,
    "position": 3
   },
@@ -746,13 +711,6 @@
    "query": "government job vacancy 2026",
    "clicks": 0,
    "impressions": 2,
-   "ctr": 0,
-   "position": 3
-  },
-  {
-   "query": "government jobs for female in jharkhand",
-   "clicks": 0,
-   "impressions": 1,
    "ctr": 0,
    "position": 3
   },
@@ -857,9 +815,9 @@
   {
    "query": "igntu recruitment",
    "clicks": 0,
-   "impressions": 17,
+   "impressions": 15,
    "ctr": 0,
-   "position": 3.2
+   "position": 3.1
   },
   {
    "query": "igntu recruitment 2026",
@@ -877,13 +835,6 @@
   },
   {
    "query": "is there any govt jobs vacancy in this month",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
-  },
-  {
-   "query": "jharkhand free job alert",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
@@ -953,13 +904,6 @@
    "position": 2
   },
   {
-   "query": "jharkhand sarkari job",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
-  },
-  {
    "query": "jharkhand vacancy 2026",
    "clicks": 0,
    "impressions": 2,
@@ -990,7 +934,7 @@
   {
    "query": "job alert jharkhand",
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 6,
    "ctr": 0,
    "position": 3
   },
@@ -1028,6 +972,13 @@
    "impressions": 1,
    "ctr": 0,
    "position": 16
+  },
+  {
+   "query": "lucknow university career",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 86
   },
   {
    "query": "new vacancy 2026",
@@ -1107,13 +1058,6 @@
    "position": 6
   },
   {
-   "query": "regional leprosy training and research institute",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 5
-  },
-  {
    "query": "sarkari vacancy 2026 jharkhand",
    "clicks": 0,
    "impressions": 1,
@@ -1170,13 +1114,6 @@
    "position": 89
   },
   {
-   "query": "vacancy 2026 jharkhand",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
-  },
-  {
    "query": "vacancy in jharkhand 2026",
    "clicks": 0,
    "impressions": 2,
@@ -1217,6 +1154,48 @@
    "impressions": 1,
    "ctr": 0,
    "position": 73
+  },
+  {
+   "query": "wbssc assistant teacher expected cut off",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 62
+  },
+  {
+   "query": "wbssc clerk cut off",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 69
+  },
+  {
+   "query": "wbssc group c cut off",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 48
+  },
+  {
+   "query": "wbssc group d cut off",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 54.5
+  },
+  {
+   "query": "wbssc group d expected cut off",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 51
+  },
+  {
+   "query": "west bengal government job recruitment 2026",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
   }
  ],
  "opportunities": [
@@ -1262,8 +1241,8 @@
   {
    "page": "/jobs/esic-hospital-peenya-walkin-senior-resident-2026/",
    "clicks": 2,
-   "impressions": 36,
-   "ctr": 5.56,
+   "impressions": 34,
+   "ctr": 5.88,
    "position": 5.5,
    "queries": [
     {
@@ -1280,11 +1259,6 @@
      "q": "part time jobs in peenya",
      "impressions": 3,
      "position": 6.3
-    },
-    {
-     "q": "esic hospital job vacancy 2026",
-     "impressions": 1,
-     "position": 5
     },
     {
      "q": "esic hospital vacancy",
@@ -1311,38 +1285,14 @@
   {
    "page": "/",
    "clicks": 0,
-   "impressions": 30,
+   "impressions": 26,
    "ctr": 0,
-   "position": 13.6,
+   "position": 14.5,
    "queries": [
     {
      "q": "chb clerk previous year cut off",
      "impressions": 1,
      "position": 91
-    }
-   ]
-  },
-  {
-   "page": "/jobs/rajasthan-safai-karamchari-2026/",
-   "clicks": 0,
-   "impressions": 13,
-   "ctr": 0,
-   "position": 5.4,
-   "queries": [
-    {
-     "q": "राजस्थान सफाई कर्मचारी भर्ती 2026",
-     "impressions": 4,
-     "position": 5.5
-    },
-    {
-     "q": "सफाई कर्मचारी भर्ती राजस्थान",
-     "impressions": 3,
-     "position": 6.3
-    },
-    {
-     "q": "राजस्थान सफाई कर्मचारी भर्ती 2026 form date",
-     "impressions": 1,
-     "position": 5
     }
    ]
   }
