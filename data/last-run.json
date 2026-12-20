@@ -169,7 +169,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-20T10:23:46.641Z",
+    "at": "2026-12-20T12:42:21.906Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -180,24 +180,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-20T10:23:48.076Z",
+    "at": "2026-12-20T12:42:23.201Z",
     "ok": true,
     "submitted": 2,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 4,
+    "usedToday": 6,
     "log": [
-      "Indexing API: 2 to send (2 updated, 0 deleted); 2/200 used in Google's day 2026-12-20 (Pacific).",
+      "Indexing API: 2 to send (2 updated, 0 deleted); 4/200 used in Google's day 2026-12-20 (Pacific).",
       "Indexing API: sent 2."
     ]
   },
   "push": {
-    "at": "2026-12-20T10:23:58.601Z",
+    "at": "2026-12-20T12:42:33.379Z",
     "ok": true,
-    "sent": 6,
+    "sent": 4,
     "log": [
-      "push-notify: 6 sent\n  job sainik-school-nalanda-udc-band-master-2026 en ['s-bihar' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job sainik-school-nalanda-udc-band-master-2026 hi ['s-bihar' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  follow o-ssn sainik-school-nal"
+      "push-notify: 4 sent\n  follow o-aps aps-mathura-cantt-udc-ldc-more-2026 en: ok\n  follow o-aps aps-mathura-cantt-udc-ldc-more-2026 hi: ok\n  follow o-sdo-ambajogai sdo-ambajogai-revenue-servant-2026 en: ok\n  follow o-sdo-ambajogai sdo-ambajogai-revenue-servant-2026 hi: ok"
     ]
   },
   "enrich": {

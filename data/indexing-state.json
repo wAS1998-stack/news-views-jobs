@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-20",
   "tz": "PT",
-  "used": 4,
+  "used": 6,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -24680,5 +24680,13 @@
  "https://news-views.in/jobs/sainik-school-nalanda-udc-band-master-2026/": {
   "sentAt": "2026-12-20T10:23:47.950Z",
   "hash": "544e2a4dd21f"
+ },
+ "https://news-views.in/jobs/aps-mathura-cantt-udc-ldc-more-2026/": {
+  "sentAt": "2026-12-20T12:42:22.857Z",
+  "hash": "82f645524f02"
+ },
+ "https://news-views.in/jobs/sdo-ambajogai-revenue-servant-2026/": {
+  "sentAt": "2026-12-20T12:42:23.076Z",
+  "hash": "079b385410a1"
  }
 }
