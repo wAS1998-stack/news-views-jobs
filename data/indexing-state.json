@@ -1,8 +1,8 @@
 {
  "_day": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "tz": "PT",
-  "used": 189,
+  "used": 2,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -24664,5 +24664,13 @@
  "https://news-views.in/jobs/ncpcr-young-professional-junior-consultant-more-2026/": {
   "sentAt": "2026-12-20T06:27:47.512Z",
   "hash": "aa491f32357d"
+ },
+ "https://news-views.in/jobs/kvs-primary-teacher-direct-special-teacher-2025/": {
+  "sentAt": "2026-12-20T08:24:07.357Z",
+  "hash": "f647542cb655"
+ },
+ "https://news-views.in/jobs/pu-project-associate-i-walkin-2026/": {
+  "sentAt": "2026-12-20T08:24:07.564Z",
+  "hash": "d81731245342"
  }
 }
