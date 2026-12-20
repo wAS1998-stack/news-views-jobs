@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-19",
   "tz": "PT",
-  "used": 188,
+  "used": 189,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -24660,5 +24660,9 @@
  "https://news-views.in/jobs/vikram-dev-university-ombudsperson-2026/": {
   "sentAt": "2026-12-20T00:02:21.065Z",
   "hash": "7c36b62b361d"
+ },
+ "https://news-views.in/jobs/ncpcr-young-professional-junior-consultant-more-2026/": {
+  "sentAt": "2026-12-20T06:27:47.512Z",
+  "hash": "aa491f32357d"
  }
 }
