@@ -169,7 +169,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-20T08:24:06.309Z",
+    "at": "2026-12-20T10:23:46.641Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -180,24 +180,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-20T08:24:07.690Z",
+    "at": "2026-12-20T10:23:48.076Z",
     "ok": true,
     "submitted": 2,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 2,
+    "usedToday": 4,
     "log": [
-      "Indexing API: 2 to send (2 updated, 0 deleted); 0/200 used in Google's day 2026-12-20 (Pacific).",
+      "Indexing API: 2 to send (2 updated, 0 deleted); 2/200 used in Google's day 2026-12-20 (Pacific).",
       "Indexing API: sent 2."
     ]
   },
   "push": {
-    "at": "2026-12-20T08:24:17.765Z",
+    "at": "2026-12-20T10:23:58.601Z",
     "ok": true,
-    "sent": 4,
+    "sent": 6,
     "log": [
-      "push-notify: 4 sent\n  follow o-kvs kvs-primary-teacher-direct-special-teacher-2025 en: ok\n  follow o-kvs kvs-primary-teacher-direct-special-teacher-2025 hi: ok\n  follow o-pu pu-project-associate-i-walkin-2026 en: ok\n  follow o-pu pu-project-associate-i-walkin-2026 hi: ok"
+      "push-notify: 6 sent\n  job sainik-school-nalanda-udc-band-master-2026 en ['s-bihar' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job sainik-school-nalanda-udc-band-master-2026 hi ['s-bihar' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  follow o-ssn sainik-school-nal"
     ]
   },
   "enrich": {

@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-20",
   "tz": "PT",
-  "used": 2,
+  "used": 4,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -24672,5 +24672,13 @@
  "https://news-views.in/jobs/pu-project-associate-i-walkin-2026/": {
   "sentAt": "2026-12-20T08:24:07.564Z",
   "hash": "d81731245342"
+ },
+ "https://news-views.in/jobs/nhm-uttarakhand-walkin-cardiologist-radiologist-more-2026/": {
+  "sentAt": "2026-12-20T10:23:47.717Z",
+  "hash": "9d9fb756f4dd"
+ },
+ "https://news-views.in/jobs/sainik-school-nalanda-udc-band-master-2026/": {
+  "sentAt": "2026-12-20T10:23:47.950Z",
+  "hash": "544e2a4dd21f"
  }
 }
