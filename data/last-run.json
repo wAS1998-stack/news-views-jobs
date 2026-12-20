@@ -169,7 +169,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-20T12:42:21.906Z",
+    "at": "2026-12-20T15:21:48.225Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -180,24 +180,23 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-20T12:42:23.201Z",
+    "at": "2026-12-20T15:21:48.958Z",
     "ok": true,
-    "submitted": 2,
-    "failed": 0,
-    "limited": false,
-    "kept": 4,
+    "submitted": 0,
+    "budgetLeft": 194,
     "usedToday": 6,
+    "kept": 4,
+    "quotaDay": "2026-12-20",
     "log": [
-      "Indexing API: 2 to send (2 updated, 0 deleted); 4/200 used in Google's day 2026-12-20 (Pacific).",
-      "Indexing API: sent 2."
+      "Indexing API: 0 to send (0 updated, 0 deleted); 6/200 used in Google's day 2026-12-20 (Pacific)."
     ]
   },
   "push": {
-    "at": "2026-12-20T12:42:33.379Z",
+    "at": "2026-12-20T15:22:04.694Z",
     "ok": true,
-    "sent": 4,
+    "sent": 62,
     "log": [
-      "push-notify: 4 sent\n  follow o-aps aps-mathura-cantt-udc-ldc-more-2026 en: ok\n  follow o-aps aps-mathura-cantt-udc-ldc-more-2026 hi: ok\n  follow o-sdo-ambajogai sdo-ambajogai-revenue-servant-2026 en: ok\n  follow o-sdo-ambajogai sdo-ambajogai-revenue-servant-2026 hi: ok"
+      "push-notify: 62 sent\n  digest s-any en (12): ok\n  digest s-any hi (12): ok\n  digest: 31 audiences"
     ]
   },
   "enrich": {
