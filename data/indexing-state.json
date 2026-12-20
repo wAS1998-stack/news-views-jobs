@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-20",
   "tz": "PT",
-  "used": 6,
+  "used": 8,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -24688,5 +24688,13 @@
  "https://news-views.in/jobs/sdo-ambajogai-revenue-servant-2026/": {
   "sentAt": "2026-12-20T12:42:23.076Z",
   "hash": "079b385410a1"
+ },
+ "https://news-views.in/jobs/sub-divisional-magistrate-office-pachora-police-2026/": {
+  "sentAt": "2026-12-20T18:03:53.716Z",
+  "hash": "f16c96764640"
+ },
+ "https://news-views.in/jobs/vssut-assist-chief-executive-officer-2026/": {
+  "sentAt": "2026-12-20T18:03:53.941Z",
+  "hash": "1fda5d291bcf"
  }
 }
