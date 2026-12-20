@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-19",
   "tz": "PT",
-  "used": 186,
+  "used": 188,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -24652,5 +24652,13 @@
  "https://news-views.in/jobs/gmc-office-assistant-2026/": {
   "sentAt": "2026-12-19T21:30:42.752Z",
   "hash": "3b2c8debff2f"
+ },
+ "https://news-views.in/jobs/lhmc-senior-resident-2026/": {
+  "sentAt": "2026-12-20T00:02:20.825Z",
+  "hash": "b58359de39b6"
+ },
+ "https://news-views.in/jobs/vikram-dev-university-ombudsperson-2026/": {
+  "sentAt": "2026-12-20T00:02:21.065Z",
+  "hash": "7c36b62b361d"
  }
 }
