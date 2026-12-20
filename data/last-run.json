@@ -169,7 +169,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-20T00:02:19.804Z",
+    "at": "2026-12-20T02:06:52.311Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -180,25 +180,23 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-20T00:02:21.189Z",
+    "at": "2026-12-20T02:06:53.023Z",
     "ok": true,
-    "submitted": 2,
-    "failed": 0,
-    "limited": false,
-    "kept": 4,
+    "submitted": 0,
+    "budgetLeft": 12,
     "usedToday": 188,
+    "kept": 4,
+    "quotaDay": "2026-12-19",
     "log": [
-      "Indexing API: 2 to send (2 updated, 0 deleted); 186/200 used in Google's day 2026-12-19 (Pacific).",
-      "Indexing API: sent 2."
+      "Indexing API: 0 to send (0 updated, 0 deleted); 188/200 used in Google's day 2026-12-19 (Pacific)."
     ]
   },
   "push": {
-    "at": "2026-12-20T00:02:29.614Z",
+    "at": "2026-12-20T02:07:26.220Z",
     "ok": true,
-    "sent": 0,
-    "quiet": true,
+    "sent": 128,
     "log": [
-      "push-notify: nothing new to send (quiet hours)."
+      "push-notify: 128 sent\n  job upsc-nda-na-i-army-navy-2027 en ['s-central' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job upsc-nda-na-i-army-navy-2027 hi ['s-central' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job ippb-assistant-manager-junior-associate-2026 en "
     ]
   },
   "enrich": {
