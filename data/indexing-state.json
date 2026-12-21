@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-21",
   "tz": "PT",
-  "used": 145,
+  "used": 148,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -25306,5 +25306,17 @@
  "https://news-views.in/jobs/idbi-bank-internal-ombudsman-designated-as-2026/": {
   "sentAt": "2026-12-21T20:31:36.537Z",
   "hash": "1f8b379e8ce7"
+ },
+ "https://news-views.in/jobs/bob-md-ceo-2026/": {
+  "sentAt": "2026-12-21T23:13:39.780Z",
+  "hash": "f3a49d4478f4"
+ },
+ "https://news-views.in/jobs/dhfws-howrah-ayush-doctor-multipurpose-worker-2026/": {
+  "sentAt": "2026-12-21T23:13:40.049Z",
+  "hash": "3e95ae1ce54f"
+ },
+ "https://news-views.in/jobs/dhfws-pharmacist-laboratory-technician-more-2026/": {
+  "sentAt": "2026-12-21T23:13:40.304Z",
+  "hash": "0fd3f32020f2"
  }
 }
