@@ -235,7 +235,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-21T11:46:37.378Z",
+    "at": "2026-12-21T14:23:50.409Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -246,24 +246,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-21T11:46:41.935Z",
+    "at": "2026-12-21T14:23:59.516Z",
     "ok": true,
-    "submitted": 17,
+    "submitted": 35,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 66,
+    "usedToday": 101,
     "log": [
-      "Indexing API: 17 to send (17 updated, 0 deleted); 49/200 used in Google's day 2026-12-21 (Pacific).",
-      "Indexing API: sent 17."
+      "Indexing API: 35 to send (35 updated, 0 deleted); 66/200 used in Google's day 2026-12-21 (Pacific).",
+      "Indexing API: sent 35."
     ]
   },
   "push": {
-    "at": "2026-12-21T11:47:43.766Z",
+    "at": "2026-12-21T14:25:35.880Z",
     "ok": true,
-    "sent": 62,
+    "sent": 154,
     "log": [
-      "push-notify: 62 sent\n  job siddharthnagar-district-court-stenographer-senior-2026 en ['s-uttar-pradesh' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job siddharthnagar-district-court-stenographer-senior-2026 hi ['s-uttar-pradesh' in topics && 'q-graduate' in topics && 'l-hi' in top"
+      "push-notify: 154 sent\n  job gujarat-high-court-english-stenographer-grade-2-2026 en ['s-gujarat' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job gujarat-high-court-english-stenographer-grade-2-2026 hi ['s-gujarat' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job "
     ]
   },
   "gsc": {
