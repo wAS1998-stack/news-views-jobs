@@ -221,7 +221,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-21T10:16:44.170Z",
+    "at": "2026-12-21T11:03:30.593Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -232,24 +232,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-21T10:16:50.106Z",
+    "at": "2026-12-21T11:03:35.513Z",
     "ok": true,
-    "submitted": 25,
+    "submitted": 20,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 29,
+    "usedToday": 49,
     "log": [
-      "Indexing API: 25 to send (25 updated, 0 deleted); 4/200 used in Google's day 2026-12-21 (Pacific).",
-      "Indexing API: sent 25."
+      "Indexing API: 20 to send (20 updated, 0 deleted); 29/200 used in Google's day 2026-12-21 (Pacific).",
+      "Indexing API: sent 20."
     ]
   },
   "push": {
-    "at": "2026-12-21T10:17:53.435Z",
+    "at": "2026-12-21T11:04:55.833Z",
     "ok": true,
-    "sent": 86,
+    "sent": 88,
     "log": [
-      "push-notify: 86 sent\n  job team-yadadri-bhuvanagiri-art-teacher-yoga-2026 en ['s-telangana' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job team-yadadri-bhuvanagiri-art-teacher-yoga-2026 hi ['s-telangana' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job hp-veteri"
+      "push-notify: 88 sent\n  job rrc-chennai-provisional-part-panel-out-2026 en ['s-tamil-nadu' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job rrc-chennai-provisional-part-panel-out-2026 hi ['s-tamil-nadu' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job rrc-bhubanesw"
     ]
   },
   "gsc": {
