@@ -213,7 +213,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-21T01:20:01.166Z",
+    "at": "2026-12-21T03:32:24.042Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -224,7 +224,7 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-21T01:20:01.891Z",
+    "at": "2026-12-21T03:32:24.587Z",
     "ok": true,
     "submitted": 0,
     "budgetLeft": 192,
@@ -236,12 +236,11 @@
     ]
   },
   "push": {
-    "at": "2026-12-21T01:20:07.130Z",
+    "at": "2026-12-21T03:32:31.556Z",
     "ok": true,
-    "sent": 0,
-    "quiet": true,
+    "sent": 24,
     "log": [
-      "push-notify: nothing new to send (quiet hours)."
+      "push-notify: 24 sent\n  job sub-divisional-magistrate-office-pachora-police-2026 en [('s-maharashtra' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job sub-divisional-magistrate-office-pachora-police-2026 hi [('s-maharashtra' in topics || 's-any' in topics) && '"
     ]
   },
   "gsc": {
