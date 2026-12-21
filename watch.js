@@ -170,6 +170,12 @@ async function extractUpdate(src, link, doc, kind) {
 }
 
 /** Does the text name only years from two or more years ago ("Cut-off Marks (01/2018)", "Advt. No. 05/2024")? */
+// every year named is before this year (and none is this year or next): the notice belongs to an earlier advertisement
+function prevYearOnly(text, thisYear = Number(today().slice(0, 4))) {
+  const years = (String(text || "").match(/\b(20\d{2})\b/g) || []).map(Number);
+  return years.length > 0 && Math.max(...years) < thisYear;
+}
+
 function oldYear(text, thisYear = Number(today().slice(0, 4))) {
   const t = String(text || "");
   const years = (t.match(/\b(20\d{2})\b/g) || []).map(Number)
@@ -258,6 +264,9 @@ async function main() {
       // a later-stage notice the model still called a recruitment (KVS "selection panel" and date-extension notices of
       // Dec 2026 became four thin job pages): no last date and no post count, and the text says what it really is
       if (!o.application_end && !(Number(o.total_vacancies) > 0) && LATER_STAGE.test(`${o.headline} ${o.summary}`)) { skipped.push("later-stage notice: " + link.text.slice(0, 50)); continue; }
+      // a notice under an earlier year's advertisement ("Advt 01/2025" published in Dec 2026) with no last date and no
+      // post count is a later stage of that recruitment (allotment, panel, schedule), not a new job
+      if (!o.application_end && !(Number(o.total_vacancies) > 0) && prevYearOnly(`${o.headline} ${o.advt_no || ""}`)) { skipped.push("later stage of an earlier advertisement: " + link.text.slice(0, 50)); continue; }
       // A job page needs real substance: a post name AND (vacancies, a last date or an advertisement number).
       if (!o.post_name || !(Number(o.total_vacancies) > 0 || /^\d{4}-\d{2}-\d{2}$/.test(String(o.application_end || "")) || o.advt_no)) { skipped.push("too thin: " + link.text.slice(0, 50)); continue; }
       const title = L.cleanTitle(o.headline);

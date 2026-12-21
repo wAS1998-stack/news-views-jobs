@@ -273,5 +273,12 @@ hurting users or breaking Google's policies.
   (`LATER_STAGE`). watch-state keeps `lastErr` per source (paused sources show it in sources_health). Shipped: state
   pages carry a data-driven snapshot (`stateSnapshot()`: open count, posts, new this week, closing in 7 days, top
   recruiters) in the title, description, an "at a glance" block and a FAQPage — counts only, rebuilt every build.
+- **Weekly check, 21 Dec:** 1 of 84 job pages from the last 14 days indexed (unchanged); GSC 28 days 9 clicks / 435
+  impressions (11 / 593) — daily impressions fell from ~35 to ~3 after the file budget began archiving (early Dec).
+  Found: 39% of the 28-day impressions were on closed pages the budget had archived (404; the oldest closed pages were
+  the ones Google had indexed). Fixed: `SEARCH_PAGES` in build.js — pages in `data/gsc.json` → `searchPages` (every page
+  with impressions in 90 days, written by gsc.js) are archived LAST. watch.js: a notice under an earlier year's
+  advertisement ("Advt 01/2025" in Dec 2026) with no last date and no post count is a later stage (`prevYearOnly`);
+  one such KVS listing retired. The real fix is a paid Cloudflare plan + `"maxFiles": 100000` (owner's cost decision).
 - Ideas with the biggest upside: faster coverage of big notifications (SSC, RRB, IBPS, state PSCs), results/admit-card
   pages that rank, Hindi coverage once English pages are indexed, app retention through relevant alerts.

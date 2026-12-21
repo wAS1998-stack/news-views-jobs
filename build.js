@@ -2171,6 +2171,16 @@ function fileCost(kind, x, feedCutoff) {
   if (kind === "job") return 1 + (hasHiPage(x) ? 1 : 0) + (inAppFeed(x) ? 1 : 0);
   return 1 + (x.hi && x.hi.title ? 1 : 0) + (UPDATE_TYPES[x.type] && appDay(x.date) >= feedCutoff ? 1 : 0);
 }
+/* Pages Google shows in search (data/gsc.json searchPages: every page with impressions in the last 90 days, written by
+   gsc.js) leave the build LAST. Archiving the longest-closed pages first had, by 21 Dec 2026, turned the pages behind
+   39% of the site's search impressions into 404s (the closed job pages Google had indexed were the oldest ones). */
+const SEARCH_PAGES = (() => {
+  try {
+    const g = JSON.parse(fs.readFileSync(path.join(__dirname, "data", "gsc.json"), "utf8"));
+    const list = [...(g.searchPages || []), ...(g.topPages || []).map((p) => p.page), ...(g.opportunities || []).map((p) => p.page)];
+    return new Set(list.map((p) => String(p || "").split(/[?#]/)[0]).filter((p) => p.startsWith("/")));
+  } catch { return new Set(); }
+})();
 function fitToBudget(jobs, updates, maxFiles = MAX_FILES) {
   const cut = appFeedCutoff(), day = (v) => String(v || "").slice(0, 10);
   const og = Math.min(jobs.filter((j) => statusOf(j).live).length, OG_MAX_JOBS) + Math.min(updates.length, OG_MAX_UPDATES);
@@ -2180,7 +2190,7 @@ function fitToBudget(jobs, updates, maxFiles = MAX_FILES) {
   const cand = [
     ...jobs.filter((j) => !statusOf(j).live).map((j) => ({ job: true, id: j.id, at: day(j.application_end) || day(j.published) || "0000", cost: fileCost("job", j) })),
     ...updates.map((u) => ({ job: false, id: u.id, at: day(u.date) || "0000", cost: fileCost("update", u, cut) })),
-  ].sort((a, b) => a.at.localeCompare(b.at));
+  ].sort((a, b) => (SEARCH_PAGES.has(`/${a.job ? "jobs" : "updates"}/${a.id}/`) - SEARCH_PAGES.has(`/${b.job ? "jobs" : "updates"}/${b.id}/`)) || a.at.localeCompare(b.at));
   for (const c of cand) {
     if (total <= maxFiles) break;
     (c.job ? out.jobs : out.updates).add(c.id); total -= c.cost; out.newest = c.at;

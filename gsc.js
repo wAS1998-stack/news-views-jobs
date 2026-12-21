@@ -88,11 +88,19 @@ async function main() {
     ? { rows: rows(byBrand).map((r) => ({ query: r.keys[0], page: r.keys[1].replace(SITE, "") || "/", impressions: r.impressions, clicks: r.clicks, position: r.position })) }
     : { error: `HTTP ${byBrand.status}: ${JSON.stringify(byBrand.j).slice(0, 160)}` }) };
 
+  // 5) every page with impressions in the last 90 days: build.js archives these LAST when the file budget is full
+  const byPage90 = await api(token, "POST", `https://www.googleapis.com/webmasters/v3/sites/${P}/searchAnalytics/query`,
+    { startDate: day(bStart), endDate: day(end), dimensions: ["page"], rowLimit: 5000, dataState: "all" });
+  let searchPages = [...new Set(pages.map((p) => p.page.split(/[?#]/)[0]))];
+  if (byPage90.ok) searchPages = [...new Set([...searchPages, ...(byPage90.j.rows || []).map((x) => x.keys[0].replace(SITE, "").split(/[?#]/)[0])])];
+  else { try { searchPages = [...new Set([...searchPages, ...(JSON.parse(fs.readFileSync(OUT, "utf8")).searchPages || [])])]; } catch {} }
+  searchPages = searchPages.filter((p) => p.startsWith("/")).sort();
+
   const out = { date: day(new Date()), property: prop, range: [day(start), day(end)], totals, daily,
     home: pages.find((p) => p.page === "/") || null, brand,
-    topPages: pages.slice(0, 50), topQueries: queries.slice(0, 100), opportunities: opp, lowCtr };
+    topPages: pages.slice(0, 50), topQueries: queries.slice(0, 100), opportunities: opp, lowCtr, searchPages };
   fs.writeFileSync(OUT, JSON.stringify(out, null, 1) + "\n");
-  L.logRun("gsc", { ok: true, property: prop, clicks28d: totals.clicks, impressions28d: totals.impressions, pages: pages.length, opportunities: opp.length, sitemap: sm.status });
+  L.logRun("gsc", { ok: true, property: prop, clicks28d: totals.clicks, impressions28d: totals.impressions, pages: pages.length, searchPages: searchPages.length, opportunities: opp.length, sitemap: sm.status });
   console.log(`GSC: 28d clicks ${totals.clicks}, impressions ${totals.impressions}, ${pages.length} pages with impressions, ${opp.length} opportunities.`);
 }
 main().catch((e) => { console.log("GSC error (non-fatal): " + e.message); try { L.logRun("gsc", { ok: false, error: e.message }); } catch {} });
