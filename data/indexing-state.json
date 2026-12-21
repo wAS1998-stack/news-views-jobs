@@ -1,8 +1,8 @@
 {
  "_day": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "tz": "PT",
-  "used": 17,
+  "used": 4,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -24730,5 +24730,21 @@
  "https://news-views.in/jobs/vjti-mumbai-doctor-2026/": {
   "sentAt": "2026-12-21T06:13:54.962Z",
   "hash": "ef6d3cea13ae"
+ },
+ "https://news-views.in/jobs/drdo-cabs-jrf-2027/": {
+  "sentAt": "2026-12-21T08:15:48.112Z",
+  "hash": "6b0af8613b0e"
+ },
+ "https://news-views.in/jobs/esic-kalaburagi-senior-resident-walkin-2026/": {
+  "sentAt": "2026-12-21T08:15:48.309Z",
+  "hash": "07dfc18aa52c"
+ },
+ "https://news-views.in/jobs/nfl-medical-doctor-2026/": {
+  "sentAt": "2026-12-21T08:15:48.518Z",
+  "hash": "455e339a4b97"
+ },
+ "https://news-views.in/jobs/pstcl-apprentices-technician-graduate-apprentice-2027/": {
+  "sentAt": "2026-12-21T08:15:48.734Z",
+  "hash": "6bb395db7b85"
  }
 }
