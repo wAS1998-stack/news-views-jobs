@@ -225,7 +225,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-21T11:03:30.593Z",
+    "at": "2026-12-21T11:46:37.378Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -236,24 +236,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-21T11:03:35.513Z",
+    "at": "2026-12-21T11:46:41.935Z",
     "ok": true,
-    "submitted": 20,
+    "submitted": 17,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 49,
+    "usedToday": 66,
     "log": [
-      "Indexing API: 20 to send (20 updated, 0 deleted); 29/200 used in Google's day 2026-12-21 (Pacific).",
-      "Indexing API: sent 20."
+      "Indexing API: 17 to send (17 updated, 0 deleted); 49/200 used in Google's day 2026-12-21 (Pacific).",
+      "Indexing API: sent 17."
     ]
   },
   "push": {
-    "at": "2026-12-21T11:04:55.833Z",
+    "at": "2026-12-21T11:47:43.766Z",
     "ok": true,
-    "sent": 88,
+    "sent": 62,
     "log": [
-      "push-notify: 88 sent\n  job rrc-chennai-provisional-part-panel-out-2026 en ['s-tamil-nadu' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job rrc-chennai-provisional-part-panel-out-2026 hi ['s-tamil-nadu' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job rrc-bhubanesw"
+      "push-notify: 62 sent\n  job siddharthnagar-district-court-stenographer-senior-2026 en ['s-uttar-pradesh' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job siddharthnagar-district-court-stenographer-senior-2026 hi ['s-uttar-pradesh' in topics && 'q-graduate' in topics && 'l-hi' in top"
     ]
   },
   "gsc": {
