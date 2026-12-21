@@ -219,7 +219,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-21T08:15:47.111Z",
+    "at": "2026-12-21T10:16:44.170Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -230,24 +230,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-21T08:15:48.860Z",
+    "at": "2026-12-21T10:16:50.106Z",
     "ok": true,
-    "submitted": 4,
+    "submitted": 25,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 4,
+    "usedToday": 29,
     "log": [
-      "Indexing API: 4 to send (4 updated, 0 deleted); 0/200 used in Google's day 2026-12-21 (Pacific).",
-      "Indexing API: sent 4."
+      "Indexing API: 25 to send (25 updated, 0 deleted); 4/200 used in Google's day 2026-12-21 (Pacific).",
+      "Indexing API: sent 25."
     ]
   },
   "push": {
-    "at": "2026-12-21T08:16:22.583Z",
+    "at": "2026-12-21T10:17:53.435Z",
     "ok": true,
-    "sent": 26,
+    "sent": 86,
     "log": [
-      "push-notify: 26 sent\n  job pstcl-apprentices-technician-graduate-apprentice-2027 en ['s-punjab' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job pstcl-apprentices-technician-graduate-apprentice-2027 en ['s-punjab' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]:"
+      "push-notify: 86 sent\n  job team-yadadri-bhuvanagiri-art-teacher-yoga-2026 en ['s-telangana' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job team-yadadri-bhuvanagiri-art-teacher-yoga-2026 hi ['s-telangana' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job hp-veteri"
     ]
   },
   "gsc": {
