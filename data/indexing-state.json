@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-20",
   "tz": "PT",
-  "used": 8,
+  "used": 17,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -24667,7 +24667,9 @@
  },
  "https://news-views.in/jobs/kvs-primary-teacher-direct-special-teacher-2025/": {
   "sentAt": "2026-12-20T08:24:07.357Z",
-  "hash": "f647542cb655"
+  "hash": "f647542cb655",
+  "deleted": true,
+  "deletedAt": "2026-12-21T06:13:55.195Z"
  },
  "https://news-views.in/jobs/pu-project-associate-i-walkin-2026/": {
   "sentAt": "2026-12-20T08:24:07.564Z",
@@ -24696,5 +24698,37 @@
  "https://news-views.in/jobs/vssut-assist-chief-executive-officer-2026/": {
   "sentAt": "2026-12-20T18:03:53.941Z",
   "hash": "1fda5d291bcf"
+ },
+ "https://news-views.in/jobs/aic-iiim-office-assistant-business-manager-2026/": {
+  "sentAt": "2026-12-21T06:13:53.270Z",
+  "hash": "27c44f5c410f"
+ },
+ "https://news-views.in/jobs/army-base-workshop-apprentice-iti-trade-2026/": {
+  "sentAt": "2026-12-21T06:13:53.529Z",
+  "hash": "549f92bb5835"
+ },
+ "https://news-views.in/jobs/iim-kozhikode-executive-2026/": {
+  "sentAt": "2026-12-21T06:13:53.781Z",
+  "hash": "349710b1bd5f"
+ },
+ "https://news-views.in/jobs/nabard-grade-a-assistant-manager-2026/": {
+  "sentAt": "2026-12-21T06:13:54.006Z",
+  "hash": "7255b6536e03"
+ },
+ "https://news-views.in/jobs/nlc-apprentice-graduate-technician-apprentice-2027/": {
+  "sentAt": "2026-12-21T06:13:54.262Z",
+  "hash": "fd5a4640d6c6"
+ },
+ "https://news-views.in/jobs/pgimer-deputy-director-2026/": {
+  "sentAt": "2026-12-21T06:13:54.491Z",
+  "hash": "4a33b38c1885"
+ },
+ "https://news-views.in/jobs/rrc-secr-sports-quota-group-c-d-2026/": {
+  "sentAt": "2026-12-21T06:13:54.724Z",
+  "hash": "df78c6f73309"
+ },
+ "https://news-views.in/jobs/vjti-mumbai-doctor-2026/": {
+  "sentAt": "2026-12-21T06:13:54.962Z",
+  "hash": "ef6d3cea13ae"
  }
 }
