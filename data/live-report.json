@@ -1,37 +1,37 @@
 {
- "at": "2026-12-07T03:40:33.165Z",
+ "at": "2026-12-21T03:16:33.447Z",
  "site": "https://news-views.in",
  "build": {
-  "domain": "dc87783 2026-12-07T03:35Z",
-  "pagesDev": "dc87783 2026-12-07T03:35Z",
-  "at": "2026-12-07T03:35:42.702Z",
-  "files": 17732,
+  "domain": "934f53b 2026-12-21T01:10Z",
+  "pagesDev": "934f53b 2026-12-21T01:10Z",
+  "at": "2026-12-21T01:10:20.934Z",
+  "files": 17788,
   "maxFiles": 20000,
-  "archivedJobs": 284,
-  "archivedUpdates": 162,
-  "ageHours": 0.1
+  "archivedJobs": 1138,
+  "archivedUpdates": 501,
+  "ageHours": 2.1
  },
  "robotsTxt": "# As a condition of accessing this website, you agree to abide by the following\n# content signals:\n\n# (a)  If a Content-Signal = yes, you may collect content for the corresponding\n#      use.\n# (b)  If a Content-Signal = no, you may not collect content for the\n#      corresponding use.\n# (c)  If the website operator does not include a Content-Signal for a\n#      corresponding use, the website operator neither grants nor restricts\n#      permission via Content-Signal with respect to the corresponding use.\n\n# The content signals and their meanings are:\n\n# search:   building a search index and providing search results (e.g., returning\n#           hyperlinks and short excerpts from your website's contents). Search does not\n#           include providing AI-generated search summaries.\n# ai-input: inputting content into one or more AI models (e.g., retrieval\n#           augmented generation, grounding, or other real-time taking of content for\n#           generative AI search answers).\n# ai-train: training or fine-tuning AI models.\n# use:      how AI systems may consume the content (immediate, reference, or full).\n\n# ANY RESTRICTIONS EXPRESSED VIA CONTENT SIGNALS ARE EXPRESS RESERVATIONS OF\n# RIGHTS UNDER ARTICLE 4 OF THE EUROPEAN UNION DIRECTIVE 2019/790 ON COPYRIGHT\n# AND RELATED RIGHTS IN THE DIGITAL SINGLE MARKET.\n\n# BEGIN Cloudflare Managed content\n\n\nUser-agent: *\nContent-Signal: search=yes,ai-train=no,use=reference\nAllow: /\n\n# Training crawlers\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: omgili\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: MistralAI-Training\nDisallow: /\n\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: GoogleOther\nDisallow: /\n\nUser-agent: Baiduspider\nDisallow: /\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: AwarioSmartBot\nUser-agent: AwarioRssBot\nDisallow: /\n\nUser-agent: Google-CloudVertexBot\nDisallow: /\n\nUser-agent: QualifiedBot\nDisallow: /\n\nUser-agent: Cotoyogi\nDisallow: /\n\nUser-agent: ICC-Crawler\nDisallow: /\n\nUser-agent: atlassian-bot\nDisallow: /\n\nUser-agent: FishBot\nDisallow: /\n\nUser-agent: BorderxBot\nDisallow: /\n\nUser-agent: NavuBot\nDisallow: /\n\nUser-agent: SemrushBot-SWA\nDisallow: /\n\nUser-agent: WARDBot\nDisallow: /\n\nUser-agent: magpie-crawler\nDisallow: /\n\nUser-agent: KimiBot\nDisallow: /\n\nUser-agent: CitibotSiteCrawler\nDisallow: /\n\n# END Cloudflare Managed Content\n\nUser-agent: Mediapartners-Google\nAllow: /\n\nUser-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /hi/jobs/\nDisallow: /hi/updates/\nSitemap: https://news-views.in/sitemap.xml\nSitemap: https://news-views.in/sitemap-latest.xml\nSitemap: https://news-views.in/news-sitemap.xml\n",
  "counts": {
-  "feedJobs": 4016,
+  "feedJobs": 4288,
   "feedUpdates": 800,
   "feedQuizzes": 14,
-  "feedBytes": 3134191,
-  "openJobs": 2745,
-  "sitemapUrls": 4659,
-  "sitemapJobs": 2958,
+  "feedBytes": 2816494,
+  "openJobs": 2896,
+  "sitemapUrls": 4825,
+  "sitemapJobs": 3043,
   "sitemapUpdates": 804,
-  "medianPageMs": 175,
-  "slowestPageMs": 327,
-  "medianPageBytes": 26468
+  "medianPageMs": 89,
+  "slowestPageMs": 286,
+  "medianPageBytes": 25909
  },
  "knownUrls": {
-  "total": 15581,
+  "total": 18429,
   "byStatus": {
-   "200": 12031,
-   "301->200": 724,
-   "404 archived by the file budget": 833,
-   "404 hindi page, forwards to the English one": 1993
+   "200": 11775,
+   "301->200": 854,
+   "404 hindi page, forwards to the English one": 2555,
+   "404 archived by the file budget": 3245
   },
   "broken": 0,
   "examples": []
@@ -40,7 +40,7 @@
   "ok": 60,
   "warn": 3,
   "fail": 0,
-  "pagesChecked": 53,
+  "pagesChecked": 54,
   "pagesWithProblems": 0
  },
  "problems": [
@@ -52,107 +52,107 @@
   {
    "id": "file budget",
    "level": "ok",
-   "detail": "17732 of 20000 files deployed (Cloudflare Pages limit); 284 job and 162 update pages archived to fit"
+   "detail": "17788 of 20000 files deployed (Cloudflare Pages limit); 1138 job and 501 update pages archived to fit"
   },
   {
    "id": "build-age",
    "level": "ok",
-   "detail": "live build dc87783 2026-12-07T03:35Z, 0.1 h old"
+   "detail": "live build 934f53b 2026-12-21T01:10Z, 2.1 h old"
   },
   {
    "id": "domain-vs-pages",
    "level": "ok",
-   "detail": "domain dc87783 2026-12-07T03:35Z / pages.dev dc87783 2026-12-07T03:35Z"
-  },
-  {
-   "id": "file /news-sitemap.xml",
-   "level": "ok",
-   "detail": "1211 B, 96 ms, public, max-age=0, must-revalidate"
-  },
-  {
-   "id": "file /",
-   "level": "ok",
-   "detail": "127629 B, 105 ms, public, max-age=0, must-revalidate"
-  },
-  {
-   "id": "file /feed.xml",
-   "level": "ok",
-   "detail": "37007 B, 100 ms, public, max-age=0, must-revalidate, public, max-age=600"
+   "detail": "domain 934f53b 2026-12-21T01:10Z / pages.dev 934f53b 2026-12-21T01:10Z"
   },
   {
    "id": "file /robots.txt",
    "level": "ok",
-   "detail": "2942 B, 109 ms, public, max-age=14400, must-revalidate"
+   "detail": "2942 B, 51 ms, public, max-age=14400, must-revalidate"
   },
   {
-   "id": "file /sitemap.xml",
+   "id": "file /news-sitemap.xml",
    "level": "ok",
-   "detail": "557466 B, 111 ms, public, max-age=0, must-revalidate, public, max-age=0, must-revalidate"
+   "detail": "893 B, 83 ms, public, max-age=0, must-revalidate"
   },
   {
    "id": "file /sitemap-latest.xml",
    "level": "ok",
-   "detail": "17404 B, 122 ms, public, max-age=0, must-revalidate"
+   "detail": "15746 B, 91 ms, public, max-age=0, must-revalidate"
+  },
+  {
+   "id": "file /",
+   "level": "ok",
+   "detail": "129478 B, 98 ms, public, max-age=0, must-revalidate"
+  },
+  {
+   "id": "file /feed.xml",
+   "level": "ok",
+   "detail": "37233 B, 95 ms, public, max-age=0, must-revalidate, public, max-age=600"
   },
   {
    "id": "file /site.js",
    "level": "ok",
-   "detail": "10025 B, 34 ms, public, max-age=86400, must-revalidate, stale-while-revalidate=604800"
+   "detail": "10025 B, 12 ms, public, max-age=86400, must-revalidate, stale-while-revalidate=604800"
   },
   {
    "id": "file /styles.css",
    "level": "ok",
-   "detail": "51876 B, 39 ms, public, max-age=86400, must-revalidate, stale-while-revalidate=604800"
+   "detail": "52390 B, 37 ms, public, max-age=86400, must-revalidate, stale-while-revalidate=604800"
   },
   {
-   "id": "file /favicon.svg",
+   "id": "file /sitemap.xml",
    "level": "ok",
-   "detail": "411 B, 27 ms, public, max-age=2592000, must-revalidate, immutable"
+   "detail": "576073 B, 147 ms, public, max-age=0, must-revalidate, public, max-age=0, must-revalidate"
   },
   {
    "id": "file /icon-192.png",
    "level": "ok",
-   "detail": "3530 B, 22 ms, public, max-age=2592000, must-revalidate, immutable"
+   "detail": "3530 B, 26 ms, public, max-age=2592000, must-revalidate, immutable"
   },
   {
-   "id": "file /site.webmanifest",
+   "id": "file /favicon.svg",
    "level": "ok",
-   "detail": "627 B, 52 ms, public, max-age=0, must-revalidate"
-  },
-  {
-   "id": "file /og.png",
-   "level": "ok",
-   "detail": "75718 B, 51 ms, public, max-age=2592000, must-revalidate, immutable"
+   "detail": "411 B, 46 ms, public, max-age=2592000, must-revalidate, immutable"
   },
   {
    "id": "file /sw.js",
    "level": "ok",
-   "detail": "1628 B, 86 ms, public, max-age=14400, must-revalidate"
+   "detail": "1628 B, 68 ms, public, max-age=14400, must-revalidate"
   },
   {
-   "id": "file /search.json",
+   "id": "file /site.webmanifest",
    "level": "ok",
-   "detail": "1734473 B, 125 ms, public, max-age=0, must-revalidate"
+   "detail": "627 B, 71 ms, public, max-age=0, must-revalidate"
+  },
+  {
+   "id": "file /og.png",
+   "level": "ok",
+   "detail": "75718 B, 66 ms, public, max-age=2592000, must-revalidate, immutable"
   },
   {
    "id": "file /.well-known/assetlinks.json",
    "level": "ok",
-   "detail": "443 B, 114 ms, public, max-age=0, must-revalidate"
+   "detail": "443 B, 64 ms, public, max-age=0, must-revalidate"
+  },
+  {
+   "id": "file /search.json",
+   "level": "ok",
+   "detail": "2015693 B, 419 ms, public, max-age=0, must-revalidate"
   },
   {
    "id": "file /app/v1/index.json",
    "level": "ok",
-   "detail": "3134191 B, 432 ms, public, max-age=0, must-revalidate, public, max-age=300"
+   "detail": "2816494 B, 373 ms, public, max-age=0, must-revalidate, public, max-age=300"
   },
   {
    "id": "file /ads.txt",
    "level": "ok",
-   "detail": "status 404, 8856 B (expected until the ad IDs are set)"
+   "detail": "status 404, 8951 B (expected until the ad IDs are set)"
   },
   {
    "id": "file /app-ads.txt",
    "level": "ok",
-   "detail": "status 404, 8856 B (expected until the ad IDs are set)"
+   "detail": "status 404, 8951 B (expected until the ad IDs are set)"
   },
   {
    "id": "robots Sitemap: https://news-views.in/sitemap.xml",
@@ -182,7 +182,7 @@
   {
    "id": "app feed jobs",
    "level": "ok",
-   "detail": "4016 jobs, 800 updates, 14 quizzes, minVersion 0"
+   "detail": "4288 jobs, 800 updates, 14 quizzes, minVersion 0"
   },
   {
    "id": "app feed noindex header",
@@ -192,77 +192,77 @@
   {
    "id": "app feed age",
    "level": "ok",
-   "detail": "0.1 h"
+   "detail": "2.1 h"
   },
   {
    "id": "newest job in the feed",
    "level": "ok",
-   "detail": "2026-12-07 (0 day(s) ago)"
+   "detail": "2026-12-20 (1 day(s) ago)"
   },
   {
-   "id": "app feed j/iit-kharagpur-senior-project-assistant-adm-2026",
+   "id": "app feed j/sub-divisional-magistrate-office-pachora-police-2026",
    "level": "ok",
-   "detail": "3301 B"
+   "detail": "3624 B"
   },
   {
-   "id": "app feed j/icmr-nihr-junior-consultant-walkin-2026",
+   "id": "app feed j/iitram-deputy-assistant-registrar-2027",
    "level": "ok",
-   "detail": "3416 B"
+   "detail": "3527 B"
   },
   {
-   "id": "app feed j/deputy-commissioner-imphal-east-case-worker-2026",
+   "id": "app feed j/ajnifm-ayurvedic-doctor-2027",
    "level": "ok",
-   "detail": "14016 B"
+   "detail": "3026 B"
   },
   {
-   "id": "app feed j/vjti-project-associate-walkin-2026",
+   "id": "app feed j/lady-irwin-college-counsellor-walkin-2026",
    "level": "ok",
-   "detail": "12306 B"
+   "detail": "13391 B"
   },
   {
-   "id": "app feed j/aiims-bhubaneswar-project-research-scientist-project-advt-13011-2026",
+   "id": "app feed j/nabcons-associate-project-consultant-project-assistant-2026",
    "level": "ok",
-   "detail": "15543 B"
+   "detail": "3368 B"
   },
   {
-   "id": "app feed u/rpsc-ras-pre-answer-key-2026",
+   "id": "app feed u/upessc-pgt-teacher-answer-key-2026",
    "level": "ok",
-   "detail": "2804 B"
+   "detail": "2977 B"
   },
   {
-   "id": "app feed u/iocl-gujarat-refinery-apprentice-2nd-dv-list-2026-out-download-technic",
+   "id": "app feed u/ssc-je-telecom-answer-key-2026-out-download-response-sheet",
    "level": "ok",
-   "detail": "1819 B"
+   "detail": "3100 B"
   },
   {
-   "id": "app feed u/kea-ksp-hall-ticket-2026-out-download-police-constable-admit-card",
+   "id": "app feed u/isro-sac-interview-shortlist-2026-out-download-scientist-engineer-sc-i",
    "level": "ok",
-   "detail": "10180 B"
+   "detail": "1831 B"
   },
   {
-   "id": "app feed q/current-affairs-quiz-2026-12-07",
+   "id": "app feed q/current-affairs-quiz-2026-12-21",
    "level": "ok",
-   "detail": "2922 B"
+   "detail": "3592 B"
   },
   {
-   "id": "quiz current-affairs-quiz-2026-12-07 questions",
+   "id": "quiz current-affairs-quiz-2026-12-21 questions",
    "level": "ok",
    "detail": "10 questions"
   },
   {
-   "id": "app feed q/current-affairs-quiz-2026-12-06",
+   "id": "app feed q/current-affairs-quiz-2026-12-20",
    "level": "ok",
-   "detail": "3764 B"
+   "detail": "3826 B"
   },
   {
-   "id": "quiz current-affairs-quiz-2026-12-06 questions",
+   "id": "quiz current-affairs-quiz-2026-12-20 questions",
    "level": "ok",
    "detail": "10 questions"
   },
   {
    "id": "404 page",
    "level": "ok",
-   "detail": "status 404, 8856 B"
+   "detail": "status 404, 8951 B"
   },
   {
    "id": "http -> https",
@@ -277,17 +277,17 @@
   {
    "id": "retired URLs",
    "level": "ok",
-   "detail": "35 of 546 sampled: all 301 to a live page"
+   "detail": "35 of 600 sampled: all 301 to a live page"
   },
   {
    "id": "sitemap size",
    "level": "ok",
-   "detail": "4659 URLs (2958 jobs, 804 updates)"
+   "detail": "4825 URLs (3043 jobs, 804 updates)"
   },
   {
    "id": "page sample",
    "level": "ok",
-   "detail": "53 pages checked, 0 with problems"
+   "detail": "54 pages checked, 0 with problems"
   },
   {
    "id": "headline-only jobs",
@@ -357,12 +357,12 @@
   {
    "id": "relay upsc.gov.in",
    "level": "ok",
-   "detail": "status 200, 68286 B, served as text/plain; charset=utf-8, colo DFW"
+   "detail": "status 200, 68337 B, served as text/plain; charset=utf-8, colo ORD"
   },
   {
    "id": "every URL ever published",
    "level": "ok",
-   "detail": "15581 URLs: {\"200\":12031,\"301->200\":724,\"404 archived by the file budget\":833,\"404 hindi page, forwards to the English one\":1993}"
+   "detail": "18429 URLs: {\"200\":11775,\"301->200\":854,\"404 hindi page, forwards to the English one\":2555,\"404 archived by the file budget\":3245}"
   }
  ],
  "pages": [
@@ -370,19 +370,39 @@
    "url": "/",
    "kind": "home",
    "status": 200,
-   "bytes": 127629,
-   "ms": 46,
-   "words": 7477,
+   "bytes": 129478,
+   "ms": 59,
+   "words": 7670,
    "ld": "Organization,WebSite,CollectionPage,BreadcrumbList",
    "title": "News-Views.in: Latest Govt Jobs 2026, Sarkari Naukri & Results"
+  },
+  {
+   "url": "/latest/",
+   "kind": "hub",
+   "status": 200,
+   "bytes": 199308,
+   "ms": 78,
+   "words": 14479,
+   "ld": "BreadcrumbList,CollectionPage",
+   "title": "Sarkari Naukri Today — New Government Jobs This Week (21 Dec 2026) | News-Views"
+  },
+  {
+   "url": "/updates/",
+   "kind": "hub",
+   "status": 200,
+   "bytes": 50165,
+   "ms": 84,
+   "words": 1999,
+   "ld": "BreadcrumbList,CollectionPage",
+   "title": "Sarkari Result, Admit Card & Answer Key 2026 — Latest Updates | News-Views"
   },
   {
    "url": "/hi/",
    "kind": "hindi",
    "status": 200,
-   "bytes": 128158,
-   "ms": 63,
-   "words": 5538,
+   "bytes": 133577,
+   "ms": 93,
+   "words": 6052,
    "ld": "BreadcrumbList,CollectionPage",
    "title": "सरकारी नौकरी 2026 – लेटेस्ट सरकारी भर्ती, रिजल्ट, एडमिट कार्ड | News-Views"
   },
@@ -390,449 +410,419 @@
    "url": "/jobs/",
    "kind": "hub",
    "status": 200,
-   "bytes": 205166,
-   "ms": 94,
-   "words": 14052,
+   "bytes": 209222,
+   "ms": 115,
+   "words": 14426,
    "ld": "BreadcrumbList,CollectionPage",
-   "title": "All Government Jobs 2026 — 2756 Open Sarkari Naukri Notifications | News-Views"
+   "title": "All Government Jobs 2026 — 2902 Open Sarkari Naukri Notifications | News-Views"
   },
   {
-   "url": "/jobs/iit-kharagpur-senior-project-assistant-adm-2026/",
+   "url": "/jobs/aic-stpinext-chief-operating-officer-2026/",
    "kind": "job",
    "status": 200,
-   "bytes": 25667,
-   "ms": 164,
-   "words": 1433,
+   "bytes": 26704,
+   "ms": 72,
+   "words": 1426,
    "ld": "JobPosting,BreadcrumbList,FAQPage",
-   "title": "IIT KGP Sr. Project Assistant - Adm Recruitment 2026 – 1 Post"
+   "title": "STPI Chief Operating Officer Nagpur Recruitment 2026 – 1 Post"
   },
   {
-   "url": "/jobs/igrua-assistant-2026/",
+   "url": "/jobs/lhmc-senior-resident-2026/",
    "kind": "job",
    "status": 200,
-   "bytes": 26115,
-   "ms": 169,
-   "words": 1433,
+   "bytes": 27419,
+   "ms": 71,
+   "words": 1565,
    "ld": "JobPosting,BreadcrumbList,FAQPage",
-   "title": "IGRUA Assistant Recruitment 2026 – 3 Posts, Last Date 25 Dec"
+   "title": "LHMC Recruitment 2026 – 183 Posts, Last Date 5 Jan | News-Views"
   },
   {
-   "url": "/updates/",
-   "kind": "hub",
-   "status": 200,
-   "bytes": 51671,
-   "ms": 237,
-   "words": 2088,
-   "ld": "BreadcrumbList,CollectionPage",
-   "title": "Sarkari Result, Admit Card & Answer Key 2026 — Latest Updates | News-Views"
-  },
-  {
-   "url": "/latest/",
-   "kind": "hub",
-   "status": 200,
-   "bytes": 195842,
-   "ms": 262,
-   "words": 14105,
-   "ld": "BreadcrumbList,CollectionPage",
-   "title": "Sarkari Naukri Today — New Government Jobs This Week (7 Dec 2026) | News-Views"
-  },
-  {
-   "url": "/jobs/igrua-instructor-airframe-power-plant-2026/",
+   "url": "/jobs/gmc-office-assistant-2026/",
    "kind": "job",
    "status": 200,
-   "bytes": 27099,
-   "ms": 191,
-   "words": 1482,
+   "bytes": 26363,
+   "ms": 87,
+   "words": 1438,
    "ld": "JobPosting,BreadcrumbList,FAQPage",
-   "title": "IGRUA Instructor: Airframe Recruitment 2026 – 1 Post, Last Date 25 Dec"
+   "title": "GMC Office Assistant Recruitment 2026 – 15 Posts, Last Date 11 Jan"
   },
   {
-   "url": "/jobs/gmdw-sb-iec-assistant-2026/",
+   "url": "/jobs/gmc-multi-purpose-assistant-2026/",
    "kind": "job",
    "status": 200,
-   "bytes": 26575,
-   "ms": 143,
-   "words": 1456,
+   "bytes": 25909,
+   "ms": 100,
+   "words": 1403,
    "ld": "JobPosting,BreadcrumbList,FAQPage",
-   "title": "GMDW&SB IEC Assistant Recruitment 2026 – 3 Posts, Last Date 18 Dec"
+   "title": "GMC Multi Purpose Assistant Recruitment 2026 – 12 Posts | News-Views"
   },
   {
-   "url": "/jobs/iocl-visiting-consultant-doctor-2026/",
+   "url": "/jobs/vikram-dev-university-ombudsperson-2026/",
    "kind": "job",
    "status": 200,
-   "bytes": 24297,
-   "ms": 175,
-   "words": 1313,
+   "bytes": 25664,
+   "ms": 103,
+   "words": 1437,
    "ld": "JobPosting,BreadcrumbList,FAQPage",
-   "title": "IOCL Visiting Consultant Doctor Recruitment 2026 – 1 Post | News-Views"
+   "title": "VDU Ombudsperson Recruitment 2026 – 1 Post, Last Date 31 Dec"
   },
   {
-   "url": "/jobs/iit-ism-dhanbad-project-assistant-walkin-2026/",
+   "url": "/jobs/kvs-primary-teacher-direct-special-teacher-2025/",
    "kind": "job",
    "status": 200,
-   "bytes": 25225,
-   "ms": 157,
-   "words": 1333,
+   "bytes": 20478,
+   "ms": 58,
+   "words": 1009,
    "ld": "JobPosting,BreadcrumbList,FAQPage",
-   "title": "IIT (ISM) Project Assistant Recruitment 2026 – 1 Post | News-Views"
+   "title": "KVS Primary Teacher Recruitment 2025 | News-Views"
   },
   {
-   "url": "/jobs/iim-lucknow-research-assistant-walkin-2026/",
+   "url": "/jobs/pu-project-associate-i-walkin-2026/",
    "kind": "job",
    "status": 200,
-   "bytes": 24259,
-   "ms": 180,
-   "words": 1263,
+   "bytes": 23152,
+   "ms": 71,
+   "words": 1222,
    "ld": "JobPosting,BreadcrumbList,FAQPage",
-   "title": "IIM Lucknow Research Assistant Recruitment 2026 – 1 Post | News-Views"
+   "title": "PU Project Associate I Recruitment 2026 – 1 Post | News-Views"
   },
   {
-   "url": "/jobs/district-programme-officer-mahoba-anganwadi-worker-2026/",
+   "url": "/jobs/ncpcr-young-professional-junior-consultant-more-2026/",
    "kind": "job",
    "status": 200,
-   "bytes": 26613,
-   "ms": 206,
-   "words": 1439,
-   "ld": "JobPosting,BreadcrumbList,FAQPage",
-   "title": "District Programme Officer Anganwadi Worker Recruitment 2026"
-  },
-  {
-   "url": "/jobs/kvk-karaikal-consultant-2026/",
-   "kind": "job",
-   "status": 200,
-   "bytes": 23782,
-   "ms": 112,
-   "words": 1340,
-   "ld": "JobPosting,BreadcrumbList,FAQPage",
-   "title": "KVK Karaikal Consultant Recruitment 2026 – 1 Post, Last Date 18 Dec"
-  },
-  {
-   "url": "/jobs/coa-lalsot-guest-faculty-walkin-2026/",
-   "kind": "job",
-   "status": 200,
-   "bytes": 26357,
-   "ms": 168,
-   "words": 1491,
-   "ld": "JobPosting,BreadcrumbList,FAQPage",
-   "title": "COA, Lalsot Guest Faculty Recruitment 2026 – 1 Post | News-Views"
-  },
-  {
-   "url": "/jobs/kv-nagrota-trained-graduate-teacher-walkin-2026/",
-   "kind": "job",
-   "status": 200,
-   "bytes": 24186,
-   "ms": 172,
-   "words": 1270,
-   "ld": "JobPosting,BreadcrumbList,FAQPage",
-   "title": "KV Nagrota Trained Graduate Teacher Recruitment 2026 – 1 Post"
-  },
-  {
-   "url": "/jobs/csir-iict-walkin-project-associate-research-2026/",
-   "kind": "job",
-   "status": 200,
-   "bytes": 27233,
-   "ms": 167,
+   "bytes": 27428,
+   "ms": 110,
    "words": 1535,
    "ld": "JobPosting,BreadcrumbList,FAQPage",
-   "title": "CSIR-IICT Hyderabad Recruitment 2026 – 13 Posts, Last Date 9 Dec"
+   "title": "NCPCR New Delhi Recruitment 2026 – 6 Posts, Last Date 1 Jan | News-Views"
   },
   {
-   "url": "/jobs/district-programme-officer-pratapgarh-anganwadi-2026/",
+   "url": "/jobs/child-development-project-officer-poshan-project-advt-6-2026/",
    "kind": "job",
    "status": 200,
-   "bytes": 27022,
-   "ms": 168,
-   "words": 1480,
+   "bytes": 26849,
+   "ms": 42,
+   "words": 1500,
    "ld": "JobPosting,BreadcrumbList,FAQPage",
-   "title": "District Programme Officer Anganwadi Sahayika Recruitment 2026"
+   "title": "J&K ICDS Saginis Recruitment 2026 – 2 Posts, Last Date 5 Jan"
   },
   {
-   "url": "/jobs/wihg-ssr-student-internship-2026/",
+   "url": "/jobs/sub-divisional-magistrate-office-pachora-police-2026/",
    "kind": "job",
    "status": 200,
-   "bytes": 23465,
-   "ms": 237,
-   "words": 1250,
+   "bytes": 26914,
+   "ms": 96,
+   "words": 1464,
    "ld": "JobPosting,BreadcrumbList,FAQPage",
-   "title": "WIHG SSR Student Internship Recruitment 2026 – 1 Post | News-Views"
+   "title": "SDM Pachora Police Patil Recruitment 2026 – 35 Posts, Last Date 4 Jan"
   },
   {
-   "url": "/jobs/mpsc-stenographer-grade-3-2026/",
+   "url": "/jobs/collector-office-mancherial-district-mali-junior-2026/",
    "kind": "job",
    "status": 200,
-   "bytes": 27497,
-   "ms": 164,
-   "words": 1580,
+   "bytes": 27755,
+   "ms": 62,
+   "words": 1590,
    "ld": "JobPosting,BreadcrumbList,FAQPage",
-   "title": "MPSC Recruitment 2026 – 18 Posts, Last Date 26 Dec | News-Views"
+   "title": "Collector Office Junior Assistant Recruitment 2026 – 16 Posts"
   },
   {
-   "url": "/jobs/aiims-deoghar-faculty-final-list-out-2026/",
+   "url": "/jobs/dpcc-legal-assistant-scientific-assistant-more-2026/",
    "kind": "job",
    "status": 200,
-   "bytes": 25822,
-   "ms": 185,
-   "words": 1363,
+   "bytes": 28313,
+   "ms": 37,
+   "words": 1615,
    "ld": "JobPosting,BreadcrumbList,FAQPage",
-   "title": "AIIMS Deoghar Recruitment 2026 | News-Views"
+   "title": "DPCC Recruitment 2026 – 60 Posts, Last Date 31 Jan | News-Views"
   },
   {
-   "url": "/jobs/thsti-walkin-project-assistant-project-research-2026/",
+   "url": "/jobs/iima-research-associate-2026/",
    "kind": "job",
    "status": 200,
-   "bytes": 28208,
-   "ms": 164,
-   "words": 1623,
-   "ld": "JobPosting,BreadcrumbList,FAQPage",
-   "title": "THSTI Faridabad Recruitment 2026 – 18 Posts | News-Views"
-  },
-  {
-   "url": "/jobs/iiit-bhopal-phd-position-2026/",
-   "kind": "job",
-   "status": 200,
-   "bytes": 26468,
-   "ms": 144,
-   "words": 1433,
-   "ld": "JobPosting,BreadcrumbList,FAQPage",
-   "title": "IIIT Bhopal Recruitment 2026 – 3 Posts, Last Date 25 Dec | News-Views"
-  },
-  {
-   "url": "/jobs/cg-police-bastar-fighter-constable-2026/",
-   "kind": "job",
-   "status": 200,
-   "bytes": 28442,
-   "ms": 136,
-   "words": 1656,
-   "ld": "JobPosting,BreadcrumbList,FAQPage",
-   "title": "Bastar Police Bastar Fighter Constable Recruitment 2026 – 79 Posts"
-  },
-  {
-   "url": "/jobs/aud-guest-faculty-walkin-2026/",
-   "kind": "job",
-   "status": 200,
-   "bytes": 27723,
-   "ms": 227,
-   "words": 1575,
-   "ld": "JobPosting,BreadcrumbList,FAQPage",
-   "title": "AUD Guest Faculty Recruitment 2026 – 12 Posts | News-Views"
-  },
-  {
-   "url": "/updates/result/",
-   "kind": "update",
-   "status": 200,
-   "bytes": 135584,
-   "ms": 115,
-   "words": 6794,
-   "ld": "BreadcrumbList,CollectionPage",
-   "title": "Sarkari Result 2026 — Latest Results | News-Views"
-  },
-  {
-   "url": "/jobs/cpdo-upper-division-clerk-2027/",
-   "kind": "job",
-   "status": 200,
-   "bytes": 27191,
-   "ms": 267,
-   "words": 1559,
-   "ld": "JobPosting,BreadcrumbList,FAQPage",
-   "title": "CPDO Upper Division Clerk Recruitment 2027 – 1 Post, Last Date 8 Jan"
-  },
-  {
-   "url": "/updates/nit-warangal-shortlist-2026-out-download-food-safety-officer-legal-adv/",
-   "kind": "update",
-   "status": 200,
-   "bytes": 18454,
-   "ms": 115,
-   "words": 781,
-   "ld": "BreadcrumbList,NewsArticle,HowTo",
-   "title": "NIT Warangal Shortlist 2026 Out | News-Views"
-  },
-  {
-   "url": "/updates/gpsc-final-answer-key-2026-out-download-geologist-assistant-geologist-/",
-   "kind": "update",
-   "status": 200,
-   "bytes": 18269,
-   "ms": 177,
-   "words": 761,
-   "ld": "BreadcrumbList,NewsArticle,HowTo",
-   "title": "GPSC Final Answer Key 2026 Out | News-Views"
-  },
-  {
-   "url": "/updates/gssc-provisional-result-2026-out-download-desktop-publishing-operator-/",
-   "kind": "update",
-   "status": 200,
-   "bytes": 21577,
+   "bytes": 24791,
    "ms": 150,
-   "words": 984,
-   "ld": "BreadcrumbList,NewsArticle,HowTo,FAQPage",
-   "title": "GSSC Provisional Result 2026 Out | News-Views"
+   "words": 1315,
+   "ld": "JobPosting,BreadcrumbList,FAQPage",
+   "title": "IIMA Research Associate Recruitment 2026 – 2 Posts, Last Date 5 Jan"
   },
   {
-   "url": "/updates/nhm-nalgonda-provisional-merit-list-2026-out-download-mlhp-medical-off/",
-   "kind": "update",
+   "url": "/jobs/nhm-uttarakhand-walkin-cardiologist-radiologist-more-2026/",
+   "kind": "job",
    "status": 200,
-   "bytes": 20983,
-   "ms": 199,
-   "words": 981,
-   "ld": "BreadcrumbList,NewsArticle,HowTo,FAQPage",
-   "title": "NHM Nalgonda Provisional Merit List 2026 Out | News-Views"
+   "bytes": 24191,
+   "ms": 217,
+   "words": 1297,
+   "ld": "JobPosting,BreadcrumbList,FAQPage",
+   "title": "NHM Uttarakhand Recruitment 2026 – 5 Posts | News-Views"
   },
   {
-   "url": "/updates/bhavnagar-municipal-corporation-junior-clerk-cum-junior-security-assis/",
-   "kind": "update",
+   "url": "/jobs/sainik-school-nalanda-udc-band-master-2026/",
+   "kind": "job",
    "status": 200,
-   "bytes": 21222,
-   "ms": 133,
-   "words": 954,
-   "ld": "BreadcrumbList,NewsArticle,HowTo,FAQPage",
-   "title": "Bhavnagar Municipal Corporation Junior Clerk-cum-Junior | News-Views"
+   "bytes": 26420,
+   "ms": 233,
+   "words": 1472,
+   "ld": "JobPosting,BreadcrumbList,FAQPage",
+   "title": "Sainik School Nalanda Recruitment 2026 – 2 Posts, Last Date 9 Jan"
   },
   {
-   "url": "/updates/gpm-nhm-cho-staff-nurse-selection-list-2026-out-download-selection-cum/",
+   "url": "/jobs/bundelkhand-university-junior-research-assistant-2027/",
+   "kind": "job",
+   "status": 200,
+   "bytes": 26820,
+   "ms": 148,
+   "words": 1470,
+   "ld": "JobPosting,BreadcrumbList,FAQPage",
+   "title": "BU Junior Research Assistant Recruitment 2027 – 1 Post | News-Views"
+  },
+  {
+   "url": "/jobs/gandhigram-rural-institute-administrative-consultant-2026/",
+   "kind": "job",
+   "status": 200,
+   "bytes": 27760,
+   "ms": 109,
+   "words": 1477,
+   "ld": "JobPosting,BreadcrumbList,FAQPage",
+   "title": "GRI Administrative Consultant Recruitment 2026 – 1 Post | News-Views"
+  },
+  {
+   "url": "/jobs/rrc-ser-dv-notice-out-venue-2024/",
+   "kind": "job",
+   "status": 200,
+   "bytes": 22320,
+   "ms": 191,
+   "words": 1185,
+   "ld": "JobPosting,BreadcrumbList,FAQPage",
+   "title": "RRC SER DV Notice 2026 Out | News-Views"
+  },
+  {
+   "url": "/jobs/civil-court-ramgarh-peon-orderly-sweeper-2026/",
+   "kind": "job",
+   "status": 200,
+   "bytes": 26465,
+   "ms": 286,
+   "words": 1497,
+   "ld": "JobPosting,BreadcrumbList,FAQPage",
+   "title": "Civil Court, Ramgarh Recruitment 2026 – 13 Posts, Last Date 13 Jan"
+  },
+  {
+   "url": "/jobs/pmb-store-keeper-2027/",
+   "kind": "job",
+   "status": 200,
+   "bytes": 24757,
+   "ms": 216,
+   "words": 1376,
+   "ld": "JobPosting,BreadcrumbList,FAQPage",
+   "title": "PMB Store Keeper Recruitment 2027 – 1 Post | News-Views"
+  },
+  {
+   "url": "/jobs/icar-crri-consultant-medical-officer-walkin-2026/",
+   "kind": "job",
+   "status": 200,
+   "bytes": 26961,
+   "ms": 101,
+   "words": 1474,
+   "ld": "JobPosting,BreadcrumbList,FAQPage",
+   "title": "ICAR-CRRI Consultant Medical Officer Recruitment 2026 – 1 Post"
+  },
+  {
+   "url": "/jobs/ni-msme-faculty-associate-walkin-2026/",
+   "kind": "job",
+   "status": 200,
+   "bytes": 27272,
+   "ms": 75,
+   "words": 1512,
+   "ld": "JobPosting,BreadcrumbList,FAQPage",
+   "title": "ni-msme Faculty Associate Hyderabad Recruitment 2026 – 1 Post"
+  },
+  {
+   "url": "/updates/upsc-epfo-apfc-admit-card-2026/",
    "kind": "update",
    "status": 200,
-   "bytes": 20255,
-   "ms": 184,
-   "words": 903,
-   "ld": "BreadcrumbList,NewsArticle,HowTo,FAQPage",
-   "title": "GPM NHM CHO, Staff Nurse Selection List 2026 Out | News-Views"
+   "bytes": 17842,
+   "ms": 68,
+   "words": 791,
+   "ld": "BreadcrumbList,NewsArticle,HowTo",
+   "title": "UPSC EPFO APFC Admit Card 2026 – Download Link | News-Views"
+  },
+  {
+   "url": "/updates/rajasthan-cet-exam-date-2026-out-check-graduation-level-exam-schedule-/",
+   "kind": "update",
+   "status": 200,
+   "bytes": 17469,
+   "ms": 70,
+   "words": 715,
+   "ld": "BreadcrumbList,NewsArticle,HowTo",
+   "title": "Rajasthan CET Exam Date 2026 Out | News-Views"
+  },
+  {
+   "url": "/updates/hprca-final-answer-key-2026-out-download-teacher-physical-education-el/",
+   "kind": "update",
+   "status": 200,
+   "bytes": 18139,
+   "ms": 58,
+   "words": 780,
+   "ld": "BreadcrumbList,NewsArticle,HowTo",
+   "title": "HPRCA Final Answer Key 2026 Out | News-Views"
+  },
+  {
+   "url": "/updates/jamshedpur-home-guard-pet-date-2026-update-corrigendum-schedule-for-ph/",
+   "kind": "update",
+   "status": 200,
+   "bytes": 16769,
+   "ms": 187,
+   "words": 705,
+   "ld": "BreadcrumbList,NewsArticle,HowTo",
+   "title": "Jamshedpur Home Guard PET Date 2026 Update | News-Views"
   },
   {
    "url": "/state/all-india/",
    "kind": "state",
    "status": 200,
-   "bytes": 178837,
-   "ms": 275,
-   "words": 12056,
+   "bytes": 192902,
+   "ms": 121,
+   "words": 12960,
    "ld": "BreadcrumbList,CollectionPage,FAQPage",
-   "title": "All India & Central Government Jobs 2026: 333 Jobs Open (Dec)"
+   "title": "All India & Central Government Jobs 2026: 288 Jobs Open (Dec)"
   },
   {
-   "url": "/state/mizoram/",
+   "url": "/updates/result/",
+   "kind": "update",
+   "status": 200,
+   "bytes": 135400,
+   "ms": 258,
+   "words": 6839,
+   "ld": "BreadcrumbList,CollectionPage",
+   "title": "Sarkari Result 2026 — Latest Results | News-Views"
+  },
+  {
+   "url": "/state/jharkhand/10th-pass/",
    "kind": "state",
    "status": 200,
-   "bytes": 35360,
-   "ms": 205,
-   "words": 1425,
-   "ld": "BreadcrumbList,CollectionPage,FAQPage",
-   "title": "Mizoram Government Jobs 2026: 13 Jobs Open (Dec) | News-Views"
+   "bytes": 23813,
+   "ms": 82,
+   "words": 890,
+   "ld": "BreadcrumbList,CollectionPage",
+   "title": "Jharkhand Government Jobs for 10th Pass 2026 — 4 Live Vacancies | News-Views"
   },
   {
-   "url": "/state/chhattisgarh/post-graduate/",
+   "url": "/state/chhattisgarh/engineering-diploma/",
    "kind": "state",
    "status": 200,
-   "bytes": 54545,
-   "ms": 261,
-   "words": 2061,
+   "bytes": 56402,
+   "ms": 89,
+   "words": 2175,
    "ld": "BreadcrumbList,CollectionPage",
-   "title": "Chhattisgarh Government Jobs for Post Graduate 2026 — 17 Live Vacancies | News-Views"
+   "title": "Chhattisgarh Government Jobs for Engineering / Diploma 2026 — 25 Live Vacancies | News-Vie"
   },
   {
-   "url": "/state/telangana/",
+   "url": "/updates/rpsc-school-lecturer-history-2025-result-and-cutoff-marks-released/",
+   "kind": "update",
+   "status": 200,
+   "bytes": 17810,
+   "ms": 231,
+   "words": 740,
+   "ld": "BreadcrumbList,NewsArticle,HowTo",
+   "title": "RPSC School Lecturer History 2025 Result and Cutoff Marks | News-Views"
+  },
+  {
+   "url": "/updates/gpssb-live-stock-inspector-result-2026-out-download-provisional-merit-/",
+   "kind": "update",
+   "status": 200,
+   "bytes": 17974,
+   "ms": 246,
+   "words": 757,
+   "ld": "BreadcrumbList,NewsArticle,HowTo",
+   "title": "GPSSB Live Stock Inspector Result 2026 Out | News-Views"
+  },
+  {
+   "url": "/organization/ucms/",
+   "kind": "org",
+   "status": 200,
+   "bytes": 14173,
+   "ms": 34,
+   "words": 555,
+   "ld": "BreadcrumbList,CollectionPage",
+   "title": "UCMS Recruitment 2026 — Latest UCMS Vacancies | News-Views"
+  },
+  {
+   "url": "/organization/aps/",
+   "kind": "org",
+   "status": 200,
+   "bytes": 15490,
+   "ms": 61,
+   "words": 584,
+   "ld": "BreadcrumbList,CollectionPage",
+   "title": "APS Recruitment 2026 — Latest APS Vacancies | News-Views"
+  },
+  {
+   "url": "/organization/niot/",
+   "kind": "org",
+   "status": 200,
+   "bytes": 12690,
+   "ms": 63,
+   "words": 490,
+   "ld": "BreadcrumbList,CollectionPage",
+   "title": "NIOT Recruitment 2026 — Latest NIOT Vacancies | News-Views"
+  },
+  {
+   "url": "/state/telangana/10th-pass/",
    "kind": "state",
    "status": 200,
-   "bytes": 97777,
-   "ms": 195,
-   "words": 5322,
-   "ld": "BreadcrumbList,CollectionPage,FAQPage",
-   "title": "Telangana Government Jobs 2026: 109 Jobs Open (Dec) | News-Views"
+   "bytes": 26346,
+   "ms": 89,
+   "words": 1024,
+   "ld": "BreadcrumbList,CollectionPage",
+   "title": "Telangana Government Jobs for 10th Pass 2026 — 6 Live Vacancies | News-Views"
   },
   {
-   "url": "/state/karnataka/10th-pass/",
+   "url": "/state/meghalaya/12th-pass/",
    "kind": "state",
    "status": 200,
-   "bytes": 29750,
-   "ms": 327,
-   "words": 1113,
+   "bytes": 17841,
+   "ms": 169,
+   "words": 713,
    "ld": "BreadcrumbList,CollectionPage",
-   "title": "Karnataka Government Jobs for 10th Pass 2026 — 13 Live Vacancies | News-Views"
-  },
-  {
-   "url": "/organization/iit-kgp/",
-   "kind": "org",
-   "status": 200,
-   "bytes": 55693,
-   "ms": 163,
-   "words": 2120,
-   "ld": "BreadcrumbList,CollectionPage",
-   "title": "IIT KGP Recruitment 2026 — Latest IIT KGP Vacancies | News-Views"
-  },
-  {
-   "url": "/organization/rites/",
-   "kind": "org",
-   "status": 200,
-   "bytes": 29244,
-   "ms": 158,
-   "words": 1113,
-   "ld": "BreadcrumbList,CollectionPage",
-   "title": "RITES Recruitment 2026 — Latest RITES Vacancies | News-Views"
-  },
-  {
-   "url": "/organization/dop/",
-   "kind": "org",
-   "status": 200,
-   "bytes": 12721,
-   "ms": 189,
-   "words": 475,
-   "ld": "BreadcrumbList,CollectionPage",
-   "title": "DOP Recruitment 2026 — Latest DOP Vacancies | News-Views"
-  },
-  {
-   "url": "/organization/avfu/",
-   "kind": "org",
-   "status": 200,
-   "bytes": 13213,
-   "ms": 145,
-   "words": 469,
-   "ld": "BreadcrumbList,CollectionPage",
-   "title": "AVFU Recruitment 2026 — Latest AVFU Vacancies | News-Views"
-  },
-  {
-   "url": "/exam/ssc-cgl/",
-   "kind": "exam",
-   "status": 200,
-   "bytes": 16574,
-   "ms": 130,
-   "words": 742,
-   "ld": "BreadcrumbList,FAQPage,ItemList",
-   "title": "SSC CGL 2026: Notification, Answer Key, Result | News-Views"
-  },
-  {
-   "url": "/qualification/10th-pass/",
-   "kind": "qual",
-   "status": 200,
-   "bytes": 113111,
-   "ms": 214,
-   "words": 7012,
-   "ld": "BreadcrumbList,CollectionPage",
-   "title": "Government Jobs for 10th Pass 2026 — Latest Notifications | News-Views"
+   "title": "Meghalaya Government Jobs for 12th Pass 2026 — 3 Live Vacancies | News-Views"
   },
   {
    "url": "/qualification/graduate/",
    "kind": "qual",
    "status": 200,
-   "bytes": 199977,
-   "ms": 223,
-   "words": 14304,
+   "bytes": 200782,
+   "ms": 65,
+   "words": 14379,
    "ld": "BreadcrumbList,CollectionPage",
    "title": "Government Jobs for Graduates 2026 — Latest Notifications | News-Views"
   },
   {
-   "url": "/tools/photo-resizer/",
-   "kind": "tool",
+   "url": "/qualification/10th-pass/",
+   "kind": "qual",
    "status": 200,
-   "bytes": 20392,
-   "ms": 177,
-   "words": 940,
-   "ld": "BreadcrumbList,WebApplication,FAQPage",
-   "title": "Photo Resizer for SSC, IBPS, RRB Forms – 20 KB to 50 KB | News-Views"
+   "bytes": 128732,
+   "ms": 89,
+   "words": 8326,
+   "ld": "BreadcrumbList,CollectionPage",
+   "title": "Government Jobs for 10th Pass 2026 — Latest Notifications | News-Views"
+  },
+  {
+   "url": "/organization/iit-bombay/",
+   "kind": "org",
+   "status": 200,
+   "bytes": 12714,
+   "ms": 97,
+   "words": 472,
+   "ld": "BreadcrumbList,CollectionPage",
+   "title": "IIT Bombay Recruitment 2026 — Latest IIT Bombay Vacancies | News-Views"
   },
   {
    "url": "/exam/sbi-po/",
    "kind": "exam",
    "status": 200,
-   "bytes": 14741,
-   "ms": 201,
-   "words": 626,
+   "bytes": 14837,
+   "ms": 75,
+   "words": 639,
    "ld": "BreadcrumbList,FAQPage,ItemList",
    "title": "SBI PO 2026: Notification, Admit Card, Eligibility & Selection"
   },
@@ -840,39 +830,39 @@
    "url": "/guides/ssc-vs-banking-vs-railway-jobs/",
    "kind": "guide",
    "status": 200,
-   "bytes": 25476,
-   "ms": 191,
-   "words": 2155,
+   "bytes": 25571,
+   "ms": 42,
+   "words": 2168,
    "ld": "Article,BreadcrumbList,FAQPage",
    "title": "SSC vs Banking vs Railway Jobs — Which Government Job Should You Choose in 2026? | News-Vi"
+  },
+  {
+   "url": "/tools/photo-resizer/",
+   "kind": "tool",
+   "status": 200,
+   "bytes": 20487,
+   "ms": 82,
+   "words": 953,
+   "ld": "BreadcrumbList,WebApplication,FAQPage",
+   "title": "Photo Resizer for SSC, IBPS, RRB Forms – 20 KB to 50 KB | News-Views"
   },
   {
    "url": "/tools/8th-pay-commission-salary-calculator/",
    "kind": "tool",
    "status": 200,
-   "bytes": 17255,
-   "ms": 230,
-   "words": 822,
+   "bytes": 17350,
+   "ms": 73,
+   "words": 835,
    "ld": "BreadcrumbList,WebApplication,FAQPage",
    "title": "8th Pay Commission Salary Calculator – Fitment Factor Estimate"
-  },
-  {
-   "url": "/quiz/current-affairs-quiz-2026-12-07/",
-   "kind": "quiz",
-   "status": 200,
-   "bytes": 23282,
-   "ms": 142,
-   "words": 940,
-   "ld": "BreadcrumbList,Quiz",
-   "title": "Current Affairs Quiz 7 December 2026 – 10 MCQs with Answers | News-Views"
   },
   {
    "url": "/guides/how-to-crack-reasoning-section-government-exams/",
    "kind": "guide",
    "status": 200,
-   "bytes": 28190,
-   "ms": 184,
-   "words": 2116,
+   "bytes": 28285,
+   "ms": 57,
+   "words": 2129,
    "ld": "Article,BreadcrumbList,FAQPage",
    "title": "How to Crack the Reasoning Section in Government Exams | News-Views"
   },
@@ -880,21 +870,41 @@
    "url": "/salary/pay-level-1/",
    "kind": "salary",
    "status": 200,
-   "bytes": 15233,
-   "ms": 159,
-   "words": 804,
+   "bytes": 15328,
+   "ms": 37,
+   "words": 817,
    "ld": "BreadcrumbList,FAQPage",
    "title": "Pay Level 1 Salary – In-hand with 63% DA (7th CPC) | News-Views"
   },
   {
-   "url": "/news/current-affairs-2026-12-07/",
+   "url": "/exam/ssc-cgl/",
+   "kind": "exam",
+   "status": 200,
+   "bytes": 16816,
+   "ms": 177,
+   "words": 758,
+   "ld": "BreadcrumbList,FAQPage,ItemList",
+   "title": "SSC CGL 2026: Notification, Answer Key, Result | News-Views"
+  },
+  {
+   "url": "/quiz/current-affairs-quiz-2026-12-21/",
+   "kind": "quiz",
+   "status": 200,
+   "bytes": 24404,
+   "ms": 81,
+   "words": 1042,
+   "ld": "BreadcrumbList,Quiz",
+   "title": "Current Affairs Quiz 21 December 2026 – MCQs with Answers"
+  },
+  {
+   "url": "/news/current-affairs-2026-12-21/",
    "kind": "news",
    "status": 200,
-   "bytes": 20705,
-   "ms": 201,
-   "words": 1175,
+   "bytes": 20498,
+   "ms": 103,
+   "words": 1126,
    "ld": "BreadcrumbList,NewsArticle",
-   "title": "Current Affairs 7 December 2026: Key Government Updates for Exam Aspirants | News-Views"
+   "title": "Current Affairs 21 December 2026: Key Government Updates for Exam Aspirants | News-Views"
   }
  ]
 }
