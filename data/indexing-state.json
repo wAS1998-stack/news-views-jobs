@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-21",
   "tz": "PT",
-  "used": 144,
+  "used": 145,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -25302,5 +25302,9 @@
  "https://news-views.in/jobs/rgi-stenographer-grade-1-2026/": {
   "sentAt": "2026-12-21T18:30:50.158Z",
   "hash": "5395b54fdb92"
+ },
+ "https://news-views.in/jobs/idbi-bank-internal-ombudsman-designated-as-2026/": {
+  "sentAt": "2026-12-21T20:31:36.537Z",
+  "hash": "1f8b379e8ce7"
  }
 }
