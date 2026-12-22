@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-21",
   "tz": "PT",
-  "used": 148,
+  "used": 151,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -25318,5 +25318,17 @@
  "https://news-views.in/jobs/dhfws-pharmacist-laboratory-technician-more-2026/": {
   "sentAt": "2026-12-21T23:13:40.304Z",
   "hash": "0fd3f32020f2"
+ },
+ "https://news-views.in/jobs/kea-kannada-teacher-english-teacher-more-2026/": {
+  "sentAt": "2026-12-22T01:55:10.032Z",
+  "hash": "2e075d85ad8d"
+ },
+ "https://news-views.in/jobs/mnnit-allahabad-field-investigator-2026/": {
+  "sentAt": "2026-12-22T01:55:10.296Z",
+  "hash": "e1c52e7833e1"
+ },
+ "https://news-views.in/jobs/mnnit-allahabad-walkin-junior-research-fellow-2026/": {
+  "sentAt": "2026-12-22T01:55:10.557Z",
+  "hash": "29f083fd27e3"
  }
 }
