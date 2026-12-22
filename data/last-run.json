@@ -2,7 +2,7 @@
   "date": "2026-12-22",
   "runs": {},
   "notify": {
-    "at": "2026-12-22T12:28:43.118Z",
+    "at": "2026-12-22T15:06:11.256Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -14,24 +14,24 @@
   },
   "note": "Written by the automation after each step so run health can be checked without opening Actions logs.",
   "indexing-api": {
-    "at": "2026-12-22T12:28:50.769Z",
+    "at": "2026-12-22T15:06:18.437Z",
     "ok": true,
-    "submitted": 30,
+    "submitted": 29,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 69,
+    "usedToday": 98,
     "log": [
-      "Indexing API: 30 to send (30 updated, 0 deleted); 39/200 used in Google's day 2026-12-22 (Pacific).",
-      "Indexing API: sent 30."
+      "Indexing API: 29 to send (29 updated, 0 deleted); 69/200 used in Google's day 2026-12-22 (Pacific).",
+      "Indexing API: sent 29."
     ]
   },
   "push": {
-    "at": "2026-12-22T12:30:09.026Z",
+    "at": "2026-12-22T15:07:48.841Z",
     "ok": true,
-    "sent": 78,
+    "sent": 136,
     "log": [
-      "push-notify: 78 sent\n  job sit-west-bengal-team-lead-sector-2026 en ['s-west-bengal' in topics && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job sit-west-bengal-team-lead-sector-2026 hi ['s-west-bengal' in topics && 'q-post-graduate' in topics && 'l-hi' in topics]: ok\n  job iit-indore-at"
+      "push-notify: 136 sent\n  job atma-giridih-accountant-cum-clerk-block-2026 en ['s-jharkhand' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job atma-giridih-accountant-cum-clerk-block-2026 hi ['s-jharkhand' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job zilla-pancha"
     ]
   },
   "fetch": {
