@@ -2,7 +2,7 @@
   "date": "2026-12-22",
   "runs": {},
   "notify": {
-    "at": "2026-12-22T05:49:55.306Z",
+    "at": "2026-12-22T08:22:34.478Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -14,24 +14,24 @@
   },
   "note": "Written by the automation after each step so run health can be checked without opening Actions logs.",
   "indexing-api": {
-    "at": "2026-12-22T05:49:57.239Z",
+    "at": "2026-12-22T08:22:38.441Z",
     "ok": true,
-    "submitted": 5,
+    "submitted": 13,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 158,
+    "usedToday": 13,
     "log": [
-      "Indexing API: 5 to send (5 updated, 0 deleted); 153/200 used in Google's day 2026-12-21 (Pacific).",
-      "Indexing API: sent 5."
+      "Indexing API: 13 to send (13 updated, 0 deleted); 0/200 used in Google's day 2026-12-22 (Pacific).",
+      "Indexing API: sent 13."
     ]
   },
   "push": {
-    "at": "2026-12-22T05:50:55.970Z",
+    "at": "2026-12-22T08:23:53.044Z",
     "ok": true,
-    "sent": 46,
+    "sent": 68,
     "log": [
-      "push-notify: 46 sent\n  job iit-guwahati-junior-research-fellow-physics-2026 en ['s-assam' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job iit-guwahati-junior-research-fellow-physics-2026 hi ['s-assam' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job pau-senior-re"
+      "push-notify: 68 sent\n  job haryana-pwd-assistant-engineer-2027 en ['s-haryana' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job haryana-pwd-assistant-engineer-2027 en ['s-haryana' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job haryana-pwd-assistant-en"
     ]
   },
   "fetch": {
