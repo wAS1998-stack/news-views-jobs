@@ -2,35 +2,36 @@
   "date": "2026-12-22",
   "runs": {},
   "notify": {
-    "at": "2026-12-22T03:50:17.502Z",
-    "ok": false,
-    "websub": "error: fetch failed",
+    "at": "2026-12-22T05:10:22.262Z",
+    "ok": true,
+    "websub": 204,
     "sitemap-latest.xml": 204,
     "news-sitemap.xml": 204,
     "feed.xml": 204,
     "log": [
-      "notify-search: {\"websub\":\"error: fetch failed\",\"sitemap-latest.xml\":204,\"news-sitemap.xml\":204,\"feed.xml\":204}"
+      "notify-search: {\"websub\":204,\"sitemap-latest.xml\":204,\"news-sitemap.xml\":204,\"feed.xml\":204}"
     ]
   },
   "note": "Written by the automation after each step so run health can be checked without opening Actions logs.",
   "indexing-api": {
-    "at": "2026-12-22T03:50:18.150Z",
+    "at": "2026-12-22T05:10:23.516Z",
     "ok": true,
-    "submitted": 0,
-    "budgetLeft": 49,
-    "usedToday": 151,
+    "submitted": 2,
+    "failed": 0,
+    "limited": false,
     "kept": 4,
-    "quotaDay": "2026-12-21",
+    "usedToday": 153,
     "log": [
-      "Indexing API: 0 to send (0 updated, 0 deleted); 151/200 used in Google's day 2026-12-21 (Pacific)."
+      "Indexing API: 2 to send (2 updated, 0 deleted); 151/200 used in Google's day 2026-12-21 (Pacific).",
+      "Indexing API: sent 2."
     ]
   },
   "push": {
-    "at": "2026-12-22T03:50:36.515Z",
+    "at": "2026-12-22T05:10:42.426Z",
     "ok": true,
-    "sent": 74,
+    "sent": 12,
     "log": [
-      "push-notify: 74 sent\n  job mahavitaran-latur-apprentice-2026 en [('s-maharashtra' in topics || 's-any' in topics) && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job mahavitaran-latur-apprentice-2026 hi [('s-maharashtra' in topics || 's-any' in topics) && 'q-engineering-diploma' in t"
+      "push-notify: 12 sent\n  job bob-md-ceo-2026 en ['s-central' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job bob-md-ceo-2026 hi ['s-central' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  update odisha-police-si-admit-card-2026-out-today-download-cpse-hall-ticket en:"
     ]
   },
   "fetch": {
