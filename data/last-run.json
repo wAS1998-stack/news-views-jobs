@@ -2,36 +2,35 @@
   "date": "2026-12-22",
   "runs": {},
   "notify": {
-    "at": "2026-12-22T01:55:09.050Z",
-    "ok": true,
-    "websub": 204,
+    "at": "2026-12-22T03:50:17.502Z",
+    "ok": false,
+    "websub": "error: fetch failed",
     "sitemap-latest.xml": 204,
     "news-sitemap.xml": 204,
     "feed.xml": 204,
     "log": [
-      "notify-search: {\"websub\":204,\"sitemap-latest.xml\":204,\"news-sitemap.xml\":204,\"feed.xml\":204}"
+      "notify-search: {\"websub\":\"error: fetch failed\",\"sitemap-latest.xml\":204,\"news-sitemap.xml\":204,\"feed.xml\":204}"
     ]
   },
   "note": "Written by the automation after each step so run health can be checked without opening Actions logs.",
   "indexing-api": {
-    "at": "2026-12-22T01:55:10.684Z",
+    "at": "2026-12-22T03:50:18.150Z",
     "ok": true,
-    "submitted": 3,
-    "failed": 0,
-    "limited": false,
-    "kept": 4,
+    "submitted": 0,
+    "budgetLeft": 49,
     "usedToday": 151,
+    "kept": 4,
+    "quotaDay": "2026-12-21",
     "log": [
-      "Indexing API: 3 to send (3 updated, 0 deleted); 148/200 used in Google's day 2026-12-21 (Pacific).",
-      "Indexing API: sent 3."
+      "Indexing API: 0 to send (0 updated, 0 deleted); 151/200 used in Google's day 2026-12-21 (Pacific)."
     ]
   },
   "push": {
-    "at": "2026-12-22T01:56:02.904Z",
+    "at": "2026-12-22T03:50:36.515Z",
     "ok": true,
-    "sent": 156,
+    "sent": 74,
     "log": [
-      "push-notify: 156 sent\n  job msetcl-assistant-engineer-2026 en [('s-maharashtra' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job msetcl-assistant-engineer-2026 en [('s-maharashtra' in topics || 's-any' in topics) && 'q-engineering-diploma' in topics && 'l-en' "
+      "push-notify: 74 sent\n  job mahavitaran-latur-apprentice-2026 en [('s-maharashtra' in topics || 's-any' in topics) && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job mahavitaran-latur-apprentice-2026 hi [('s-maharashtra' in topics || 's-any' in topics) && 'q-engineering-diploma' in t"
     ]
   },
   "fetch": {
