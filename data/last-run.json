@@ -2,7 +2,7 @@
   "date": "2026-12-22",
   "runs": {},
   "notify": {
-    "at": "2026-12-22T08:22:34.478Z",
+    "at": "2026-12-22T10:26:30.664Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -14,24 +14,24 @@
   },
   "note": "Written by the automation after each step so run health can be checked without opening Actions logs.",
   "indexing-api": {
-    "at": "2026-12-22T08:22:38.441Z",
+    "at": "2026-12-22T10:26:36.587Z",
     "ok": true,
-    "submitted": 13,
+    "submitted": 26,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 13,
+    "usedToday": 39,
     "log": [
-      "Indexing API: 13 to send (13 updated, 0 deleted); 0/200 used in Google's day 2026-12-22 (Pacific).",
-      "Indexing API: sent 13."
+      "Indexing API: 26 to send (26 updated, 0 deleted); 13/200 used in Google's day 2026-12-22 (Pacific).",
+      "Indexing API: sent 26."
     ]
   },
   "push": {
-    "at": "2026-12-22T08:23:53.044Z",
+    "at": "2026-12-22T10:27:55.780Z",
     "ok": true,
-    "sent": 68,
+    "sent": 86,
     "log": [
-      "push-notify: 68 sent\n  job haryana-pwd-assistant-engineer-2027 en ['s-haryana' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job haryana-pwd-assistant-engineer-2027 en ['s-haryana' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job haryana-pwd-assistant-en"
+      "push-notify: 86 sent\n  job india-optel-project-technician-divisional-project-2026 en ['s-uttarakhand' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job india-optel-project-technician-divisional-project-2026 hi ['s-uttarakhand' in topics && 'q-graduate' in topics && 'l-hi' in topics]"
     ]
   },
   "fetch": {
