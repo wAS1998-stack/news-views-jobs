@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-21",
   "tz": "PT",
-  "used": 153,
+  "used": 158,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -25338,5 +25338,25 @@
  "https://news-views.in/jobs/mahatransco-executive-engineer-2027/": {
   "sentAt": "2026-12-22T05:10:23.391Z",
   "hash": "d2887f9ba7ec"
+ },
+ "https://news-views.in/jobs/gca-muktainagar-medical-officer-clock-hour-2026/": {
+  "sentAt": "2026-12-22T05:49:56.227Z",
+  "hash": "77ffc16216e5"
+ },
+ "https://news-views.in/jobs/iit-guwahati-junior-research-fellow-physics-2026/": {
+  "sentAt": "2026-12-22T05:49:56.460Z",
+  "hash": "4a17247cab08"
+ },
+ "https://news-views.in/jobs/mahatransco-deputy-manager-hr-manager-hr-2026/": {
+  "sentAt": "2026-12-22T05:49:56.678Z",
+  "hash": "cf485ad43f5a"
+ },
+ "https://news-views.in/jobs/ncdc-consultant-assistant-director-2026/": {
+  "sentAt": "2026-12-22T05:49:56.894Z",
+  "hash": "7b0f4e9fc6ed"
+ },
+ "https://news-views.in/jobs/pau-senior-research-fellow-soil-science-2026/": {
+  "sentAt": "2026-12-22T05:49:57.115Z",
+  "hash": "5621d24f64bd"
  }
 }
