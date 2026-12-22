@@ -2,7 +2,7 @@
   "date": "2026-12-22",
   "runs": {},
   "notify": {
-    "at": "2026-12-22T10:26:30.664Z",
+    "at": "2026-12-22T12:28:43.118Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -14,24 +14,24 @@
   },
   "note": "Written by the automation after each step so run health can be checked without opening Actions logs.",
   "indexing-api": {
-    "at": "2026-12-22T10:26:36.587Z",
+    "at": "2026-12-22T12:28:50.769Z",
     "ok": true,
-    "submitted": 26,
+    "submitted": 30,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 39,
+    "usedToday": 69,
     "log": [
-      "Indexing API: 26 to send (26 updated, 0 deleted); 13/200 used in Google's day 2026-12-22 (Pacific).",
-      "Indexing API: sent 26."
+      "Indexing API: 30 to send (30 updated, 0 deleted); 39/200 used in Google's day 2026-12-22 (Pacific).",
+      "Indexing API: sent 30."
     ]
   },
   "push": {
-    "at": "2026-12-22T10:27:55.780Z",
+    "at": "2026-12-22T12:30:09.026Z",
     "ok": true,
-    "sent": 86,
+    "sent": 78,
     "log": [
-      "push-notify: 86 sent\n  job india-optel-project-technician-divisional-project-2026 en ['s-uttarakhand' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job india-optel-project-technician-divisional-project-2026 hi ['s-uttarakhand' in topics && 'q-graduate' in topics && 'l-hi' in topics]"
+      "push-notify: 78 sent\n  job sit-west-bengal-team-lead-sector-2026 en ['s-west-bengal' in topics && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job sit-west-bengal-team-lead-sector-2026 hi ['s-west-bengal' in topics && 'q-post-graduate' in topics && 'l-hi' in topics]: ok\n  job iit-indore-at"
     ]
   },
   "fetch": {
