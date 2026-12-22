@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-22",
   "tz": "PT",
-  "used": 163,
+  "used": 167,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -26010,5 +26010,21 @@
  "https://news-views.in/jobs/women-children-disabled-senior-citizens-welfare-2026/": {
   "sentAt": "2026-12-22T19:30:31.573Z",
   "hash": "c5b9f5b7e081"
+ },
+ "https://news-views.in/jobs/iav-project-research-scientist-i-2026/": {
+  "sentAt": "2026-12-22T21:53:54.235Z",
+  "hash": "41f1249e87ad"
+ },
+ "https://news-views.in/jobs/ichr-junior-research-fellow-2026/": {
+  "sentAt": "2026-12-22T21:53:54.464Z",
+  "hash": "96b46de594e5"
+ },
+ "https://news-views.in/jobs/iiita-junior-research-fellow-2026/": {
+  "sentAt": "2026-12-22T21:53:54.691Z",
+  "hash": "785f505ff456"
+ },
+ "https://news-views.in/jobs/ncahp-consultant-legal-2026/": {
+  "sentAt": "2026-12-22T21:53:54.907Z",
+  "hash": "aa4dd6d17465"
  }
 }
