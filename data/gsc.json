@@ -1,20 +1,15 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "property": "https://news-views.in/",
  "range": [
-  "2026-11-22",
-  "2026-12-19"
+  "2026-11-23",
+  "2026-12-20"
  ],
  "totals": {
   "clicks": 9,
-  "impressions": 435
+  "impressions": 402
  },
  "daily": [
-  {
-   "date": "2026-11-22",
-   "clicks": 0,
-   "impressions": 35
-  },
   {
    "date": "2026-11-23",
    "clicks": 3,
@@ -149,19 +144,24 @@
    "date": "2026-12-19",
    "clicks": 0,
    "impressions": 1
+  },
+  {
+   "date": "2026-12-20",
+   "clicks": 0,
+   "impressions": 2
   }
  ],
  "home": {
   "page": "/",
   "clicks": 0,
-  "impressions": 26,
+  "impressions": 18,
   "ctr": 0,
-  "position": 14.5
+  "position": 17.2
  },
  "brand": {
   "range": [
-   "2026-09-21",
-   "2026-12-19"
+   "2026-09-22",
+   "2026-12-20"
   ],
   "rows": []
  },
@@ -176,15 +176,15 @@
   {
    "page": "/jobs/esic-hospital-peenya-walkin-senior-resident-2026/",
    "clicks": 2,
-   "impressions": 34,
-   "ctr": 5.88,
+   "impressions": 33,
+   "ctr": 6.06,
    "position": 5.5
   },
   {
    "page": "/jobs/jhdc-latehar-rural-home-guard-urban-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 2,
-   "impressions": 71,
-   "ctr": 2.82,
+   "impressions": 65,
+   "ctr": 3.08,
    "position": 2.9
   },
   {
@@ -197,9 +197,9 @@
   {
    "page": "/",
    "clicks": 0,
-   "impressions": 26,
+   "impressions": 18,
    "ctr": 0,
-   "position": 14.5
+   "position": 17.2
   },
   {
    "page": "/guides/how-to-prepare-ssc-cgl/",
@@ -211,16 +211,16 @@
   {
    "page": "/hi/exam/india-post-gds/",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
-   "position": 94
+   "position": 95
   },
   {
    "page": "/jobs-without-exam/",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
-   "position": 4
+   "position": 7
   },
   {
    "page": "/jobs/",
@@ -265,13 +265,6 @@
    "position": 5.2
   },
   {
-   "page": "/jobs/esic-medical-college-hospital-beltola-senior-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 2
-  },
-  {
    "page": "/jobs/esic-walkin-senior-resident-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
    "impressions": 1,
@@ -302,7 +295,7 @@
   {
    "page": "/jobs/igntu-junior-research-fellow-project-fellow-2026/",
    "clicks": 0,
-   "impressions": 30,
+   "impressions": 24,
    "ctr": 0,
    "position": 3.2
   },
@@ -358,16 +351,9 @@
   {
    "page": "/jobs/rajasthan-safai-karamchari-2026/",
    "clicks": 0,
-   "impressions": 9,
+   "impressions": 7,
    "ctr": 0,
-   "position": 5.7
-  },
-  {
-   "page": "/jobs/rlda-joint-general-manager-manager-assistant-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 2
+   "position": 6
   },
   {
    "page": "/jobs/rrc-nr-act-apprentice-2026/",
@@ -435,9 +421,9 @@
   {
    "page": "/organization/icg/",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 69
+   "position": 73.5
   },
   {
    "page": "/qualification/10th-pass/",
@@ -484,9 +470,9 @@
   {
    "page": "/updates/wbssc-group-c-and-d-cut-off-2026-check-region-category-and-qualifying-/",
    "clicks": 0,
-   "impressions": 22,
+   "impressions": 16,
    "ctr": 0,
-   "position": 56.5
+   "position": 56
   }
  ],
  "topQueries": [
@@ -582,18 +568,11 @@
    "position": 6
   },
   {
-   "query": "defence job vacancy 2026",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
-  },
-  {
    "query": "dgafms group c cut off",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 4,
    "ctr": 0,
-   "position": 53
+   "position": 54.5
   },
   {
    "query": "divyangjan recruitment 2026",
@@ -624,13 +603,6 @@
    "position": 5.4
   },
   {
-   "query": "esic hospital vacancy",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 4
-  },
-  {
    "query": "esic job vacancy 2026",
    "clicks": 0,
    "impressions": 1,
@@ -645,11 +617,18 @@
    "position": 8
   },
   {
+   "query": "esic vacancy 2026",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
    "query": "free job alert 2026",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 3,
    "ctr": 0,
-   "position": 2.8
+   "position": 2.7
   },
   {
    "query": "free job alert 2026 defence",
@@ -750,18 +729,18 @@
    "position": 3
   },
   {
-   "query": "govt jobs for 45 years and above",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 2
-  },
-  {
    "query": "homeguard job vacancy",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
    "position": 3
+  },
+  {
+   "query": "icg",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 78
   },
   {
    "query": "icg notification 2026",
@@ -801,16 +780,16 @@
   {
    "query": "igntu recruitment",
    "clicks": 0,
-   "impressions": 13,
+   "impressions": 10,
    "ctr": 0,
-   "position": 3.2
+   "position": 3.3
   },
   {
    "query": "igntu recruitment 2026",
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 5,
    "ctr": 0,
-   "position": 3.9
+   "position": 3.8
   },
   {
    "query": "iit delhi recruitment",
@@ -848,28 +827,7 @@
    "position": 3
   },
   {
-   "query": "jharkhand government vacancy 2026",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
-  },
-  {
-   "query": "jharkhand govt job 2026",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
-  },
-  {
    "query": "jharkhand home guard vacancy 2026",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
-  },
-  {
-   "query": "jharkhand job alert",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
@@ -968,13 +926,6 @@
   },
   {
    "query": "new vacancy 2026",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
-  },
-  {
-   "query": "new vacancy in jharkhand 2026",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
@@ -1137,16 +1088,16 @@
   {
    "query": "wbssc group d cut off",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
    "position": 54
   },
   {
    "query": "wbssc group d expected cut off",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
-   "position": 51
+   "position": 49
   },
   {
    "query": "west bengal government job recruitment 2026",
@@ -1165,23 +1116,16 @@
   {
    "query": "west bengal group c cut off",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 4,
    "ctr": 0,
-   "position": 49
+   "position": 49.5
   },
   {
    "query": "west bengal group c expected cut off",
    "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 72
-  },
-  {
-   "query": "west bengal group d cut off",
-   "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 51
+   "position": 50
   },
   {
    "query": "west bengal group d expected cut off",
@@ -1189,6 +1133,27 @@
    "impressions": 3,
    "ctr": 0,
    "position": 59.7
+  },
+  {
+   "query": "इंडिया पोस्ट जीडीएस भर्ती 2026",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 95
+  },
+  {
+   "query": "राजस्थान सफाई कर्मचारी भर्ती 2026",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 5.3
+  },
+  {
+   "query": "सफाई कर्मचारी भर्ती राजस्थान",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8
   }
  ],
  "opportunities": [
@@ -1234,8 +1199,8 @@
   {
    "page": "/jobs/esic-hospital-peenya-walkin-senior-resident-2026/",
    "clicks": 2,
-   "impressions": 34,
-   "ctr": 5.88,
+   "impressions": 33,
+   "ctr": 6.06,
    "position": 5.5,
    "queries": [
     {
@@ -1254,11 +1219,6 @@
      "position": 6.3
     },
     {
-     "q": "esic hospital vacancy",
-     "impressions": 1,
-     "position": 4
-    },
-    {
      "q": "esic job vacancy 2026",
      "impressions": 1,
      "position": 4
@@ -1267,6 +1227,11 @@
      "q": "esic new vacancy 2026",
      "impressions": 1,
      "position": 8
+    },
+    {
+     "q": "esic vacancy 2026",
+     "impressions": 1,
+     "position": 3
     },
     {
      "q": "part time jobs peenya",
@@ -1278,9 +1243,9 @@
   {
    "page": "/",
    "clicks": 0,
-   "impressions": 26,
+   "impressions": 18,
    "ctr": 0,
-   "position": 14.5,
+   "position": 17.2,
    "queries": [
     {
      "q": "chb clerk previous year cut off",
@@ -1301,10 +1266,30 @@
  ],
  "searchPages": [
   "/",
+  "/about/",
   "/apprentice/",
+  "/disclaimer/",
   "/exam/upsc-capf/",
   "/guides/",
+  "/guides/balance-studies-government-exam-preparation/",
+  "/guides/banking-exam-preparation-guide-beginners/",
+  "/guides/common-reasons-candidates-fail-government-exams/",
+  "/guides/documents-required-government-job-application/",
+  "/guides/english-preparation-tips-government-exams/",
+  "/guides/fill-online-government-job-form-without-mistakes/",
+  "/guides/government-exam-preparation-without-coaching/",
+  "/guides/government-jobs-after-10th/",
+  "/guides/government-jobs-after-graduation/",
+  "/guides/how-to-make-study-timetable-government-exam/",
+  "/guides/how-to-prepare-current-affairs-government-exams/",
   "/guides/how-to-prepare-ssc-cgl/",
+  "/guides/how-to-revise-effectively-government-exam/",
+  "/guides/interview-tips-government-job-selection/",
+  "/guides/prepare-government-exams-while-working/",
+  "/guides/quantitative-aptitude-preparation-tips/",
+  "/guides/ssc-vs-banking-vs-railway-jobs/",
+  "/guides/state-psc-vs-upsc-differences/",
+  "/guides/time-management-government-exam-preparation/",
   "/hi/",
   "/hi/exam/india-post-gds/",
   "/hi/jobs/rfcl-engineer-manager-officer-2026/",
@@ -1312,15 +1297,21 @@
   "/jobs/",
   "/jobs/aees-teacher-2026/",
   "/jobs/aiims-gorakhpur-faculty-professor-assistant-professor-2026/",
+  "/jobs/andhra-university-assistant-professor-research-investigator/",
+  "/jobs/apgb-financial-literacy-counsellors-2025/",
+  "/jobs/apgenco-assistant-executive-engineer-aee-2026/",
   "/jobs/as-cfms-consultant-it-expert-project-2026/",
   "/jobs/aud-project-research-scientist-project-technical-2026/",
   "/jobs/barc-scientific-assistant-walkin-2026/",
   "/jobs/bbau-research-assistant-2026/",
   "/jobs/bhel-artisan-out-2026/",
+  "/jobs/bihar-police-si-2026/",
+  "/jobs/bpsc-72nd-cce-2026/",
   "/jobs/bpsc-auditor-mains-2026/",
   "/jobs/bvfcl-apprentice-2026/",
   "/jobs/central-railway-act-apprentice-2026/",
   "/jobs/cmrl-manager-assistant-manager-more-2026/",
+  "/jobs/cochin-shipyard-apprentice-technician-graduate-apprentices-2/",
   "/jobs/cws-iift-consultant-2026/",
   "/jobs/dcpu-chennai-south-legal-cum-probation-2026/",
   "/jobs/dcpu-tiruppur-support-persons-2026/",
@@ -1337,6 +1328,7 @@
   "/jobs/esic-walkin-senior-resident-2026/",
   "/jobs/gbu-faculty-professor-associate-assistant-professor-2026/",
   "/jobs/gbu-project-scientist-i-2026/",
+  "/jobs/gims-clerical-2026/",
   "/jobs/gmu-research-associate-field-investigator-2026/",
   "/jobs/goa-samagra-shiksha-walkin-instructor-advt-99-27-2026/",
   "/jobs/govt-insurance-company-open-now-2026/",
@@ -1344,56 +1336,153 @@
   "/jobs/gsssb-fso-out-food-safety-officer-2026/",
   "/jobs/gulf-hours-hotel-uae/",
   "/jobs/gulf-walkin-burjeel-holdings-dubai-gulf/",
+  "/jobs/gulf-walkin-uae-shutdown-gulf-2024/",
   "/jobs/hpcl-officers-2026/",
+  "/jobs/icai-branch-incharge-2026/",
+  "/jobs/icsil-deo-mts-driver-2026/",
   "/jobs/icsil-walkin-attendant-kitchen-helper-2026/",
+  "/jobs/igkv-raipur-vice-chancellor-2026/",
   "/jobs/igntu-junior-research-fellow-project-fellow-2026/",
+  "/jobs/ihmcl-systems-engineer-2026/",
+  "/jobs/iim-visakhapatnam-assistant-manager-associate-2026/",
   "/jobs/iiser-berhampur-technical-assistant-2026/",
   "/jobs/iit-delhi-walkin-senior-project-engineer-2026/",
+  "/jobs/iit-hyderabad-non-teaching-2026/",
   "/jobs/iit-indore-senior-research-fellow-walkin-2026/",
+  "/jobs/iit-ism-dhanbad-anrf-junior-research-2026/",
   "/jobs/income-tax-delhi-sports-quota-mts-2026/",
+  "/jobs/indian-army-tgc-out-lieutenant-2026/",
   "/jobs/indian-bank-2026/",
   "/jobs/iocl-trade-apprentice-technician-apprentice-more-2026/",
   "/jobs/isro-hsfc-medical-officer-sd-2026/",
   "/jobs/isro-sdsc-shar-out-mts-heavy-2026/",
   "/jobs/jhdc-latehar-rural-home-guard-urban-2026/",
   "/jobs/jipmer-project-research-scientist-iii-walkin-2026/",
+  "/jobs/jrhms-specialist-medical-officer-out-2026/",
   "/jobs/jssh-senior-resident-2026/",
   "/jobs/kochi-metro-recruit-apprentice/",
+  "/jobs/ksp-constable-2026/",
   "/jobs/lhmc-junior-senior-resident-2026/",
   "/jobs/lucknow-university-research-assistant-young-professional-202/",
   "/jobs/maids-dental-hygienist-2026/",
   "/jobs/manipur-police-constable-si-other-2026/",
+  "/jobs/mdl-trade-apprentice-2026/",
+  "/jobs/mguvv-guest-teacher-2026/",
+  "/jobs/ministry-health-project-saudi-arabia-gulf-2024/",
   "/jobs/mopsw-consultant-2026/",
   "/jobs/mpbou-ombudsperson-2026/",
+  "/jobs/mpesb-group2-subgroup1-2026/",
   "/jobs/nam-kasargod-ayurkarma-worker-walkin-2026/",
+  "/jobs/ncsc-law-officer-research-officer-more-2026/",
   "/jobs/nec-research-officer-2026/",
+  "/jobs/nfdc-head-programming-film-bazaar-2026/",
   "/jobs/nfsu-senior-project-associate-walkin-2026/",
+  "/jobs/nhsrc-consultant-2026/",
   "/jobs/niepmd-ear-mould-technician-assistant-professor-2026/",
+  "/jobs/nipgr-junior-assistant-2026/",
+  "/jobs/nlc-junior-overman-mining-sirdar-2026/",
   "/jobs/nrlm-karnataka-cluster-supervisor-other-2026/",
   "/jobs/oavs-teacher-out-principals-teachers-2026/",
   "/jobs/ongc-apprentice-2026/",
   "/jobs/pgimer-senior-resident-walkin-2026/",
+  "/jobs/pjtau-graduate-teaching-assistant-walkin-2026/",
+  "/jobs/pnb-2026/",
+  "/jobs/qatar-electricity-water-company-qewc-qatar-2025/",
+  "/jobs/railtel-advisor-2026/",
+  "/jobs/railway-rrb-station-master-2026/",
+  "/jobs/railway-rrc-nwr-apprentice-2008/",
   "/jobs/rajasthan-safai-karamchari-2026/",
   "/jobs/rlda-joint-general-manager-manager-assistant-2026/",
   "/jobs/rltri-general-duty-medical-officer-2026/",
+  "/jobs/rmc-apprentice-out-2026/",
+  "/jobs/rrb-section-controller-cen-from-july-2026/",
+  "/jobs/rrb-technician-indian-railways-govt-alert-2025/",
   "/jobs/rrc-nr-act-apprentice-2026/",
+  "/jobs/rri-engineer-2026/",
+  "/jobs/saudi-aramco-gulf-2025/",
+  "/jobs/sctimst-research-associate-i-2026/",
+  "/jobs/sgpgims-skill-test-out-check-stenographer-2026/",
   "/jobs/smc-faculty-associate-professor-assistant-professor-2026/",
+  "/jobs/ssb-constable-sports-quota-2026/",
+  "/jobs/ssc-cgl-staff-selection-commission-govt-2025/",
+  "/jobs/ssc-chsl-ldc-jsa-deo-2026/",
+  "/jobs/ssc-chsl-staff-selection-commission-govt-2025/",
   "/jobs/ssc-sr-technical-assistant-accepted-rejected-2026/",
   "/jobs/supreme-court-india-court-assistant-2026/",
   "/jobs/supreme-court-india-recruit-court-master/",
   "/jobs/supreme-court-sci-court-assistant-2026/",
   "/jobs/swr-goods-train-manager-junior-engineer-2026/",
+  "/jobs/tamil-university-guest-assistant-professor-2026/",
+  "/jobs/tgpsc-seed-certification-officer-2026/",
   "/jobs/tnpdcl-diploma-apprentice-2026/",
+  "/jobs/uppsc-pcs-2026/",
+  "/jobs/upsc-cds-2-2026/",
+  "/jobs/wcd-chittoor-2026/",
   "/latest/",
   "/news/",
+  "/organization/apcrda/",
+  "/organization/bhel/",
+  "/organization/gims/",
+  "/organization/gulf-walkin-burjeel-holdings-careers-dubai-vacancy-124-gulf-jobs-100-vacancies/",
+  "/organization/gulf-walkin-uae-shutdown-jobs-2024-124-gulf-job-vacancy-2024/",
   "/organization/icg/",
+  "/organization/iit-hyd/",
+  "/organization/iit-ism/",
+  "/organization/indian-army/",
+  "/organization/indian-bank/",
+  "/organization/luvas/",
+  "/organization/mguvv/",
+  "/organization/ts-bse/",
+  "/organization/uppsc/",
+  "/organization/upsc/",
   "/qualification/10th-pass/",
   "/qualification/12th-pass/",
+  "/qualification/engineering-diploma/",
   "/qualification/graduate/",
   "/qualification/post-graduate/",
+  "/salary/pay-level-13a/",
+  "/state/all-india/",
+  "/state/andhra-pradesh/",
+  "/state/assam/",
+  "/state/bihar/",
+  "/state/chhattisgarh/",
+  "/state/delhi/",
+  "/state/goa/",
+  "/state/haryana/",
+  "/state/himachal-pradesh/",
+  "/state/jharkhand/",
+  "/state/karnataka/",
+  "/state/kerala/",
+  "/state/maharashtra/",
+  "/state/manipur/",
+  "/state/meghalaya/",
+  "/state/mizoram/",
+  "/state/odisha/",
+  "/state/rajasthan/",
+  "/state/telangana/",
+  "/state/uttar-pradesh/",
+  "/terms/",
+  "/tools/unicode-to-kruti-dev/",
   "/updates/",
+  "/updates/csir-ugc-net-exam-date-2026/",
+  "/updates/delhi-high-court-spa-typing-test-date-2026/",
+  "/updates/gujarat-tat-prelims-result-2026/",
+  "/updates/hssc-cet-jail-warder-admit-card-2026/",
+  "/updates/ibps-rrb-po-prelims-exam-date-2026-out-check-officer-scale-1-exam-sche/",
+  "/updates/india-post-gds-merit-list-4-2026/",
+  "/updates/ksp-constable-exam-date-2026/",
+  "/updates/rbi-grade-b-phase1-result-2026/",
+  "/updates/rrb-alp-cbt1-result-2026/",
+  "/updates/rrb-alp-cbt2-exam-date-2026/",
+  "/updates/rrb-ntpc-ug-answer-key-2026/",
+  "/updates/rssb-ldc-admit-card-2026/",
+  "/updates/sbi-apprentice-admit-card-2026/",
+  "/updates/sbi-cbo-result-2026/",
+  "/updates/ssc-gd-answer-key-2026/",
   "/updates/tgpsc-deputy-educational-officers-hall-ticket-2026-released/",
   "/updates/upsc-epfo-apfc-exam-date-2026-check-exam-dates-at-upsc-gov-in/",
-  "/updates/wbssc-group-c-and-d-cut-off-2026-check-region-category-and-qualifying-/"
+  "/updates/upsssc-agta-result-2026/",
+  "/updates/wbssc-group-c-and-d-cut-off-2026-check-region-category-and-qualifying-/",
+  "/vacancy-tracker/"
  ]
 }
