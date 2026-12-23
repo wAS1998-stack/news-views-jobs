@@ -231,7 +231,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-23T15:27:44.938Z",
+    "at": "2026-12-23T17:28:21.534Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -242,24 +242,25 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-23T15:27:54.469Z",
+    "at": "2026-12-23T17:28:27.336Z",
     "ok": true,
-    "submitted": 40,
+    "submitted": 25,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 96,
+    "usedToday": 121,
     "log": [
-      "Indexing API: 40 to send (40 updated, 0 deleted); 56/200 used in Google's day 2026-12-23 (Pacific).",
-      "Indexing API: sent 40."
+      "Indexing API: 25 to send (25 updated, 0 deleted); 96/200 used in Google's day 2026-12-23 (Pacific).",
+      "Indexing API: sent 25."
     ]
   },
   "push": {
-    "at": "2026-12-23T15:29:28.793Z",
+    "at": "2026-12-23T17:29:15.472Z",
     "ok": true,
-    "sent": 148,
+    "sent": 0,
+    "quiet": true,
     "log": [
-      "push-notify: 148 sent\n  job hprca-assistant-craft-instructor-from-december-2026 en ['s-himachal-pradesh' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job hprca-assistant-craft-instructor-from-december-2026 en ['s-himachal-pradesh' in topics && 'q-engineering-diploma' in topics && '"
+      "push-notify: nothing new to send (quiet hours)."
     ]
   },
   "gsc": {
