@@ -232,7 +232,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-22T23:55:23.151Z",
+    "at": "2026-12-23T02:11:15.170Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -243,25 +243,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-22T23:55:24.465Z",
+    "at": "2026-12-23T02:11:17.404Z",
     "ok": true,
-    "submitted": 2,
+    "submitted": 7,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 169,
+    "usedToday": 176,
     "log": [
-      "Indexing API: 2 to send (2 updated, 0 deleted); 167/200 used in Google's day 2026-12-22 (Pacific).",
-      "Indexing API: sent 2."
+      "Indexing API: 7 to send (7 updated, 0 deleted); 169/200 used in Google's day 2026-12-22 (Pacific).",
+      "Indexing API: sent 7."
     ]
   },
   "push": {
-    "at": "2026-12-22T23:55:33.149Z",
+    "at": "2026-12-23T02:12:23.041Z",
     "ok": true,
-    "sent": 0,
-    "quiet": true,
+    "sent": 168,
     "log": [
-      "push-notify: nothing new to send (quiet hours)."
+      "push-notify: 168 sent\n  job crpf-paramedical-staff-out-2027 en ['s-central' in topics && 'q-10th-pass' in topics && 'l-en' in topics]: ok\n  job crpf-paramedical-staff-out-2027 en ['s-central' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job crpf-paramedical-staff-out-202"
     ]
   },
   "gsc": {

@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-22",
   "tz": "PT",
-  "used": 169,
+  "used": 176,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -26034,5 +26034,33 @@
  "https://news-views.in/jobs/office-collector-district-magistrate-nirmal-district-2026/": {
   "sentAt": "2026-12-22T23:55:24.340Z",
   "hash": "46a183bb3aff"
+ },
+ "https://news-views.in/jobs/iit-delhi-project-scientist-project-consultant-2026/": {
+  "sentAt": "2026-12-23T02:11:16.091Z",
+  "hash": "4aba13294fb9"
+ },
+ "https://news-views.in/jobs/mcf-honorary-visiting-specialist-2026/": {
+  "sentAt": "2026-12-23T02:11:16.295Z",
+  "hash": "5fa06496057d"
+ },
+ "https://news-views.in/jobs/nmc-consultant-2026/": {
+  "sentAt": "2026-12-23T02:11:16.509Z",
+  "hash": "f2518974d371"
+ },
+ "https://news-views.in/jobs/sfio-deputy-director-senior-assistant-director-2026/": {
+  "sentAt": "2026-12-23T02:11:16.722Z",
+  "hash": "8232c5fa6bfe"
+ },
+ "https://news-views.in/jobs/sha-kerala-office-assistant-executive-more-2026/": {
+  "sentAt": "2026-12-23T02:11:16.918Z",
+  "hash": "bfe7a9b8a405"
+ },
+ "https://news-views.in/jobs/tmc-hbchrc-visakhapatnam-senior-resident-walkin-2026/": {
+  "sentAt": "2026-12-23T02:11:17.098Z",
+  "hash": "98abdafdf352"
+ },
+ "https://news-views.in/jobs/uso-prl-junior-research-fellow-walkin-2026/": {
+  "sentAt": "2026-12-23T02:11:17.279Z",
+  "hash": "b03eca8a3198"
  }
 }
