@@ -1,5 +1,32 @@
 [
   {
+    "id": "rpsc-asst-prosecution-officer-admit-card-2026-released",
+    "type": "admit-card",
+    "title": "RPSC Asst. Prosecution Officer Admit Card 2026 Released",
+    "organization": "Rajasthan Public Service Commission",
+    "org_short": "RPSC",
+    "exam_name": "Asst. Prosecution Officer (Main) Exam",
+    "date": "2026-12-24",
+    "link": "https://rpsc.rajasthan.gov.in/admitcardnew?Pie=APO_MAIN_2026",
+    "official_link": "https://rpsc.rajasthan.gov.in/admitcardnew?Pie=APO_MAIN_2026",
+    "official_website": "https://rpsc.rajasthan.gov.in/",
+    "source": "https://rpsc.rajasthan.gov.in/admitcardnew?Pie=APO_MAIN_2026",
+    "via": "official",
+    "summary": "The admit card for the Asst. Prosecution Officer (Main) Exam - 2026 has been released by RPSC. Candidates can check and download their admit cards from the official website.",
+    "steps": [
+      "Visit the RPSC official website at rpsc.rajasthan.gov.in.",
+      "Navigate to the 'Admit Card' section.",
+      "Select the link for 'Asst. Prosecution Officer (Main) Exam - 2026'.",
+      "Enter your login credentials to access the admit card.",
+      "Download and print the admit card for future reference."
+    ],
+    "details": [
+      "Candidates must ensure that all the details on the admit card are correct. In case of any discrepancies, they should contact RPSC immediately.",
+      "It is advisable for candidates to carry a printed copy of the admit card to the examination venue along with a valid photo ID."
+    ],
+    "enriched": "2026-12-24"
+  },
+  {
     "id": "upsssc-computer-operator-answer-key-2026",
     "type": "answer-key",
     "title": "UPSSSC Computer Operator Answer Key 2026",
@@ -22558,31 +22585,5 @@
     "official_link": "https://cdn.s3waas.gov.in/s3d554f7bb7be44a7267068a7df88ddd20/uploads/2026/11/17960315201539.pdf",
     "official_website": "https://kothagudem.telangana.gov.in/",
     "source": "https://www.freejobalert.com/articles/kothagudem-multipurpose-worker-exam-date-2026-3086304"
-  },
-  {
-    "id": "nitttr-bhopal-admit-card-2026-eligible-list-out-hostel-caretaker-multi",
-    "type": "admit-card",
-    "title": "NITTTR Bhopal Admit Card 2026 Eligible List Out - Hostel Caretaker & Multi Skill Attendant CBT",
-    "organization": "National Institute of Technical Teachers' Training and Research, Bhopal",
-    "org_short": "NITTTR",
-    "date": "2026-12-01",
-    "link": "https://nitttrbpl.ac.in/vacancy26_27/Admit_Card_for_the_Exam_of_Hostel_Caretaker_and_Multi_Skilled_Attendant_30112026.pdf",
-    "summary": "NITTTR Bhopal has released the eligible list for the Hostel Caretaker and Multi Skill Attendant posts. Candidates can check the eligible list and download their admit card from the official website.",
-    "exam_name": "Hostel Caretaker & Multi Skill Attendant",
-    "event_date": "2026-12-08",
-    "steps": [
-      "Visit the official website nitttrbpl.ac.in.",
-      "Navigate to the jobs page.",
-      "Open the link for the 'List of Provisionally Eligible Candidates for downloading Admit Card.'",
-      "Download the eligible candidates PDF.",
-      "Look for your Application ID and name under the respective post."
-    ],
-    "details": [
-      "The eligible list PDF contains names of candidates provisionally eligible for the Computer based/MCQ test scheduled on December 8, 2026. There are two sessions, one for the Hostel Caretaker post and another for the Multi Skill Attendant posts.",
-      "Candidates who find their names in the eligible list should download their admit cards and prepare for the test. The reporting times and test timings are specified in the released details."
-    ],
-    "official_link": "https://nitttrbpl.ac.in/vacancy26_27/Admit_Card_for_the_Exam_of_Hostel_Caretaker_and_Multi_Skilled_Attendant_30112026.pdf",
-    "official_website": "https://nitttrbpl.ac.in/",
-    "source": "https://www.freejobalert.com/articles/nitttr-bhopal-hostel-caretaker-admit-card-2026-eligible-list-3086306"
   }
 ]
