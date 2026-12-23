@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-23",
   "tz": "PT",
-  "used": 11,
+  "used": 20,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -26166,5 +26166,41 @@
  "https://news-views.in/jobs/lssssb-level-je-supervisor-other-2026/": {
   "sentAt": "2026-12-23T09:09:57.728Z",
   "hash": "ac4cf3326801"
+ },
+ "https://news-views.in/jobs/avfu-un-skilled-worker-directorate-physical-2026/": {
+  "sentAt": "2026-12-23T11:12:44.062Z",
+  "hash": "5582e2ec1c85"
+ },
+ "https://news-views.in/jobs/bdl-engineer-2026/": {
+  "sentAt": "2026-12-23T11:12:44.284Z",
+  "hash": "ed9ed9d95a5e"
+ },
+ "https://news-views.in/jobs/ccrh-senior-research-fellow-homoeopathy-walk-2026/": {
+  "sentAt": "2026-12-23T11:12:44.479Z",
+  "hash": "810521b310ee"
+ },
+ "https://news-views.in/jobs/ccrh-walkin-consultant-senior-research-fellow-2026/": {
+  "sentAt": "2026-12-23T11:12:44.699Z",
+  "hash": "9115e9ad9caf"
+ },
+ "https://news-views.in/jobs/ikst-postdoctoral-research-fellow-2026/": {
+  "sentAt": "2026-12-23T11:12:44.919Z",
+  "hash": "1922ea51c1ac"
+ },
+ "https://news-views.in/jobs/rcb-project-technical-support-iii-walkin-2026/": {
+  "sentAt": "2026-12-23T11:12:45.121Z",
+  "hash": "3ab9334cdef9"
+ },
+ "https://news-views.in/jobs/rrc-jaipur-level-1-provisional-part-panel-2024/": {
+  "sentAt": "2026-12-23T11:12:45.306Z",
+  "hash": "5c451b8ac0a0"
+ },
+ "https://news-views.in/jobs/tnpsc-omr-answer-sheet-out-cts-2026/": {
+  "sentAt": "2026-12-23T11:12:45.486Z",
+  "hash": "6f7134d8a45f"
+ },
+ "https://news-views.in/jobs/zp-yadgiri-district-project-manager-2026/": {
+  "sentAt": "2026-12-23T11:12:45.663Z",
+  "hash": "4727e2b927aa"
  }
 }
