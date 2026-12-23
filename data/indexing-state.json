@@ -1,8 +1,8 @@
 {
  "_day": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "tz": "PT",
-  "used": 192,
+  "used": 11,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -26122,5 +26122,49 @@
  "https://news-views.in/jobs/rcfl-operator-trainee-2026/": {
   "sentAt": "2026-12-23T06:19:23.198Z",
   "hash": "f45efe0f6b6b"
+ },
+ "https://news-views.in/jobs/bel-trainee-engineer-i-advt-383-26-2026/": {
+  "sentAt": "2026-12-23T09:09:55.390Z",
+  "hash": "1de948a135c4"
+ },
+ "https://news-views.in/jobs/biosee-postdoctoral-position-2026/": {
+  "sentAt": "2026-12-23T09:09:55.633Z",
+  "hash": "6a41bc55aa29"
+ },
+ "https://news-views.in/jobs/bom-generalist-officers-scale-ii-from/": {
+  "sentAt": "2026-12-23T09:09:55.883Z",
+  "hash": "01d6897c70e7"
+ },
+ "https://news-views.in/jobs/dia-rcoe-it-technician-2026/": {
+  "sentAt": "2026-12-23T09:09:56.128Z",
+  "hash": "883f76abbbd0"
+ },
+ "https://news-views.in/jobs/gpsc-opt-out-provisional-list-out-2026/": {
+  "sentAt": "2026-12-23T09:09:56.379Z",
+  "hash": "b55bf27bed42"
+ },
+ "https://news-views.in/jobs/iiit-delhi-project-research-scientist-i-2026/": {
+  "sentAt": "2026-12-23T09:09:56.613Z",
+  "hash": "620d16917ac5"
+ },
+ "https://news-views.in/jobs/iit-delhi-assistant-technical-assistant-more-2026/": {
+  "sentAt": "2026-12-23T09:09:56.846Z",
+  "hash": "386d25651a2e"
+ },
+ "https://news-views.in/jobs/iit-dharwad-project-assistant-2026/": {
+  "sentAt": "2026-12-23T09:09:57.084Z",
+  "hash": "71bab7ade0ea"
+ },
+ "https://news-views.in/jobs/ird-biosee-postdoctoral-researcher-2026/": {
+  "sentAt": "2026-12-23T09:09:57.296Z",
+  "hash": "e102ac762b36"
+ },
+ "https://news-views.in/jobs/kv-hinjilicut-regional-language-teacher-2026/": {
+  "sentAt": "2026-12-23T09:09:57.532Z",
+  "hash": "239b74c2c4e2"
+ },
+ "https://news-views.in/jobs/lssssb-level-je-supervisor-other-2026/": {
+  "sentAt": "2026-12-23T09:09:57.728Z",
+  "hash": "ac4cf3326801"
  }
 }
