@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-22",
   "tz": "PT",
-  "used": 176,
+  "used": 192,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -15278,8 +15278,8 @@
   "hash": "2d474bbc8df7"
  },
  "https://news-views.in/jobs/upsc-cds-out-2027/": {
-  "sentAt": "2026-12-02T15:02:21.329Z",
-  "hash": "3d2e98ca942c"
+  "sentAt": "2026-12-23T06:19:23.383Z",
+  "hash": "601145f396e2"
  },
  "https://news-views.in/jobs/upsc-nda-na-i-out-2027/": {
   "sentAt": "2026-12-02T15:02:21.541Z",
@@ -26062,5 +26062,65 @@
  "https://news-views.in/jobs/uso-prl-junior-research-fellow-walkin-2026/": {
   "sentAt": "2026-12-23T02:11:17.279Z",
   "hash": "b03eca8a3198"
+ },
+ "https://news-views.in/jobs/bel-walkin-graduate-apprentice-technician-apprentice-2026/": {
+  "sentAt": "2026-12-23T06:19:20.347Z",
+  "hash": "33fef49f7708"
+ },
+ "https://news-views.in/jobs/bel-walkin-iti-apprentice-2026/": {
+  "sentAt": "2026-12-23T06:19:20.569Z",
+  "hash": "09bb7c1e85e2"
+ },
+ "https://news-views.in/jobs/bric-nipgr-project-associate-ii-walkin-2026/": {
+  "sentAt": "2026-12-23T06:19:20.836Z",
+  "hash": "317c958c4e45"
+ },
+ "https://news-views.in/jobs/delhi-education-tgt-english-male-medical-2026/": {
+  "sentAt": "2026-12-23T06:19:21.060Z",
+  "hash": "8480feab8b30"
+ },
+ "https://news-views.in/jobs/dpiit-junior-consultant-consumer-industry-section-2026/": {
+  "sentAt": "2026-12-23T06:19:21.275Z",
+  "hash": "9fc3b1f21d99"
+ },
+ "https://news-views.in/jobs/echs-officer-charge-polyclinic-2026/": {
+  "sentAt": "2026-12-23T06:19:21.458Z",
+  "hash": "1f0c2c776bbf"
+ },
+ "https://news-views.in/jobs/indian-potash-limited-experienced-professional-2027/": {
+  "sentAt": "2026-12-23T06:19:21.661Z",
+  "hash": "97b921697bb4"
+ },
+ "https://news-views.in/jobs/kribhco-operator-chief-operator-more-2026/": {
+  "sentAt": "2026-12-23T06:19:21.862Z",
+  "hash": "36f1e182f30c"
+ },
+ "https://news-views.in/jobs/kribhco-security-naik-2026/": {
+  "sentAt": "2026-12-23T06:19:22.060Z",
+  "hash": "0efd80b065da"
+ },
+ "https://news-views.in/jobs/lssssb-graduate-level-2026/": {
+  "sentAt": "2026-12-23T06:19:22.245Z",
+  "hash": "b7ba7a89fd0e"
+ },
+ "https://news-views.in/jobs/mfl-short-notice-out-dgm-chief-2027/": {
+  "sentAt": "2026-12-23T06:19:22.425Z",
+  "hash": "f6fd2ab3cbc0"
+ },
+ "https://news-views.in/jobs/nabard-assistant-manager-2026/": {
+  "sentAt": "2026-12-23T06:19:22.629Z",
+  "hash": "e481eb379f24"
+ },
+ "https://news-views.in/jobs/ntpc-limited-assistant-officer-2027/": {
+  "sentAt": "2026-12-23T06:19:22.830Z",
+  "hash": "7ed6bdd60e76"
+ },
+ "https://news-views.in/jobs/oriental-insurance-ao-2027/": {
+  "sentAt": "2026-12-23T06:19:23.014Z",
+  "hash": "ee6c056784c8"
+ },
+ "https://news-views.in/jobs/rcfl-operator-trainee-2026/": {
+  "sentAt": "2026-12-23T06:19:23.198Z",
+  "hash": "f45efe0f6b6b"
  }
 }
