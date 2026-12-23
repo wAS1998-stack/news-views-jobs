@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-23",
   "tz": "PT",
-  "used": 174,
+  "used": 180,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -26794,5 +26794,29 @@
  "https://news-views.in/jobs/uou-research-assistant-walkin-2026/": {
   "sentAt": "2026-12-23T21:05:11.710Z",
   "hash": "a2b20bcb355f"
+ },
+ "https://news-views.in/jobs/iacs-internship-walkin-2026/": {
+  "sentAt": "2026-12-23T23:44:18.966Z",
+  "hash": "c1b5e34aa017"
+ },
+ "https://news-views.in/jobs/iiit-pune-intern-junior-research-fellow-2026/": {
+  "sentAt": "2026-12-23T23:44:19.228Z",
+  "hash": "2aa6ef47653f"
+ },
+ "https://news-views.in/jobs/iit-gandhinagar-senior-project-associate-2026/": {
+  "sentAt": "2026-12-23T23:44:19.485Z",
+  "hash": "5c41544fd923"
+ },
+ "https://news-views.in/jobs/iit-indore-junior-research-fellow-jrf-2026/": {
+  "sentAt": "2026-12-23T23:44:19.739Z",
+  "hash": "0ab63dcd5729"
+ },
+ "https://news-views.in/jobs/rites-deputy-general-manager-civil-2026/": {
+  "sentAt": "2026-12-23T23:44:19.972Z",
+  "hash": "0ffc8d0fdd03"
+ },
+ "https://news-views.in/jobs/upums-laboratory-assistant-deo-research-scientist-2026/": {
+  "sentAt": "2026-12-23T23:44:20.206Z",
+  "hash": "85be29e91ed4"
  }
 }
