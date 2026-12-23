@@ -229,7 +229,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-23T02:11:15.170Z",
+    "at": "2026-12-23T04:51:39.160Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -240,24 +240,23 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-23T02:11:17.404Z",
+    "at": "2026-12-23T04:51:39.918Z",
     "ok": true,
-    "submitted": 7,
-    "failed": 0,
-    "limited": false,
-    "kept": 4,
+    "submitted": 0,
+    "budgetLeft": 24,
     "usedToday": 176,
+    "kept": 4,
+    "quotaDay": "2026-12-22",
     "log": [
-      "Indexing API: 7 to send (7 updated, 0 deleted); 169/200 used in Google's day 2026-12-22 (Pacific).",
-      "Indexing API: sent 7."
+      "Indexing API: 0 to send (0 updated, 0 deleted); 176/200 used in Google's day 2026-12-22 (Pacific)."
     ]
   },
   "push": {
-    "at": "2026-12-23T02:12:23.041Z",
+    "at": "2026-12-23T04:52:40.433Z",
     "ok": true,
-    "sent": 168,
+    "sent": 124,
     "log": [
-      "push-notify: 168 sent\n  job crpf-paramedical-staff-out-2027 en ['s-central' in topics && 'q-10th-pass' in topics && 'l-en' in topics]: ok\n  job crpf-paramedical-staff-out-2027 en ['s-central' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job crpf-paramedical-staff-out-202"
+      "push-notify: 124 sent\n  job directorate-enforcement-legal-consultant-2026 en ['s-central' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job directorate-enforcement-legal-consultant-2026 hi ['s-central' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job jipmer-senior-"
     ]
   },
   "gsc": {
