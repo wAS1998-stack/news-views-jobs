@@ -1,5 +1,123 @@
 [
   {
+    "id": "current-affairs-quiz-2026-12-24",
+    "date": "2026-12-24",
+    "digest_id": "current-affairs-2026-12-24",
+    "title": "Current Affairs Quiz 24 December 2026",
+    "questions": [
+      {
+        "q": "Who praised Captain Smita Machchar for her bravery?",
+        "options": [
+          "A) President",
+          "B) Prime Minister",
+          "C) Chief Justice",
+          "D) Defense Minister"
+        ],
+        "answer": 1,
+        "why": "Prime Minister Narendra Modi met with Captain Smita Machchar and praised her courage."
+      },
+      {
+        "q": "What is the focus of the Ministry of Social Justice and Empowerment's initiatives mentioned in the article?",
+        "options": [
+          "B) Economic Empowerment for SCs",
+          "A) Environmental Protection",
+          "C) Defense Training",
+          "D) Urban Development"
+        ],
+        "answer": 0,
+        "why": "The Ministry of Social Justice and Empowerment is taking significant steps to promote entrepreneurship and economic empowerment among Scheduled Castes."
+      },
+      {
+        "q": "What significant incident did the NHRC take note of?",
+        "options": [
+          "A) Floods in Kerala",
+          "D) Women's empowerment programs",
+          "C) Cyber crimes against women",
+          "B) Deaths of coal miners"
+        ],
+        "answer": 3,
+        "why": "The National Human Rights Commission has taken cognizance of the alleged negligence following the deaths of 42 coal miners in West Bengal."
+      },
+      {
+        "q": "Which initiative is aimed at enhancing the educational empowerment of Scheduled Caste students?",
+        "options": [
+          "A) National Skill Development Program",
+          "D) Pradhan Mantri Awas Yojana",
+          "C) Digital Literacy Initiative",
+          "B) Post-Matric Scholarship Scheme"
+        ],
+        "answer": 3,
+        "why": "The Ministry has taken steps to enhance the educational empowerment of SC students through the Post-Matric Scholarship Scheme."
+      },
+      {
+        "q": "What has been affirmed for the welfare of Other Backward Classes (OBCs)?",
+        "options": [
+          "B) Commitment to Economic Growth",
+          "A) Commitment to Social Equality",
+          "C) Commitment to Political Stability",
+          "D) Commitment to Health Reforms"
+        ],
+        "answer": 1,
+        "why": "The MoSJE reaffirmed its commitment to the welfare and socio-economic empowerment of the Other Backward Classes."
+      },
+      {
+        "q": "What act aims to improve disaster management in the country?",
+        "options": [
+          "A) Disaster Management Act 2025",
+          "B) Civil Defense Act",
+          "C) Emergency Services Act",
+          "D) Safety Regulations Act"
+        ],
+        "answer": 0,
+        "why": "The implementation of the Disaster Management (Amendment) Act, 2025, is aimed at improving the disaster management framework."
+      },
+      {
+        "q": "Which official took charge as Chief of Staff of the Western Naval Command?",
+        "options": [
+          "D) Captain Rao",
+          "B) Rear Admiral Kumar",
+          "C) Commodore Sharma",
+          "A) Vice Admiral Anil Jaggi"
+        ],
+        "answer": 3,
+        "why": "Vice Admiral Anil Jaggi has assumed office as Chief of Staff, reflecting the leadership structure within the Indian Navy."
+      },
+      {
+        "q": "What mission is the government focusing on to develop Ladakh?",
+        "options": [
+          "A) Urbanization",
+          "C) Agriculture and Rural Development",
+          "B) Housing Development",
+          "D) Digital Infrastructure"
+        ],
+        "answer": 1,
+        "why": "The government is set to work in mission mode to boost agriculture, horticulture, and rural development in Ladakh."
+      },
+      {
+        "q": "What measures are being implemented to address cybercrimes?",
+        "options": [
+          "B) Cyber Crime Prevention Against Women",
+          "A) Awareness Programs",
+          "C) Legal Reforms",
+          "D) Technological Advances"
+        ],
+        "answer": 0,
+        "why": "New measures are being implemented to prevent cybercrimes and online harassment against women."
+      },
+      {
+        "q": "What aspect of national security does the recognition of Captain Machchar highlight?",
+        "options": [
+          "A) Economic Growth",
+          "B) Environmental Safety",
+          "D) Political Stability",
+          "C) Importance of Valor"
+        ],
+        "answer": 3,
+        "why": "Such recognition underscores the importance of valor in the armed forces, crucial for national security."
+      }
+    ]
+  },
+  {
     "id": "current-affairs-quiz-2026-12-22",
     "date": "2026-12-22",
     "digest_id": "current-affairs-2026-12-22",
