@@ -1,8 +1,8 @@
 {
  "_day": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "tz": "PT",
-  "used": 183,
+  "used": 14,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -26830,5 +26830,61 @@
  "https://news-views.in/jobs/rrc-wr-apprentice-2027/": {
   "sentAt": "2026-12-24T07:11:18.344Z",
   "hash": "34f480b50f44"
+ },
+ "https://news-views.in/jobs/aiims-bilaspur-senior-resident-walkin-advt-2-4-2026/": {
+  "sentAt": "2026-12-24T09:32:53.408Z",
+  "hash": "136e997c87dc"
+ },
+ "https://news-views.in/jobs/allahabad-high-court-hjs-2027/": {
+  "sentAt": "2026-12-24T09:32:53.655Z",
+  "hash": "c7488042d4d5"
+ },
+ "https://news-views.in/jobs/chpa-deputy-chief-vigilance-officer-2026/": {
+  "sentAt": "2026-12-24T09:32:53.887Z",
+  "hash": "c7e668b6e01e"
+ },
+ "https://news-views.in/jobs/esic-hyderabad-walkin-professor-associate-professor-2026/": {
+  "sentAt": "2026-12-24T09:32:54.148Z",
+  "hash": "27b8383419c2"
+ },
+ "https://news-views.in/jobs/icar-cpcri-field-assistant-walkin-2026/": {
+  "sentAt": "2026-12-24T09:32:54.373Z",
+  "hash": "67036a2e4594"
+ },
+ "https://news-views.in/jobs/icar-crri-agricultural-field-operator-2026/": {
+  "sentAt": "2026-12-24T09:32:54.647Z",
+  "hash": "26a708bb2f65"
+ },
+ "https://news-views.in/jobs/icar-nbss-lup-project-associate-2026/": {
+  "sentAt": "2026-12-24T09:32:54.885Z",
+  "hash": "523870e05da3"
+ },
+ "https://news-views.in/jobs/icmr-nithr-out-10th-pass-pg-2026/": {
+  "sentAt": "2026-12-24T09:32:55.122Z",
+  "hash": "460b0bf5a888"
+ },
+ "https://news-views.in/jobs/iit-guwahati-energy-analyst-2026/": {
+  "sentAt": "2026-12-24T09:32:55.328Z",
+  "hash": "a081c20b051b"
+ },
+ "https://news-views.in/jobs/nabcons-iec-specialist-finance-specialist-more-2026/": {
+  "sentAt": "2026-12-24T09:32:55.575Z",
+  "hash": "57d4a70a5c16"
+ },
+ "https://news-views.in/jobs/pdkv-assistant-professor-walkin-2026/": {
+  "sentAt": "2026-12-24T09:32:55.825Z",
+  "hash": "9469e7f2e7af"
+ },
+ "https://news-views.in/jobs/pjtau-walkin-senior-research-fellow-young-2026/": {
+  "sentAt": "2026-12-24T09:32:56.073Z",
+  "hash": "ae25948f5428"
+ },
+ "https://news-views.in/jobs/porahat-forest-division-gis-operator-junior-2026/": {
+  "sentAt": "2026-12-24T09:32:56.282Z",
+  "hash": "4593dc267bca"
+ },
+ "https://news-views.in/jobs/uiic-assistant-2027/": {
+  "sentAt": "2026-12-24T09:32:56.482Z",
+  "hash": "fbb6f7d6e1dc"
  }
 }
