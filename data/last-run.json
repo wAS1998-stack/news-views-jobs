@@ -171,7 +171,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-24T09:32:52.612Z",
+    "at": "2026-12-24T11:33:47.964Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -182,24 +182,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-24T09:32:56.608Z",
+    "at": "2026-12-24T11:33:51.001Z",
     "ok": true,
-    "submitted": 14,
+    "submitted": 11,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 14,
+    "usedToday": 25,
     "log": [
-      "Indexing API: 14 to send (14 updated, 0 deleted); 0/200 used in Google's day 2026-12-24 (Pacific).",
-      "Indexing API: sent 14."
+      "Indexing API: 11 to send (11 updated, 0 deleted); 14/200 used in Google's day 2026-12-24 (Pacific).",
+      "Indexing API: sent 11."
     ]
   },
   "push": {
-    "at": "2026-12-24T09:34:11.963Z",
+    "at": "2026-12-24T11:34:53.862Z",
     "ok": true,
-    "sent": 74,
+    "sent": 58,
     "log": [
-      "push-notify: 74 sent\n  job aiims-bilaspur-senior-resident-walkin-advt-2-4-2026 en ['s-chhattisgarh' in topics && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job aiims-bilaspur-senior-resident-walkin-advt-2-4-2026 en ['s-himachal-pradesh' in topics && 'q-post-graduate' in topics && 'l-en' "
+      "push-notify: 58 sent\n  job iit-bhubaneswar-mtso-continuing-education-2026 en ['s-odisha' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job iit-bhubaneswar-mtso-continuing-education-2026 hi ['s-odisha' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job sail-bsp-chief-"
     ]
   },
   "enrich": {
