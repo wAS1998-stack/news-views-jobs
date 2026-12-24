@@ -1,20 +1,15 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "property": "https://news-views.in/",
  "range": [
-  "2026-11-24",
-  "2026-12-21"
+  "2026-11-25",
+  "2026-12-22"
  ],
  "totals": {
-  "clicks": 5,
-  "impressions": 361
+  "clicks": 7,
+  "impressions": 351
  },
  "daily": [
-  {
-   "date": "2026-11-24",
-   "clicks": 0,
-   "impressions": 26
-  },
   {
    "date": "2026-11-25",
    "clicks": 0,
@@ -149,19 +144,24 @@
    "date": "2026-12-21",
    "clicks": 0,
    "impressions": 7
+  },
+  {
+   "date": "2026-12-22",
+   "clicks": 2,
+   "impressions": 16
   }
  ],
  "home": {
   "page": "/",
   "clicks": 0,
-  "impressions": 18,
+  "impressions": 16,
   "ctr": 0,
-  "position": 17.2
+  "position": 18.3
  },
  "brand": {
   "range": [
-   "2026-09-23",
-   "2026-12-21"
+   "2026-09-24",
+   "2026-12-22"
   ],
   "rows": []
  },
@@ -176,9 +176,16 @@
   {
    "page": "/jobs/jhdc-latehar-rural-home-guard-urban-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 2,
-   "impressions": 52,
-   "ctr": 3.85,
+   "impressions": 48,
+   "ctr": 4.17,
    "position": 2.8
+  },
+  {
+   "page": "/jobs/naval-dockyard-visakhapatnam-apprentice-fitter-2027/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "clicks": 1,
+   "impressions": 5,
+   "ctr": 20,
+   "position": 2
   },
   {
    "page": "/jobs/rltri-general-duty-medical-officer-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
@@ -188,11 +195,18 @@
    "position": 3
   },
   {
+   "page": "/jobs/tgpsc-technical-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "clicks": 1,
+   "impressions": 1,
+   "ctr": 100,
+   "position": 2
+  },
+  {
    "page": "/",
    "clicks": 0,
-   "impressions": 18,
+   "impressions": 16,
    "ctr": 0,
-   "position": 17.2
+   "position": 18.3
   },
   {
    "page": "/guides/how-to-prepare-ssc-cgl/",
@@ -211,9 +225,9 @@
   {
    "page": "/jobs/",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 4,
    "ctr": 0,
-   "position": 13.6
+   "position": 5.8
   },
   {
    "page": "/jobs/as-cfms-consultant-it-expert-project-2026/",
@@ -232,9 +246,9 @@
   {
    "page": "/jobs/dcpu-chennai-south-legal-cum-probation-2026/",
    "clicks": 0,
-   "impressions": 8,
+   "impressions": 1,
    "ctr": 0,
-   "position": 6.1
+   "position": 2
   },
   {
    "page": "/jobs/district-panchayat-kondagaon-accountant-program-officer-2026/",
@@ -253,9 +267,9 @@
   {
    "page": "/jobs/esic-hospital-tiruppur-walkin-specialist-senior-2026/",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 3,
    "ctr": 0,
-   "position": 5
+   "position": 4.3
   },
   {
    "page": "/jobs/esic-walkin-senior-resident-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
@@ -268,6 +282,13 @@
    "page": "/jobs/goa-samagra-shiksha-walkin-instructor-advt-99-27-2026/",
    "clicks": 0,
    "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "page": "/jobs/hprca-assistant-forest-guards-2027/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "clicks": 0,
+   "impressions": 2,
    "ctr": 0,
    "position": 3
   },
@@ -288,7 +309,7 @@
   {
    "page": "/jobs/igntu-junior-research-fellow-project-fellow-2026/",
    "clicks": 0,
-   "impressions": 16,
+   "impressions": 13,
    "ctr": 0,
    "position": 3.2
   },
@@ -342,18 +363,25 @@
    "position": 5.9
   },
   {
+   "page": "/jobs/nmdc-announced-jr-engineer-jr-associate-2027/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 3
+  },
+  {
    "page": "/jobs/rajasthan-safai-karamchari-2026/",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 1,
    "ctr": 0,
-   "position": 5.2
+   "position": 5
   },
   {
    "page": "/jobs/rrc-bhubaneswar-level-1-provisional-panel-out-2024/",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 7,
    "ctr": 0,
-   "position": 4.5
+   "position": 4.3
   },
   {
    "page": "/jobs/rrc-nr-act-apprentice-2026/",
@@ -477,9 +505,9 @@
   {
    "page": "/updates/wbssc-group-c-and-d-cut-off-2026-check-region-category-and-qualifying-/",
    "clicks": 0,
-   "impressions": 9,
+   "impressions": 6,
    "ctr": 0,
-   "position": 57.4
+   "position": 61.3
   }
  ],
  "topQueries": [
@@ -512,7 +540,14 @@
    "position": 3
   },
   {
-   "query": "amarkantak university recruitment",
+   "query": "tgpsc notification 2026",
+   "clicks": 1,
+   "impressions": 1,
+   "ctr": 100,
+   "position": 2
+  },
+  {
+   "query": "10th qualification govt jobs in ap apply online",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
@@ -547,13 +582,6 @@
    "position": 91
   },
   {
-   "query": "chennai dcpu recruitment 2026",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 7
-  },
-  {
    "query": "court master salary",
    "clicks": 0,
    "impressions": 1,
@@ -568,18 +596,11 @@
    "position": 2
   },
   {
-   "query": "dcpu chennai recruitment 2026",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 6
-  },
-  {
    "query": "dgafms group c cut off",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 3,
    "ctr": 0,
-   "position": 54.5
+   "position": 57.3
   },
   {
    "query": "divyangjan recruitment 2026",
@@ -654,7 +675,7 @@
   {
    "query": "free job alert jharkhand 2026",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 1,
    "ctr": 0,
    "position": 3
   },
@@ -701,13 +722,6 @@
    "position": 3
   },
   {
-   "query": "govt job in jharkhand",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
-  },
-  {
    "query": "govt job in west bengal",
    "clicks": 0,
    "impressions": 1,
@@ -730,6 +744,13 @@
   },
   {
    "query": "homeguard job vacancy",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "query": "hp govt job apply online",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
@@ -780,14 +801,14 @@
   {
    "query": "igntu recruitment",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 4,
    "ctr": 0,
-   "position": 3.2
+   "position": 3.3
   },
   {
    "query": "igntu recruitment 2026",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0,
    "position": 4
   },
@@ -909,6 +930,13 @@
    "impressions": 1,
    "ctr": 0,
    "position": 86
+  },
+  {
+   "query": "naval dockyard visakhapatnam recruitment",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
   },
   {
    "query": "new vacancy 2026",
@@ -1081,16 +1109,16 @@
   {
    "query": "west bengal group c cut off",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 1,
    "ctr": 0,
-   "position": 50.3
+   "position": 48
   },
   {
    "query": "राजस्थान सफाई कर्मचारी भर्ती 2026",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 1,
    "ctr": 0,
-   "position": 5.3
+   "position": 5
   }
  ],
  "opportunities": [
@@ -1180,9 +1208,9 @@
   {
    "page": "/",
    "clicks": 0,
-   "impressions": 18,
+   "impressions": 16,
    "ctr": 0,
-   "position": 17.2,
+   "position": 18.3,
    "queries": [
     {
      "q": "chb clerk previous year cut off",
@@ -1283,6 +1311,7 @@
   "/jobs/gulf-walkin-burjeel-holdings-dubai-gulf/",
   "/jobs/gulf-walkin-uae-shutdown-gulf-2024/",
   "/jobs/hpcl-officers-2026/",
+  "/jobs/hprca-assistant-forest-guards-2027/",
   "/jobs/icai-branch-incharge-2026/",
   "/jobs/icsil-deo-mts-driver-2026/",
   "/jobs/icsil-walkin-attendant-kitchen-helper-2026/",
@@ -1318,6 +1347,7 @@
   "/jobs/mpbou-ombudsperson-2026/",
   "/jobs/mpesb-group2-subgroup1-2026/",
   "/jobs/nam-kasargod-ayurkarma-worker-walkin-2026/",
+  "/jobs/naval-dockyard-visakhapatnam-apprentice-fitter-2027/",
   "/jobs/ncsc-law-officer-research-officer-more-2026/",
   "/jobs/nec-research-officer-2026/",
   "/jobs/nfdc-head-programming-film-bazaar-2026/",
@@ -1326,6 +1356,7 @@
   "/jobs/niepmd-ear-mould-technician-assistant-professor-2026/",
   "/jobs/nipgr-junior-assistant-2026/",
   "/jobs/nlc-junior-overman-mining-sirdar-2026/",
+  "/jobs/nmdc-announced-jr-engineer-jr-associate-2027/",
   "/jobs/nrlm-karnataka-cluster-supervisor-other-2026/",
   "/jobs/oavs-teacher-out-principals-teachers-2026/",
   "/jobs/ongc-apprentice-2026/",
@@ -1360,6 +1391,7 @@
   "/jobs/swr-goods-train-manager-junior-engineer-2026/",
   "/jobs/tamil-university-guest-assistant-professor-2026/",
   "/jobs/tgpsc-seed-certification-officer-2026/",
+  "/jobs/tgpsc-technical-2026/",
   "/jobs/tnpdcl-diploma-apprentice-2026/",
   "/jobs/uppsc-pcs-2026/",
   "/jobs/upsc-cds-2-2026/",
