@@ -171,7 +171,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-23T23:44:17.846Z",
+    "at": "2026-12-24T01:52:40.361Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -182,25 +182,23 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-23T23:44:20.333Z",
+    "at": "2026-12-24T01:52:41.112Z",
     "ok": true,
-    "submitted": 6,
-    "failed": 0,
-    "limited": false,
-    "kept": 4,
+    "submitted": 0,
+    "budgetLeft": 20,
     "usedToday": 180,
+    "kept": 4,
+    "quotaDay": "2026-12-23",
     "log": [
-      "Indexing API: 6 to send (6 updated, 0 deleted); 174/200 used in Google's day 2026-12-23 (Pacific).",
-      "Indexing API: sent 6."
+      "Indexing API: 0 to send (0 updated, 0 deleted); 180/200 used in Google's day 2026-12-23 (Pacific)."
     ]
   },
   "push": {
-    "at": "2026-12-23T23:44:43.438Z",
+    "at": "2026-12-24T01:53:33.977Z",
     "ok": true,
-    "sent": 0,
-    "quiet": true,
+    "sent": 166,
     "log": [
-      "push-notify: nothing new to send (quiet hours)."
+      "push-notify: 166 sent\n  job rrc-jaipur-level-1-provisional-part-panel-2024 en [('s-rajasthan' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job rrc-jaipur-level-1-provisional-part-panel-2024 hi [('s-rajasthan' in topics || 's-any' in topics) && 'q-graduate' in "
     ]
   },
   "enrich": {
