@@ -54,10 +54,10 @@ hurting users or breaking Google's policies.
   text, numbers, YYYY-MM-DD dates, http(s) links. build.js applies the same on load. Dates are Indian dates (`L.todayIST`).
   `L.stripTags` decodes Cloudflare-hidden e-mail addresses (`data-cfemail`); older text that says "[email protected]"
   is rewritten by `sanitizeJob` to point at the official notice (it was showing on 55 job pages).
-- **Daily AI budget: ₹10 (owner, 26 Nov) — for this website's automation only.** `config.json` → `aiBudget`
-  (`inrPerDay` 10, `inrPerUsd` 90, `stopAt` 0.9): `lib.js` meters every call (data/ai-usage.json: per IST day `usd`/`inr`/`by`
-  purpose, per UTC hour `hours`) and refuses calls once the spend in the last 24 hours reaches ₹9, so no calendar day (UTC
-  dashboard or IST) passes ₹10. Other apps on the OpenAI account are not counted or limited. Priority: reading new notices
+- **Daily AI budget: ₹7 (owner, 24 Dec; was ₹10 from 26 Nov) — for this website's automation only. Model gpt-4.1-nano (config `aiModel`, ~⅓ cheaper than gpt-4o-mini, which lib.js falls back to if OpenAI refuses the model).** `config.json` → `aiBudget`
+  (`inrPerDay` 7, `inrPerUsd` 90, `stopAt` 0.9): `lib.js` meters every call (data/ai-usage.json: per IST day `usd`/`inr`/`by`
+  purpose, per UTC hour `hours`) and refuses calls once the spend in the last 24 hours reaches ₹6.3, so no calendar day (UTC
+  dashboard or IST) passes ₹7. Other apps on the OpenAI account are not counted or limited. Priority: reading new notices
   and the daily quiz may use it all; upkeep (apply-link checks, overviews, thin updates) stops at 85%, Hindi and
   search-console FAQ at 55%. A refused call is handled like an outage (work waits, nothing marked). To make it fit
   (weekdays had cost ₹22–41): notices are read facts-only (4,000 characters, 10 best links; no AI FAQ, tips, about-text or

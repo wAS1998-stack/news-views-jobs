@@ -70,7 +70,7 @@ test("askAI: a working call reports ok", () => {
     const out = [await L.askAI("a")];`);
   assert.deepStrictEqual(r.out, ['{"a":1}']);
   assert.strictEqual(r.down, "");
-  assert.match(r.status, /^ok \(1 calls; ₹0 of ₹10 used in the last 24 h\)$/);
+  assert.match(r.status, /^ok \(1 calls; ₹0 of ₹7 used in the last 24 h\)$/);
 });
 
 test("the stand-in apply steps name no way of applying", () => {
@@ -189,7 +189,7 @@ test("budget: this site's AI spend in any 24 hours stops at 90% of the daily rup
   const hour = new Date().toISOString().slice(0, 13);
   const OK = `const OPENAI = () => ({ status: 200, body: { choices: [{ message: { content: '{"a":1}' } }], usage: { prompt_tokens: 2000, completion_tokens: 500, prompt_tokens_details: { cached_tokens: 0 } } } }); const CLAUDE = () => ({ status: 500, body: {} });`;
   // ₹10 a day at ₹90/$ stops at $0.10. Spent $0.06: an extra (Hindi) is refused at 55%, upkeep and a new notice go out
-  let r = withAI({ OPENAI_API_KEY: "k" }, OK, `
+  let r = withAI({ OPENAI_API_KEY: "k", AI_BUDGET_INR: "10", OPENAI_MODEL: "gpt-4o-mini" }, OK, `
     const out = [await L.askAI("hi", { purpose: "hindi-job" }), await L.askAI("a", { purpose: "apply-confirm" }), await L.askAI("n", { essential: true, purpose: "extract-job" })];`,
     { hours: { [hour]: 0.06 } });
   assert.deepStrictEqual(r.out, [null, '{"a":1}', '{"a":1}']);
@@ -201,7 +201,7 @@ test("budget: this site's AI spend in any 24 hours stops at 90% of the daily rup
   assert.ok(Math.abs(r.ledger.hours[hour] - 0.0612) < 1e-6, String(r.ledger.hours[hour]));
   assert.strictEqual(r.ledger.budget.inrPerDay, 10);
   // spent $0.0999: one more notice goes out (at most one call over), then everything waits
-  r = withAI({ OPENAI_API_KEY: "k" }, OK, `
+  r = withAI({ OPENAI_API_KEY: "k", AI_BUDGET_INR: "10", OPENAI_MODEL: "gpt-4o-mini" }, OK, `
     const out = [await L.askAI("n1", { essential: true, purpose: "extract-job" }), await L.askAI("n2", { essential: true, purpose: "extract-job" }), await L.askAI("q", { purpose: "quiz" })];`,
     { hours: { [hour]: 0.0999 } });
   assert.deepStrictEqual(r.out, ['{"a":1}', null, null]);
@@ -209,7 +209,7 @@ test("budget: this site's AI spend in any 24 hours stops at 90% of the daily rup
   assert.match(r.status, /^paused: daily AI budget reached \(₹9 of ₹10 in the last 24 hours\) \(after 1 calls\)$/);
   // spend older than 24 hours does not count
   const old = new Date(Date.now() - 26 * 3600e3).toISOString().slice(0, 13);
-  r = withAI({ OPENAI_API_KEY: "k" }, OK, `const out = [await L.askAI("hi", { purpose: "hindi-job" })];`, { hours: { [old]: 5 } });
+  r = withAI({ OPENAI_API_KEY: "k", AI_BUDGET_INR: "10", OPENAI_MODEL: "gpt-4o-mini" }, OK, `const out = [await L.askAI("hi", { purpose: "hindi-job" })];`, { hours: { [old]: 5 } });
   assert.deepStrictEqual(r.out, ['{"a":1}']);
 });
 

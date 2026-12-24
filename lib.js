@@ -453,21 +453,29 @@ async function errorCode(res) {
     return !QUOTA_CODES.test(code) && /credit balance|current quota|billing/i.test(String(e.message || "")) ? "no_credit" : code;
   } catch { return ""; }
 }
+// The configured model (config aiModel, the cheaper gpt-4.1-nano since 24 Dec) falls back to gpt-4o-mini for the rest
+// of the run if OpenAI does not offer it (model_not_found / an unknown-model 400 or 404).
+const OPENAI_FALLBACK_MODEL = "gpt-4o-mini";
+let MODEL_IN_USE = OPENAI_MODEL;
 async function callOpenAI(prompt, maxTokens, purpose) {
   for (let attempt = 1; ; attempt++) {
     const res = await fetch("https://api.openai.com/v1/chat/completions", {
       method: "POST",
       headers: { "content-type": "application/json", authorization: `Bearer ${OPENAI_KEY}` },
-      body: JSON.stringify({ model: OPENAI_MODEL, messages: [{ role: "user", content: prompt }], response_format: { type: "json_object" }, max_tokens: maxTokens }),
+      body: JSON.stringify({ model: MODEL_IN_USE, messages: [{ role: "user", content: prompt }], response_format: { type: "json_object" }, max_tokens: maxTokens }),
       signal: AbortSignal.timeout(90000),
     });
     if (res.ok) {
       const d = await res.json(); const u = d.usage || {};
-      recordUsage(OPENAI_MODEL, { input: u.prompt_tokens || 0, output: u.completion_tokens || 0, cached: (u.prompt_tokens_details && u.prompt_tokens_details.cached_tokens) || 0 }, purpose);
+      recordUsage(MODEL_IN_USE, { input: u.prompt_tokens || 0, output: u.completion_tokens || 0, cached: (u.prompt_tokens_details && u.prompt_tokens_details.cached_tokens) || 0 }, purpose);
       AI_HEALTH.ok++; AI_HEALTH.streak = 0;
       return d.choices?.[0]?.message?.content || "";
     }
     const code = await errorCode(res);
+    if (MODEL_IN_USE !== OPENAI_FALLBACK_MODEL && (/model/i.test(code) || res.status === 404)) {
+      console.log(`  (OpenAI does not offer ${MODEL_IN_USE} (${res.status} ${code}) — using ${OPENAI_FALLBACK_MODEL})`);
+      MODEL_IN_USE = OPENAI_FALLBACK_MODEL; attempt = 0; continue;
+    }
     const hopeless = res.status === 400 || res.status === 401 || res.status === 403 || QUOTA_CODES.test(code);
     if (!hopeless && attempt < (res.status === 429 ? 3 : 2)) {
       const wait = Math.min(20, Math.max(2.5, Number(res.headers.get("retry-after")) || 0));
