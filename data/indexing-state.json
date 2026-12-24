@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-23",
   "tz": "PT",
-  "used": 180,
+  "used": 181,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -26818,5 +26818,9 @@
  "https://news-views.in/jobs/upums-laboratory-assistant-deo-research-scientist-2026/": {
   "sentAt": "2026-12-23T23:44:20.206Z",
   "hash": "85be29e91ed4"
+ },
+ "https://news-views.in/jobs/aiims-project-research-scientist-iii-obstetrics-2026/": {
+  "sentAt": "2026-12-24T03:50:45.812Z",
+  "hash": "4d2b3d65a9e1"
  }
 }

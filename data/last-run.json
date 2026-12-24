@@ -171,7 +171,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-24T01:52:40.361Z",
+    "at": "2026-12-24T03:50:44.820Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -182,23 +182,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-24T01:52:41.112Z",
+    "at": "2026-12-24T03:50:45.938Z",
     "ok": true,
-    "submitted": 0,
-    "budgetLeft": 20,
-    "usedToday": 180,
+    "submitted": 1,
+    "failed": 0,
+    "limited": false,
     "kept": 4,
-    "quotaDay": "2026-12-23",
+    "usedToday": 181,
     "log": [
-      "Indexing API: 0 to send (0 updated, 0 deleted); 180/200 used in Google's day 2026-12-23 (Pacific)."
+      "Indexing API: 1 to send (1 updated, 0 deleted); 180/200 used in Google's day 2026-12-23 (Pacific).",
+      "Indexing API: sent 1."
     ]
   },
   "push": {
-    "at": "2026-12-24T01:53:33.977Z",
+    "at": "2026-12-24T03:51:23.912Z",
     "ok": true,
-    "sent": 166,
+    "sent": 138,
     "log": [
-      "push-notify: 166 sent\n  job rrc-jaipur-level-1-provisional-part-panel-2024 en [('s-rajasthan' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job rrc-jaipur-level-1-provisional-part-panel-2024 hi [('s-rajasthan' in topics || 's-any' in topics) && 'q-graduate' in "
+      "push-notify: 138 sent\n  job sebi-grade-a-out-salary-rs-lakh-2026 en ['s-central' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job sebi-grade-a-out-salary-rs-lakh-2026 en ['s-central' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job sebi-grade-a-out-sala"
     ]
   },
   "enrich": {
