@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-23",
   "tz": "PT",
-  "used": 182,
+  "used": 183,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -26826,5 +26826,9 @@
  "https://news-views.in/jobs/rcfl-officer-e1-grade-2026/": {
   "sentAt": "2026-12-24T05:12:08.958Z",
   "hash": "eb5aaf8ebc98"
+ },
+ "https://news-views.in/jobs/rrc-wr-apprentice-2027/": {
+  "sentAt": "2026-12-24T07:11:18.344Z",
+  "hash": "34f480b50f44"
  }
 }

@@ -169,7 +169,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-24T05:12:07.737Z",
+    "at": "2026-12-24T07:11:17.466Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -180,24 +180,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-24T05:12:09.084Z",
+    "at": "2026-12-24T07:11:18.469Z",
     "ok": true,
     "submitted": 1,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 182,
+    "usedToday": 183,
     "log": [
-      "Indexing API: 1 to send (1 updated, 0 deleted); 181/200 used in Google's day 2026-12-23 (Pacific).",
+      "Indexing API: 1 to send (1 updated, 0 deleted); 182/200 used in Google's day 2026-12-23 (Pacific).",
       "Indexing API: sent 1."
     ]
   },
   "push": {
-    "at": "2026-12-24T05:13:06.446Z",
+    "at": "2026-12-24T07:12:32.978Z",
     "ok": true,
-    "sent": 62,
+    "sent": 60,
     "log": [
-      "push-notify: 62 sent\n  job upsc-test-2026 en ['s-central' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job upsc-test-2026 hi ['s-central' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  follow o-cspdcl-admit cspdcl-admit-card-2026-out-download-cg-state-power-ae-je-an"
+      "push-notify: 60 sent\n  follow o-vmou-admit vmou-admit-card-december-2026-out-download-tee-permission-letter-pdf en: ok\n  follow o-vmou-admit vmou-admit-card-december-2026-out-download-tee-permission-letter-pdf hi: ok\n  follow o-uksssc-document uksssc-document-scrutiny-list-2026-out-download-assistan"
     ]
   },
   "enrich": {
