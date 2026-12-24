@@ -170,7 +170,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-24T03:50:44.820Z",
+    "at": "2026-12-24T05:12:07.737Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -181,24 +181,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-24T03:50:45.938Z",
+    "at": "2026-12-24T05:12:09.084Z",
     "ok": true,
     "submitted": 1,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 181,
+    "usedToday": 182,
     "log": [
-      "Indexing API: 1 to send (1 updated, 0 deleted); 180/200 used in Google's day 2026-12-23 (Pacific).",
+      "Indexing API: 1 to send (1 updated, 0 deleted); 181/200 used in Google's day 2026-12-23 (Pacific).",
       "Indexing API: sent 1."
     ]
   },
   "push": {
-    "at": "2026-12-24T03:51:23.912Z",
+    "at": "2026-12-24T05:13:06.446Z",
     "ok": true,
-    "sent": 138,
+    "sent": 62,
     "log": [
-      "push-notify: 138 sent\n  job sebi-grade-a-out-salary-rs-lakh-2026 en ['s-central' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job sebi-grade-a-out-salary-rs-lakh-2026 en ['s-central' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job sebi-grade-a-out-sala"
+      "push-notify: 62 sent\n  job upsc-test-2026 en ['s-central' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job upsc-test-2026 hi ['s-central' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  follow o-cspdcl-admit cspdcl-admit-card-2026-out-download-cg-state-power-ae-je-an"
     ]
   },
   "enrich": {
