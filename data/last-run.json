@@ -174,7 +174,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-24T11:33:47.964Z",
+    "at": "2026-12-24T13:57:35.772Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -185,24 +185,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-24T11:33:51.001Z",
+    "at": "2026-12-24T13:57:42.943Z",
     "ok": true,
-    "submitted": 11,
+    "submitted": 29,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 25,
+    "usedToday": 54,
     "log": [
-      "Indexing API: 11 to send (11 updated, 0 deleted); 14/200 used in Google's day 2026-12-24 (Pacific).",
-      "Indexing API: sent 11."
+      "Indexing API: 29 to send (29 updated, 0 deleted); 25/200 used in Google's day 2026-12-24 (Pacific).",
+      "Indexing API: sent 29."
     ]
   },
   "push": {
-    "at": "2026-12-24T11:34:53.862Z",
+    "at": "2026-12-24T13:59:12.698Z",
     "ok": true,
-    "sent": 58,
+    "sent": 132,
     "log": [
-      "push-notify: 58 sent\n  job iit-bhubaneswar-mtso-continuing-education-2026 en ['s-odisha' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job iit-bhubaneswar-mtso-continuing-education-2026 hi ['s-odisha' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job sail-bsp-chief-"
+      "push-notify: 132 sent\n  job nmdc-maintenance-assistant-from-january-2026 en ['s-chhattisgarh' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job nmdc-maintenance-assistant-from-january-2026 hi ['s-chhattisgarh' in topics && 'q-engineering-diploma' in topics && 'l-hi' in to"
     ]
   },
   "enrich": {
