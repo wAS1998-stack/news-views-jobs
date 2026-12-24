@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-24",
   "tz": "PT",
-  "used": 91,
+  "used": 98,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -21294,8 +21294,8 @@
   "hash": "f89190bbe0da"
  },
  "https://news-views.in/jobs/rcf-boiler-operator-x-ray-technician-2027/": {
-  "sentAt": "2026-12-15T07:06:07.146Z",
-  "hash": "03b28f2b4eeb"
+  "sentAt": "2026-12-24T20:37:04.363Z",
+  "hash": "f90b2f82d57d"
  },
  "https://news-views.in/jobs/samagra-shiksha-kalahandi-secondary-stage-resource-2026/": {
   "sentAt": "2026-12-15T07:06:07.328Z",
@@ -27024,8 +27024,8 @@
   "hash": "32ee37dc0aae"
  },
  "https://news-views.in/jobs/pu-guest-faculty-2026/": {
-  "sentAt": "2026-12-24T13:57:41.767Z",
-  "hash": "831e4b286a04"
+  "sentAt": "2026-12-24T20:37:04.171Z",
+  "hash": "ab219034dda6"
  },
  "https://news-views.in/jobs/rars-sz-vellayani-project-assistant-walkin-2026/": {
   "sentAt": "2026-12-24T13:57:42.004Z",
@@ -27194,5 +27194,25 @@
  "https://news-views.in/jobs/vbspu-professor-practice-2026/": {
   "sentAt": "2026-12-24T18:36:39.304Z",
   "hash": "84f807bed247"
+ },
+ "https://news-views.in/jobs/amc-deo-laboratory-technician-pts-more-2026/": {
+  "sentAt": "2026-12-24T20:37:03.072Z",
+  "hash": "a9a183d7b0e0"
+ },
+ "https://news-views.in/jobs/district-commissioner-kamrup-cook-counsellor-more-2026/": {
+  "sentAt": "2026-12-24T20:37:03.293Z",
+  "hash": "c35308c3cf45"
+ },
+ "https://news-views.in/jobs/ignca-project-assistant-finance-accounts-walkin-2026/": {
+  "sentAt": "2026-12-24T20:37:03.493Z",
+  "hash": "e9348e682ff9"
+ },
+ "https://news-views.in/jobs/mpa-hindi-translator-2026/": {
+  "sentAt": "2026-12-24T20:37:03.743Z",
+  "hash": "e5817d21c058"
+ },
+ "https://news-views.in/jobs/triveni-bakri-mahila-producer-company-accountant-2026/": {
+  "sentAt": "2026-12-24T20:37:03.951Z",
+  "hash": "5bd42e1d94a5"
  }
 }
