@@ -1,102 +1,51 @@
 {
- "at": "2026-12-25T17:40:30.718Z",
- "grep": "\\b\\d{1,4} ?(?:kb|k\\.b\\.|kilo ?bytes?)\\b|\\b\\d{2,4} ?(?:[x×*]|by) ?\\d{2,4} ?(?:pixels?|px)|\\b\\d(?:\\.\\d)? ?cm ?[x×*]|live photo",
+ "at": "2026-12-25T17:53:17.368Z",
+ "grep": "\\d ?kb\\b|\\d ?pixel",
  "rows": [
   {
-   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf",
-   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
+   "url": "https://recruitment.rajasthan.gov.in/downloadservlet?docId=2665&rectId=2284",
+   "error": "direct: HTTP 503 | relay: HTTP 503"
   },
   {
-   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsl_2026.pdf",
-   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
-  },
-  {
-   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_je_2026.pdf",
-   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
-  },
-  {
-   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_ctgd_2027.pdf",
-   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
-  },
-  {
-   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_capf_2026.pdf",
-   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
-  },
-  {
-   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2026.pdf",
-   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
-  },
-  {
-   "url": "https://www.rrbapply.gov.in/assets/forms/CEN_06_2026_NTPC_G.pdf",
-   "error": "direct: HTTP 404 | relay: HTTP 404"
-  },
-  {
-   "url": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/DARODR04122026A37D848FD2444868BB31132061902C99.PDF",
-   "via": "direct",
-   "bytes": 684408,
-   "chars": 101233,
+   "url": "https://cbseitms.nic.in/2026/nvsxi_11/assets/pdf/FINAL_CLASS_XI_PROSPECTUS_2027.pdf",
+   "via": "relay",
+   "bytes": 11047802,
+   "chars": 45635,
    "hits": [
-    "ar, Educational Qualification Documents etc.) and information (Name, Date of Birth, Gender etc.) through Digi Locker on voluntary basis. 23 Reserve Bank of India Services Board Advt. No. RBISB/DA/03/2026-27 (A) PRE-REQUISITES FOR APPLYING ONLINE Before applying online, candidates should – (i) scan their: - photograph (4.5cm × 3.5cm) - signature (with black ink) - left thumb impression (on white paper with black or blue ink) - a handwritten declaration (on a white paper with Black Ink) (text given below) as detailed under guidelines for scanning the photograph and signature as detailed at (D) below. (ii) Signature in CAPITAL LETTERS ",
-    "m containing fee details after payment of fees up to January 10, 2027. (D) GUIDELINES FOR SCANNING & UPLOADING THE PHOTOGRAPH AND SIGNATURE Before applying online, a candidate will be required to have a scanned (digital) image of his/her photograph and signature as per the specifications given below. Photograph Image (4.5cm × 3.5cm) • Photograph must be a recent passport size colour picture. • Make sure that the picture is in colour, taken against a light-coloured, preferably white background. • Look straight at the camera with a relaxed face. 26 Reserve Bank of India Services Board Advt. No. RBISB/DA/03/2026-27 • If the picture is ",
-    "uinting and there are no harsh shadows. • If you have to use flash, ensure there's no \"red-eye\". • If you wear glasses make sure that there are no reflections and your eyes can be clearly seen. • Caps, hats and dark glasses are not acceptable. Religious headwear is allowed but it must not cover your face. • Dimensions 200 x 230 pixels (preferred). • Size of file should be between 20kb–50 kb. • Ensure that the size of the scanned image is not more than 50kb. If the size of the file is more than 50 kb, then adjust the settings of the scanner such as the DPI resolution, no. of colours etc., during the process of scanning. Photograph Ca",
-    "scanned image is not more than 50kb. If the size of the file is more than 50 kb, then adjust the settings of the scanner such as the DPI resolution, no. of colours etc., during the process of scanning. Photograph Capture: In addition to the above photograph, candidates will also be required to capture and upload their live photograph either by using webcam or mobile phone. • On selecting “Capture Photo” option, candidates’ webcam will be activated allowing them to click their picture, which will get auto uploaded in the application form. • On selecting “Click here to Scan” option, candidates can use their mobile phone to scan the QR",
-    "es/ Cap should not be worn. • Shadow on face/ not facing the camera/ distorted face/ face covered with mask / blurred image. • Photo not taken in dark/ improper background Signature, Left Thumb (LT) Impression and Handwritten Declaration Image • The applicant has to sign on white paper with Black Ink pen. o Dimensions 140 x 60 pixels (preferred) o Size of file should be between 10kb – 20kb for signature and 20kb - 50kb for left thumb impression. o Ensure that the size of the scanned image is not more than 20kb • The applicant has to put his left thumb impression on a white paper with black or blue ink. 27 Reserve Bank of India Servi",
-    "ignature and 20kb - 50kb for left thumb impression. o Ensure that the size of the scanned image is not more than 20kb • The applicant has to put his left thumb impression on a white paper with black or blue ink. 27 Reserve Bank of India Services Board Advt. No. RBISB/DA/03/2026-27 o File type: jpg / jpeg o Dimensions: 240 x 240 pixels in 200 DPI (Preferred for required quality) i.e 3 cm * 3 cm (Width * Height) o File Size: 20 KB – 50 KB • The applicant has to write the declaration in English clearly on a white paper with black ink. o File type: jpg / jpeg o Dimensions: 800 x 400 pixels in 200 DPI (Preferred for required quality) i.e",
-    "equired quality) i.e 3 cm * 3 cm (Width * Height) o File Size: 20 KB – 50 KB • The applicant has to write the declaration in English clearly on a white paper with black ink. o File type: jpg / jpeg o Dimensions: 800 x 400 pixels in 200 DPI (Preferred for required quality) i.e 10 cm * 5 cm (Width * Height) o File Size: 50 KB – 100 KB • The signature, left thumb impression and the handwritten declaration should be of the applicant and not of any other person. • The signature will be used to put on the Admit Card and wherever necessary. • If the Applicant’s signature on the attendance sheet or Admit Card, signed at the time of the exam",
-    "cified above). • The image file should be JPG or JPEG format. An example file name is: image01.jpg or image01.jpeg. Image dimensions can be checked by listing the folder files or moving the mouse over the file image icon. • Candidates using MS Windows/MS Office can easily obtain documents in .jpeg format not exceeding 50kb for photograph and 100kb for handwritten declaration & 20kb for signature and 50kb for left thumb impression by using MS Paint or MS Office Picture Manager. Scanned documents in any format can be saved in .jpg format by using ‘Save As’ option in the File menu. Size can be adjusted by using crop and then resize opt"
+    " have to go through the notification cum prospectus and ensure the fulfillment of eligibility criteria. Please note that selection test is against the anticipated vacant seats only, subject to availability of accommodation in the JNV concerned.  The following documents in soft form (JPG format of size between 10 to 100 kb) may be kept ready for registration:  Photograph  Signature of parent  Signature of candidate  Basic details of candidate like State (residence and study), District (residence and study), Aadhaar number, etc. are to be filled in the application portal.  In the online portal, while submitting application form,"
    ]
   },
   {
-   "url": "https://rrbranchi.gov.in/upload/files/pdf/03_05_43pm6fa65c876e45f2ec8589cfed88ab366a.pdf",
-   "error": "direct: CERT_HAS_EXPIRED | relay: HTTP 526"
-  },
-  {
-   "url": "https://rrbranchi.gov.in/upload/files/pdf/03_04_51pm8da0793f1e5d5a782468721df3738234.pdf",
-   "error": "direct: CERT_HAS_EXPIRED | relay: HTTP 526"
-  },
-  {
-   "url": "https://www.rrbapply.gov.in/assets/forms/CEN_09_2026_IsolatedCategory.pdf",
-   "error": "direct: HTTP 404 | relay: HTTP 404"
-  },
-  {
-   "url": "https://www.indiapost.gov.in/gdsonlineengagement/pdf/descriptive-notification.pdf",
-   "error": "direct: The operation was aborted due to timeout | relay: HTTP 503"
-  },
-  {
-   "url": "https://www.rrbchennai.gov.in/downloads/Updated_28062025_%20Detailed-CEN-2-2025-Technician-Categories.pdf",
-   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
-  },
-  {
-   "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
-   "via": "direct",
-   "bytes": 1259965,
-   "chars": 0,
-   "hits": []
-  },
-  {
-   "url": "https://esb.mp.gov.in/Rulebooks/RB_2026/SI_Rulebook_2026_01092026.pdf",
-   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
-  },
-  {
-   "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/Bilingual_Notification_for_TGC-145.pdf",
-   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
-  },
-  {
-   "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt_06_2026_j_e_electrical_mts.pdf",
-   "via": "direct",
-   "bytes": 1089355,
-   "chars": 64452,
+   "url": "https://jkssb.nic.in/Pdf/Advt_05OF2026_06072026.pdf",
+   "via": "relay",
+   "bytes": 1140249,
+   "chars": 31220,
    "hits": [
-    "n time to fill complete online registration form is 30 minutes. 3. Before start filling up of Online Registration the candidate must have ready with his/her photo identity proof (PAN Card/Voter ID Card/Driving License/Passport) duly scanned in the jpg/jpeg format in such a manner that each file should not be less than 15 kb and should not exceed 60 KB. Candidates should not upload blur photo identity proof. In case Aadhaar number is provided as identity proof than no scanned id proof is required to be uploaded. 4. The Online Registration can be done by the candidates through the DSSSB website any time 24x7. 5. The applicants must en",
-    "f online: The candidate will be required to have a scanned (digital) image of his/her photo identity proof as per the specifications given below. a. Photo identity card image: Must be a valid photo identity card clearly showing the all the details and photo of candidate. b. Allowed Size: Size of file should be between 15kb - 60 kb and minimum resolution (width height): 300*200 pixels for PAN/DL, 200*300 pixels for Voter Card and 450 350 pixels for Passport. 14. Applicants are advised to view preview of the registration form to ensure that all details filled by him/her are correct. When satisfied with the preview then the candidate m"
+    "CATIONS MUCH BEFORE THE CLOSING DATE AND NOT TO WAIT TILL THE LAST DATE TO AVOID THE POSSIBILITY OF DISCONNECTION/ INABILITY OR FAILURE TO LOGIN TO THE ONLINE APPLICATION PORTAL ON ACCOUNT OF HEAVY LOAD ON THE WEBSITE DURING THE CLOSING DAYS. f. CANDIDATES ARE ADVISED TO UPLOAD THEIR LIVE PHOTOGRAPH, SIGNATURE (Size- 10 KB to 20 KB) , CATEGORY CERTIFICATE (Max size- 100 KB in pdf format), QUALIFICATIONS/EXPERIENCE (IF ANY) CERTIFICATES (SELF ATTESTED) (Max size- 100 KB in pdf format) AS REQUIRED FOR THE RESPECTIVE POST(S). g. SUBMISSION OF APPLICATION FORMS IMPLIES THAT CANDIDATE IS WILLING AND IS IN AGREEMENT TO UNDERGO SCREENING F"
    ]
   },
   {
-   "url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_State_Service_Exam_2027_Dated_24_12_2026.pdf",
+   "url": "https://ojas.gujarat.gov.in/OJAS3/jobupload.aspx",
+   "error": "direct: ETIMEDOUT | relay: HTTP 502"
+  },
+  {
+   "url": "https://rpsc.rajasthan.gov.in/Static/InformationForCandidates/OTR_Manual_English.pdf",
+   "error": "direct: ETIMEDOUT | relay: HTTP 502"
+  },
+  {
+   "url": "https://www.tnpsc.gov.in/Document/Department/English/1.%20Notification_ENGLISH_Dec26.pdf",
    "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
   },
   {
-   "url": "https://www.joinindiannavy.gov.in/files/SSC_Jan_28_Notification.pdf",
+   "url": "https://rssb.rajasthan.gov.in/storage/guideline_item/1634728462.pdf",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
+  },
+  {
+   "url": "https://www.tnpsc.gov.in/Document/english/Group%20I%20Notification%202026_E.pdf",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
+  },
+  {
+   "url": "http://upsssc.gov.in/GuidLineUploadPhoto.htm",
    "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
   }
  ]
