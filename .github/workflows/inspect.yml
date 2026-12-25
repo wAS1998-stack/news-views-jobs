@@ -25,9 +25,11 @@ jobs:
           URLS: ${{ github.event.inputs.urls }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ZONE_ID: ${{ secrets.CLOUDFLARE_ZONE_ID }}
         run: |
-          case "${{ github.event.inputs.mode }}" in indexing-test) node tools-dev/test-indexing.js ;; notify) node notify-search.js ;; telegram) node tools-dev/telegram-info.js ;; wayback) node tools-dev/wayback.js ;; relay) node tools-dev/relay-test.js ;; feeds) node tools-dev/feed-test.js ;; gsc) GSC_FORCE=1 node gsc.js ;; deep) node tools-dev/gsc-deep.js ;; *) node tools-dev/inspect-urls.js ;; esac
+          case "${{ github.event.inputs.mode }}" in indexing-test) node tools-dev/test-indexing.js ;; notify) node notify-search.js ;; telegram) node tools-dev/telegram-info.js ;; wayback) node tools-dev/wayback.js ;; relay) node tools-dev/relay-test.js ;; feeds) node tools-dev/feed-test.js ;; gsc) GSC_FORCE=1 node gsc.js ;; deep) node tools-dev/gsc-deep.js ;; crawl) node tools-dev/crawl-report.js ;; *) node tools-dev/inspect-urls.js ;; esac
       - name: Save result (no site build)
         run: |
           git config user.name "jobs-bot"; git config user.email "actions@users.noreply.github.com"
-          for f in data/url-inspection.json data/indexing-test.json data/last-run.json data/telegram.json data/old-urls.json data/relay-test.json data/gsc.json data/gsc-deep.json data/feed-test.json; do [ -f "$f" ] && git add "$f"; done; git diff --cached --quiet || { git commit -q -m "Index inspection [CF-Pages-Skip]" && git pull -q --rebase origin main && git push -q origin HEAD:main; } || true
+          for f in data/url-inspection.json data/indexing-test.json data/last-run.json data/telegram.json data/old-urls.json data/relay-test.json data/gsc.json data/gsc-deep.json data/crawl-report.json data/feed-test.json; do [ -f "$f" ] && git add "$f"; done; git diff --cached --quiet || { git commit -q -m "Index inspection [CF-Pages-Skip]" && git pull -q --rebase origin main && git push -q origin HEAD:main; } || true
