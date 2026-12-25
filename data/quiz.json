@@ -1,5 +1,123 @@
 [
   {
+    "id": "current-affairs-quiz-2026-12-25",
+    "date": "2026-12-25",
+    "digest_id": "current-affairs-2026-12-25",
+    "title": "Current Affairs Quiz 25 December 2026",
+    "questions": [
+      {
+        "q": "What standard has the Bureau of Indian Standards introduced for children's food containers?",
+        "options": [
+          "IS 20325:2026",
+          "IS 20226:2026",
+          "IS 20326:2026",
+          "IS 20225:2026"
+        ],
+        "answer": 2,
+        "why": "The article states that BIS has introduced Indian Standard IS 20326:2026 for plastic food and drink containers for children."
+      },
+      {
+        "q": "Who paid tribute to Atal Bihari Vajpayee on his birth anniversary?",
+        "options": [
+          "Dr. Jitendra Singh",
+          "Amit Shah",
+          "Shivraj Singh Chauhan",
+          "The Vice President"
+        ],
+        "answer": 1,
+        "why": "Amit Shah paid tribute to Vajpayee on his birth anniversary according to the article."
+      },
+      {
+        "q": "What does the 'One Pensioner, One Portal' initiative aim to improve?",
+        "options": [
+          "Pension service accessibility",
+          "Pension service costs",
+          "Pensioner health care",
+          "Pension distribution speed"
+        ],
+        "answer": 0,
+        "why": "The initiative aims to enhance accessibility and efficiency in pension management by consolidating services onto a single platform."
+      },
+      {
+        "q": "How much funding was approved for infrastructure development in Telangana?",
+        "options": [
+          "₹250 crores",
+          "₹350 crores",
+          "₹401 crores",
+          "₹500 crores"
+        ],
+        "answer": 2,
+        "why": "The article mentions that ₹401 crore was approved for rural roads and bridges in Telangana."
+      },
+      {
+        "q": "Where was the statue of Lachit Borphukan unveiled?",
+        "options": [
+          "Bengaluru",
+          "Hyderabad",
+          "Neemuch",
+          "New Delhi"
+        ],
+        "answer": 2,
+        "why": "Union Minister Amit Shah unveiled Lachit Borphukan's statue in Neemuch, Madhya Pradesh."
+      },
+      {
+        "q": "What principles did the Vice President highlight for world peace?",
+        "options": [
+          "Ahimsa and anekantavada",
+          "Satyagraha and ahimsa",
+          "Dharma and karma",
+          "Satya and prem"
+        ],
+        "answer": 0,
+        "why": "The Vice President emphasized ahimsa and anekantavada from Jainism as paths to world peace."
+      },
+      {
+        "q": "What is the title of the study focused on digital governance mentioned in the article?",
+        "options": [
+          "From Gujarat to India",
+          "Digital Governance Insights",
+          "Financial Inclusion in Governance",
+          "Public Service Delivery Advances"
+        ],
+        "answer": 0,
+        "why": "The article refers to a study titled 'From Gujarat to India: Digital Governance and Lessons for the World.'"
+      },
+      {
+        "q": "What event does the Ministry of Women and Child Development plan to commemorate?",
+        "options": [
+          "Children's Day",
+          "World Children's Day",
+          "Veer Bal Divas",
+          "National Child Health Day"
+        ],
+        "answer": 2,
+        "why": "The Ministry will commemorate 'Veer Bal Divas' with the presentation of the 'Prime Minister National Child Award.'"
+      },
+      {
+        "q": "What does the digital transformation in pension schemes reflect about the government's commitment?",
+        "options": [
+          "Safety",
+          "Health",
+          "Digital governance",
+          "Infrastructure development"
+        ],
+        "answer": 2,
+        "why": "The article indicates that these reforms reflect India's commitment to digital governance in public service."
+      },
+      {
+        "q": "What is emphasized in the government's new standards for plastic containers?",
+        "options": [
+          "Aesthetic design",
+          "Durability",
+          "Cost efficiency",
+          "Safety and health standards"
+        ],
+        "answer": 3,
+        "why": "The initiative emphasizes the importance of safety and health standards in products for children."
+      }
+    ]
+  },
+  {
     "id": "current-affairs-quiz-2026-12-24",
     "date": "2026-12-24",
     "digest_id": "current-affairs-2026-12-24",
