@@ -128,7 +128,7 @@ hurting users or breaking Google's policies.
   reads only the LAST commit of a push: if a push carries site changes, its last commit must not have the skip flag
   (a skip-flagged last commit silently leaves the earlier site changes undeployed until the next unflagged push), and a
   push that changes only docs such as CLAUDE.md is not built either — the "Cloudflare Pages" check on the commit shows it.
-- **File budget (Cloudflare Pages deploys at most 20,000 files; each job costs up to 4):** `fitToBudget()` in build.js
+- **File budget (Cloudflare Pages deploys at most 20,000 files; each job costs up to 2 — page + Hindi page; the app's per-record JSON is served from 2×64 bundle files `app/v1/jd|ud/<n>.json` by `functions/app/v1/j|u/[id].js` since 25 Dec, which freed 5,474 files and brought back all 1,816 archived job pages and 731 updates):** `fitToBudget()` in build.js
   estimates the build and, past `maxFiles` (config, default 20000 — set 100000 after upgrading the Cloudflare plan),
   leaves the longest-closed job pages and oldest update pages out of the BUILD, oldest first, never an open job
   (records stay in data/; their addresses get the "archived" page `/jobs/404.html` / `/updates/404.html`, status 404).

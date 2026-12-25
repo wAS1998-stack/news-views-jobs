@@ -2167,9 +2167,12 @@ function appUpdatesInFeed(updates) {
 const MAX_FILES = Math.max(2000, Number(SITE.maxFiles) || 20000);
 const FILES_RESERVE = 3500;   // hubs, organisation/state/exam/news/tool/quiz pages and assets (about 1,400 today) + headroom
 const OG_MAX_JOBS = Number(SITE.ogMaxJobs ?? 700), OG_MAX_UPDATES = Number(SITE.ogMaxUpdates ?? 200);
-function fileCost(kind, x, feedCutoff) {
-  if (kind === "job") return 1 + (hasHiPage(x) ? 1 : 0) + (inAppFeed(x) ? 1 : 0);
-  return 1 + (x.hi && x.hi.title ? 1 : 0) + (UPDATE_TYPES[x.type] && appDay(x.date) >= feedCutoff ? 1 : 0);
+// the app's per-record data lives in 2 × APP_SHARDS bundle files (counted in FILES_RESERVE), not one file per record
+const APP_SHARDS = 64;
+function appShard(id) { let h = 5381; for (const c of String(id)) h = ((h * 33) ^ c.charCodeAt(0)) >>> 0; return h % APP_SHARDS; }
+function fileCost(kind, x) {
+  if (kind === "job") return 1 + (hasHiPage(x) ? 1 : 0);
+  return 1 + (x.hi && x.hi.title ? 1 : 0);
 }
 /* Pages Google shows in search (data/gsc.json searchPages: every page with impressions in the last 90 days, written by
    gsc.js) leave the build LAST. Archiving the longest-closed pages first had, by 21 Dec 2026, turned the pages behind
@@ -2364,8 +2367,12 @@ function writeAppFeed(jobs, updates) {
     target: { namespace: "android_app", package_name: "in.newsviews.app", sha256_cert_fingerprints: [...new Set(ANDROID_CERTS)] } }], null, 2) + "\n");
   write("app/v1/index.json", buildAppIndex(jobs, updates));
   const J = appJobsInFeed(jobs), U = appUpdatesInFeed(updates);
-  for (const j of J) write(`app/v1/j/${j.id}.json`, appJobDetail(j));
-  for (const u of U) write(`app/v1/u/${u.id}.json`, appUpdateDetail(u));
+  // one bundle per hash shard instead of one file per record (functions/_lib/appshard.js serves /app/v1/j/<id>.json from
+  // them): the per-record files had used 5,474 of Cloudflare's 20,000 files and forced old job pages out of the build
+  const bundles = { j: {}, u: {} };
+  for (const j of J) ((bundles.j[appShard(j.id)] ||= {})[j.id] = JSON.parse(appJobDetail(j)));
+  for (const u of U) ((bundles.u[appShard(u.id)] ||= {})[u.id] = JSON.parse(appUpdateDetail(u)));
+  for (const k of ["j", "u"]) for (let n = 0; n < APP_SHARDS; n++) write(`app/v1/${k}d/${n}.json`, JSON.stringify(bundles[k][n] || {}));
   // the daily current-affairs quiz (the same one as /quiz/ on the site): the last 14 days, newest first
   const Q = appQuizzes();
   for (const z of Q) write(`app/v1/q/${z.id}.json`, JSON.stringify({ id: z.id, date: z.date, title: z.title,
