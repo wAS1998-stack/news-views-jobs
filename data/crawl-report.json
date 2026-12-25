@@ -1,0 +1,281 @@
+{
+ "at": "2026-12-25T15:58:25.008Z",
+ "sites": [
+  "https://news-views.in/ (siteOwner)"
+ ],
+ "property": "https://news-views.in/",
+ "sitemaps": {
+  "https://news-views.in/": [
+   {
+    "path": "/feed.xml",
+    "type": "rssFeed",
+    "submitted": "2026-12-25T14:40:44.414Z",
+    "downloaded": "2026-12-25T14:40:50.973Z",
+    "pending": false,
+    "errors": "0",
+    "warnings": "0",
+    "contents": [
+     {
+      "type": "web",
+      "submitted": "61",
+      "indexed": "0"
+     }
+    ]
+   },
+   {
+    "path": "/news-sitemap.xml",
+    "type": "sitemap",
+    "submitted": "2026-12-25T14:40:44.334Z",
+    "downloaded": "2026-12-25T14:40:45.010Z",
+    "pending": false,
+    "errors": "0",
+    "warnings": "0",
+    "contents": [
+     {
+      "type": "web",
+      "submitted": "58",
+      "indexed": "0"
+     },
+     {
+      "type": "news",
+      "submitted": "58",
+      "indexed": "0"
+     }
+    ]
+   },
+   {
+    "path": "/sitemap-latest.xml",
+    "type": "sitemap",
+    "submitted": "2026-12-25T14:40:44.235Z",
+    "downloaded": "2026-12-25T14:40:44.554Z",
+    "pending": false,
+    "errors": "0",
+    "warnings": "0",
+    "contents": [
+     {
+      "type": "web",
+      "submitted": "277",
+      "indexed": "0"
+     }
+    ]
+   },
+   {
+    "path": "/sitemap.xml",
+    "type": "sitemap",
+    "submitted": "2026-12-25T00:02:00.251Z",
+    "downloaded": "2026-12-25T00:02:02.327Z",
+    "pending": false,
+    "errors": "0",
+    "warnings": "0",
+    "contents": [
+     {
+      "type": "web",
+      "submitted": "5214",
+      "indexed": "0"
+     }
+    ]
+   },
+   {
+    "path": "/sitemap_index.xml",
+    "submitted": "2020-08-15T18:28:15.924Z",
+    "downloaded": "2024-12-28T10:52:27.479Z",
+    "pending": false,
+    "errors": "0",
+    "warnings": "3"
+   }
+  ]
+ },
+ "inspected": [
+  {
+   "u": "/",
+   "state": "Submitted and indexed",
+   "crawl": "2026-12-23T00:59:47Z",
+   "as": "MOBILE",
+   "fetch": "SUCCESSFUL",
+   "sitemaps": [
+    "https://news-views.in/feed.xml",
+    "https://news-views.in/sitemap-latest.xml",
+    "https://news-views.in/sitemap.xml"
+   ],
+   "from": [
+    "https://news-views.in/hi/jobs/government-engineers-2026/",
+    "https://news-views.in/sitemap.xml",
+    "https://news-views.in/page-sitemap.xml",
+    "https://www.stumbleupon.com/content/AaVJOl/likes"
+   ]
+  },
+  {
+   "u": "/jobs/",
+   "state": "Submitted and indexed",
+   "crawl": "2026-12-16T15:34:09Z",
+   "as": "MOBILE",
+   "fetch": "SUCCESSFUL",
+   "sitemaps": [
+    "https://news-views.in/sitemap-latest.xml",
+    "https://news-views.in/sitemap.xml"
+   ],
+   "from": []
+  },
+  {
+   "u": "/latest/",
+   "state": "Submitted and indexed",
+   "crawl": "2026-10-29T09:20:32Z",
+   "as": "MOBILE",
+   "fetch": "SUCCESSFUL",
+   "sitemaps": [
+    "https://news-views.in/sitemap-latest.xml",
+    "https://news-views.in/sitemap.xml"
+   ],
+   "from": []
+  },
+  {
+   "u": "/updates/",
+   "state": "Submitted and indexed",
+   "crawl": "2026-12-10T09:36:19Z",
+   "as": "MOBILE",
+   "fetch": "SUCCESSFUL",
+   "sitemaps": [
+    "https://news-views.in/sitemap-latest.xml",
+    "https://news-views.in/sitemap.xml"
+   ],
+   "from": []
+  },
+  {
+   "u": "/tools/",
+   "state": "Discovered – currently not indexed",
+   "as": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemaps": [
+    "https://news-views.in/sitemap.xml"
+   ],
+   "from": []
+  },
+  {
+   "u": "/guides/",
+   "state": "Submitted and indexed",
+   "crawl": "2026-12-19T07:30:43Z",
+   "as": "MOBILE",
+   "fetch": "SUCCESSFUL",
+   "sitemaps": [
+    "https://news-views.in/sitemap.xml"
+   ],
+   "from": []
+  },
+  {
+   "u": "/news/",
+   "state": "Submitted and indexed",
+   "crawl": "2026-12-25T07:07:11Z",
+   "as": "MOBILE",
+   "fetch": "SUCCESSFUL",
+   "sitemaps": [
+    "https://news-views.in/sitemap-latest.xml",
+    "https://news-views.in/sitemap.xml"
+   ],
+   "from": [
+    "https://news-views.in/news/isro-iprc-various-2026-explained/"
+   ]
+  },
+  {
+   "u": "/closing-soon/",
+   "state": "Discovered – currently not indexed",
+   "as": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemaps": [
+    "https://news-views.in/sitemap-latest.xml",
+    "https://news-views.in/sitemap.xml"
+   ],
+   "from": []
+  },
+  {
+   "u": "/state/uttar-pradesh/",
+   "state": "Submitted and indexed",
+   "crawl": "2026-11-18T22:43:03Z",
+   "as": "MOBILE",
+   "fetch": "SUCCESSFUL",
+   "sitemaps": [
+    "https://news-views.in/sitemap.xml"
+   ],
+   "from": []
+  },
+  {
+   "u": "/state/gujarat/",
+   "state": "Discovered – currently not indexed",
+   "as": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemaps": [
+    "https://news-views.in/sitemap.xml"
+   ],
+   "from": []
+  },
+  {
+   "u": "/sitemap.xml",
+   "state": "URL is unknown to Google",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "from": []
+  },
+  {
+   "u": "/jobs/upsrtc-conductor-2026/",
+   "state": "URL is unknown to Google",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "from": []
+  },
+  {
+   "u": "/jobs/ossc-cgl-group-b-c-out-2026/",
+   "state": "URL is unknown to Google",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "from": []
+  },
+  {
+   "u": "/jobs/rrc-wr-apprentice-2027/",
+   "state": "URL is unknown to Google",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "from": []
+  },
+  {
+   "u": "/jobs/upsc-vice-principal-2026/",
+   "state": "Discovered – currently not indexed",
+   "as": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemaps": [
+    "https://news-views.in/sitemap-latest.xml",
+    "https://news-views.in/sitemap.xml"
+   ],
+   "from": []
+  },
+  {
+   "u": "/jobs/rrc-jaipur-level-1-provisional-part-panel-2024/",
+   "state": "Discovered – currently not indexed",
+   "as": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "sitemaps": [
+    "https://news-views.in/sitemap-latest.xml",
+    "https://news-views.in/sitemap.xml"
+   ],
+   "from": []
+  },
+  {
+   "u": "/jobs/gpsc-opt-out-provisional-list-out-2026/",
+   "state": "URL is unknown to Google",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "from": []
+  },
+  {
+   "u": "/jobs/oriental-insurance-ao-2027/",
+   "state": "URL is unknown to Google",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "from": []
+  },
+  {
+   "u": "/jobs/crpf-paramedical-staff-out-2027/",
+   "state": "Submitted and indexed",
+   "crawl": "2026-12-25T13:44:58Z",
+   "as": "MOBILE",
+   "fetch": "SUCCESSFUL",
+   "sitemaps": [
+    "https://news-views.in/sitemap.xml"
+   ],
+   "from": []
+  }
+ ],
+ "cloudflare": "no token"
+}
