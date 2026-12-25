@@ -82,10 +82,16 @@ function photoTool({ slug, h1, title, desc, presetKey, intro, extraFaq = [] }) {
       <option value="thumb">Left thumb impression — 240×240 px, 20–50 KB</option>
       <option value="decl">Handwritten declaration — 800×400 px, 50–100 KB</option>
       <option value="passport">Passport-size photo — 413×531 px (3.5×4.5 cm), 20–100 KB</option>
+      <option value="kb10">Any image under 10 KB</option>
       <option value="kb20">Any image under 20 KB</option>
+      <option value="kb30">Any image under 30 KB</option>
+      <option value="kb40">Any image under 40 KB</option>
       <option value="kb50">Any image under 50 KB</option>
       <option value="kb100">Any image under 100 KB</option>
+      <option value="kb150">Any image under 150 KB</option>
       <option value="kb200">Any image under 200 KB</option>
+      <option value="kb300">Any image under 300 KB</option>
+      <option value="kb500">Any image under 500 KB</option>
       <option value="custom">Custom size…</option>
     </select></label>
     <label>Width (px)<input id="rz-w" type="number" min="20" max="4000"></label>
@@ -104,7 +110,7 @@ function photoTool({ slug, h1, title, desc, presetKey, intro, extraFaq = [] }) {
 <script>
 (function(){
   var P={photo:[200,230,20,50],sign:[140,60,10,20],thumb:[240,240,20,50],decl:[800,400,50,100],passport:[413,531,20,100],
-    kb20:[0,0,5,20],kb50:[0,0,10,50],kb100:[0,0,20,100],kb200:[0,0,40,200],custom:[300,300,10,100]};
+    kb10:[0,0,2,10],kb20:[0,0,4,20],kb30:[0,0,6,30],kb40:[0,0,8,40],kb50:[0,0,10,50],kb100:[0,0,20,100],kb150:[0,0,30,150],kb200:[0,0,40,200],kb300:[0,0,60,300],kb500:[0,0,100,500],custom:[300,300,10,100]};
   var $=function(i){return document.getElementById(i)}, img=null;
   function setPreset(k){var p=P[k];$("rz-preset").value=k;$("rz-w").value=p[0]||"";$("rz-h").value=p[1]||"";$("rz-min").value=p[2];$("rz-max").value=p[3];
     $("rz-w").placeholder=p[0]?"":"keep";$("rz-h").placeholder=p[1]?"":"keep";}
@@ -173,7 +179,17 @@ function buildDefs(rates) {
     desc: "Resize a scanned or photographed signature to 140×60 pixels and 10–20 KB for SSC, IBPS, RRB and other online application forms. Free and private.",
     intro: "Sign in black ink on plain white paper, take a well-lit photo, and this tool crops it to 140×60 pixels and compresses it into the 10–20 KB range most recruitment forms require.",
   }));
-  for (const kb of [20, 50, 100, 200]) {
+  defs.push(photoTool({
+    slug: "passport-size-photo-maker", presetKey: "passport",
+    h1: "Passport Size Photo Maker — 3.5 × 4.5 cm",
+    title: "Passport Size Photo Maker Online – 3.5×4.5 cm JPG, Free",
+    desc: "Make a passport-size photo (3.5 × 4.5 cm, 413×531 pixels at 300 dpi) from any phone photo for online forms and printing. Free, instant, nothing is uploaded.",
+    intro: "Choose a clear front-facing photo with a plain light background. The tool crops it to the 3.5 × 4.5 cm passport-size ratio at 413×531 pixels and saves a JPG you can upload or print.",
+    extraFaq: [{ q: "What is passport size photo size in pixels?", a: "3.5 × 4.5 cm at 300 dpi is about 413 × 531 pixels, which is what this tool produces. Some forms ask for other pixel sizes — choose Custom and type the size your form states." }],
+  }));
+
+  // every size people search for ("resize image to 30 kb", "… 500 kb"): one page each, the same in-browser tool
+  for (const kb of [10, 20, 30, 40, 50, 100, 150, 200, 300, 500]) {
     defs.push(photoTool({
       slug: `resize-image-to-${kb}kb`, presetKey: `kb${kb}`,
       h1: `Resize Image to ${kb} KB Online`,
@@ -488,6 +504,43 @@ ${SALARY_JS}
     faq: [
       { q: "How do I convert CGPA to percentage for SSC or bank forms?", a: "Use the conversion formula of your board or university. For CBSE and most universities it is CGPA × 9.5. If your university gives no formula, many recruiters accept CGPA × 10 — check the notification." },
       { q: "How is percentage calculated from marks?", a: "Divide the marks obtained by the maximum marks and multiply by 100. Include all subjects counted in the aggregate on your marksheet." },
+    ],
+  });
+
+  defs.push({
+    slug: "cgpa-to-percentage-calculator", cat: "Exams",
+    h1: "CGPA to Percentage Calculator",
+    title: "CGPA to Percentage Calculator – CBSE ×9.5 & University Formulas",
+    desc: "Convert CGPA to percentage with the CBSE rule (CGPA × 9.5) or your university's formula, and percentage back to CGPA — for job forms, admissions and scholarships.",
+    intro: "Enter your CGPA on a 10-point scale and choose the formula your board or university states on its marksheet. The percentage appears instantly.",
+    body: `
+<div class="tool" id="cgpa">
+  <div class="tool-grid"><label>CGPA (10-point scale)<input id="cg-c" type="number" step="0.01" min="0" max="10" value="8.2"></label>
+    <label>Formula<select id="cg-f"><option value="9.5">CBSE / most universities (× 9.5)</option><option value="10">× 10</option><option value="vtu">VTU ((CGPA − 0.75) × 10)</option></select></label></div>
+  <p class="result" id="cg-r"></p>
+  <h3>Percentage to CGPA (CBSE rule)</h3>
+  <div class="tool-grid"><label>Percentage<input id="cg-p" type="number" step="0.01" min="0" max="100" value="78"></label></div>
+  <p class="result" id="cg-r2"></p>
+</div>
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)};
+  function run(){
+    var c=+$("cg-c").value,f=$("cg-f").value,p=f==="vtu"?(c-0.75)*10:c*(+f);
+    $("cg-r").innerHTML=c>0&&c<=10?'<b>'+Math.max(0,p).toFixed(2)+'%</b> for a CGPA of '+c:'Enter a CGPA between 0 and 10';
+    var pp=+$("cg-p").value; $("cg-r2").innerHTML=pp>0?'<b>'+(pp/9.5).toFixed(2)+' CGPA</b> (percentage ÷ 9.5)':'';
+  }
+  document.querySelectorAll("#cgpa input,#cgpa select").forEach(function(e){e.addEventListener("input",run)}); run();
+})();
+</script>`,
+    article: [
+      ["How CGPA is converted to percentage", "CBSE marksheets state that the indicative percentage equals the CGPA multiplied by 9.5, so a CGPA of 8.2 is 77.9%. Most universities that grade on a 10-point scale use the same rule. A few publish their own formula on the marksheet or in their ordinance — VTU, for example, uses (CGPA − 0.75) × 10. When your university prints a formula, that formula is the one to use."],
+      ["Which percentage to write in a job application", "Recruitment notifications usually ask for the percentage calculated by the method of the university that awarded the degree, and some ask you to keep the university's conversion certificate ready for document verification. Write the percentage to two decimals without rounding it up to meet a cut-off."],
+    ],
+    faq: [
+      { q: "How do I convert CGPA to percentage?", a: "For CBSE and most universities on a 10-point scale, multiply the CGPA by 9.5. For example, 7.5 CGPA × 9.5 = 71.25%. If your university states a different formula, use that one." },
+      { q: "What is 8 CGPA in percentage?", a: "With the CBSE rule (× 9.5), 8 CGPA is 76%." },
+      { q: "How do I convert percentage to CGPA?", a: "Divide the percentage by 9.5. For example, 80% ÷ 9.5 = 8.42 CGPA." },
     ],
   });
 

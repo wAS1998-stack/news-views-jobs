@@ -41,7 +41,7 @@ const BUILD_ID = `${(process.env.CF_PAGES_COMMIT_SHA || process.env.GITHUB_SHA |
 try {
   const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, "config.json"), "utf8"));
   for (const k of ["url", "email", "adsenseId", "adsenseSlot", "admob", "appAds", "brand", "name", "tagline", "staleDays",
-    "adsTxtExtra", "webAdsHead", "crawlHindiDetail", "minOrgIndex", "minComboJobs", "androidCertSha256", "trackingSince", "sitemapHindi", "sitemapClosedDays", "homeMax", "hubMaxLines", "playUrl", "adsenseSlots", "appMinVersion",
+    "adsTxtExtra", "webAdsHead", "crawlHindiDetail", "minOrgIndex", "minComboJobs", "androidCertSha256", "trackingSince", "sitemapHindi", "sitemapClosedDays", "minSitemapPosts", "homeMax", "hubMaxLines", "playUrl", "adsenseSlots", "appMinVersion",
     "ogMaxJobs", "ogMaxUpdates", "hiClosedDays", "maxFiles"]) {
     if (cfg[k] !== undefined && cfg[k] !== "") SITE[k] = cfg[k];
   }
@@ -2080,6 +2080,18 @@ function build404() {
 }
 
 /* ---- Feeds ------------------------------------------------------ */
+/* Which job pages the sitemaps offer Google (25 Dec 2026). Google crawls a young, low-trust site only a little, and by
+   December it had left almost every new job page "Discovered – not indexed" (1 of 84). So the sitemaps carry the pages
+   most worth that crawl: recruitments with 5+ posts (config minSitemapPosts), any notice of a major recruiter, and every
+   page Google already shows in search (SEARCH_PAGES). The small listings stay live, linked from the hubs, and are still
+   sent to Google for Jobs through the Indexing API (ping-google.js), which brings almost all of the site's clicks. */
+const MAJOR_RECRUITER = /\b(SSC|UPSC|RRBs?|RRC|IBPS|SBI|RBI|NABARD|SEBI|LIC|NIACL|EPFO|ESIC|FCI|DSSSB|[A-Z]{1,4}PSC|[A-Z]{1,4}SSC|[A-Z]{1,4}SSSC|HSSC|BPSC|JSSC|OSSSC|PSSSB|KVS|NVS|AIIMS|DRDO|ISRO|BARC|BEL|BHEL|NTPC|ONGC|IOCL|HPCL|BPCL|GAIL|SAIL|Coal India|Indian Army|Army|Navy|Air Force|Agniveer|CRPF|BSF|CISF|ITBP|SSB|Assam Rifles|Police|High Court|Supreme Court|India Post|Railway)\b/;
+const MIN_SITEMAP_POSTS = Number(SITE.minSitemapPosts ?? 5);
+function sitemapWorthy(j) {
+  if (SEARCH_PAGES.has(`/jobs/${j.id}/`)) return true;
+  if ((Number(j.total_vacancies) || 0) >= MIN_SITEMAP_POSTS) return true;
+  return MAJOR_RECRUITER.test(`${j.org_short || ""} ${j.organization || ""} ${j.title || ""}`);
+}
 function buildSitemap(jobs, cats, extra = [], mods = new Map()) {
   // lastmod must be honest: a page's own date, not "today" on every build (Google stops trusting a
   // sitemap whose dates are all today). Hubs genuinely change daily and keep today's date.
@@ -2089,7 +2101,7 @@ function buildSitemap(jobs, cats, extra = [], mods = new Map()) {
   // jobs leave it 2 days after closing (config sitemapClosedDays); their pages stay live and linked. (At 15 days a
   // quarter of the sitemap was closed jobs while Search Console showed 70% of open ones "Discovered – not indexed".)
   const cutoff = new Date(BUILT.getTime() - Number(SITE.sitemapClosedDays ?? 2) * 86400000).toISOString().slice(0, 10);
-  const mapJobs = jobs.filter((j) => !(j.application_end && j.application_end < cutoff) && !LIB.factless(j));
+  const mapJobs = jobs.filter((j) => !(j.application_end && j.application_end < cutoff) && !LIB.factless(j) && sitemapWorthy(j));
   const urls = [
     { loc: SITE.url + "/", mod: today },
     ...extra.map((u) => ({ loc: `${SITE.url}/${u}`, mod: mods.get(u) || today })),
@@ -2113,7 +2125,7 @@ function buildLatestSitemap({ jobs, updates, news }) {
   // English pages only: while Google's crawl budget for the site is small, the fresh list points it at the
   // primary job/result pages first (the Hindi twins stay in sitemap.xml and are linked via hreflang).
   // Headline-only jobs are noindex until their notice is read: listing them would spend crawls on pages Google must drop.
-  for (const j of jobs) if (fresh(j.published) && !LIB.factless(j)) add(`jobs/${j.id}/`, day(j.published));
+  for (const j of jobs) if (fresh(j.published) && !LIB.factless(j) && sitemapWorthy(j)) add(`jobs/${j.id}/`, day(j.published));
   for (const u of updates) if (fresh(u.date)) add(`updates/${u.id}/`, day(u.date));
   for (const a of news) if (fresh(a.date) && !isAnalysis(a)) add(`news/${a.id}/`, day(a.date));
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.join("")}</urlset>\n`;

@@ -280,5 +280,11 @@ hurting users or breaking Google's policies.
   with impressions in 90 days, written by gsc.js) are archived LAST. watch.js: a notice under an earlier year's
   advertisement ("Advt 01/2025" in Dec 2026) with no last date and no post count is a later stage (`prevYearOnly`);
   one such KVS listing retired. The real fix is a paid Cloudflare plan + `"maxFiles": 100000` (owner's cost decision).
+- **25 Dec (owner: "traffic, anything, fully automated"):** sitemaps now list only job pages worth Google's small crawl
+  (`sitemapWorthy()` in build.js: 5+ posts — config `minSitemapPosts` —, a major recruiter (`MAJOR_RECRUITER`), or a page in
+  `SEARCH_PAGES`): 1,545 instead of 3,931; small listings stay live, linked and pinged to Google for Jobs. New evergreen tool
+  pages: resize image to 10/30/40/150/300/500 KB, passport-size photo maker, CGPA-to-percentage calculator (tools.js).
+  Telegram posting has been dead since mid-October: the TELEGRAM_BOT_TOKEN secret is 10 characters (a bot token is ~46),
+  every call answers 404 — owner must replace it (data/telegram.json shows the check).
 - Ideas with the biggest upside: faster coverage of big notifications (SSC, RRB, IBPS, state PSCs), results/admit-card
   pages that rank, Hindi coverage once English pages are indexed, app retention through relevant alerts.
