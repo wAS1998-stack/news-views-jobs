@@ -36,11 +36,29 @@ function collectUrls() {
   const hubs = ["/", "/tools/", "/salary/", "/quiz/", "/tools/photo-resizer/", "/tools/income-tax-calculator/", "/tools/age-calculator/", "/tools/7th-pay-commission-salary-calculator/", "/tools/8th-pay-commission-salary-calculator/", "/updates/", "/updates/result/", "/updates/admit-card/", "/updates/answer-key/", "/latest/", "/closing-soon/", "/guides/",
     "/qualification/10th-pass/", "/qualification/12th-pass/", "/qualification/graduate/",
     "/qualification/engineering-diploma/", "/qualification/post-graduate/"].map((p) => SITE + p);
-  return [...new Set([...hubs, ...urls])].slice(0, 10000);
+  return [...new Set([...hubs, ...urls])].slice(0, 9000);
+}
+
+/* Pages other than jobs and updates (tools, holiday calendars, state and organisation pages): each is sent when it first
+   appears in the sitemap and again when its date moved and the last submission is a week old. data/indexnow-sent.json
+   remembers { path: day it was sent }. */
+const SENT = path.join(ROOT, "data", "indexnow-sent.json");
+function evergreen(xml, sent, today) {
+  const due = [];
+  for (const [, u, mod] of String(xml).matchAll(/<url><loc>([^<]+)<\/loc>(?:<lastmod>(\d{4}-\d{2}-\d{2})[^<]*<\/lastmod>)?/g)) {
+    const p = u.replace(/^https?:\/\/[^/]+/, "");
+    if (/^\/(hi\/)?(jobs|updates|news|quiz)\/[^/]+\/$/.test(p) && !/^\/updates\/(result|admit-card|answer-key)\/$/.test(p)) continue;
+    const last = sent[p];
+    if (!last || (mod && mod > last && Date.parse(today) - Date.parse(last) >= 7 * 86400000)) due.push(p);
+  }
+  return due;
 }
 
 async function main() {
-  const urlList = collectUrls();
+  const read = (f) => { try { return fs.readFileSync(f, "utf8"); } catch { return ""; } };
+  const sent = (() => { try { return JSON.parse(read(SENT)); } catch { return {}; } })(), today = new Date(Date.now() + 5.5 * 3600000).toISOString().slice(0, 10);
+  const due = process.argv.some((a) => /^https?:/.test(a)) ? [] : evergreen(read(path.join(ROOT, "dist", "sitemap.xml")), sent, today).slice(0, 900);
+  const urlList = [...new Set([...collectUrls(), ...due.map((p) => SITE + p)])];
   if (!urlList.length) { console.log("IndexNow: no URLs to submit."); return; }
   const body = { host: HOST, key: KEY, keyLocation: `${SITE}/${KEY}.txt`, urlList };
   try {
@@ -51,7 +69,8 @@ async function main() {
     });
     // 200 or 202 = accepted
     if (res.status === 200 || res.status === 202) {
-      console.log(`IndexNow: submitted ${urlList.length} URL(s) — accepted (${res.status}).`);
+      console.log(`IndexNow: submitted ${urlList.length} URL(s), ${due.length} of them new or changed pages — accepted (${res.status}).`);
+      if (due.length) { for (const p of due) sent[p] = today; fs.writeFileSync(SENT, "{\n" + Object.keys(sent).sort().map((k) => `${JSON.stringify(k)}: "${sent[k]}"`).join(",\n") + "\n}\n"); }
     } else {
       console.log(`IndexNow: response ${res.status} (non-fatal).`);
     }
@@ -59,4 +78,5 @@ async function main() {
     console.log("IndexNow error (non-fatal): " + e.message);
   }
 }
-main();
+if (require.main === module) main();
+module.exports = { evergreen };

@@ -969,3 +969,60 @@ h1, h2, h3, .lede { overflow-wrap: break-word; }
 .link-grid a:hover { text-decoration: underline; }
 @media (max-width: 560px) { .link-grid { grid-template-columns: 1fr 1fr; gap: 0 16px; } .link-grid a { font-size: .93rem; } }
 .hu-head .backlink { white-space: nowrap; }
+
+/* Holiday calendars (holiday-pages.js) */
+.hol { width: 100%; border-collapse: collapse; font-size: .96rem; }
+.hol th, .hol td { padding: 9px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; line-height: 1.45; }
+.hol th { font-size: .8rem; color: var(--muted); font-weight: 600; background: var(--paper); }
+.hol tbody tr:last-child td { border-bottom: 0; }
+.hol td:first-child { white-space: nowrap; font-weight: 700; }
+.hol td small { color: var(--muted); font-weight: 500; }
+.hol td:first-child small { display: block; }
+.hol tr.off td { color: var(--muted); }
+.hol .tag, .hol-cols .tag { display: inline-block; padding: 0 7px; border: 1px solid var(--line); border-radius: 999px; font-size: .74rem; line-height: 1.55; background: var(--paper); }
+.hol-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin: 0 0 18px; }
+.hol-facts div { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; }
+.hol-facts dt { font-size: .8rem; color: var(--muted); }
+.hol-facts dd { margin: 2px 0 0; font-family: "Bricolage Grotesque", system-ui, sans-serif; font-weight: 700; font-size: 1.25rem; line-height: 1.2; }
+.hol-facts small { display: block; margin-top: 3px; font: 500 .8rem/1.35 "Public Sans", system-ui, sans-serif; color: var(--muted); }
+.cal-year { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 16px 22px; margin: 12px 0 6px; }
+.cal-m p { margin: 0 0 4px; font-size: .92rem; font-weight: 700; }
+.cal-d { display: grid; grid-template-columns: repeat(7, 1fr); gap: 2px; text-align: center; font-size: .78rem; line-height: 1.85; }
+.cal-d b { font-size: .7rem; font-weight: 600; color: var(--muted); }
+.cal-d i { font-style: normal; border-radius: 6px; }
+.cal-d .s { color: #B3261E; }
+.cal-d .h, .key.h { background: #C2560F; color: #fff; font-weight: 700; }
+.cal-d .r, .key.r { box-shadow: inset 0 0 0 1.5px #C2560F; }
+.key { display: inline-block; width: 13px; height: 13px; border-radius: 4px; vertical-align: -2px; }
+.key.s { background: #F3D9D6; }
+.cal-big { display: block; max-width: 440px; }
+.cal-big .cal-m p { display: none; }
+.cal-big .cal-d { font-size: 1rem; line-height: 2.5; gap: 4px; }
+.cal-big .cal-d .s { background: #F3D9D6; }
+.hol-cols { list-style: none; padding: 0; margin: 10px 0 14px; columns: 260px 2; column-gap: 28px; }
+.article .hol-cols { padding: 0; font-size: .95rem; line-height: 1.5; }
+.hol-cols li { padding: 5px 0; break-inside: avoid; }
+.hol-cols b { display: inline-block; min-width: 58px; }
+.hol-chips { padding-bottom: 14px; margin: 12px 0 4px; }
+.chip.on { background: var(--ink); color: #fff; border-color: var(--ink); }
+.tool h2.tool-h { margin: 0 0 12px; font-size: 1.15rem; }
+.hol-plan select { max-width: 100%; }
+.hol-plan h3 { margin-top: 20px !important; }
+.hol.lv td:first-child { white-space: normal; min-width: 104px; }
+.hol.lv td:nth-child(2) b { white-space: nowrap; }
+.hol-page p.tool-note { font-size: .86rem; line-height: 1.55; }
+.hol-pic { margin: 26px 0; }
+.hol-pic img { width: 100%; max-width: 460px; height: auto; border: 1px solid var(--line); border-radius: 12px; display: block; }
+.hol-pic figcaption { font-size: .85rem; color: var(--muted); margin-top: 6px; }
+.hol-jobs { font-weight: 600; }
+@media (max-width: 560px) {
+  .hol th, .hol td { padding: 8px 9px; } .hol { font-size: .92rem; } .hol-facts { grid-template-columns: 1fr 1fr; }
+  /* date | holiday, then "Banks closed: …" and "Offices closed: …" below it */
+  .hol.stack thead { display: none; }
+  .hol.stack tr { display: grid; grid-template-columns: 66px 1fr; padding: 8px 0; border-bottom: 1px solid var(--line); }
+  .hol.stack tr:last-child { border-bottom: 0; }
+  .hol.stack td { border: 0; padding: 1px 9px; }
+  .hol.stack td:nth-child(n+3) { grid-column: 2; font-size: .88rem; }
+  .hol.stack td:first-child { grid-row: 1 / span 3; }
+  .hol.stack td[data-l]::before { content: attr(data-l) ": "; color: var(--muted); }
+}

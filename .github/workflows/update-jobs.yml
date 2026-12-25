@@ -229,6 +229,7 @@ jobs:
           touch data/pushed.json; [ -s data/pushed.json ] || echo "{}" > data/pushed.json
           git add data/posted.json data/pushed.json data/last-run.json
           git add data/indexing-state.json 2>/dev/null || true   # what the Indexing API was sent (and URLs kept after a 429)
+          git add data/indexnow-sent.json 2>/dev/null || true    # pages IndexNow was told about
           if git diff --cached --quiet; then echo "Nothing to save."; exit 0; fi
           git commit -q -m "Auto: telegram posted-history [CF-Pages-Skip]"
           for i in 1 2 3; do

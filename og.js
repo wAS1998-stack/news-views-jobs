@@ -3,7 +3,7 @@
  * og.js — 1200x630 share images for job and result pages, so links on Telegram, WhatsApp and X show the
  * recruitment at a glance (title, posts, last date) instead of a generic logo, and pages qualify for large
  * previews. Called by build.js only inside the Cloudflare Pages build (CF_PAGES=1) or with OG=1 — never in the
- * GitHub Actions runs. Usage: node og.js <manifest.json> <distDir>; manifest = [{ file, kicker, title, facts[] }].
+ * GitHub Actions runs. Usage: node og.js <manifest.json> <distDir>; manifest = [{ file, kicker, title, facts[] }] or [{ file, svg }].
  * Never throws: on any problem it renders what it can and build.js falls back to /og.png for the rest.
  */
 const fs = require("fs");
@@ -71,7 +71,8 @@ function svg(item) {
     try {
       const out = path.join(dist, it.file);
       fs.mkdirSync(path.dirname(out), { recursive: true });
-      const png = new Resvg(svg(it), { fitTo: { mode: "width", value: W }, font: { fontBuffers, defaultFontFamily: "Inter", loadSystemFonts: false } }).render().asPng();
+      // an item may bring its own drawing (the holiday calendars): that keeps its own size
+      const png = new Resvg(it.svg || svg(it), { ...(it.svg ? {} : { fitTo: { mode: "width", value: W } }), font: { fontBuffers, defaultFontFamily: "Inter", loadSystemFonts: false } }).render().asPng();
       fs.writeFileSync(out, png); ok++;
     } catch (e) { fail++; if (fail <= 3) console.log("og: failed " + it.file + " — " + e.message); }
   }
