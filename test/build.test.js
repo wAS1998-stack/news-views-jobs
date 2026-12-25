@@ -160,3 +160,30 @@ test("a walk-in is shown with its day, never with a 'last date to apply'", () =>
   assert.match(h, /Walk-in date/); assert.doesNotMatch(h, /Last date to apply|invited online applications/);
   assert.match(B.seoTitle(j), /Walk-in 26 Dec/);
 });
+
+test("job search engine feeds: open vacancies in India only, valid XML, the facts of the page", () => {
+  const day = (n) => new Date(Date.now() + n * 86400000).toISOString().slice(0, 10);
+  const j = { id: "a-1", title: "Zilla Parishad Akola Recruitment 2026", post_name: "Staff Nurse & ANM", organization: "Zilla Parishad, Akola", location: "Akola, Maharashtra", qualification: "GNM ]]> or B.Sc.", salary: "₹20,000 a month", total_vacancies: 12, published: day(-1), application_end: day(9), apply_link: "https://akola.nic.in/apply", official_website: "https://akola.nic.in/", summary: "Contract posts\u0007 under the NHM." };
+  const f = B.jobFeeds([j, { ...j, id: "closed", application_end: day(-2) }, { ...j, id: "cancelled", notice_status: "cancelled" }, { ...j, id: "abroad", location: "Kathmandu, Nepal" }]);
+  assert.strictEqual(f.count, 1);
+  for (const x of [f.general, f.jooble]) {
+    assert.match(x, /^<\?xml version="1\.0" encoding="UTF-8"\?>/); assert.match(x, /https:\/\/news-views\.in\/jobs\/a-1\//); assert.match(x, /<!\[CDATA\[Staff Nurse & ANM\]\]>/);
+    assert.doesNotMatch(x, /[\u0000-\u0008]|undefined|NaN|\[object/);
+    const bare = x.replace(/<!\[CDATA\[[\s\S]*?\]\]>/g, ""); assert.doesNotMatch(bare, /&(?!amp;|lt;|gt;|quot;|#39;)|\]\]>/);
+    const stack = []; for (const [, end, name] of bare.replace(/<\?.*?\?>/, "").matchAll(/<(\/?)([a-z]+)[^>]*>/g)) { if (end) assert.strictEqual(stack.pop(), name); else stack.push(name); } assert.strictEqual(stack.length, 0);
+  }
+  assert.match(f.general, /<city><!\[CDATA\[Akola\]\]><\/city><state><!\[CDATA\[Maharashtra\]\]><\/state><country>IN<\/country>/); assert.match(f.general, /<jobtype>Contract<\/jobtype>/);
+  assert.match(f.jooble, new RegExp(`<expire>${day(9).split("-").reverse().join(".")}</expire>`));
+});
+
+test("towns of two states: the state the notice names, not the one the town is better known for", () => {
+  const st = (o) => B.statesOf({ title: "X Recruitment 2026", published: "2026-12-01", ...o }).map((s) => s.slug).join(), at = (o) => { const a = B.jobLocationLd({ title: "X", published: "2026-12-01", ...o }).address; return [a.addressLocality, a.addressRegion].filter(Boolean).join(", "); };
+  const hp = { organization: "All India Institute of Medical Sciences, Bilaspur", location: "Kothipura, Bilaspur, Himachal Pradesh" };
+  assert.strictEqual(st(hp), "himachal-pradesh"); assert.strictEqual(at(hp), "Bilaspur, Himachal Pradesh");
+  assert.strictEqual(st({ organization: "AIIMS Bilaspur", location: "Bilaspur" }), "himachal-pradesh");
+  const cg = { organization: "Guru Ghasidas Vishwavidyalaya", location: "Koni, Bilaspur, Chhattisgarh" };
+  assert.strictEqual(st(cg), "chhattisgarh"); assert.strictEqual(at(cg), "Bilaspur, Chhattisgarh");
+  assert.strictEqual(st({ organization: "District Court", location: "Aurangabad, Bihar" }), "bihar");
+  assert.strictEqual(st({ organization: "Krishi Upaj Mandi Samiti Sakti", location: "Krishi Upaj Mandi Samiti Sakti, Chhattisgarh" }), "chhattisgarh");
+  assert.strictEqual(st({ organization: "IIT Mandi", location: "Mandi" }), "himachal-pradesh");
+});

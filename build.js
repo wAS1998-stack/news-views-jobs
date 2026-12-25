@@ -396,7 +396,7 @@ function inferState(job) {
   if (byName.length > 1) return [];
   // A district names its state ("Zilla Panchayat, Dharwad"), except for central bodies located there (AIIMS, IITs…).
   if (!CENTRAL_BODY.test(text)) { const d = DISTRICTS.districtState(text); if (d) return STATES.filter((s) => s.slug === d); }
-  const byCity = STATES.filter((s) => s.slug !== "all-india" && s.kw.slice(1).some((k) => new RegExp(`\\b${k}\\b`).test(low)));
+  const byCity = statesNamed(low, low, (s) => s.kw.slice(1));
   return byCity.length === 1 ? byCity : [];
 }
 const STATES_MEMO = new WeakMap();
@@ -412,13 +412,20 @@ function hasKw(text, k) {
   if (!re) { re = new RegExp(`(^|[^a-z])${k}([^a-z]|$)`); KW_RE.set(k, re); }
   return re.test(text);
 }
+// Towns two states have, and a word that is also a market: [keyword, whose it is, what says it is not that state, whose it is then]
+const SHARED_TOWNS = [["bilaspur", "chhattisgarh", /himachal|\bh\.? ?p\b|\baiims\b/, "himachal-pradesh"], ["aurangabad", "maharashtra", /\bbihar\b/, "bihar"], ["udaipur", "rajasthan", /\btripura\b/, "tripura"], ["mandi", "himachal-pradesh", /\b(krishi|upaj|samit[iy]|parishad|board)\b/, ""]];
+/** The states whose keywords a text holds. `all` = everything known about the job, to tell two towns of one name apart. */
+function statesNamed(text, all, kws = (s) => s.kw) {
+  const other = SHARED_TOWNS.filter(([town, , not]) => hasKw(text, town) && not.test(all));
+  return STATES.filter((s) => s.slug !== "all-india" && (kws(s).some((k) => hasKw(text, k) && !other.some(([town, slug]) => town === k && slug === s.slug)) || other.some((x) => x[3] === s.slug)));
+}
 function statesOfUncached(job) {
   // Overseas roles must never fall into the Indian state buckets.
   if (isGulf(job)) return [];
   const loc = String(job.location || "").toLowerCase();
   // All-India jobs go under the central bucket (anyone can apply regardless of state).
   if (loc && STATES[0].kw.some((k) => hasKw(loc, k))) return [STATES[0]];
-  const matched = loc ? STATES.filter((s) => s.slug !== "all-india" && s.kw.some((k) => hasKw(loc, k))) : [];
+  const matched = loc ? statesNamed(loc, `${loc} ${job.organization || ""} ${job.title || ""}`.toLowerCase()) : [];
   if (matched.length) return matched;
   // Union territories without a page of their own stay in the central bucket (a Kochi employer hiring in Andaman is not a Kerala job).
   if (/andaman|nicobar|lakshadweep|puducherry|pondicherry|ladakh|chandigarh|dadra|daman|\bdiu\b/.test(loc)) return [STATES[0]];
@@ -2528,6 +2535,26 @@ function buildIndexQueue({ jobs, updates }) {
 }
 // RSS feed of the newest jobs AND results/admit cards. Google accepts RSS as a sitemap and re-reads feeds often;
 // the WebSub hub link lets notify-search.js announce each update the moment a deploy is live.
+/* The open vacancies for job search engines, which take them over by themselves once they know the address:
+   /feeds/jobs.xml in the general format most of them read, /feeds/jooble.xml in Jooble's own. Same facts as the JobPosting
+   on the page. Only jobs one can still apply for, in India, whose notice has been read. */
+function jobFeeds(jobs, max = Number(SITE.jobFeedMax || 3000)) {
+  const cd = (v) => `<![CDATA[${String(v ?? "").replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\ufffe\uffff]/g, " ").replace(/]]>/g, "]] >")}]]>`, tag = (k, v) => (v ? `<${k}>${cd(v)}</${k}>` : "");
+  const TYPE = { FULL_TIME: "Full-time", PART_TIME: "Part-time", CONTRACTOR: "Contract", TEMPORARY: "Temporary", INTERN: "Apprenticeship" };
+  const list = jobs.filter((j) => statusOf(j).live && !LIB.factless(j) && !isGulf(j) && j.organization && /^\d{4}-\d\d-\d\d/.test(String(j.published || "")) && ctaOf(j))
+    .sort((a, b) => String(b.published).localeCompare(String(a.published)) || String(a.id).localeCompare(String(b.id))).slice(0, max);
+  const general = [], jooble = [], dmy = (iso) => iso.slice(0, 10).split("-").reverse().join(".");
+  for (const j of list) {
+    const ld = jobLd(j), P = [].concat(ld.jobLocation).map((x) => x.address), a = P[0], url = `${SITE.url}/jobs/${j.id}/`;
+    if (a.addressCountry !== "IN") continue;
+    const one = P.length === 1, city = one ? a.addressLocality : "", state = P.every((x) => x.addressRegion === a.addressRegion) ? a.addressRegion : "";
+    const where = [city || (one ? "" : P.map((x) => x.addressLocality).filter(Boolean).slice(0, 5).join(", ")), state].filter(Boolean).join(", ") || "India", end = ld.validThrough.slice(0, 10);
+    general.push(`<job>${tag("title", ld.title)}<date>${new Date(Math.min(Date.parse(j.published.slice(0, 10) + "T09:00:00+05:30"), BUILT.getTime())).toUTCString()}</date><referencenumber>${esc(j.id)}</referencenumber><url>${url}</url>${tag("company", j.organization)}${tag("city", city)}${tag("state", state)}<country>IN</country>${tag("location", where)}${tag("description", ld.description)}${tag("salary", j.salary)}<jobtype>${TYPE[ld.employmentType]}</jobtype><category>Government</category>${tag("education", j.qualification)}<expirationdate>${end}</expirationdate></job>`);
+    jooble.push(`<job id="${esc(j.id)}"><link>${url}</link>${tag("name", ld.title)}${tag("region", where)}${tag("salary", j.salary)}${tag("description", ld.description)}${tag("company", j.organization)}<pubdate>${dmy(j.published)}</pubdate><updated>${dmy(String(j.updated || j.published))}</updated><expire>${dmy(end)}</expire><jobtype>${TYPE[ld.employmentType]}</jobtype></job>`);
+  }
+  const top = `<?xml version="1.0" encoding="UTF-8"?>\n`;
+  return { count: general.length, general: `${top}<source>\n<publisher>${esc(SITE.brand)}</publisher>\n<publisherurl>${SITE.url}/</publisherurl>\n<lastBuildDate>${BUILT.toUTCString()}</lastBuildDate>\n${general.join("\n")}\n</source>\n`, jooble: `${top}<jobs>\n${jooble.join("\n")}\n</jobs>\n` };
+}
 function buildFeed(jobs, updates = []) {
   const items = [
     ...jobs.filter((j) => !LIB.factless(j)).map((j) => ({ title: j.title, url: `${SITE.url}/jobs/${j.id}/`, date: j.published, desc: j.summary || j.post_name || j.title })),
@@ -2810,7 +2837,10 @@ ${SITE.brand} is not a government body, is not affiliated with any recruiting or
 
 **Email:** ${SITE.email}
 
-We usually respond within 2–3 working days. If you are reporting an error in a job listing, please include the link to the page and the correct detail so we can update it quickly.`)
+We usually respond within 2–3 working days. If you are reporting an error in a job listing, please include the link to the page and the correct detail so we can update it quickly.
+
+## For job search engines
+All open vacancies on this site are available as XML, updated several times a day and free to use with a link to our pages: [general format](/feeds/jobs.xml) and [Jooble format](/feeds/jooble.xml).`)
   });
   out["privacy-policy"] = pageShell({
     slug: "privacy-policy", title: "Privacy Policy", desc: `How ${SITE.brand} handles data, cookies and advertising.`,
@@ -3394,6 +3424,7 @@ function main() {
   ];
   write("all-urls.txt", [...new Set(allUrls)].join("\n") + "\n");
   write("feed.xml", buildFeed(jobs, updates));
+  { const f = jobFeeds(jobs); write("feeds/jobs.xml", f.general); write("feeds/jooble.xml", f.jooble); console.log(`Job search engines: ${f.count} open vacancies in /feeds/jobs.xml and /feeds/jooble.xml.`); }
   write("sitemap-latest.xml", buildLatestSitemap({ jobs, updates, news }));
   write("index-queue.txt", buildIndexQueue({ jobs, updates }));
   write("search.json", buildSearchIndex(jobs, updates));
@@ -3509,4 +3540,4 @@ function main() {
 
 // `node build.js` builds the site; tests require() the pure helpers without building anything.
 if (require.main === module) main();
-module.exports = {parseSalary, qualsOf, shortTitle, jobLd, localityOf, ctaOf, statusOf, statesOf, orderRedirects, isDynamicRedirect, fitToBudget, hasHiPage, seoTitle, placeOf, faqsBase, prepTipList, faqsFor, eligibilityProse, salaryProse, payLevelOf, ageCutoff, employmentTypeOf, jobLocationLd, isWalkin, buildJob };
+module.exports = {parseSalary, qualsOf, shortTitle, jobLd, localityOf, ctaOf, statusOf, statesOf, orderRedirects, isDynamicRedirect, fitToBudget, hasHiPage, seoTitle, placeOf, faqsBase, prepTipList, faqsFor, eligibilityProse, salaryProse, payLevelOf, ageCutoff, employmentTypeOf, jobLocationLd, isWalkin, buildJob, jobFeeds };

@@ -74,7 +74,9 @@ function placesIn(text, slugs = [], max = 5) {
   let hits = [];
   for (const m of low.matchAll(RE)) {
     const form = m[1], sh = SHARED[form];
-    if (sh) { const s = known.find((k) => sh[k]) || Object.keys(sh).find((k) => low.includes(REGION[k].toLowerCase())); if (s) hits.push({ name: sh[s], slug: s, major: true }); continue; }
+    if (sh) {                                                      // the state the text names, else the only one of the job's states that has the town
+      const named = Object.keys(sh).filter((k) => low.includes(REGION[k].toLowerCase())), mine = known.filter((k) => sh[k]), s = named.length === 1 ? named[0] : mine.length === 1 ? mine[0] : "";
+      if (s) hits.push({ name: sh[s], slug: s, major: true }); continue; }
     hits.push(FIND.get(form));
   }
   if (known.length) hits = hits.filter((h) => known.includes(h.slug) || !(h.slug in REGION) || UT.has(h.slug));
