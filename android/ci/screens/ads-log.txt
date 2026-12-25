@@ -1,565 +1,554 @@
 --------- beginning of main
-12-24 12:33:40.239  4842  4842 I NVAds   : banner request
-12-24 12:33:55.887  4842  4842 I NVAds   : native (jobs): 0 Internal error. | {
-12-24 12:33:55.887  4842  4842 I NVAds   :   "Code": 0,
-12-24 12:33:55.887  4842  4842 I NVAds   :   "Message": "Internal error.",
-12-24 12:33:55.887  4842  4842 I NVAds   :   "Domain": "com.google.android.gms.ads",
-12-24 12:33:55.887  4842  4842 I NVAds   :   "Cause": "null",
-12-24 12:33:55.887  4842  4842 I NVAds   :   "Response Info": {
-12-24 12:33:55.887  4842  4842 I NVAds   :     "Response ID": "KBEta8u3HrDf998Pg-aE2Q4",
-12-24 12:33:55.887  4842  4842 I NVAds   :     "Mediation Adapter Class Name": "",
-12-24 12:33:55.887  4842  4842 I NVAds   :     "Adapter Responses": [
-12-24 12:33:55.887  4842  4842 I NVAds   :       {
-12-24 12:33:55.887  4842  4842 I NVAds   :         "Adapter": "com.google.ads.mediation.admob.AdMobAdapter",
-12-24 12:33:55.887  4842  4842 I NVAds   :         "Latency": 6835,
-12-24 12:33:55.887  4842  4842 I NVAds   :         "Ad Source Name": "Reservation campaign",
-12-24 12:33:55.887  4842  4842 I NVAds   :         "Ad Source ID": "7068401028668408324",
-12-24 12:33:55.887  4842  4842 I NVAds   :         "Ad Source Instance Name": "[DO NOT EDIT] Publisher Test Video App Install Ad",
-12-24 12:33:55.887  4842  4842 I NVAds   :         "Ad Source Instance ID": "5662540674297680",
-12-24 12:33:55.887  4842  4842 I NVAds   :         "Credentials": {
-12-24 12:33:55.887  4842  4842 I NVAds   :           "pubid": "ca-app-pub-3940256099942544\/1044960115\/cak=no_cache&cadc=ee&caqid=KBEta-KqHI-vodAPmd7DoQo",
-12-24 12:33:55.887  4842  4842 I NVAds   :           "campaign_type": "1",
-12-24 12:33:55.887  4842  4842 I NVAds   :           "campaign_id": "739275108"
-12-24 12:33:55.887  4842  4842 I NVAds   :         },
-12-24 12:33:55.887  4842  4842 I NVAds   :         "Ad Error": {
-12-24 12:33:55.887  4842  4842 I NVAds   :           "Code": 0,
-12-24 12:33:55.887  4842  4842 I NVAds   :           "Message": "Internal error.",
-12-24 12:33:55.887  4842  4842 I NVAds   :           "Domain": "com.google.android.gms.ads",
-12-24 12:33:55.887  4842  4842 I NVAds   :           "Cause": "null"
-12-24 12:33:55.887  4842  4842 I NVAds   :         }
-12-24 12:33:55.887  4842  4842 I NVAds   :       }
-12-24 12:33:55.887  4842  4842 I NVAds   :     ],
-12-24 12:33:55.887  4842  4842 I NVAds   :     "Response Extras": {
-12-24 12:33:55.887  4842  4842 I NVAds   :       "mediation_group_name": "Campaign",
-12-24 12:33:55.887  4842  4842 I NVAds   :       "ad_expiration_epoch_seconds": "1798119224",
-12-24 12:33:55.887  4842  4842 I NVAds   :       "app_promotion_type": "INSTALL"
-12-24 12:33:55.887  4842  4842 I NVAds   :     }
-12-24 12:33:55.887  4842  4842 I NVAds   :   }
-12-24 12:33:55.887  4842  4842 I NVAds   : }
-12-24 12:33:56.711  4842  4842 I NVAds   : native (updates): 0 Internal error. | {
-12-24 12:33:56.711  4842  4842 I NVAds   :   "Code": 0,
-12-24 12:33:56.711  4842  4842 I NVAds   :   "Message": "Internal error.",
-12-24 12:33:56.711  4842  4842 I NVAds   :   "Domain": "com.google.android.gms.ads",
-12-24 12:33:56.711  4842  4842 I NVAds   :   "Cause": "null",
-12-24 12:33:56.711  4842  4842 I NVAds   :   "Response Info": {
-12-24 12:33:56.711  4842  4842 I NVAds   :     "Response ID": "KBEta93yG5DG_9MP28PLmAU",
-12-24 12:33:56.711  4842  4842 I NVAds   :     "Mediation Adapter Class Name": "",
-12-24 12:33:56.711  4842  4842 I NVAds   :     "Adapter Responses": [
-12-24 12:33:56.711  4842  4842 I NVAds   :       {
-12-24 12:33:56.711  4842  4842 I NVAds   :         "Adapter": "com.google.ads.mediation.admob.AdMobAdapter",
-12-24 12:33:56.711  4842  4842 I NVAds   :         "Latency": 5291,
-12-24 12:33:56.711  4842  4842 I NVAds   :         "Ad Source Name": "Reservation campaign",
-12-24 12:33:56.711  4842  4842 I NVAds   :         "Ad Source ID": "7068401028668408324",
-12-24 12:33:56.711  4842  4842 I NVAds   :         "Ad Source Instance Name": "[DO NOT EDIT] Publisher Test Video App Install Ad",
-12-24 12:33:56.711  4842  4842 I NVAds   :         "Ad Source Instance ID": "5662540674297680",
-12-24 12:33:56.711  4842  4842 I NVAds   :         "Credentials": {
-12-24 12:33:56.711  4842  4842 I NVAds   :           "pubid": "ca-app-pub-3940256099942544\/1044960115\/cak=no_cache&cadc=ee&caqid=KBEta8bWGd3nodAP2KnI0Qs",
-12-24 12:33:56.711  4842  4842 I NVAds   :           "campaign_type": "1",
-12-24 12:33:56.711  4842  4842 I NVAds   :           "campaign_id": "739275108"
-12-24 12:33:56.711  4842  4842 I NVAds   :         },
-12-24 12:33:56.711  4842  4842 I NVAds   :         "Ad Error": {
-12-24 12:33:56.711  4842  4842 I NVAds   :           "Code": 0,
-12-24 12:33:56.711  4842  4842 I NVAds   :           "Message": "Internal error.",
-12-24 12:33:56.711  4842  4842 I NVAds   :           "Domain": "com.google.android.gms.ads",
-12-24 12:33:56.711  4842  4842 I NVAds   :           "Cause": "null"
-12-24 12:33:56.711  4842  4842 I NVAds   :         }
-12-24 12:33:56.711  4842  4842 I NVAds   :       }
-12-24 12:33:56.711  4842  4842 I NVAds   :     ],
-12-24 12:33:56.711  4842  4842 I NVAds   :     "Response Extras": {
-12-24 12:33:56.711  4842  4842 I NVAds   :       "mediation_group_name": "Campaign",
-12-24 12:33:56.711  4842  4842 I NVAds   :       "ad_expiration_epoch_seconds": "1798119224",
-12-24 12:33:56.711  4842  4842 I NVAds   :       "app_promotion_type": "INSTALL"
-12-24 12:33:56.711  4842  4842 I NVAds   :     }
-12-24 12:33:56.711  4842  4842 I NVAds   :   }
-12-24 12:33:56.711  4842  4842 I NVAds   : }
-12-24 12:33:59.246  4842  4842 I NVAds   : interstitial loaded
-12-24 12:33:59.420  4842  4842 I NVAds   : banner loaded
-12-24 12:33:59.675  4842  4842 I NVAds   : app-open loaded
-12-24 12:33:59.698  4842  4842 I NVAds   : native (detail-a): 0 Internal error. | {
-12-24 12:33:59.698  4842  4842 I NVAds   :   "Code": 0,
-12-24 12:33:59.698  4842  4842 I NVAds   :   "Message": "Internal error.",
-12-24 12:33:59.698  4842  4842 I NVAds   :   "Domain": "com.google.android.gms.ads",
-12-24 12:33:59.698  4842  4842 I NVAds   :   "Cause": "null",
-12-24 12:33:59.698  4842  4842 I NVAds   :   "Response Info": {
-12-24 12:33:59.698  4842  4842 I NVAds   :     "Response ID": "KBEta-riJ6mb4_UP5LOimQY",
-12-24 12:33:59.698  4842  4842 I NVAds   :     "Mediation Adapter Class Name": "",
-12-24 12:33:59.698  4842  4842 I NVAds   :     "Adapter Responses": [
-12-24 12:33:59.698  4842  4842 I NVAds   :       {
-12-24 12:33:59.698  4842  4842 I NVAds   :         "Adapter": "com.google.ads.mediation.admob.AdMobAdapter",
-12-24 12:33:59.698  4842  4842 I NVAds   :         "Latency": 7078,
-12-24 12:33:59.698  4842  4842 I NVAds   :         "Ad Source Name": "Reservation campaign",
-12-24 12:33:59.698  4842  4842 I NVAds   :         "Ad Source ID": "7068401028668408324",
-12-24 12:33:59.698  4842  4842 I NVAds   :         "Ad Source Instance Name": "[DO NOT EDIT] Publisher Test Video App Install Ad",
-12-24 12:33:59.698  4842  4842 I NVAds   :         "Ad Source Instance ID": "5662540674297680",
-12-24 12:33:59.698  4842  4842 I NVAds   :         "Credentials": {
-12-24 12:33:59.698  4842  4842 I NVAds   :           "pubid": "ca-app-pub-3940256099942544\/1044960115\/cak=no_cache&cadc=ee&caqid=KBEta_HpJaPX6tkPmvyOIQ",
-12-24 12:33:59.698  4842  4842 I NVAds   :           "campaign_type": "1",
-12-24 12:33:59.698  4842  4842 I NVAds   :           "campaign_id": "739275108"
-12-24 12:33:59.698  4842  4842 I NVAds   :         },
-12-24 12:33:59.698  4842  4842 I NVAds   :         "Ad Error": {
-12-24 12:33:59.698  4842  4842 I NVAds   :           "Code": 0,
-12-24 12:33:59.698  4842  4842 I NVAds   :           "Message": "Internal error.",
-12-24 12:33:59.698  4842  4842 I NVAds   :           "Domain": "com.google.android.gms.ads",
-12-24 12:33:59.698  4842  4842 I NVAds   :           "Cause": "null"
-12-24 12:33:59.698  4842  4842 I NVAds   :         }
-12-24 12:33:59.698  4842  4842 I NVAds   :       }
-12-24 12:33:59.698  4842  4842 I NVAds   :     ],
-12-24 12:33:59.698  4842  4842 I NVAds   :     "Response Extras": {
-12-24 12:33:59.698  4842  4842 I NVAds   :       "mediation_group_name": "Campaign",
-12-24 12:33:59.698  4842  4842 I NVAds   :       "ad_expiration_epoch_seconds": "1798119224",
-12-24 12:33:59.698  4842  4842 I NVAds   :       "app_promotion_type": "INSTALL"
-12-24 12:33:59.698  4842  4842 I NVAds   :     }
-12-24 12:33:59.698  4842  4842 I NVAds   :   }
-12-24 12:33:59.698  4842  4842 I NVAds   : }
-12-24 12:34:00.459  4842  4842 I NVAds   : rewarded loaded
-12-24 12:34:04.298  4842  4842 I NVAds   : adapter com.google.android.gms.ads.MobileAds: READY 4863 ms
-12-24 12:34:04.298  4842  4842 I NVAds   : adapter com.google.ads.mediation.vungle.VungleMediationAdapter: NOT_READY 0 ms
-12-24 12:34:04.299  4842  4842 I NVAds   : adapter com.google.ads.mediation.applovin.AppLovinMediationAdapter: NOT_READY 21 ms
-12-24 12:34:04.299  4842  4842 I NVAds   : adapter com.google.ads.mediation.adcolony.AdColonyMediationAdapter: NOT_READY 1 ms
-12-24 12:34:17.389  4842  4842 I NVAds   : native (jobs): 0 Internal error. | {
-12-24 12:34:17.389  4842  4842 I NVAds   :   "Code": 0,
-12-24 12:34:17.389  4842  4842 I NVAds   :   "Message": "Internal error.",
-12-24 12:34:17.389  4842  4842 I NVAds   :   "Domain": "com.google.android.gms.ads",
-12-24 12:34:17.389  4842  4842 I NVAds   :   "Cause": "null",
-12-24 12:34:17.389  4842  4842 I NVAds   :   "Response Info": {
-12-24 12:34:17.389  4842  4842 I NVAds   :     "Response ID": "QxEta8GaNpGm998PgfGC8AE",
-12-24 12:34:17.389  4842  4842 I NVAds   :     "Mediation Adapter Class Name": "",
-12-24 12:34:17.389  4842  4842 I NVAds   :     "Adapter Responses": [
-12-24 12:34:17.389  4842  4842 I NVAds   :       {
-12-24 12:34:17.389  4842  4842 I NVAds   :         "Adapter": "com.google.ads.mediation.admob.AdMobAdapter",
-12-24 12:34:17.389  4842  4842 I NVAds   :         "Latency": 783,
-12-24 12:34:17.389  4842  4842 I NVAds   :         "Ad Source Name": "Reservation campaign",
-12-24 12:34:17.389  4842  4842 I NVAds   :         "Ad Source ID": "7068401028668408324",
-12-24 12:34:17.389  4842  4842 I NVAds   :         "Ad Source Instance Name": "[DO NOT EDIT] Publisher Test Video App Install Ad",
-12-24 12:34:17.389  4842  4842 I NVAds   :         "Ad Source Instance ID": "5662540674297680",
-12-24 12:34:17.389  4842  4842 I NVAds   :         "Credentials": {
-12-24 12:34:17.389  4842  4842 I NVAds   :           "pubid": "ca-app-pub-3940256099942544\/1044960115\/cak=no_cache&cadc=ee&caqid=QxEta4-PNLLY6tkPl6vw0Qs",
-12-24 12:34:17.389  4842  4842 I NVAds   :           "campaign_type": "1",
-12-24 12:34:17.389  4842  4842 I NVAds   :           "campaign_id": "739275108"
-12-24 12:34:17.389  4842  4842 I NVAds   :         },
-12-24 12:34:17.389  4842  4842 I NVAds   :         "Ad Error": {
-12-24 12:34:17.389  4842  4842 I NVAds   :           "Code": 0,
-12-24 12:34:17.389  4842  4842 I NVAds   :           "Message": "Internal error.",
-12-24 12:34:17.389  4842  4842 I NVAds   :           "Domain": "com.google.android.gms.ads",
-12-24 12:34:17.389  4842  4842 I NVAds   :           "Cause": "null"
-12-24 12:34:17.389  4842  4842 I NVAds   :         }
-12-24 12:34:17.389  4842  4842 I NVAds   :       }
-12-24 12:34:17.389  4842  4842 I NVAds   :     ],
-12-24 12:34:17.389  4842  4842 I NVAds   :     "Response Extras": {
-12-24 12:34:17.389  4842  4842 I NVAds   :       "mediation_group_name": "Campaign",
-12-24 12:34:17.389  4842  4842 I NVAds   :       "ad_expiration_epoch_seconds": "1798119251",
-12-24 12:34:17.389  4842  4842 I NVAds   :       "app_promotion_type": "INSTALL"
-12-24 12:34:17.389  4842  4842 I NVAds   :     }
-12-24 12:34:17.389  4842  4842 I NVAds   :   }
-12-24 12:34:17.389  4842  4842 I NVAds   : }
-12-24 12:34:19.524  4842  4842 I NVAds   : inline request 300x249.90475.dp
-12-24 12:34:23.355  4842  4842 I NVAds   : native (updates): 0 Internal error. | {
-12-24 12:34:23.355  4842  4842 I NVAds   :   "Code": 0,
-12-24 12:34:23.355  4842  4842 I NVAds   :   "Message": "Internal error.",
-12-24 12:34:23.355  4842  4842 I NVAds   :   "Domain": "com.google.android.gms.ads",
-12-24 12:34:23.355  4842  4842 I NVAds   :   "Cause": "null",
-12-24 12:34:23.355  4842  4842 I NVAds   :   "Response Info": {
-12-24 12:34:23.355  4842  4842 I NVAds   :     "Response ID": "SBEta6eqLaf4998PnteqqAU",
-12-24 12:34:23.355  4842  4842 I NVAds   :     "Mediation Adapter Class Name": "",
-12-24 12:34:23.355  4842  4842 I NVAds   :     "Adapter Responses": [
-12-24 12:34:23.355  4842  4842 I NVAds   :       {
-12-24 12:34:23.355  4842  4842 I NVAds   :         "Adapter": "com.google.ads.mediation.admob.AdMobAdapter",
-12-24 12:34:23.355  4842  4842 I NVAds   :         "Latency": 3707,
-12-24 12:34:23.355  4842  4842 I NVAds   :         "Ad Source Name": "Reservation campaign",
-12-24 12:34:23.355  4842  4842 I NVAds   :         "Ad Source ID": "7068401028668408324",
-12-24 12:34:23.355  4842  4842 I NVAds   :         "Ad Source Instance Name": "[DO NOT EDIT] Publisher Test Video App Install Ad",
-12-24 12:34:23.355  4842  4842 I NVAds   :         "Ad Source Instance ID": "5662540674297680",
-12-24 12:34:23.355  4842  4842 I NVAds   :         "Credentials": {
-12-24 12:34:23.355  4842  4842 I NVAds   :           "pubid": "ca-app-pub-3940256099942544\/1044960115\/cak=no_cache&cadc=ee&caqid=SBEta_C-LPi0odAPo57ZmQ4",
-12-24 12:34:23.355  4842  4842 I NVAds   :           "campaign_type": "1",
-12-24 12:34:23.355  4842  4842 I NVAds   :           "campaign_id": "739275108"
-12-24 12:34:23.355  4842  4842 I NVAds   :         },
-12-24 12:34:23.355  4842  4842 I NVAds   :         "Ad Error": {
-12-24 12:34:23.355  4842  4842 I NVAds   :           "Code": 0,
-12-24 12:34:23.355  4842  4842 I NVAds   :           "Message": "Internal error.",
-12-24 12:34:23.355  4842  4842 I NVAds   :           "Domain": "com.google.android.gms.ads",
-12-24 12:34:23.355  4842  4842 I NVAds   :           "Cause": "null"
-12-24 12:34:23.355  4842  4842 I NVAds   :         }
-12-24 12:34:23.355  4842  4842 I NVAds   :       }
-12-24 12:34:23.355  4842  4842 I NVAds   :     ],
-12-24 12:34:23.355  4842  4842 I NVAds   :     "Response Extras": {
-12-24 12:34:23.355  4842  4842 I NVAds   :       "mediation_group_name": "Campaign",
-12-24 12:34:23.355  4842  4842 I NVAds   :       "ad_expiration_epoch_seconds": "1798119256",
-12-24 12:34:23.355  4842  4842 I NVAds   :       "app_promotion_type": "INSTALL"
-12-24 12:34:23.355  4842  4842 I NVAds   :     }
-12-24 12:34:23.355  4842  4842 I NVAds   :   }
-12-24 12:34:23.355  4842  4842 I NVAds   : }
-12-24 12:34:23.971  4842  4842 I NVAds   : native (detail-a): 0 Internal error. | {
-12-24 12:34:23.971  4842  4842 I NVAds   :   "Code": 0,
-12-24 12:34:23.971  4842  4842 I NVAds   :   "Message": "Internal error.",
-12-24 12:34:23.971  4842  4842 I NVAds   :   "Domain": "com.google.android.gms.ads",
-12-24 12:34:23.971  4842  4842 I NVAds   :   "Cause": "null",
-12-24 12:34:23.971  4842  4842 I NVAds   :   "Response Info": {
-12-24 12:34:23.971  4842  4842 I NVAds   :     "Response ID": "SREta4WrH6KX4_UPnfO1qAE",
-12-24 12:34:23.971  4842  4842 I NVAds   :     "Mediation Adapter Class Name": "",
-12-24 12:34:23.971  4842  4842 I NVAds   :     "Adapter Responses": [
-12-24 12:34:23.971  4842  4842 I NVAds   :       {
-12-24 12:34:23.971  4842  4842 I NVAds   :         "Adapter": "com.google.ads.mediation.admob.AdMobAdapter",
-12-24 12:34:23.971  4842  4842 I NVAds   :         "Latency": 513,
-12-24 12:34:23.971  4842  4842 I NVAds   :         "Ad Source Name": "Reservation campaign",
-12-24 12:34:23.971  4842  4842 I NVAds   :         "Ad Source ID": "7068401028668408324",
-12-24 12:34:23.971  4842  4842 I NVAds   :         "Ad Source Instance Name": "[DO NOT EDIT] Publisher Test Video App Install Ad",
-12-24 12:34:23.971  4842  4842 I NVAds   :         "Ad Source Instance ID": "5662540674297680",
-12-24 12:34:23.971  4842  4842 I NVAds   :         "Credentials": {
-12-24 12:34:23.971  4842  4842 I NVAds   :           "pubid": "ca-app-pub-3940256099942544\/1044960115\/cak=no_cache&cadc=ee&caqid=SREta_KcHfrh6tkPlLPowAE",
-12-24 12:34:23.971  4842  4842 I NVAds   :           "campaign_type": "1",
-12-24 12:34:23.971  4842  4842 I NVAds   :           "campaign_id": "739275108"
-12-24 12:34:23.971  4842  4842 I NVAds   :         },
-12-24 12:34:23.971  4842  4842 I NVAds   :         "Ad Error": {
-12-24 12:34:23.971  4842  4842 I NVAds   :           "Code": 0,
-12-24 12:34:23.971  4842  4842 I NVAds   :           "Message": "Internal error.",
-12-24 12:34:23.971  4842  4842 I NVAds   :           "Domain": "com.google.android.gms.ads",
-12-24 12:34:23.971  4842  4842 I NVAds   :           "Cause": "null"
-12-24 12:34:23.971  4842  4842 I NVAds   :         }
-12-24 12:34:23.971  4842  4842 I NVAds   :       }
-12-24 12:34:23.971  4842  4842 I NVAds   :     ],
-12-24 12:34:23.971  4842  4842 I NVAds   :     "Response Extras": {
-12-24 12:34:23.971  4842  4842 I NVAds   :       "mediation_group_name": "Campaign",
-12-24 12:34:23.971  4842  4842 I NVAds   :       "ad_expiration_epoch_seconds": "1798119257",
-12-24 12:34:23.971  4842  4842 I NVAds   :       "app_promotion_type": "INSTALL"
-12-24 12:34:23.971  4842  4842 I NVAds   :     }
-12-24 12:34:23.971  4842  4842 I NVAds   :   }
-12-24 12:34:23.971  4842  4842 I NVAds   : }
-12-24 12:34:25.987  4842  4842 I NVAds   : inline loaded 300x249.90475.dp
-12-24 12:34:26.265  4842  4842 I NVAds   : native (detail-b): 0 Internal error. | {
-12-24 12:34:26.265  4842  4842 I NVAds   :   "Code": 0,
-12-24 12:34:26.265  4842  4842 I NVAds   :   "Message": "Internal error.",
-12-24 12:34:26.265  4842  4842 I NVAds   :   "Domain": "com.google.android.gms.ads",
-12-24 12:34:26.265  4842  4842 I NVAds   :   "Cause": "null",
-12-24 12:34:26.265  4842  4842 I NVAds   :   "Response Info": {
-12-24 12:34:26.265  4842  4842 I NVAds   :     "Response ID": "UBEta6auE4ud4_UPxsDQiAc",
-12-24 12:34:26.265  4842  4842 I NVAds   :     "Mediation Adapter Class Name": "",
-12-24 12:34:26.265  4842  4842 I NVAds   :     "Adapter Responses": [
-12-24 12:34:26.265  4842  4842 I NVAds   :       {
-12-24 12:34:26.265  4842  4842 I NVAds   :         "Adapter": "com.google.ads.mediation.admob.AdMobAdapter",
-12-24 12:34:26.265  4842  4842 I NVAds   :         "Latency": 283,
-12-24 12:34:26.265  4842  4842 I NVAds   :         "Ad Source Name": "Reservation campaign",
-12-24 12:34:26.265  4842  4842 I NVAds   :         "Ad Source ID": "7068401028668408324",
-12-24 12:34:26.265  4842  4842 I NVAds   :         "Ad Source Instance Name": "[DO NOT EDIT] Publisher Test Video App Install Ad",
-12-24 12:34:26.265  4842  4842 I NVAds   :         "Ad Source Instance ID": "5662540674297680",
-12-24 12:34:26.265  4842  4842 I NVAds   :         "Credentials": {
-12-24 12:34:26.265  4842  4842 I NVAds   :           "pubid": "ca-app-pub-3940256099942544\/1044960115\/cak=no_cache&cadc=ee&caqid=UBEta8i7EsGq6tkP4uq06Q8",
-12-24 12:34:26.265  4842  4842 I NVAds   :           "campaign_type": "1",
-12-24 12:34:26.265  4842  4842 I NVAds   :           "campaign_id": "739275108"
-12-24 12:34:26.265  4842  4842 I NVAds   :         },
-12-24 12:34:26.265  4842  4842 I NVAds   :         "Ad Error": {
-12-24 12:34:26.265  4842  4842 I NVAds   :           "Code": 0,
-12-24 12:34:26.265  4842  4842 I NVAds   :           "Message": "Internal error.",
-12-24 12:34:26.265  4842  4842 I NVAds   :           "Domain": "com.google.android.gms.ads",
-12-24 12:34:26.265  4842  4842 I NVAds   :           "Cause": "null"
-12-24 12:34:26.265  4842  4842 I NVAds   :         }
-12-24 12:34:26.265  4842  4842 I NVAds   :       }
-12-24 12:34:26.265  4842  4842 I NVAds   :     ],
-12-24 12:34:26.265  4842  4842 I NVAds   :     "Response Extras": {
-12-24 12:34:26.265  4842  4842 I NVAds   :       "mediation_group_name": "Campaign",
-12-24 12:34:26.265  4842  4842 I NVAds   :       "ad_expiration_epoch_seconds": "1798119264",
-12-24 12:34:26.265  4842  4842 I NVAds   :       "app_promotion_type": "INSTALL"
-12-24 12:34:26.265  4842  4842 I NVAds   :     }
-12-24 12:34:26.265  4842  4842 I NVAds   :   }
-12-24 12:34:26.265  4842  4842 I NVAds   : }
-12-24 12:34:30.147  4842  4842 I NVAds   : inline request 300x249.90475.dp
-12-24 12:34:34.275  4842  4842 I NVAds   : inline loaded 300x249.90475.dp
-12-24 12:34:38.658  4842  4842 I NVAds   : inline request 300x249.90475.dp
-12-24 12:34:41.249  4842  4842 I NVAds   : inline loaded 300x249.90475.dp
-12-24 12:34:43.249  4842  4842 I NVAds   : native (detail-b): 0 Internal error. | {
-12-24 12:34:43.249  4842  4842 I NVAds   :   "Code": 0,
-12-24 12:34:43.249  4842  4842 I NVAds   :   "Message": "Internal error.",
-12-24 12:34:43.249  4842  4842 I NVAds   :   "Domain": "com.google.android.gms.ads",
-12-24 12:34:43.249  4842  4842 I NVAds   :   "Cause": "null",
-12-24 12:34:43.249  4842  4842 I NVAds   :   "Response Info": {
-12-24 12:34:43.249  4842  4842 I NVAds   :     "Response ID": "YhEta472JNXe998PlbLAsAY",
-12-24 12:34:43.249  4842  4842 I NVAds   :     "Mediation Adapter Class Name": "",
-12-24 12:34:43.249  4842  4842 I NVAds   :     "Adapter Responses": [
-12-24 12:34:43.249  4842  4842 I NVAds   :       {
-12-24 12:34:43.249  4842  4842 I NVAds   :         "Adapter": "com.google.ads.mediation.admob.AdMobAdapter",
-12-24 12:34:43.249  4842  4842 I NVAds   :         "Latency": 261,
-12-24 12:34:43.249  4842  4842 I NVAds   :         "Ad Source Name": "Reservation campaign",
-12-24 12:34:43.249  4842  4842 I NVAds   :         "Ad Source ID": "7068401028668408324",
-12-24 12:34:43.249  4842  4842 I NVAds   :         "Ad Source Instance Name": "[DO NOT EDIT] Publisher Test Video App Install Ad",
-12-24 12:34:43.249  4842  4842 I NVAds   :         "Ad Source Instance ID": "5662540674297680",
-12-24 12:34:43.249  4842  4842 I NVAds   :         "Credentials": {
-12-24 12:34:43.249  4842  4842 I NVAds   :           "pubid": "ca-app-pub-3940256099942544\/1044960115\/cak=no_cache&cadc=ee&caqid=YhEta4_zIqut6tkP-8KA-A4",
-12-24 12:34:43.249  4842  4842 I NVAds   :           "campaign_type": "1",
-12-24 12:34:43.249  4842  4842 I NVAds   :           "campaign_id": "739275108"
-12-24 12:34:43.249  4842  4842 I NVAds   :         },
-12-24 12:34:43.249  4842  4842 I NVAds   :         "Ad Error": {
-12-24 12:34:43.249  4842  4842 I NVAds   :           "Code": 0,
-12-24 12:34:43.249  4842  4842 I NVAds   :           "Message": "Internal error.",
-12-24 12:34:43.249  4842  4842 I NVAds   :           "Domain": "com.google.android.gms.ads",
-12-24 12:34:43.249  4842  4842 I NVAds   :           "Cause": "null"
-12-24 12:34:43.249  4842  4842 I NVAds   :         }
-12-24 12:34:43.249  4842  4842 I NVAds   :       }
-12-24 12:34:43.249  4842  4842 I NVAds   :     ],
-12-24 12:34:43.249  4842  4842 I NVAds   :     "Response Extras": {
-12-24 12:34:43.249  4842  4842 I NVAds   :       "mediation_group_name": "Campaign",
-12-24 12:34:43.249  4842  4842 I NVAds   :       "ad_expiration_epoch_seconds": "1798119282",
-12-24 12:34:43.249  4842  4842 I NVAds   :       "app_promotion_type": "INSTALL"
-12-24 12:34:43.249  4842  4842 I NVAds   :     }
-12-24 12:34:43.249  4842  4842 I NVAds   :   }
-12-24 12:34:43.249  4842  4842 I NVAds   : }
-12-24 12:34:48.714  4842  4842 I NVAds   : native (jobs): 0 Internal error. | {
-12-24 12:34:48.714  4842  4842 I NVAds   :   "Code": 0,
-12-24 12:34:48.714  4842  4842 I NVAds   :   "Message": "Internal error.",
-12-24 12:34:48.714  4842  4842 I NVAds   :   "Domain": "com.google.android.gms.ads",
-12-24 12:34:48.714  4842  4842 I NVAds   :   "Cause": "null",
-12-24 12:34:48.714  4842  4842 I NVAds   :   "Response Info": {
-12-24 12:34:48.714  4842  4842 I NVAds   :     "Response ID": "aBEta9aRGYqN998PuvLbiA8",
-12-24 12:34:48.714  4842  4842 I NVAds   :     "Mediation Adapter Class Name": "",
-12-24 12:34:48.714  4842  4842 I NVAds   :     "Adapter Responses": [
-12-24 12:34:48.714  4842  4842 I NVAds   :       {
-12-24 12:34:48.714  4842  4842 I NVAds   :         "Adapter": "com.google.ads.mediation.admob.AdMobAdapter",
-12-24 12:34:48.714  4842  4842 I NVAds   :         "Latency": 13,
-12-24 12:34:48.714  4842  4842 I NVAds   :         "Ad Source Name": "Reservation campaign",
-12-24 12:34:48.714  4842  4842 I NVAds   :         "Ad Source ID": "7068401028668408324",
-12-24 12:34:48.714  4842  4842 I NVAds   :         "Ad Source Instance Name": "[DO NOT EDIT] Publisher Test Video App Install Ad",
-12-24 12:34:48.714  4842  4842 I NVAds   :         "Ad Source Instance ID": "5662540674297680",
-12-24 12:34:48.714  4842  4842 I NVAds   :         "Credentials": {
-12-24 12:34:48.714  4842  4842 I NVAds   :           "pubid": "ca-app-pub-3940256099942544\/1044960115\/cak=no_cache&cadc=ee&caqid=aBEta-qQF6zg6tkP3eDWyQs",
-12-24 12:34:48.714  4842  4842 I NVAds   :           "campaign_type": "1",
-12-24 12:34:48.714  4842  4842 I NVAds   :           "campaign_id": "739275108"
-12-24 12:34:48.714  4842  4842 I NVAds   :         },
-12-24 12:34:48.714  4842  4842 I NVAds   :         "Ad Error": {
-12-24 12:34:48.714  4842  4842 I NVAds   :           "Code": 0,
-12-24 12:34:48.714  4842  4842 I NVAds   :           "Message": "Internal error.",
-12-24 12:34:48.714  4842  4842 I NVAds   :           "Domain": "com.google.android.gms.ads",
-12-24 12:34:48.714  4842  4842 I NVAds   :           "Cause": "null"
-12-24 12:34:48.714  4842  4842 I NVAds   :         }
-12-24 12:34:48.714  4842  4842 I NVAds   :       }
-12-24 12:34:48.714  4842  4842 I NVAds   :     ],
-12-24 12:34:48.714  4842  4842 I NVAds   :     "Response Extras": {
-12-24 12:34:48.714  4842  4842 I NVAds   :       "mediation_group_name": "Campaign",
-12-24 12:34:48.714  4842  4842 I NVAds   :       "ad_expiration_epoch_seconds": "1798119288",
-12-24 12:34:48.714  4842  4842 I NVAds   :       "app_promotion_type": "INSTALL"
-12-24 12:34:48.714  4842  4842 I NVAds   :     }
-12-24 12:34:48.714  4842  4842 I NVAds   :   }
-12-24 12:34:48.714  4842  4842 I NVAds   : }
-12-24 12:34:54.483  4842  4842 I NVAds   : native (updates): 0 Internal error. | {
-12-24 12:34:54.483  4842  4842 I NVAds   :   "Code": 0,
-12-24 12:34:54.483  4842  4842 I NVAds   :   "Message": "Internal error.",
-12-24 12:34:54.483  4842  4842 I NVAds   :   "Domain": "com.google.android.gms.ads",
-12-24 12:34:54.483  4842  4842 I NVAds   :   "Cause": "null",
-12-24 12:34:54.483  4842  4842 I NVAds   :   "Response Info": {
-12-24 12:34:54.483  4842  4842 I NVAds   :     "Response ID": "bREta4jrN5vM998P1NGW0QY",
-12-24 12:34:54.483  4842  4842 I NVAds   :     "Mediation Adapter Class Name": "",
-12-24 12:34:54.483  4842  4842 I NVAds   :     "Adapter Responses": [
-12-24 12:34:54.483  4842  4842 I NVAds   :       {
-12-24 12:34:54.483  4842  4842 I NVAds   :         "Adapter": "com.google.ads.mediation.admob.AdMobAdapter",
-12-24 12:34:54.483  4842  4842 I NVAds   :         "Latency": 119,
-12-24 12:34:54.483  4842  4842 I NVAds   :         "Ad Source Name": "Reservation campaign",
-12-24 12:34:54.483  4842  4842 I NVAds   :         "Ad Source ID": "7068401028668408324",
-12-24 12:34:54.483  4842  4842 I NVAds   :         "Ad Source Instance Name": "[DO NOT EDIT] Publisher Test Video App Install Ad",
-12-24 12:34:54.483  4842  4842 I NVAds   :         "Ad Source Instance ID": "5662540674297680",
-12-24 12:34:54.483  4842  4842 I NVAds   :         "Credentials": {
-12-24 12:34:54.483  4842  4842 I NVAds   :           "pubid": "ca-app-pub-3940256099942544\/1044960115\/cak=no_cache&cadc=ee&caqid=bREta_XONZim6tkPrKTRsQ0",
-12-24 12:34:54.483  4842  4842 I NVAds   :           "campaign_type": "1",
-12-24 12:34:54.483  4842  4842 I NVAds   :           "campaign_id": "739275108"
-12-24 12:34:54.483  4842  4842 I NVAds   :         },
-12-24 12:34:54.483  4842  4842 I NVAds   :         "Ad Error": {
-12-24 12:34:54.483  4842  4842 I NVAds   :           "Code": 0,
-12-24 12:34:54.483  4842  4842 I NVAds   :           "Message": "Internal error.",
-12-24 12:34:54.483  4842  4842 I NVAds   :           "Domain": "com.google.android.gms.ads",
-12-24 12:34:54.483  4842  4842 I NVAds   :           "Cause": "null"
-12-24 12:34:54.483  4842  4842 I NVAds   :         }
-12-24 12:34:54.483  4842  4842 I NVAds   :       }
-12-24 12:34:54.483  4842  4842 I NVAds   :     ],
-12-24 12:34:54.483  4842  4842 I NVAds   :     "Response Extras": {
-12-24 12:34:54.483  4842  4842 I NVAds   :       "mediation_group_name": "Campaign",
-12-24 12:34:54.483  4842  4842 I NVAds   :       "ad_expiration_epoch_seconds": "1798119293",
-12-24 12:34:54.483  4842  4842 I NVAds   :       "app_promotion_type": "INSTALL"
-12-24 12:34:54.483  4842  4842 I NVAds   :     }
-12-24 12:34:54.483  4842  4842 I NVAds   :   }
-12-24 12:34:54.483  4842  4842 I NVAds   : }
-12-24 12:34:55.965  4842  4842 I NVAds   : inline request 300x249.90475.dp
-12-24 12:34:56.889  4842  4842 I NVAds   : native (detail-a): 0 Internal error. | {
-12-24 12:34:56.889  4842  4842 I NVAds   :   "Code": 0,
-12-24 12:34:56.889  4842  4842 I NVAds   :   "Message": "Internal error.",
-12-24 12:34:56.889  4842  4842 I NVAds   :   "Domain": "com.google.android.gms.ads",
-12-24 12:34:56.889  4842  4842 I NVAds   :   "Cause": "null",
-12-24 12:34:56.889  4842  4842 I NVAds   :   "Response Info": {
-12-24 12:34:56.889  4842  4842 I NVAds   :     "Response ID": "bhEta_udJYid998P2JOU8A0",
-12-24 12:34:56.889  4842  4842 I NVAds   :     "Mediation Adapter Class Name": "",
-12-24 12:34:56.889  4842  4842 I NVAds   :     "Adapter Responses": [
-12-24 12:34:56.889  4842  4842 I NVAds   :       {
-12-24 12:34:56.889  4842  4842 I NVAds   :         "Adapter": "com.google.ads.mediation.admob.AdMobAdapter",
-12-24 12:34:56.889  4842  4842 I NVAds   :         "Latency": 949,
-12-24 12:34:56.889  4842  4842 I NVAds   :         "Ad Source Name": "Reservation campaign",
-12-24 12:34:56.889  4842  4842 I NVAds   :         "Ad Source ID": "7068401028668408324",
-12-24 12:34:56.889  4842  4842 I NVAds   :         "Ad Source Instance Name": "[DO NOT EDIT] Publisher Test Video App Install Ad",
-12-24 12:34:56.889  4842  4842 I NVAds   :         "Ad Source Instance ID": "5662540674297680",
-12-24 12:34:56.889  4842  4842 I NVAds   :         "Credentials": {
-12-24 12:34:56.889  4842  4842 I NVAds   :           "pubid": "ca-app-pub-3940256099942544\/1044960115\/cak=no_cache&cadc=ee&caqid=bhEta7aLI6zA6tkPk4eb6A8",
-12-24 12:34:56.889  4842  4842 I NVAds   :           "campaign_type": "1",
-12-24 12:34:56.889  4842  4842 I NVAds   :           "campaign_id": "739275108"
-12-24 12:34:56.889  4842  4842 I NVAds   :         },
-12-24 12:34:56.889  4842  4842 I NVAds   :         "Ad Error": {
-12-24 12:34:56.889  4842  4842 I NVAds   :           "Code": 0,
-12-24 12:34:56.889  4842  4842 I NVAds   :           "Message": "Internal error.",
-12-24 12:34:56.889  4842  4842 I NVAds   :           "Domain": "com.google.android.gms.ads",
-12-24 12:34:56.889  4842  4842 I NVAds   :           "Cause": "null"
-12-24 12:34:56.889  4842  4842 I NVAds   :         }
-12-24 12:34:56.889  4842  4842 I NVAds   :       }
-12-24 12:34:56.889  4842  4842 I NVAds   :     ],
-12-24 12:34:56.889  4842  4842 I NVAds   :     "Response Extras": {
-12-24 12:34:56.889  4842  4842 I NVAds   :       "mediation_group_name": "Campaign",
-12-24 12:34:56.889  4842  4842 I NVAds   :       "ad_expiration_epoch_seconds": "1798119294",
-12-24 12:34:56.889  4842  4842 I NVAds   :       "app_promotion_type": "INSTALL"
-12-24 12:34:56.889  4842  4842 I NVAds   :     }
-12-24 12:34:56.889  4842  4842 I NVAds   :   }
-12-24 12:34:56.889  4842  4842 I NVAds   : }
-12-24 12:34:58.641  4842  4842 I NVAds   : inline loaded 300x249.90475.dp
-12-24 12:35:12.322  4842  4842 I NVAds   : banner loaded
-12-24 12:35:16.632  4842  4842 I NVAds   : native (detail-b): 0 Internal error. | {
-12-24 12:35:16.632  4842  4842 I NVAds   :   "Code": 0,
-12-24 12:35:16.632  4842  4842 I NVAds   :   "Message": "Internal error.",
-12-24 12:35:16.632  4842  4842 I NVAds   :   "Domain": "com.google.android.gms.ads",
-12-24 12:35:16.632  4842  4842 I NVAds   :   "Cause": "null",
-12-24 12:35:16.632  4842  4842 I NVAds   :   "Response Info": {
-12-24 12:35:16.632  4842  4842 I NVAds   :     "Response ID": "gREta-3WLMem998PnMLv8QQ",
-12-24 12:35:16.632  4842  4842 I NVAds   :     "Mediation Adapter Class Name": "",
-12-24 12:35:16.632  4842  4842 I NVAds   :     "Adapter Responses": [
-12-24 12:35:16.632  4842  4842 I NVAds   :       {
-12-24 12:35:16.632  4842  4842 I NVAds   :         "Adapter": "com.google.ads.mediation.admob.AdMobAdapter",
-12-24 12:35:16.632  4842  4842 I NVAds   :         "Latency": 40,
-12-24 12:35:16.632  4842  4842 I NVAds   :         "Ad Source Name": "Reservation campaign",
-12-24 12:35:16.632  4842  4842 I NVAds   :         "Ad Source ID": "7068401028668408324",
-12-24 12:35:16.632  4842  4842 I NVAds   :         "Ad Source Instance Name": "[DO NOT EDIT] Publisher Test Video App Install Ad",
-12-24 12:35:16.632  4842  4842 I NVAds   :         "Ad Source Instance ID": "5662540674297680",
-12-24 12:35:16.632  4842  4842 I NVAds   :         "Credentials": {
-12-24 12:35:16.632  4842  4842 I NVAds   :           "pubid": "ca-app-pub-3940256099942544\/1044960115\/cak=no_cache&cadc=ee&caqid=gREta8jCKuvN6tkP78PImA4",
-12-24 12:35:16.632  4842  4842 I NVAds   :           "campaign_type": "1",
-12-24 12:35:16.632  4842  4842 I NVAds   :           "campaign_id": "739275108"
-12-24 12:35:16.632  4842  4842 I NVAds   :         },
-12-24 12:35:16.632  4842  4842 I NVAds   :         "Ad Error": {
-12-24 12:35:16.632  4842  4842 I NVAds   :           "Code": 0,
-12-24 12:35:16.632  4842  4842 I NVAds   :           "Message": "Internal error.",
-12-24 12:35:16.632  4842  4842 I NVAds   :           "Domain": "com.google.android.gms.ads",
-12-24 12:35:16.632  4842  4842 I NVAds   :           "Cause": "null"
-12-24 12:35:16.632  4842  4842 I NVAds   :         }
-12-24 12:35:16.632  4842  4842 I NVAds   :       }
-12-24 12:35:16.632  4842  4842 I NVAds   :     ],
-12-24 12:35:16.632  4842  4842 I NVAds   :     "Response Extras": {
-12-24 12:35:16.632  4842  4842 I NVAds   :       "mediation_group_name": "Campaign",
-12-24 12:35:16.632  4842  4842 I NVAds   :       "ad_expiration_epoch_seconds": "1798119313",
-12-24 12:35:16.632  4842  4842 I NVAds   :       "app_promotion_type": "INSTALL"
-12-24 12:35:16.632  4842  4842 I NVAds   :     }
-12-24 12:35:16.632  4842  4842 I NVAds   :   }
-12-24 12:35:16.632  4842  4842 I NVAds   : }
-12-24 12:35:17.254  4842  4842 I NVAds   : inline request 300x249.90475.dp
-12-24 12:35:18.741  4842  4842 I NVAds   : inline loaded 300x249.90475.dp
-12-24 12:35:25.033  4842  4842 I NVAds   : back from page: due=true loaded=true pages=6
-12-24 12:35:34.287  4842  4842 I NVAds   : interstitial loaded
-12-24 12:35:38.686  4842  4842 I NVAds   : app-open shown
-12-24 12:35:42.840  4842  4842 I NVAds   : app-open loaded
-12-24 12:35:51.923  4842  4842 I NVAds   : native (jobs): 0 Internal error. | {
-12-24 12:35:51.923  4842  4842 I NVAds   :   "Code": 0,
-12-24 12:35:51.923  4842  4842 I NVAds   :   "Message": "Internal error.",
-12-24 12:35:51.923  4842  4842 I NVAds   :   "Domain": "com.google.android.gms.ads",
-12-24 12:35:51.923  4842  4842 I NVAds   :   "Cause": "null",
-12-24 12:35:51.923  4842  4842 I NVAds   :   "Response Info": {
-12-24 12:35:51.923  4842  4842 I NVAds   :     "Response ID": "pREta4btJ-2b998PiY2iyQ8",
-12-24 12:35:51.923  4842  4842 I NVAds   :     "Mediation Adapter Class Name": "",
-12-24 12:35:51.923  4842  4842 I NVAds   :     "Adapter Responses": [
-12-24 12:35:51.923  4842  4842 I NVAds   :       {
-12-24 12:35:51.923  4842  4842 I NVAds   :         "Adapter": "com.google.ads.mediation.admob.AdMobAdapter",
-12-24 12:35:51.923  4842  4842 I NVAds   :         "Latency": 449,
-12-24 12:35:51.923  4842  4842 I NVAds   :         "Ad Source Name": "Reservation campaign",
-12-24 12:35:51.923  4842  4842 I NVAds   :         "Ad Source ID": "7068401028668408324",
-12-24 12:35:51.923  4842  4842 I NVAds   :         "Ad Source Instance Name": "[DO NOT EDIT] Publisher Test Video App Install Ad",
-12-24 12:35:51.923  4842  4842 I NVAds   :         "Ad Source Instance ID": "5662540674297680",
-12-24 12:35:51.923  4842  4842 I NVAds   :         "Credentials": {
-12-24 12:35:51.923  4842  4842 I NVAds   :           "pubid": "ca-app-pub-3940256099942544\/1044960115\/cak=no_cache&cadc=ee&caqid=pREta_7iJevN6tkP78PImA4",
-12-24 12:35:51.923  4842  4842 I NVAds   :           "campaign_type": "1",
-12-24 12:35:51.923  4842  4842 I NVAds   :           "campaign_id": "739275108"
-12-24 12:35:51.923  4842  4842 I NVAds   :         },
-12-24 12:35:51.923  4842  4842 I NVAds   :         "Ad Error": {
-12-24 12:35:51.923  4842  4842 I NVAds   :           "Code": 0,
-12-24 12:35:51.923  4842  4842 I NVAds   :           "Message": "Internal error.",
-12-24 12:35:51.923  4842  4842 I NVAds   :           "Domain": "com.google.android.gms.ads",
-12-24 12:35:51.923  4842  4842 I NVAds   :           "Cause": "null"
-12-24 12:35:51.923  4842  4842 I NVAds   :         }
-12-24 12:35:51.923  4842  4842 I NVAds   :       }
-12-24 12:35:51.923  4842  4842 I NVAds   :     ],
-12-24 12:35:51.923  4842  4842 I NVAds   :     "Response Extras": {
-12-24 12:35:51.923  4842  4842 I NVAds   :       "mediation_group_name": "Campaign",
-12-24 12:35:51.923  4842  4842 I NVAds   :       "ad_expiration_epoch_seconds": "1798119349",
-12-24 12:35:51.923  4842  4842 I NVAds   :       "app_promotion_type": "INSTALL"
-12-24 12:35:51.923  4842  4842 I NVAds   :     }
-12-24 12:35:51.923  4842  4842 I NVAds   :   }
-12-24 12:35:51.923  4842  4842 I NVAds   : }
-12-24 12:35:55.566  4842  4842 I NVAds   : native (updates): 0 Internal error. | {
-12-24 12:35:55.566  4842  4842 I NVAds   :   "Code": 0,
-12-24 12:35:55.566  4842  4842 I NVAds   :   "Message": "Internal error.",
-12-24 12:35:55.566  4842  4842 I NVAds   :   "Domain": "com.google.android.gms.ads",
-12-24 12:35:55.566  4842  4842 I NVAds   :   "Cause": "null",
-12-24 12:35:55.566  4842  4842 I NVAds   :   "Response Info": {
-12-24 12:35:55.566  4842  4842 I NVAds   :     "Response ID": "qxEta4_mE9m5998PocW5-Qg",
-12-24 12:35:55.566  4842  4842 I NVAds   :     "Mediation Adapter Class Name": "",
-12-24 12:35:55.566  4842  4842 I NVAds   :     "Adapter Responses": [
-12-24 12:35:55.566  4842  4842 I NVAds   :       {
-12-24 12:35:55.566  4842  4842 I NVAds   :         "Adapter": "com.google.ads.mediation.admob.AdMobAdapter",
-12-24 12:35:55.566  4842  4842 I NVAds   :         "Latency": 11,
-12-24 12:35:55.566  4842  4842 I NVAds   :         "Ad Source Name": "Reservation campaign",
-12-24 12:35:55.566  4842  4842 I NVAds   :         "Ad Source ID": "7068401028668408324",
-12-24 12:35:55.566  4842  4842 I NVAds   :         "Ad Source Instance Name": "[DO NOT EDIT] Publisher Test Video App Install Ad",
-12-24 12:35:55.566  4842  4842 I NVAds   :         "Ad Source Instance ID": "5662540674297680",
-12-24 12:35:55.566  4842  4842 I NVAds   :         "Credentials": {
-12-24 12:35:55.566  4842  4842 I NVAds   :           "pubid": "ca-app-pub-3940256099942544\/1044960115\/cak=no_cache&cadc=ee&caqid=qxEta4nhEcGyodAP0dPJqQE",
-12-24 12:35:55.566  4842  4842 I NVAds   :           "campaign_type": "1",
-12-24 12:35:55.566  4842  4842 I NVAds   :           "campaign_id": "739275108"
-12-24 12:35:55.566  4842  4842 I NVAds   :         },
-12-24 12:35:55.566  4842  4842 I NVAds   :         "Ad Error": {
-12-24 12:35:55.566  4842  4842 I NVAds   :           "Code": 0,
-12-24 12:35:55.566  4842  4842 I NVAds   :           "Message": "Internal error.",
-12-24 12:35:55.566  4842  4842 I NVAds   :           "Domain": "com.google.android.gms.ads",
-12-24 12:35:55.566  4842  4842 I NVAds   :           "Cause": "null"
-12-24 12:35:55.566  4842  4842 I NVAds   :         }
-12-24 12:35:55.566  4842  4842 I NVAds   :       }
-12-24 12:35:55.566  4842  4842 I NVAds   :     ],
-12-24 12:35:55.566  4842  4842 I NVAds   :     "Response Extras": {
-12-24 12:35:55.566  4842  4842 I NVAds   :       "mediation_group_name": "Campaign",
-12-24 12:35:55.566  4842  4842 I NVAds   :       "ad_expiration_epoch_seconds": "1798119355",
-12-24 12:35:55.566  4842  4842 I NVAds   :       "app_promotion_type": "INSTALL"
-12-24 12:35:55.566  4842  4842 I NVAds   :     }
-12-24 12:35:55.566  4842  4842 I NVAds   :   }
-12-24 12:35:55.566  4842  4842 I NVAds   : }
-12-24 12:35:57.998  4842  4842 I NVAds   : native (detail-a): 0 Internal error. | {
-12-24 12:35:57.998  4842  4842 I NVAds   :   "Code": 0,
-12-24 12:35:57.998  4842  4842 I NVAds   :   "Message": "Internal error.",
-12-24 12:35:57.998  4842  4842 I NVAds   :   "Domain": "com.google.android.gms.ads",
-12-24 12:35:57.998  4842  4842 I NVAds   :   "Cause": "null",
-12-24 12:35:57.998  4842  4842 I NVAds   :   "Response Info": {
-12-24 12:35:57.998  4842  4842 I NVAds   :     "Response ID": "rREta-aBLcCA998P5bX2iQ4",
-12-24 12:35:57.998  4842  4842 I NVAds   :     "Mediation Adapter Class Name": "",
-12-24 12:35:57.998  4842  4842 I NVAds   :     "Adapter Responses": [
-12-24 12:35:57.998  4842  4842 I NVAds   :       {
-12-24 12:35:57.998  4842  4842 I NVAds   :         "Adapter": "com.google.ads.mediation.admob.AdMobAdapter",
-12-24 12:35:57.998  4842  4842 I NVAds   :         "Latency": 12,
-12-24 12:35:57.998  4842  4842 I NVAds   :         "Ad Source Name": "Reservation campaign",
-12-24 12:35:57.998  4842  4842 I NVAds   :         "Ad Source ID": "7068401028668408324",
-12-24 12:35:57.998  4842  4842 I NVAds   :         "Ad Source Instance Name": "[DO NOT EDIT] Publisher Test Video App Install Ad",
-12-24 12:35:57.998  4842  4842 I NVAds   :         "Ad Source Instance ID": "5662540674297680",
-12-24 12:35:57.998  4842  4842 I NVAds   :         "Credentials": {
-12-24 12:35:57.998  4842  4842 I NVAds   :           "pubid": "ca-app-pub-3940256099942544\/1044960115\/cak=no_cache&cadc=ee&caqid=rREta4jGKvyj6tkP_r-LoA4",
-12-24 12:35:57.998  4842  4842 I NVAds   :           "campaign_type": "1",
-12-24 12:35:57.998  4842  4842 I NVAds   :           "campaign_id": "739275108"
-12-24 12:35:57.998  4842  4842 I NVAds   :         },
-12-24 12:35:57.998  4842  4842 I NVAds   :         "Ad Error": {
-12-24 12:35:57.998  4842  4842 I NVAds   :           "Code": 0,
-12-24 12:35:57.998  4842  4842 I NVAds   :           "Message": "Internal error.",
-12-24 12:35:57.998  4842  4842 I NVAds   :           "Domain": "com.google.android.gms.ads",
-12-24 12:35:57.998  4842  4842 I NVAds   :           "Cause": "null"
-12-24 12:35:57.998  4842  4842 I NVAds   :         }
-12-24 12:35:57.998  4842  4842 I NVAds   :       }
-12-24 12:35:57.998  4842  4842 I NVAds   :     ],
-12-24 12:35:57.998  4842  4842 I NVAds   :     "Response Extras": {
-12-24 12:35:57.998  4842  4842 I NVAds   :       "mediation_group_name": "Campaign",
-12-24 12:35:57.998  4842  4842 I NVAds   :       "ad_expiration_epoch_seconds": "1798119357",
-12-24 12:35:57.998  4842  4842 I NVAds   :       "app_promotion_type": "INSTALL"
-12-24 12:35:57.998  4842  4842 I NVAds   :     }
-12-24 12:35:57.998  4842  4842 I NVAds   :   }
-12-24 12:35:57.998  4842  4842 I NVAds   : }
+12-25 17:14:13.013  4831  4831 I NVAds   : banner request
+12-25 17:14:23.143  4831  4831 I NVAds   : native (jobs): 0 Internal error. | {
+12-25 17:14:23.143  4831  4831 I NVAds   :   "Code": 0,
+12-25 17:14:23.143  4831  4831 I NVAds   :   "Message": "Internal error.",
+12-25 17:14:23.143  4831  4831 I NVAds   :   "Domain": "com.google.android.gms.ads",
+12-25 17:14:23.143  4831  4831 I NVAds   :   "Cause": "null",
+12-25 17:14:23.143  4831  4831 I NVAds   :   "Response Info": {
+12-25 17:14:23.143  4831  4831 I NVAds   :     "Response ID": "Z6Qua56nFcPZoPwPh8246QM",
+12-25 17:14:23.143  4831  4831 I NVAds   :     "Mediation Adapter Class Name": "",
+12-25 17:14:23.143  4831  4831 I NVAds   :     "Adapter Responses": [
+12-25 17:14:23.143  4831  4831 I NVAds   :       {
+12-25 17:14:23.143  4831  4831 I NVAds   :         "Adapter": "com.google.ads.mediation.admob.AdMobAdapter",
+12-25 17:14:23.143  4831  4831 I NVAds   :         "Latency": 3251,
+12-25 17:14:23.143  4831  4831 I NVAds   :         "Ad Source Name": "Reservation campaign",
+12-25 17:14:23.143  4831  4831 I NVAds   :         "Ad Source ID": "7068401028668408324",
+12-25 17:14:23.143  4831  4831 I NVAds   :         "Ad Source Instance Name": "[DO NOT EDIT] Publisher Test Video App Install Ad",
+12-25 17:14:23.143  4831  4831 I NVAds   :         "Ad Source Instance ID": "5662540674297680",
+12-25 17:14:23.143  4831  4831 I NVAds   :         "Credentials": {
+12-25 17:14:23.143  4831  4831 I NVAds   :           "pubid": "ca-app-pub-3940256099942544\/1044960115\/cak=no_cache&cadc=6c&caqid=Z6Qua6W1FNuFweIPms7guQY",
+12-25 17:14:23.143  4831  4831 I NVAds   :           "campaign_type": "1",
+12-25 17:14:23.143  4831  4831 I NVAds   :           "campaign_id": "739275108"
+12-25 17:14:23.143  4831  4831 I NVAds   :         },
+12-25 17:14:23.143  4831  4831 I NVAds   :         "Ad Error": {
+12-25 17:14:23.143  4831  4831 I NVAds   :           "Code": 0,
+12-25 17:14:23.143  4831  4831 I NVAds   :           "Message": "Internal error.",
+12-25 17:14:23.143  4831  4831 I NVAds   :           "Domain": "com.google.android.gms.ads",
+12-25 17:14:23.143  4831  4831 I NVAds   :           "Cause": "null"
+12-25 17:14:23.143  4831  4831 I NVAds   :         }
+12-25 17:14:23.143  4831  4831 I NVAds   :       }
+12-25 17:14:23.143  4831  4831 I NVAds   :     ],
+12-25 17:14:23.143  4831  4831 I NVAds   :     "Response Extras": {
+12-25 17:14:23.143  4831  4831 I NVAds   :       "mediation_group_name": "Campaign",
+12-25 17:14:23.143  4831  4831 I NVAds   :       "ad_expiration_epoch_seconds": "1798222455",
+12-25 17:14:23.143  4831  4831 I NVAds   :       "app_promotion_type": "INSTALL"
+12-25 17:14:23.143  4831  4831 I NVAds   :     }
+12-25 17:14:23.143  4831  4831 I NVAds   :   }
+12-25 17:14:23.143  4831  4831 I NVAds   : }
+12-25 17:14:24.013  4831  4831 I NVAds   : native (updates): 0 Internal error. | {
+12-25 17:14:24.013  4831  4831 I NVAds   :   "Code": 0,
+12-25 17:14:24.013  4831  4831 I NVAds   :   "Message": "Internal error.",
+12-25 17:14:24.013  4831  4831 I NVAds   :   "Domain": "com.google.android.gms.ads",
+12-25 17:14:24.013  4831  4831 I NVAds   :   "Cause": "null",
+12-25 17:14:24.013  4831  4831 I NVAds   :   "Response Info": {
+12-25 17:14:24.013  4831  4831 I NVAds   :     "Response ID": "Z6Qua4D9GZufoPwPhtXjsAU",
+12-25 17:14:24.013  4831  4831 I NVAds   :     "Mediation Adapter Class Name": "",
+12-25 17:14:24.013  4831  4831 I NVAds   :     "Adapter Responses": [
+12-25 17:14:24.013  4831  4831 I NVAds   :       {
+12-25 17:14:24.013  4831  4831 I NVAds   :         "Adapter": "com.google.ads.mediation.admob.AdMobAdapter",
+12-25 17:14:24.013  4831  4831 I NVAds   :         "Latency": 4067,
+12-25 17:14:24.013  4831  4831 I NVAds   :         "Ad Source Name": "Reservation campaign",
+12-25 17:14:24.013  4831  4831 I NVAds   :         "Ad Source ID": "7068401028668408324",
+12-25 17:14:24.013  4831  4831 I NVAds   :         "Ad Source Instance Name": "[DO NOT EDIT] Publisher Test Video App Install Ad",
+12-25 17:14:24.013  4831  4831 I NVAds   :         "Ad Source Instance ID": "5662540674297680",
+12-25 17:14:24.013  4831  4831 I NVAds   :         "Credentials": {
+12-25 17:14:24.013  4831  4831 I NVAds   :           "pubid": "ca-app-pub-3940256099942544\/1044960115\/cak=no_cache&cadc=6c&caqid=Z6Qua4yGGZ30nboPr77N0AM",
+12-25 17:14:24.013  4831  4831 I NVAds   :           "campaign_type": "1",
+12-25 17:14:24.013  4831  4831 I NVAds   :           "campaign_id": "739275108"
+12-25 17:14:24.013  4831  4831 I NVAds   :         },
+12-25 17:14:24.013  4831  4831 I NVAds   :         "Ad Error": {
+12-25 17:14:24.013  4831  4831 I NVAds   :           "Code": 0,
+12-25 17:14:24.013  4831  4831 I NVAds   :           "Message": "Internal error.",
+12-25 17:14:24.013  4831  4831 I NVAds   :           "Domain": "com.google.android.gms.ads",
+12-25 17:14:24.013  4831  4831 I NVAds   :           "Cause": "null"
+12-25 17:14:24.013  4831  4831 I NVAds   :         }
+12-25 17:14:24.013  4831  4831 I NVAds   :       }
+12-25 17:14:24.013  4831  4831 I NVAds   :     ],
+12-25 17:14:24.013  4831  4831 I NVAds   :     "Response Extras": {
+12-25 17:14:24.013  4831  4831 I NVAds   :       "mediation_group_name": "Campaign",
+12-25 17:14:24.013  4831  4831 I NVAds   :       "ad_expiration_epoch_seconds": "1798222455",
+12-25 17:14:24.013  4831  4831 I NVAds   :       "app_promotion_type": "INSTALL"
+12-25 17:14:24.013  4831  4831 I NVAds   :     }
+12-25 17:14:24.013  4831  4831 I NVAds   :   }
+12-25 17:14:24.013  4831  4831 I NVAds   : }
+12-25 17:14:24.042  4831  4831 I NVAds   : native (detail-a): 0 Internal error. | {
+12-25 17:14:24.042  4831  4831 I NVAds   :   "Code": 0,
+12-25 17:14:24.042  4831  4831 I NVAds   :   "Message": "Internal error.",
+12-25 17:14:24.042  4831  4831 I NVAds   :   "Domain": "com.google.android.gms.ads",
+12-25 17:14:24.042  4831  4831 I NVAds   :   "Cause": "null",
+12-25 17:14:24.042  4831  4831 I NVAds   :   "Response Info": {
+12-25 17:14:24.042  4831  4831 I NVAds   :     "Response ID": "Z6Qua4CAFY2foPwP2NqV4A0",
+12-25 17:14:24.042  4831  4831 I NVAds   :     "Mediation Adapter Class Name": "",
+12-25 17:14:24.042  4831  4831 I NVAds   :     "Adapter Responses": [
+12-25 17:14:24.042  4831  4831 I NVAds   :       {
+12-25 17:14:24.042  4831  4831 I NVAds   :         "Adapter": "com.google.ads.mediation.admob.AdMobAdapter",
+12-25 17:14:24.042  4831  4831 I NVAds   :         "Latency": 3069,
+12-25 17:14:24.042  4831  4831 I NVAds   :         "Ad Source Name": "Reservation campaign",
+12-25 17:14:24.042  4831  4831 I NVAds   :         "Ad Source ID": "7068401028668408324",
+12-25 17:14:24.042  4831  4831 I NVAds   :         "Ad Source Instance Name": "[DO NOT EDIT] Publisher Test Video App Install Ad",
+12-25 17:14:24.042  4831  4831 I NVAds   :         "Ad Source Instance ID": "5662540674297680",
+12-25 17:14:24.042  4831  4831 I NVAds   :         "Credentials": {
+12-25 17:14:24.042  4831  4831 I NVAds   :           "pubid": "ca-app-pub-3940256099942544\/1044960115\/cak=no_cache&cadc=6c&caqid=Z6Qua973E5r2nboPwrmIWA",
+12-25 17:14:24.042  4831  4831 I NVAds   :           "campaign_type": "1",
+12-25 17:14:24.042  4831  4831 I NVAds   :           "campaign_id": "739275108"
+12-25 17:14:24.042  4831  4831 I NVAds   :         },
+12-25 17:14:24.042  4831  4831 I NVAds   :         "Ad Error": {
+12-25 17:14:24.042  4831  4831 I NVAds   :           "Code": 0,
+12-25 17:14:24.042  4831  4831 I NVAds   :           "Message": "Internal error.",
+12-25 17:14:24.042  4831  4831 I NVAds   :           "Domain": "com.google.android.gms.ads",
+12-25 17:14:24.042  4831  4831 I NVAds   :           "Cause": "null"
+12-25 17:14:24.042  4831  4831 I NVAds   :         }
+12-25 17:14:24.042  4831  4831 I NVAds   :       }
+12-25 17:14:24.042  4831  4831 I NVAds   :     ],
+12-25 17:14:24.042  4831  4831 I NVAds   :     "Response Extras": {
+12-25 17:14:24.042  4831  4831 I NVAds   :       "mediation_group_name": "Campaign",
+12-25 17:14:24.042  4831  4831 I NVAds   :       "ad_expiration_epoch_seconds": "1798222455",
+12-25 17:14:24.042  4831  4831 I NVAds   :       "app_promotion_type": "INSTALL"
+12-25 17:14:24.042  4831  4831 I NVAds   :     }
+12-25 17:14:24.042  4831  4831 I NVAds   :   }
+12-25 17:14:24.042  4831  4831 I NVAds   : }
+12-25 17:14:25.708  4831  4831 I NVAds   : interstitial loaded
+12-25 17:14:26.051  4831  4831 I NVAds   : app-open loaded
+12-25 17:14:26.171  4831  4831 I NVAds   : banner loaded
+12-25 17:14:31.223  4831  4831 I NVAds   : rewarded loaded
+12-25 17:14:39.188  4831  4831 I NVAds   : adapter com.google.android.gms.ads.MobileAds: READY 2435 ms
+12-25 17:14:39.189  4831  4831 I NVAds   : adapter com.google.ads.mediation.vungle.VungleMediationAdapter: NOT_READY 0 ms
+12-25 17:14:39.190  4831  4831 I NVAds   : adapter com.google.ads.mediation.applovin.AppLovinMediationAdapter: NOT_READY 23 ms
+12-25 17:14:39.190  4831  4831 I NVAds   : adapter com.google.ads.mediation.adcolony.AdColonyMediationAdapter: NOT_READY 12 ms
+12-25 17:14:39.628  4831  4831 I NVAds   : native (jobs): 0 Internal error. | {
+12-25 17:14:39.628  4831  4831 I NVAds   :   "Code": 0,
+12-25 17:14:39.628  4831  4831 I NVAds   :   "Message": "Internal error.",
+12-25 17:14:39.628  4831  4831 I NVAds   :   "Domain": "com.google.android.gms.ads",
+12-25 17:14:39.628  4831  4831 I NVAds   :   "Cause": "null",
+12-25 17:14:39.628  4831  4831 I NVAds   :   "Response Info": {
+12-25 17:14:39.628  4831  4831 I NVAds   :     "Response ID": "fqQua5LxOsPzoPwP-4GzwAI",
+12-25 17:14:39.628  4831  4831 I NVAds   :     "Mediation Adapter Class Name": "",
+12-25 17:14:39.628  4831  4831 I NVAds   :     "Adapter Responses": [
+12-25 17:14:39.628  4831  4831 I NVAds   :       {
+12-25 17:14:39.628  4831  4831 I NVAds   :         "Adapter": "com.google.ads.mediation.admob.AdMobAdapter",
+12-25 17:14:39.628  4831  4831 I NVAds   :         "Latency": 54,
+12-25 17:14:39.628  4831  4831 I NVAds   :         "Ad Source Name": "Reservation campaign",
+12-25 17:14:39.628  4831  4831 I NVAds   :         "Ad Source ID": "7068401028668408324",
+12-25 17:14:39.628  4831  4831 I NVAds   :         "Ad Source Instance Name": "[DO NOT EDIT] Publisher Test Video App Install Ad",
+12-25 17:14:39.628  4831  4831 I NVAds   :         "Ad Source Instance ID": "5662540674297680",
+12-25 17:14:39.628  4831  4831 I NVAds   :         "Credentials": {
+12-25 17:14:39.628  4831  4831 I NVAds   :           "pubid": "ca-app-pub-3940256099942544\/1044960115\/cak=no_cache&cadc=6c&caqid=fqQua93sOZGhweIPrYKokAQ",
+12-25 17:14:39.628  4831  4831 I NVAds   :           "campaign_type": "1",
+12-25 17:14:39.628  4831  4831 I NVAds   :           "campaign_id": "739275108"
+12-25 17:14:39.628  4831  4831 I NVAds   :         },
+12-25 17:14:39.628  4831  4831 I NVAds   :         "Ad Error": {
+12-25 17:14:39.628  4831  4831 I NVAds   :           "Code": 0,
+12-25 17:14:39.628  4831  4831 I NVAds   :           "Message": "Internal error.",
+12-25 17:14:39.628  4831  4831 I NVAds   :           "Domain": "com.google.android.gms.ads",
+12-25 17:14:39.628  4831  4831 I NVAds   :           "Cause": "null"
+12-25 17:14:39.628  4831  4831 I NVAds   :         }
+12-25 17:14:39.628  4831  4831 I NVAds   :       }
+12-25 17:14:39.628  4831  4831 I NVAds   :     ],
+12-25 17:14:39.628  4831  4831 I NVAds   :     "Response Extras": {
+12-25 17:14:39.628  4831  4831 I NVAds   :       "mediation_group_name": "Campaign",
+12-25 17:14:39.628  4831  4831 I NVAds   :       "ad_expiration_epoch_seconds": "1798222478",
+12-25 17:14:39.628  4831  4831 I NVAds   :       "app_promotion_type": "INSTALL"
+12-25 17:14:39.628  4831  4831 I NVAds   :     }
+12-25 17:14:39.628  4831  4831 I NVAds   :   }
+12-25 17:14:39.628  4831  4831 I NVAds   : }
+12-25 17:14:41.018  4831  4831 I NVAds   : native (updates): 0 Internal error. | {
+12-25 17:14:41.018  4831  4831 I NVAds   :   "Code": 0,
+12-25 17:14:41.018  4831  4831 I NVAds   :   "Message": "Internal error.",
+12-25 17:14:41.018  4831  4831 I NVAds   :   "Domain": "com.google.android.gms.ads",
+12-25 17:14:41.018  4831  4831 I NVAds   :   "Cause": "null",
+12-25 17:14:41.018  4831  4831 I NVAds   :   "Response Info": {
+12-25 17:14:41.018  4831  4831 I NVAds   :     "Response ID": "f6Qua__INZn-oPwPv4mduQs",
+12-25 17:14:41.018  4831  4831 I NVAds   :     "Mediation Adapter Class Name": "",
+12-25 17:14:41.018  4831  4831 I NVAds   :     "Adapter Responses": [
+12-25 17:14:41.018  4831  4831 I NVAds   :       {
+12-25 17:14:41.018  4831  4831 I NVAds   :         "Adapter": "com.google.ads.mediation.admob.AdMobAdapter",
+12-25 17:14:41.018  4831  4831 I NVAds   :         "Latency": 498,
+12-25 17:14:41.018  4831  4831 I NVAds   :         "Ad Source Name": "Reservation campaign",
+12-25 17:14:41.018  4831  4831 I NVAds   :         "Ad Source ID": "7068401028668408324",
+12-25 17:14:41.018  4831  4831 I NVAds   :         "Ad Source Instance Name": "[DO NOT EDIT] Publisher Test Video App Install Ad",
+12-25 17:14:41.018  4831  4831 I NVAds   :         "Ad Source Instance ID": "5662540674297680",
+12-25 17:14:41.018  4831  4831 I NVAds   :         "Credentials": {
+12-25 17:14:41.018  4831  4831 I NVAds   :           "pubid": "ca-app-pub-3940256099942544\/1044960115\/cak=no_cache&cadc=6c&caqid=f6Qua5TLNJKFweIP_fTnyAM",
+12-25 17:14:41.018  4831  4831 I NVAds   :           "campaign_type": "1",
+12-25 17:14:41.018  4831  4831 I NVAds   :           "campaign_id": "739275108"
+12-25 17:14:41.018  4831  4831 I NVAds   :         },
+12-25 17:14:41.018  4831  4831 I NVAds   :         "Ad Error": {
+12-25 17:14:41.018  4831  4831 I NVAds   :           "Code": 0,
+12-25 17:14:41.018  4831  4831 I NVAds   :           "Message": "Internal error.",
+12-25 17:14:41.018  4831  4831 I NVAds   :           "Domain": "com.google.android.gms.ads",
+12-25 17:14:41.018  4831  4831 I NVAds   :           "Cause": "null"
+12-25 17:14:41.018  4831  4831 I NVAds   :         }
+12-25 17:14:41.018  4831  4831 I NVAds   :       }
+12-25 17:14:41.018  4831  4831 I NVAds   :     ],
+12-25 17:14:41.018  4831  4831 I NVAds   :     "Response Extras": {
+12-25 17:14:41.018  4831  4831 I NVAds   :       "mediation_group_name": "Campaign",
+12-25 17:14:41.018  4831  4831 I NVAds   :       "ad_expiration_epoch_seconds": "1798222479",
+12-25 17:14:41.018  4831  4831 I NVAds   :       "app_promotion_type": "INSTALL"
+12-25 17:14:41.018  4831  4831 I NVAds   :     }
+12-25 17:14:41.018  4831  4831 I NVAds   :   }
+12-25 17:14:41.018  4831  4831 I NVAds   : }
+12-25 17:14:41.023  4831  4831 I NVAds   : native (detail-a): 0 Internal error. | {
+12-25 17:14:41.023  4831  4831 I NVAds   :   "Code": 0,
+12-25 17:14:41.023  4831  4831 I NVAds   :   "Message": "Internal error.",
+12-25 17:14:41.023  4831  4831 I NVAds   :   "Domain": "com.google.android.gms.ads",
+12-25 17:14:41.023  4831  4831 I NVAds   :   "Cause": "null",
+12-25 17:14:41.023  4831  4831 I NVAds   :   "Response Info": {
+12-25 17:14:41.023  4831  4831 I NVAds   :     "Response ID": "f6Qua8W1OqvKoPwPwr_Z0AI",
+12-25 17:14:41.023  4831  4831 I NVAds   :     "Mediation Adapter Class Name": "",
+12-25 17:14:41.023  4831  4831 I NVAds   :     "Adapter Responses": [
+12-25 17:14:41.023  4831  4831 I NVAds   :       {
+12-25 17:14:41.023  4831  4831 I NVAds   :         "Adapter": "com.google.ads.mediation.admob.AdMobAdapter",
+12-25 17:14:41.023  4831  4831 I NVAds   :         "Latency": 111,
+12-25 17:14:41.023  4831  4831 I NVAds   :         "Ad Source Name": "Reservation campaign",
+12-25 17:14:41.023  4831  4831 I NVAds   :         "Ad Source ID": "7068401028668408324",
+12-25 17:14:41.023  4831  4831 I NVAds   :         "Ad Source Instance Name": "[DO NOT EDIT] Publisher Test Video App Install Ad",
+12-25 17:14:41.023  4831  4831 I NVAds   :         "Ad Source Instance ID": "5662540674297680",
+12-25 17:14:41.023  4831  4831 I NVAds   :         "Credentials": {
+12-25 17:14:41.023  4831  4831 I NVAds   :           "pubid": "ca-app-pub-3940256099942544\/1044960115\/cak=no_cache&cadc=6c&caqid=f6Qua9mcOZOgnboP4bbpuQ8",
+12-25 17:14:41.023  4831  4831 I NVAds   :           "campaign_type": "1",
+12-25 17:14:41.023  4831  4831 I NVAds   :           "campaign_id": "739275108"
+12-25 17:14:41.023  4831  4831 I NVAds   :         },
+12-25 17:14:41.023  4831  4831 I NVAds   :         "Ad Error": {
+12-25 17:14:41.023  4831  4831 I NVAds   :           "Code": 0,
+12-25 17:14:41.023  4831  4831 I NVAds   :           "Message": "Internal error.",
+12-25 17:14:41.023  4831  4831 I NVAds   :           "Domain": "com.google.android.gms.ads",
+12-25 17:14:41.023  4831  4831 I NVAds   :           "Cause": "null"
+12-25 17:14:41.023  4831  4831 I NVAds   :         }
+12-25 17:14:41.023  4831  4831 I NVAds   :       }
+12-25 17:14:41.023  4831  4831 I NVAds   :     ],
+12-25 17:14:41.023  4831  4831 I NVAds   :     "Response Extras": {
+12-25 17:14:41.023  4831  4831 I NVAds   :       "mediation_group_name": "Campaign",
+12-25 17:14:41.023  4831  4831 I NVAds   :       "ad_expiration_epoch_seconds": "1798222479",
+12-25 17:14:41.023  4831  4831 I NVAds   :       "app_promotion_type": "INSTALL"
+12-25 17:14:41.023  4831  4831 I NVAds   :     }
+12-25 17:14:41.023  4831  4831 I NVAds   :   }
+12-25 17:14:41.023  4831  4831 I NVAds   : }
+12-25 17:14:50.903  4831  4831 I NVAds   : native (detail-b): 0 Internal error. | {
+12-25 17:14:50.903  4831  4831 I NVAds   :   "Code": 0,
+12-25 17:14:50.903  4831  4831 I NVAds   :   "Message": "Internal error.",
+12-25 17:14:50.903  4831  4831 I NVAds   :   "Domain": "com.google.android.gms.ads",
+12-25 17:14:50.903  4831  4831 I NVAds   :   "Cause": "null",
+12-25 17:14:50.903  4831  4831 I NVAds   :   "Response Info": {
+12-25 17:14:50.903  4831  4831 I NVAds   :     "Response ID": "iqQua4jqH7eeoPwP0MScgAY",
+12-25 17:14:50.903  4831  4831 I NVAds   :     "Mediation Adapter Class Name": "",
+12-25 17:14:50.903  4831  4831 I NVAds   :     "Adapter Responses": [
+12-25 17:14:50.903  4831  4831 I NVAds   :       {
+12-25 17:14:50.903  4831  4831 I NVAds   :         "Adapter": "com.google.ads.mediation.admob.AdMobAdapter",
+12-25 17:14:50.903  4831  4831 I NVAds   :         "Latency": 79,
+12-25 17:14:50.903  4831  4831 I NVAds   :         "Ad Source Name": "Reservation campaign",
+12-25 17:14:50.903  4831  4831 I NVAds   :         "Ad Source ID": "7068401028668408324",
+12-25 17:14:50.903  4831  4831 I NVAds   :         "Ad Source Instance Name": "[DO NOT EDIT] Publisher Test Video App Install Ad",
+12-25 17:14:50.903  4831  4831 I NVAds   :         "Ad Source Instance ID": "5662540674297680",
+12-25 17:14:50.903  4831  4831 I NVAds   :         "Credentials": {
+12-25 17:14:50.903  4831  4831 I NVAds   :           "pubid": "ca-app-pub-3940256099942544\/1044960115\/cak=no_cache&cadc=6c&caqid=iqQua8u3HoetweIPv8qJwAY",
+12-25 17:14:50.903  4831  4831 I NVAds   :           "campaign_type": "1",
+12-25 17:14:50.903  4831  4831 I NVAds   :           "campaign_id": "739275108"
+12-25 17:14:50.903  4831  4831 I NVAds   :         },
+12-25 17:14:50.903  4831  4831 I NVAds   :         "Ad Error": {
+12-25 17:14:50.903  4831  4831 I NVAds   :           "Code": 0,
+12-25 17:14:50.903  4831  4831 I NVAds   :           "Message": "Internal error.",
+12-25 17:14:50.903  4831  4831 I NVAds   :           "Domain": "com.google.android.gms.ads",
+12-25 17:14:50.903  4831  4831 I NVAds   :           "Cause": "null"
+12-25 17:14:50.903  4831  4831 I NVAds   :         }
+12-25 17:14:50.903  4831  4831 I NVAds   :       }
+12-25 17:14:50.903  4831  4831 I NVAds   :     ],
+12-25 17:14:50.903  4831  4831 I NVAds   :     "Response Extras": {
+12-25 17:14:50.903  4831  4831 I NVAds   :       "mediation_group_name": "Campaign",
+12-25 17:14:50.903  4831  4831 I NVAds   :       "ad_expiration_epoch_seconds": "1798222490",
+12-25 17:14:50.903  4831  4831 I NVAds   :       "app_promotion_type": "INSTALL"
+12-25 17:14:50.903  4831  4831 I NVAds   :     }
+12-25 17:14:50.903  4831  4831 I NVAds   :   }
+12-25 17:14:50.903  4831  4831 I NVAds   : }
+12-25 17:15:06.980  4831  4831 I NVAds   : native (detail-b): 0 Internal error. | {
+12-25 17:15:06.980  4831  4831 I NVAds   :   "Code": 0,
+12-25 17:15:06.980  4831  4831 I NVAds   :   "Message": "Internal error.",
+12-25 17:15:06.980  4831  4831 I NVAds   :   "Domain": "com.google.android.gms.ads",
+12-25 17:15:06.980  4831  4831 I NVAds   :   "Cause": "null",
+12-25 17:15:06.980  4831  4831 I NVAds   :   "Response Info": {
+12-25 17:15:06.980  4831  4831 I NVAds   :     "Response ID": "mqQua_rKKoXyoPwPlIfE2A8",
+12-25 17:15:06.980  4831  4831 I NVAds   :     "Mediation Adapter Class Name": "",
+12-25 17:15:06.980  4831  4831 I NVAds   :     "Adapter Responses": [
+12-25 17:15:06.980  4831  4831 I NVAds   :       {
+12-25 17:15:06.980  4831  4831 I NVAds   :         "Adapter": "com.google.ads.mediation.admob.AdMobAdapter",
+12-25 17:15:06.980  4831  4831 I NVAds   :         "Latency": 11,
+12-25 17:15:06.980  4831  4831 I NVAds   :         "Ad Source Name": "Reservation campaign",
+12-25 17:15:06.980  4831  4831 I NVAds   :         "Ad Source ID": "7068401028668408324",
+12-25 17:15:06.980  4831  4831 I NVAds   :         "Ad Source Instance Name": "[DO NOT EDIT] Publisher Test Video App Install Ad",
+12-25 17:15:06.980  4831  4831 I NVAds   :         "Ad Source Instance ID": "5662540674297680",
+12-25 17:15:06.980  4831  4831 I NVAds   :         "Credentials": {
+12-25 17:15:06.980  4831  4831 I NVAds   :           "pubid": "ca-app-pub-3940256099942544\/1044960115\/cak=no_cache&cadc=6c&caqid=mqQua7nBKaufweIPj_nJ6A8",
+12-25 17:15:06.980  4831  4831 I NVAds   :           "campaign_type": "1",
+12-25 17:15:06.980  4831  4831 I NVAds   :           "campaign_id": "739275108"
+12-25 17:15:06.980  4831  4831 I NVAds   :         },
+12-25 17:15:06.980  4831  4831 I NVAds   :         "Ad Error": {
+12-25 17:15:06.980  4831  4831 I NVAds   :           "Code": 0,
+12-25 17:15:06.980  4831  4831 I NVAds   :           "Message": "Internal error.",
+12-25 17:15:06.980  4831  4831 I NVAds   :           "Domain": "com.google.android.gms.ads",
+12-25 17:15:06.980  4831  4831 I NVAds   :           "Cause": "null"
+12-25 17:15:06.980  4831  4831 I NVAds   :         }
+12-25 17:15:06.980  4831  4831 I NVAds   :       }
+12-25 17:15:06.980  4831  4831 I NVAds   :     ],
+12-25 17:15:06.980  4831  4831 I NVAds   :     "Response Extras": {
+12-25 17:15:06.980  4831  4831 I NVAds   :       "mediation_group_name": "Campaign",
+12-25 17:15:06.980  4831  4831 I NVAds   :       "ad_expiration_epoch_seconds": "1798222506",
+12-25 17:15:06.980  4831  4831 I NVAds   :       "app_promotion_type": "INSTALL"
+12-25 17:15:06.980  4831  4831 I NVAds   :     }
+12-25 17:15:06.980  4831  4831 I NVAds   :   }
+12-25 17:15:06.980  4831  4831 I NVAds   : }
+12-25 17:15:10.414  4831  4831 I NVAds   : native (jobs): 0 Internal error. | {
+12-25 17:15:10.414  4831  4831 I NVAds   :   "Code": 0,
+12-25 17:15:10.414  4831  4831 I NVAds   :   "Message": "Internal error.",
+12-25 17:15:10.414  4831  4831 I NVAds   :   "Domain": "com.google.android.gms.ads",
+12-25 17:15:10.414  4831  4831 I NVAds   :   "Cause": "null",
+12-25 17:15:10.414  4831  4831 I NVAds   :   "Response Info": {
+12-25 17:15:10.414  4831  4831 I NVAds   :     "Response ID": "nqQua4OUBuafoPwP3ZeGkAc",
+12-25 17:15:10.414  4831  4831 I NVAds   :     "Mediation Adapter Class Name": "",
+12-25 17:15:10.414  4831  4831 I NVAds   :     "Adapter Responses": [
+12-25 17:15:10.414  4831  4831 I NVAds   :       {
+12-25 17:15:10.414  4831  4831 I NVAds   :         "Adapter": "com.google.ads.mediation.admob.AdMobAdapter",
+12-25 17:15:10.414  4831  4831 I NVAds   :         "Latency": 35,
+12-25 17:15:10.414  4831  4831 I NVAds   :         "Ad Source Name": "Reservation campaign",
+12-25 17:15:10.414  4831  4831 I NVAds   :         "Ad Source ID": "7068401028668408324",
+12-25 17:15:10.414  4831  4831 I NVAds   :         "Ad Source Instance Name": "[DO NOT EDIT] Publisher Test Video App Install Ad",
+12-25 17:15:10.414  4831  4831 I NVAds   :         "Ad Source Instance ID": "5662540674297680",
+12-25 17:15:10.414  4831  4831 I NVAds   :         "Credentials": {
+12-25 17:15:10.414  4831  4831 I NVAds   :           "pubid": "ca-app-pub-3940256099942544\/1044960115\/cak=no_cache&cadc=6c&caqid=nqQua5-CBY6gweIPn43q2Qg",
+12-25 17:15:10.414  4831  4831 I NVAds   :           "campaign_type": "1",
+12-25 17:15:10.414  4831  4831 I NVAds   :           "campaign_id": "739275108"
+12-25 17:15:10.414  4831  4831 I NVAds   :         },
+12-25 17:15:10.414  4831  4831 I NVAds   :         "Ad Error": {
+12-25 17:15:10.414  4831  4831 I NVAds   :           "Code": 0,
+12-25 17:15:10.414  4831  4831 I NVAds   :           "Message": "Internal error.",
+12-25 17:15:10.414  4831  4831 I NVAds   :           "Domain": "com.google.android.gms.ads",
+12-25 17:15:10.414  4831  4831 I NVAds   :           "Cause": "null"
+12-25 17:15:10.414  4831  4831 I NVAds   :         }
+12-25 17:15:10.414  4831  4831 I NVAds   :       }
+12-25 17:15:10.414  4831  4831 I NVAds   :     ],
+12-25 17:15:10.414  4831  4831 I NVAds   :     "Response Extras": {
+12-25 17:15:10.414  4831  4831 I NVAds   :       "mediation_group_name": "Campaign",
+12-25 17:15:10.414  4831  4831 I NVAds   :       "ad_expiration_epoch_seconds": "1798222510",
+12-25 17:15:10.414  4831  4831 I NVAds   :       "app_promotion_type": "INSTALL"
+12-25 17:15:10.414  4831  4831 I NVAds   :     }
+12-25 17:15:10.414  4831  4831 I NVAds   :   }
+12-25 17:15:10.414  4831  4831 I NVAds   : }
+12-25 17:15:11.646  4831  4831 I NVAds   : native (updates): 0 Internal error. | {
+12-25 17:15:11.646  4831  4831 I NVAds   :   "Code": 0,
+12-25 17:15:11.646  4831  4831 I NVAds   :   "Message": "Internal error.",
+12-25 17:15:11.646  4831  4831 I NVAds   :   "Domain": "com.google.android.gms.ads",
+12-25 17:15:11.646  4831  4831 I NVAds   :   "Cause": "null",
+12-25 17:15:11.646  4831  4831 I NVAds   :   "Response Info": {
+12-25 17:15:11.646  4831  4831 I NVAds   :     "Response ID": "n6Qua_bFFZaPoPwP1tqUiAY",
+12-25 17:15:11.646  4831  4831 I NVAds   :     "Mediation Adapter Class Name": "",
+12-25 17:15:11.646  4831  4831 I NVAds   :     "Adapter Responses": [
+12-25 17:15:11.646  4831  4831 I NVAds   :       {
+12-25 17:15:11.646  4831  4831 I NVAds   :         "Adapter": "com.google.ads.mediation.admob.AdMobAdapter",
+12-25 17:15:11.646  4831  4831 I NVAds   :         "Latency": 12,
+12-25 17:15:11.646  4831  4831 I NVAds   :         "Ad Source Name": "Reservation campaign",
+12-25 17:15:11.646  4831  4831 I NVAds   :         "Ad Source ID": "7068401028668408324",
+12-25 17:15:11.646  4831  4831 I NVAds   :         "Ad Source Instance Name": "[DO NOT EDIT] Publisher Test Video App Install Ad",
+12-25 17:15:11.646  4831  4831 I NVAds   :         "Ad Source Instance ID": "5662540674297680",
+12-25 17:15:11.646  4831  4831 I NVAds   :         "Credentials": {
+12-25 17:15:11.646  4831  4831 I NVAds   :           "pubid": "ca-app-pub-3940256099942544\/1044960115\/cak=no_cache&cadc=6c&caqid=n6Qua-azFKKDweIPwoX0yAs",
+12-25 17:15:11.646  4831  4831 I NVAds   :           "campaign_type": "1",
+12-25 17:15:11.646  4831  4831 I NVAds   :           "campaign_id": "739275108"
+12-25 17:15:11.646  4831  4831 I NVAds   :         },
+12-25 17:15:11.646  4831  4831 I NVAds   :         "Ad Error": {
+12-25 17:15:11.646  4831  4831 I NVAds   :           "Code": 0,
+12-25 17:15:11.646  4831  4831 I NVAds   :           "Message": "Internal error.",
+12-25 17:15:11.646  4831  4831 I NVAds   :           "Domain": "com.google.android.gms.ads",
+12-25 17:15:11.646  4831  4831 I NVAds   :           "Cause": "null"
+12-25 17:15:11.646  4831  4831 I NVAds   :         }
+12-25 17:15:11.646  4831  4831 I NVAds   :       }
+12-25 17:15:11.646  4831  4831 I NVAds   :     ],
+12-25 17:15:11.646  4831  4831 I NVAds   :     "Response Extras": {
+12-25 17:15:11.646  4831  4831 I NVAds   :       "mediation_group_name": "Campaign",
+12-25 17:15:11.646  4831  4831 I NVAds   :       "ad_expiration_epoch_seconds": "1798222511",
+12-25 17:15:11.646  4831  4831 I NVAds   :       "app_promotion_type": "INSTALL"
+12-25 17:15:11.646  4831  4831 I NVAds   :     }
+12-25 17:15:11.646  4831  4831 I NVAds   :   }
+12-25 17:15:11.646  4831  4831 I NVAds   : }
+12-25 17:15:11.882  4831  4831 I NVAds   : native (detail-a): 0 Internal error. | {
+12-25 17:15:11.882  4831  4831 I NVAds   :   "Code": 0,
+12-25 17:15:11.882  4831  4831 I NVAds   :   "Message": "Internal error.",
+12-25 17:15:11.882  4831  4831 I NVAds   :   "Domain": "com.google.android.gms.ads",
+12-25 17:15:11.882  4831  4831 I NVAds   :   "Cause": "null",
+12-25 17:15:11.882  4831  4831 I NVAds   :   "Response Info": {
+12-25 17:15:11.882  4831  4831 I NVAds   :     "Response ID": "n6Qua-O5JbTdoPwP6aWJiAM",
+12-25 17:15:11.882  4831  4831 I NVAds   :     "Mediation Adapter Class Name": "",
+12-25 17:15:11.882  4831  4831 I NVAds   :     "Adapter Responses": [
+12-25 17:15:11.882  4831  4831 I NVAds   :       {
+12-25 17:15:11.882  4831  4831 I NVAds   :         "Adapter": "com.google.ads.mediation.admob.AdMobAdapter",
+12-25 17:15:11.882  4831  4831 I NVAds   :         "Latency": 16,
+12-25 17:15:11.882  4831  4831 I NVAds   :         "Ad Source Name": "Reservation campaign",
+12-25 17:15:11.882  4831  4831 I NVAds   :         "Ad Source ID": "7068401028668408324",
+12-25 17:15:11.882  4831  4831 I NVAds   :         "Ad Source Instance Name": "[DO NOT EDIT] Publisher Test Video App Install Ad",
+12-25 17:15:11.882  4831  4831 I NVAds   :         "Ad Source Instance ID": "5662540674297680",
+12-25 17:15:11.882  4831  4831 I NVAds   :         "Credentials": {
+12-25 17:15:11.882  4831  4831 I NVAds   :           "pubid": "ca-app-pub-3940256099942544\/1044960115\/cak=no_cache&cadc=6c&caqid=n6Qua_rBJJ-jweIPsPX0uQE",
+12-25 17:15:11.882  4831  4831 I NVAds   :           "campaign_type": "1",
+12-25 17:15:11.882  4831  4831 I NVAds   :           "campaign_id": "739275108"
+12-25 17:15:11.882  4831  4831 I NVAds   :         },
+12-25 17:15:11.882  4831  4831 I NVAds   :         "Ad Error": {
+12-25 17:15:11.882  4831  4831 I NVAds   :           "Code": 0,
+12-25 17:15:11.882  4831  4831 I NVAds   :           "Message": "Internal error.",
+12-25 17:15:11.882  4831  4831 I NVAds   :           "Domain": "com.google.android.gms.ads",
+12-25 17:15:11.882  4831  4831 I NVAds   :           "Cause": "null"
+12-25 17:15:11.882  4831  4831 I NVAds   :         }
+12-25 17:15:11.882  4831  4831 I NVAds   :       }
+12-25 17:15:11.882  4831  4831 I NVAds   :     ],
+12-25 17:15:11.882  4831  4831 I NVAds   :     "Response Extras": {
+12-25 17:15:11.882  4831  4831 I NVAds   :       "mediation_group_name": "Campaign",
+12-25 17:15:11.882  4831  4831 I NVAds   :       "ad_expiration_epoch_seconds": "1798222511",
+12-25 17:15:11.882  4831  4831 I NVAds   :       "app_promotion_type": "INSTALL"
+12-25 17:15:11.882  4831  4831 I NVAds   :     }
+12-25 17:15:11.882  4831  4831 I NVAds   :   }
+12-25 17:15:11.882  4831  4831 I NVAds   : }
+12-25 17:15:41.498  4831  4831 I NVAds   : native (detail-b): 0 Internal error. | {
+12-25 17:15:41.498  4831  4831 I NVAds   :   "Code": 0,
+12-25 17:15:41.498  4831  4831 I NVAds   :   "Message": "Internal error.",
+12-25 17:15:41.498  4831  4831 I NVAds   :   "Domain": "com.google.android.gms.ads",
+12-25 17:15:41.498  4831  4831 I NVAds   :   "Cause": "null",
+12-25 17:15:41.498  4831  4831 I NVAds   :   "Response Info": {
+12-25 17:15:41.498  4831  4831 I NVAds   :     "Response ID": "uaQua7q8GIPZoPwP8MTLuAw",
+12-25 17:15:41.498  4831  4831 I NVAds   :     "Mediation Adapter Class Name": "",
+12-25 17:15:41.498  4831  4831 I NVAds   :     "Adapter Responses": [
+12-25 17:15:41.498  4831  4831 I NVAds   :       {
+12-25 17:15:41.498  4831  4831 I NVAds   :         "Adapter": "com.google.ads.mediation.admob.AdMobAdapter",
+12-25 17:15:41.498  4831  4831 I NVAds   :         "Latency": 296,
+12-25 17:15:41.498  4831  4831 I NVAds   :         "Ad Source Name": "Reservation campaign",
+12-25 17:15:41.498  4831  4831 I NVAds   :         "Ad Source ID": "7068401028668408324",
+12-25 17:15:41.498  4831  4831 I NVAds   :         "Ad Source Instance Name": "[DO NOT EDIT] Publisher Test Video App Install Ad",
+12-25 17:15:41.498  4831  4831 I NVAds   :         "Ad Source Instance ID": "5662540674297680",
+12-25 17:15:41.498  4831  4831 I NVAds   :         "Credentials": {
+12-25 17:15:41.498  4831  4831 I NVAds   :           "pubid": "ca-app-pub-3940256099942544\/1044960115\/cak=no_cache&cadc=6c&caqid=uaQua6K8F9yvweIP8cvnmAI",
+12-25 17:15:41.498  4831  4831 I NVAds   :           "campaign_type": "1",
+12-25 17:15:41.498  4831  4831 I NVAds   :           "campaign_id": "739275108"
+12-25 17:15:41.498  4831  4831 I NVAds   :         },
+12-25 17:15:41.498  4831  4831 I NVAds   :         "Ad Error": {
+12-25 17:15:41.498  4831  4831 I NVAds   :           "Code": 0,
+12-25 17:15:41.498  4831  4831 I NVAds   :           "Message": "Internal error.",
+12-25 17:15:41.498  4831  4831 I NVAds   :           "Domain": "com.google.android.gms.ads",
+12-25 17:15:41.498  4831  4831 I NVAds   :           "Cause": "null"
+12-25 17:15:41.498  4831  4831 I NVAds   :         }
+12-25 17:15:41.498  4831  4831 I NVAds   :       }
+12-25 17:15:41.498  4831  4831 I NVAds   :     ],
+12-25 17:15:41.498  4831  4831 I NVAds   :     "Response Extras": {
+12-25 17:15:41.498  4831  4831 I NVAds   :       "mediation_group_name": "Campaign",
+12-25 17:15:41.498  4831  4831 I NVAds   :       "ad_expiration_epoch_seconds": "1798222537",
+12-25 17:15:41.498  4831  4831 I NVAds   :       "app_promotion_type": "INSTALL"
+12-25 17:15:41.498  4831  4831 I NVAds   :     }
+12-25 17:15:41.498  4831  4831 I NVAds   :   }
+12-25 17:15:41.498  4831  4831 I NVAds   : }
+12-25 17:15:58.121  4831  4831 I NVAds   : back from page: due=true loaded=true pages=6
+12-25 17:16:07.345  4831  4831 I NVAds   : interstitial loaded
+12-25 17:16:11.814  4831  4831 I NVAds   : native (jobs): 0 Internal error. | {
+12-25 17:16:11.814  4831  4831 I NVAds   :   "Code": 0,
+12-25 17:16:11.814  4831  4831 I NVAds   :   "Message": "Internal error.",
+12-25 17:16:11.814  4831  4831 I NVAds   :   "Domain": "com.google.android.gms.ads",
+12-25 17:16:11.814  4831  4831 I NVAds   :   "Cause": "null",
+12-25 17:16:11.814  4831  4831 I NVAds   :   "Response Info": {
+12-25 17:16:11.814  4831  4831 I NVAds   :     "Response ID": "26Qua_GNDZbUoPwPivPDYA",
+12-25 17:16:11.814  4831  4831 I NVAds   :     "Mediation Adapter Class Name": "",
+12-25 17:16:11.814  4831  4831 I NVAds   :     "Adapter Responses": [
+12-25 17:16:11.814  4831  4831 I NVAds   :       {
+12-25 17:16:11.814  4831  4831 I NVAds   :         "Adapter": "com.google.ads.mediation.admob.AdMobAdapter",
+12-25 17:16:11.814  4831  4831 I NVAds   :         "Latency": 45,
+12-25 17:16:11.814  4831  4831 I NVAds   :         "Ad Source Name": "Reservation campaign",
+12-25 17:16:11.814  4831  4831 I NVAds   :         "Ad Source ID": "7068401028668408324",
+12-25 17:16:11.814  4831  4831 I NVAds   :         "Ad Source Instance Name": "[DO NOT EDIT] Publisher Test Video App Install Ad",
+12-25 17:16:11.814  4831  4831 I NVAds   :         "Ad Source Instance ID": "5662540674297680",
+12-25 17:16:11.814  4831  4831 I NVAds   :         "Credentials": {
+12-25 17:16:11.814  4831  4831 I NVAds   :           "pubid": "ca-app-pub-3940256099942544\/1044960115\/cak=no_cache&cadc=6c&caqid=26Qua5WWDMqPweIP4NaAyA8",
+12-25 17:16:11.814  4831  4831 I NVAds   :           "campaign_type": "1",
+12-25 17:16:11.814  4831  4831 I NVAds   :           "campaign_id": "739275108"
+12-25 17:16:11.814  4831  4831 I NVAds   :         },
+12-25 17:16:11.814  4831  4831 I NVAds   :         "Ad Error": {
+12-25 17:16:11.814  4831  4831 I NVAds   :           "Code": 0,
+12-25 17:16:11.814  4831  4831 I NVAds   :           "Message": "Internal error.",
+12-25 17:16:11.814  4831  4831 I NVAds   :           "Domain": "com.google.android.gms.ads",
+12-25 17:16:11.814  4831  4831 I NVAds   :           "Cause": "null"
+12-25 17:16:11.814  4831  4831 I NVAds   :         }
+12-25 17:16:11.814  4831  4831 I NVAds   :       }
+12-25 17:16:11.814  4831  4831 I NVAds   :     ],
+12-25 17:16:11.814  4831  4831 I NVAds   :     "Response Extras": {
+12-25 17:16:11.814  4831  4831 I NVAds   :       "mediation_group_name": "Campaign",
+12-25 17:16:11.814  4831  4831 I NVAds   :       "ad_expiration_epoch_seconds": "1798222571",
+12-25 17:16:11.814  4831  4831 I NVAds   :       "app_promotion_type": "INSTALL"
+12-25 17:16:11.814  4831  4831 I NVAds   :     }
+12-25 17:16:11.814  4831  4831 I NVAds   :   }
+12-25 17:16:11.814  4831  4831 I NVAds   : }
+12-25 17:16:11.924  4831  4831 I NVAds   : app-open shown
+12-25 17:16:16.144  4831  4831 I NVAds   : native (updates): 0 Internal error. | {
+12-25 17:16:16.144  4831  4831 I NVAds   :   "Code": 0,
+12-25 17:16:16.144  4831  4831 I NVAds   :   "Message": "Internal error.",
+12-25 17:16:16.144  4831  4831 I NVAds   :   "Domain": "com.google.android.gms.ads",
+12-25 17:16:16.144  4831  4831 I NVAds   :   "Cause": "null",
+12-25 17:16:16.144  4831  4831 I NVAds   :   "Response Info": {
+12-25 17:16:16.144  4831  4831 I NVAds   :     "Response ID": "3KQua9jQEMXaoPwPuNOK8A4",
+12-25 17:16:16.144  4831  4831 I NVAds   :     "Mediation Adapter Class Name": "",
+12-25 17:16:16.144  4831  4831 I NVAds   :     "Adapter Responses": [
+12-25 17:16:16.144  4831  4831 I NVAds   :       {
+12-25 17:16:16.144  4831  4831 I NVAds   :         "Adapter": "com.google.ads.mediation.admob.AdMobAdapter",
+12-25 17:16:16.144  4831  4831 I NVAds   :         "Latency": 2406,
+12-25 17:16:16.144  4831  4831 I NVAds   :         "Ad Source Name": "Reservation campaign",
+12-25 17:16:16.144  4831  4831 I NVAds   :         "Ad Source ID": "7068401028668408324",
+12-25 17:16:16.144  4831  4831 I NVAds   :         "Ad Source Instance Name": "[DO NOT EDIT] Publisher Test Video App Install Ad",
+12-25 17:16:16.144  4831  4831 I NVAds   :         "Ad Source Instance ID": "5662540674297680",
+12-25 17:16:16.144  4831  4831 I NVAds   :         "Credentials": {
+12-25 17:16:16.144  4831  4831 I NVAds   :           "pubid": "ca-app-pub-3940256099942544\/1044960115\/cak=no_cache&cadc=6c&caqid=3KQua5-dDo6mweIP-ILyiA0",
+12-25 17:16:16.144  4831  4831 I NVAds   :           "campaign_type": "1",
+12-25 17:16:16.144  4831  4831 I NVAds   :           "campaign_id": "739275108"
+12-25 17:16:16.144  4831  4831 I NVAds   :         },
+12-25 17:16:16.144  4831  4831 I NVAds   :         "Ad Error": {
+12-25 17:16:16.144  4831  4831 I NVAds   :           "Code": 0,
+12-25 17:16:16.144  4831  4831 I NVAds   :           "Message": "Internal error.",
+12-25 17:16:16.144  4831  4831 I NVAds   :           "Domain": "com.google.android.gms.ads",
+12-25 17:16:16.144  4831  4831 I NVAds   :           "Cause": "null"
+12-25 17:16:16.144  4831  4831 I NVAds   :         }
+12-25 17:16:16.144  4831  4831 I NVAds   :       }
+12-25 17:16:16.144  4831  4831 I NVAds   :     ],
+12-25 17:16:16.144  4831  4831 I NVAds   :     "Response Extras": {
+12-25 17:16:16.144  4831  4831 I NVAds   :       "mediation_group_name": "Campaign",
+12-25 17:16:16.144  4831  4831 I NVAds   :       "ad_expiration_epoch_seconds": "1798222572",
+12-25 17:16:16.144  4831  4831 I NVAds   :       "app_promotion_type": "INSTALL"
+12-25 17:16:16.144  4831  4831 I NVAds   :     }
+12-25 17:16:16.144  4831  4831 I NVAds   :   }
+12-25 17:16:16.144  4831  4831 I NVAds   : }
+12-25 17:16:16.175  4831  4831 I NVAds   : native (detail-a): 0 Internal error. | {
+12-25 17:16:16.175  4831  4831 I NVAds   :   "Code": 0,
+12-25 17:16:16.175  4831  4831 I NVAds   :   "Message": "Internal error.",
+12-25 17:16:16.175  4831  4831 I NVAds   :   "Domain": "com.google.android.gms.ads",
+12-25 17:16:16.175  4831  4831 I NVAds   :   "Cause": "null",
+12-25 17:16:16.175  4831  4831 I NVAds   :   "Response Info": {
+12-25 17:16:16.175  4831  4831 I NVAds   :     "Response ID": "3aQua-XIH7LZoPwP_9GBkA8",
+12-25 17:16:16.175  4831  4831 I NVAds   :     "Mediation Adapter Class Name": "",
+12-25 17:16:16.175  4831  4831 I NVAds   :     "Adapter Responses": [
+12-25 17:16:16.175  4831  4831 I NVAds   :       {
+12-25 17:16:16.175  4831  4831 I NVAds   :         "Adapter": "com.google.ads.mediation.admob.AdMobAdapter",
+12-25 17:16:16.175  4831  4831 I NVAds   :         "Latency": 259,
+12-25 17:16:16.175  4831  4831 I NVAds   :         "Ad Source Name": "Reservation campaign",
+12-25 17:16:16.175  4831  4831 I NVAds   :         "Ad Source ID": "7068401028668408324",
+12-25 17:16:16.175  4831  4831 I NVAds   :         "Ad Source Instance Name": "[DO NOT EDIT] Publisher Test Video App Install Ad",
+12-25 17:16:16.175  4831  4831 I NVAds   :         "Ad Source Instance ID": "5662540674297680",
+12-25 17:16:16.175  4831  4831 I NVAds   :         "Credentials": {
+12-25 17:16:16.175  4831  4831 I NVAds   :           "pubid": "ca-app-pub-3940256099942544\/1044960115\/cak=no_cache&cadc=6c&caqid=3aQua7i3Hp-rnboP-KSjwQc",
+12-25 17:16:16.175  4831  4831 I NVAds   :           "campaign_type": "1",
+12-25 17:16:16.175  4831  4831 I NVAds   :           "campaign_id": "739275108"
+12-25 17:16:16.175  4831  4831 I NVAds   :         },
+12-25 17:16:16.175  4831  4831 I NVAds   :         "Ad Error": {
+12-25 17:16:16.175  4831  4831 I NVAds   :           "Code": 0,
+12-25 17:16:16.175  4831  4831 I NVAds   :           "Message": "Internal error.",
+12-25 17:16:16.175  4831  4831 I NVAds   :           "Domain": "com.google.android.gms.ads",
+12-25 17:16:16.175  4831  4831 I NVAds   :           "Cause": "null"
+12-25 17:16:16.175  4831  4831 I NVAds   :         }
+12-25 17:16:16.175  4831  4831 I NVAds   :       }
+12-25 17:16:16.175  4831  4831 I NVAds   :     ],
+12-25 17:16:16.175  4831  4831 I NVAds   :     "Response Extras": {
+12-25 17:16:16.175  4831  4831 I NVAds   :       "mediation_group_name": "Campaign",
+12-25 17:16:16.175  4831  4831 I NVAds   :       "ad_expiration_epoch_seconds": "1798222573",
+12-25 17:16:16.175  4831  4831 I NVAds   :       "app_promotion_type": "INSTALL"
+12-25 17:16:16.175  4831  4831 I NVAds   :     }
+12-25 17:16:16.175  4831  4831 I NVAds   :   }
+12-25 17:16:16.175  4831  4831 I NVAds   : }
+12-25 17:16:16.406  4831  4831 I NVAds   : app-open loaded
