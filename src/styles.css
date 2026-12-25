@@ -756,6 +756,14 @@ html { scroll-behavior: smooth; }
 .slip td, .slip th { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: left; }
 .slip td:last-child, .slip th:last-child { text-align: right; }
 .slip tr.tot td { background: var(--paper); }
+.slip th[colspan] { text-align: left; padding-top: 18px; color: var(--muted); font-size: .86rem; }
+.slip.three { table-layout: fixed; }
+.slip.three td { text-align: center; padding-left: 4px; padding-right: 4px; }
+.slip.three td:last-child { text-align: center; }
+.slip.three th[colspan] { text-align: center; border-bottom: 0; padding-bottom: 0; }
+.tool-grid.two { align-items: end; }
+.tool-grid .full { grid-column: 1 / -1; }
+@media (max-width: 560px) { .tool-grid.two { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .slip.wide td, .slip.wide th { padding: 8px 7px; font-size: .88rem; } }
 .slip.wide td, .slip.wide th { text-align: right; white-space: nowrap; }
 .slip.wide td:first-child, .slip.wide th:first-child { text-align: left; }
 .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 10px 0; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }

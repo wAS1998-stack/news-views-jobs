@@ -25,6 +25,7 @@ function cells(start, cap) {
   }
   return out;
 }
+const RETIRE = require("./retire.js");
 const MATRIX = LEVELS.map(([lv, start, cap]) => ({ level: lv, cells: cells(start, cap) }));
 
 /* Posts commonly placed at each level — only well-established examples. */
@@ -402,7 +403,7 @@ ${SALARY_JS}
 </script>`,
     article: [
       ["Where the 8th Pay Commission stands", "The government announced the 8th CPC on 16 January 2025 and constituted it on 3 November 2025, with Justice Ranjana Prakash Desai as Chairperson and an 18-month mandate. The report is therefore expected around mid-2027. The pay revision is widely expected to take effect from 1 January 2026, with arrears — but that is decided only when the Cabinet accepts the report."],
-      ["What the fitment factor means", `The fitment factor multiplies your current basic pay to give the new basic. The 7th CPC used 2.57. For the 8th CPC, figures around 1.83–2.86 are being discussed by analysts and staff unions; 1.92 is the most commonly quoted projection. None of these is official. Because DA is merged into the new basic and restarts from zero, a factor below about 1.60 would barely change take-home pay at today's DA of ${DA}%.`],
+      ["What the fitment factor means", `The fitment factor multiplies your current basic pay to give the new basic. The 7th CPC used 2.57. For the 8th CPC, figures around 1.83–2.86 are being discussed by analysts and staff unions; 1.92 is the most commonly quoted projection. None of these is official. Pensioners can use the <a href="/tools/8th-pay-commission-pension-calculator/">8th Pay Commission pension calculator</a>. Because DA is merged into the new basic and restarts from zero, a factor below about 1.60 would barely change take-home pay at today's DA of ${DA}%.`],
     ],
     faq: [
       { q: "Has the 8th Pay Commission fitment factor been announced?", a: "No. The commission has not submitted its report; any fitment factor you see is a projection or a union demand." },
@@ -466,6 +467,8 @@ ${SALARY_JS}
       { q: "Is DA arrears taxable?", a: "Yes. DA and its arrears are fully taxable as salary in the year they are received; relief under section 89 may be available for arrears relating to an earlier year." },
     ],
   });
+
+  defs.push(...RETIRE.tools("en", rates, MATRIX));   // pension, commutation, gratuity, leave encashment, UPS/NPS, 8th CPC pension
 
   defs.push({
     slug: "percentage-calculator", cat: "Exams",
@@ -802,6 +805,8 @@ function levelPages(rates) {
 /* ---- rendering ---------------------------------------------------- */
 /* One ad unit under each tool: below the tool box and its first explanatory section, so a content block always sits
    between it and the tool's Start / Calculate / Download buttons. Nothing without ad IDs (build.js adSlot). */
+/** Article text: a plain paragraph, or HTML that starts with its own block. */
+const para = (p) => (/^\s*<(p|div|table|ul|ol)\b/.test(p) ? p : `<p>${p}</p>`);
 function withToolAd(sections, adSlot, label) {
   const ad = adSlot ? adSlot(label) : "";
   return ad && sections.length ? [sections[0], ad, ...sections.slice(1)].join("") : sections.join("");
@@ -822,15 +827,15 @@ function buildToolPages(ctx) {
         offers: { "@type": "Offer", price: "0", priceCurrency: "INR" }, publisher: { "@type": "Organization", name: SITE.brand } },
       faqLd(d.faq),
     ];
-    pages.push({ path: `tools/${d.slug}/index.html`, url: canonical, html: head({ title: `${d.title} | ${SITE.name}`.length <= 72 ? `${d.title} | ${SITE.name}` : d.title, desc: d.desc, canonical, ld,
-      ...(HI_TOOLS[d.slug] ? { alternates: [{ hreflang: "en", href: canonical }, { hreflang: "hi", href: `${SITE.url}/hi/tools/${d.slug}/` }, { hreflang: "x-default", href: canonical }], langSwitch: `/hi/tools/${d.slug}/` } : {}) }) + `
+    pages.push({ path: `tools/${d.slug}/index.html`, url: canonical, date: d.date, html: head({ title: `${d.title} | ${SITE.name}`.length <= 72 ? `${d.title} | ${SITE.name}` : d.title, desc: d.desc, canonical, ld,
+      ...(HI_TOOL_SLUGS.includes(d.slug) ? { alternates: [{ hreflang: "en", href: canonical }, { hreflang: "hi", href: `${SITE.url}/hi/tools/${d.slug}/` }, { hreflang: "x-default", href: canonical }], langSwitch: `/hi/tools/${d.slug}/` } : {}) }) + `
 <main class="wrap article" id="main">
   <p class="crumb"><a href="/">Home</a> &nbsp;&rsaquo;&nbsp; <a href="/tools/">Tools</a> &nbsp;&rsaquo;&nbsp; ${esc(d.cat)}</p>
   <article>
     <h1>${esc(d.h1)}</h1>
     <p class="lede">${esc(d.intro)}</p>
     ${d.body}
-    <div class="prose">${withToolAd(d.article.map(([h, p]) => `<h2 class="section-h">${esc(h)}</h2><p>${p}</p>`), adSlot, "tool-result")}</div>
+    <div class="prose">${withToolAd(d.article.map(([h, p]) => `<h2 class="section-h">${esc(h)}</h2>${para(p)}`), adSlot, "tool-result")}</div>
     ${faqSection(d.faq)}
     <section class="related"><h2 class="section-h">More free tools</h2>
       <ul class="tool-list">${related.map((r) => `<li><a class="tool-card" href="/tools/${r.slug}/"><b>${esc(r.h1)}</b><span>${esc(r.desc.slice(0, 110))}…</span></a></li>`).join("")}</ul>
@@ -847,13 +852,14 @@ function buildToolPages(ctx) {
       { "@context": "https://schema.org", "@type": "CollectionPage", name: "Free tools for exam aspirants and government employees", url: canonical,
         mainEntity: { "@type": "ItemList", itemListElement: defs.map((d, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE.url}/tools/${d.slug}/`, name: d.h1 })) } }];
     pages.push({ path: "tools/index.html", url: canonical, html: head({ title: `Free Calculators & Tools for Govt Exams and Employees | ${SITE.name}`,
-      desc: "Photo & signature resizer, Hindi and English typing test, Kruti Dev to Unicode converter, age calculator, income tax calculator FY 2026-27, 7th and 8th pay commission salary calculators, percentage and exam score calculators — free, fast, private.", canonical, ld }) + `
+      alternates: [{ hreflang: "en", href: canonical }, { hreflang: "hi", href: `${SITE.url}/hi/tools/` }, { hreflang: "x-default", href: canonical }], langSwitch: "/hi/tools/",
+      desc: "Photo and signature resizer, typing tests, Kruti Dev converter, age, income tax, salary, pension, gratuity and UPS vs NPS calculators: free, fast and private.", canonical, ld }) + `
 <main class="wrap" id="main">
   <p class="crumb"><a href="/">Home</a> &nbsp;&rsaquo;&nbsp; Tools</p>
   <section class="cat-head">
     <p class="eyebrow">Free &middot; No sign-up &middot; Runs in your browser</p>
     <h1>Tools for exam aspirants &amp; government employees</h1>
-    <p class="lede">Everything you need around an application form or a pay slip — resize your photo to the exact KB limit, check age eligibility, compare tax regimes and work out your salary.</p>
+    <p class="lede">Everything you need around an application form or a pay slip: resize your photo to the exact KB limit, check your age, practise typing, and work out your salary, tax, pension or gratuity.</p>
   </section>
   ${cats.map((c) => `<h2 class="section-h">${esc(c)}</h2><ul class="tool-list">${defs.filter((d) => d.cat === c).map((r) => `<li><a class="tool-card" href="/tools/${r.slug}/"><b>${esc(r.h1)}</b><span>${esc(r.desc.slice(0, 120))}…</span></a></li>`).join("")}</ul>`).join("")}
   <h2 class="section-h">Salary by pay level</h2>
@@ -1075,34 +1081,55 @@ const HI_LABELS = [
   ["Pay level<", "पे लेवल<"], ["Basic pay (cell)", "बेसिक पे (सेल)"], ["City class (HRA)", "शहर श्रेणी (HRA)"], ["NPS / UPS deduction (10%)", "NPS / UPS कटौती (10%)"],
 ];
 
-function buildHindiTools(ctx) {
-  const { head, foot, esc, SITE, breadcrumbLd, faqLd, rates, adSlot } = ctx;
-  const defs = buildDefs(rates);
-  const pages = [];
-  for (const [slug, H] of Object.entries(HI_TOOLS)) {
-    const d = defs.find((x) => x.slug === slug); if (!d) continue;
+const HI_TOOL_SLUGS = [...Object.keys(HI_TOOLS), ...RETIRE.SLUGS];
+const CAT_HI = { "Documents": "फोटो और दस्तावेज़", "Eligibility": "पात्रता", "Salary & Tax": "वेतन और टैक्स", "Pension & retirement": "पेंशन और रिटायरमेंट", "Exams": "परीक्षा", "Typing & Hindi fonts": "टाइपिंग और हिंदी फ़ॉन्ट" };
+/** Every tool that has a Hindi page, in one shape: the translated ones above and the retirement calculators (retire.js). */
+function hindiDefs(rates) {
+  const defs = buildDefs(rates), esc = (x) => String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const L = Object.entries(HI_TOOLS).map(([slug, H]) => {
+    const d = defs.find((x) => x.slug === slug); if (!d) return null;
     let body = d.body; for (const [en, hi] of [...(H.labels || []), ...HI_LABELS]) body = body.split(en).join(hi);
-    const enPath = `/tools/${slug}/`, hiPath = `/hi/tools/${slug}/`, canonical = SITE.url + hiPath;
-    const faqHtml = `<h2 class="section-h">अक्सर पूछे जाने वाले सवाल</h2><div class="faq">${H.faq.map((x) => `<details class="faq-item"><summary>${esc(x.q)}</summary><div class="faq-a">${esc(x.a)}</div></details>`).join("")}</div>`;
-    const others = Object.entries(HI_TOOLS).filter(([s]) => s !== slug);
-    pages.push({ path: `hi/tools/${slug}/index.html`, url: canonical, enPath, html: head({ lang: "hi", title: `${H.title} | ${SITE.name}`.length <= 72 ? `${H.title} | ${SITE.name}` : H.title, desc: H.desc, canonical,
-      ld: [breadcrumbLd([{ name: "होम", url: SITE.url + "/hi/" }, { name: "टूल्स", url: SITE.url + "/tools/" }, { name: H.h1, url: canonical }]),
+    return { ...H, slug, cat: d.cat, body, article: H.article.map(([h, p]) => [h, esc(p)]) };
+  }).filter(Boolean);
+  return [...L, ...RETIRE.tools("hi", rates, MATRIX)];
+}
+function buildHindiTools(ctx) {
+  const { head, foot, esc, SITE, breadcrumbLd, faqLd, rates, adSlot } = ctx, L = hindiDefs(rates), hub = `${SITE.url}/hi/tools/`;
+  const card = (o) => `<li><a class="tool-card" href="/hi/tools/${o.slug}/"><b>${esc(o.h1)}</b><span>${esc(o.desc.slice(0, 100))}…</span></a></li>`;
+  const alt = (path) => ({ alternates: [{ hreflang: "en", href: `${SITE.url}/${path}` }, { hreflang: "hi", href: `${SITE.url}/hi/${path}` }, { hreflang: "x-default", href: `${SITE.url}/${path}` }], langSwitch: `/${path}` });
+  const pages = L.map((H) => {
+    const canonical = `${hub}${H.slug}/`, others = L.filter((o) => o.slug !== H.slug).sort((a, b) => (b.cat === H.cat) - (a.cat === H.cat)).slice(0, 6);
+    return { path: `hi/tools/${H.slug}/index.html`, url: canonical, date: H.date, html: head({ lang: "hi", title: `${H.title} | ${SITE.name}`.length <= 72 ? `${H.title} | ${SITE.name}` : H.title, desc: H.desc, canonical,
+      ld: [breadcrumbLd([{ name: "होम", url: SITE.url + "/hi/" }, { name: "टूल्स", url: hub }, { name: H.h1, url: canonical }]),
         { "@context": "https://schema.org", "@type": "WebApplication", name: H.h1, url: canonical, inLanguage: "hi", applicationCategory: "UtilitiesApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "INR" } },
-        faqLd(H.faq)],
-      alternates: [{ hreflang: "en", href: SITE.url + enPath }, { hreflang: "hi", href: canonical }, { hreflang: "x-default", href: SITE.url + enPath }], langSwitch: enPath }) + `
+        faqLd(H.faq)], ...alt(`tools/${H.slug}/`) }) + `
 <main class="wrap article" id="main">
-  <p class="crumb"><a href="/hi/">होम</a> &nbsp;&rsaquo;&nbsp; <a href="/tools/">टूल्स</a></p>
+  <p class="crumb"><a href="/hi/">होम</a> &nbsp;&rsaquo;&nbsp; <a href="/hi/tools/">टूल्स</a></p>
   <article>
     <h1>${esc(H.h1)}</h1>
     <p class="lede">${esc(H.intro)}</p>
-    ${body}
-    <div class="prose">${withToolAd(H.article.map(([h, p]) => `<h2 class="section-h">${esc(h)}</h2><p>${esc(p)}</p>`), adSlot, "hi-tool-result")}</div>
-    ${faqHtml}
-    <section class="related"><h2 class="section-h">और मुफ़्त टूल्स</h2><ul class="tool-list">${others.map(([s, o]) => `<li><a class="tool-card" href="/hi/tools/${s}/"><b>${esc(o.h1)}</b><span>${esc(o.desc.slice(0, 100))}…</span></a></li>`).join("")}</ul></section>
+    ${H.body}
+    <div class="prose">${withToolAd(H.article.map(([h, p]) => `<h2 class="section-h">${esc(h)}</h2>${para(p)}`), adSlot, "hi-tool-result")}</div>
+    <h2 class="section-h">अक्सर पूछे जाने वाले सवाल</h2><div class="faq">${H.faq.map((x) => `<details class="faq-item"><summary>${esc(x.q)}</summary><div class="faq-a">${esc(x.a)}</div></details>`).join("")}</div>
+    <section class="related"><h2 class="section-h">और मुफ़्त टूल्स</h2><ul class="tool-list">${others.map(card).join("")}</ul><p class="backlink"><a href="/hi/tools/">सभी टूल्स &rarr;</a></p></section>
   </article>
+</main>` + foot() };
+  });
+  const cats = [...new Set(L.map((o) => o.cat))], title = "मुफ़्त टूल्स: फोटो रिसाइज़, टाइपिंग टेस्ट, सैलरी और पेंशन कैलकुलेटर";
+  pages.push({ path: "hi/tools/index.html", url: hub, html: head({ lang: "hi", title, desc: "सरकारी फॉर्म और नौकरी के काम के मुफ़्त टूल्स हिंदी में: फोटो-सिग्नेचर रिसाइज़र, कृतिदेव कन्वर्टर, हिंदी टाइपिंग टेस्ट, आयु, वेतन, पेंशन, ग्रेच्युटी और UPS-NPS कैलकुलेटर।", canonical: hub, ...alt("tools/"),
+    ld: [breadcrumbLd([{ name: "होम", url: SITE.url + "/hi/" }, { name: "टूल्स", url: hub }]), { "@context": "https://schema.org", "@type": "CollectionPage", name: title, url: hub, inLanguage: "hi",
+      mainEntity: { "@type": "ItemList", itemListElement: L.map((o, i) => ({ "@type": "ListItem", position: i + 1, url: `${hub}${o.slug}/`, name: o.h1 })) } }] }) + `
+<main class="wrap" id="main">
+  <p class="crumb"><a href="/hi/">होम</a> &nbsp;&rsaquo;&nbsp; टूल्स</p>
+  <section class="cat-head">
+    <p class="eyebrow">मुफ़्त &middot; बिना साइन-अप &middot; सब कुछ आपके ब्राउज़र में</p>
+    <h1>सरकारी फॉर्म, परीक्षा और पेंशन के लिए मुफ़्त टूल्स</h1>
+    <p class="lede">फोटो को सही KB में बदलें, टाइपिंग का अभ्यास करें, आयु और पात्रता जाँचें, और अपनी सैलरी, पेंशन या ग्रेच्युटी का हिसाब लगाएँ।</p>
+  </section>
+  ${cats.map((k) => `<h2 class="section-h">${CAT_HI[k] || k}</h2><ul class="tool-list">${L.filter((o) => o.cat === k).map(card).join("")}</ul>`).join("")}
 </main>` + foot() });
-  }
   return pages;
 }
 module.exports.buildHindiTools = buildHindiTools;
-module.exports.HI_TOOL_SLUGS = Object.keys(HI_TOOLS);
+module.exports.HI_TOOL_SLUGS = HI_TOOL_SLUGS;
+module.exports.hindiDefs = hindiDefs;

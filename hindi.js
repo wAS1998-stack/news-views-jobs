@@ -239,7 +239,10 @@ function buildHindi(ctx) {
     <li><a class="tool-card" href="/hi/tools/kruti-dev-to-unicode/"><b>कृतिदेव से यूनिकोड कन्वर्टर</b><span>Kruti Dev 010 टेक्स्ट को मंगल (यूनिकोड) में और यूनिकोड को कृतिदेव में बदलें — बिना अपलोड।</span></a></li>
     <li><a class="tool-card" href="/hi/tools/hindi-typing-test/"><b>हिंदी टाइपिंग टेस्ट</b><span>कृतिदेव / रेमिंगटन लेआउट पर स्किल टेस्ट का अभ्यास: नेट-ग्रॉस स्पीड और एक्यूरेसी।</span></a></li>
     <li><a class="tool-card" href="/quiz/"><b>डेली करंट अफेयर्स क्विज़</b><span>रोज़ 10 सवाल, उत्तर और व्याख्या के साथ।</span></a></li>
-  </ul></section>
+  </ul>
+  <h2 class="section-h">पेंशन और रिटायरमेंट के कैलकुलेटर</h2>
+  <ul class="link-grid">${require("./retire.js").tools("hi", SITE.payRates || {}, require("./tools.js").MATRIX).map((d) => `<li><a href="/hi/tools/${d.slug}/">${esc(d.short)}</a></li>`).join("")}</ul>
+  <p class="cta-row"><a class="btn btn-ghost" href="/hi/tools/">सभी टूल्स &rarr;</a></p></section>
 </main>` + foot() });
   }
   /* ---- browse by state / qualification (Hindi) ----

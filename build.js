@@ -628,6 +628,9 @@ function foot() {
     <a href="/tools/photo-resizer/">Photo resizer</a>
     <a href="/tools/income-tax-calculator/">Income tax calculator</a>
     <a href="/salary/">7th pay matrix</a>
+    <a href="/tools/pension-calculator/">Pension calculator</a>
+    <a href="/tools/gratuity-calculator/">Gratuity calculator</a>
+    <a href="/tools/ups-vs-nps-calculator/">UPS vs NPS</a>
     <a href="/tools/job-eligibility-finder/">Job eligibility finder</a>
     <a href="/tools/age-calculator/">Age calculator</a>
     <a href="/tools/kruti-dev-to-unicode/">Kruti Dev to Unicode</a>
@@ -1520,14 +1523,16 @@ function stateSection(stateCounts) {
   </section>`;
 }
 /* The evergreen pages, straight from the home page: Google had never opened the /tools/ hub two months after launch. */
-const HOME_TOOLS = ["photo-resizer", "signature-resizer", "passport-size-photo-maker", "resize-image-to-50kb", "hindi-typing-test", "english-typing-test", "kruti-dev-to-unicode", "unicode-to-kruti-dev",
-  "age-calculator", "job-eligibility-finder", "7th-pay-commission-salary-calculator", "8th-pay-commission-salary-calculator", "da-arrears-calculator", "income-tax-calculator", "percentage-calculator", "cgpa-to-percentage-calculator"];
+const HOME_TOOLS = [
+  ["Free tools for your form and exam", ["photo-resizer", "signature-resizer", "passport-size-photo-maker", "resize-image-to-50kb", "hindi-typing-test", "english-typing-test", "kruti-dev-to-unicode", "unicode-to-kruti-dev", "age-calculator", "job-eligibility-finder", "percentage-calculator", "cgpa-to-percentage-calculator"], [["/quiz/", "Daily quiz"]]],
+  ["Salary, tax and pension calculators", ["7th-pay-commission-salary-calculator", "8th-pay-commission-salary-calculator", "da-arrears-calculator", "income-tax-calculator", "pension-calculator", "commutation-of-pension-calculator", "gratuity-calculator", "leave-encashment-calculator", "ups-vs-nps-calculator", "8th-pay-commission-pension-calculator"], [["/salary/", "Salary by pay level"]]],
+];
 function homeTools() {
-  const L = HOME_TOOLS.map((sl) => TOOL_DEFS.find((d) => d.slug === sl)).filter(Boolean);
-  return L.length ? `<section class="home-tools">
-    <div class="hu-head"><h2 class="section-h">Free tools for your form and exam</h2><a class="backlink" href="/tools/">All tools &rarr;</a></div>
-    <ul class="link-grid">${L.map((d) => `<li><a href="/tools/${d.slug}/">${esc(d.short || d.h1)}</a></li>`).join("")}<li><a href="/salary/">Salary by pay level</a></li><li><a href="/quiz/">Daily quiz</a></li></ul>
-  </section>` : "";
+  if (!TOOL_DEFS.length) return "";
+  return `<section class="home-tools">${HOME_TOOLS.map(([h, slugs, more], i) => `
+    <div class="hu-head"><h2 class="section-h">${h}</h2>${i ? "" : `<a class="backlink" href="/tools/">All tools &rarr;</a>`}</div>
+    <ul class="link-grid">${[...slugs.map((sl) => TOOL_DEFS.find((d) => d.slug === sl)).filter(Boolean).map((d) => [`/tools/${d.slug}/`, d.short || d.h1]), ...more].map(([u, s]) => `<li><a href="${u}">${esc(s)}</a></li>`).join("")}</ul>`).join("")}
+  </section>`;
 }
 function buildHome(jobs, levels, orgs, guides, qualCounts, updates, stateCounts, news) {
   const sorted = [...jobs].sort(liveFirst);
@@ -2199,7 +2204,7 @@ function buildLatestSitemap({ jobs, updates, news }) {
   for (const j of jobs) if (fresh(j.published) && !LIB.factless(j) && sitemapWorthy(j)) add(`jobs/${j.id}/`, day(j.published));
   for (const u of updates) if (fresh(u.date)) add(`updates/${u.id}/`, day(u.date));
   for (const a of news) if (fresh(a.date) && !isAnalysis(a)) add(`news/${a.id}/`, day(a.date));
-  for (const p of [...DA.pages, ...HOL.pages]) if ((daysLeft(p.date) ?? -99) >= -10) add(p.rel, p.date);
+  for (const p of [...DA.pages, ...HOL.pages, ...TOOL_NEW]) if ((daysLeft(p.date) ?? -99) >= -10) add(p.rel, p.date);
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.join("")}</urlset>\n`;
 }
 /* Google News sitemap: results, admit cards, answer keys, exam dates and current-affairs articles from today and
@@ -2511,7 +2516,8 @@ function buildIndexQueue({ jobs, updates }) {
     .slice(0, 12).map((u) => `${SITE.url}/updates/${u.id}/`);
   // New evergreen pages go first for their first ten days, so the daily requests reach them once (the task skips
   // anything it requested in the last 14 days).
-  const NEW_PAGES = [["da/", "2026-12-27"], ["hi/da/", "2026-12-27"], ["da/cpi-iw-index/", "2026-12-27"], ["da/bank/", "2026-12-27"], ["da/rates/", "2026-12-27"], ["da/ida/", "2026-12-27"], ["holidays/2027/bank/", "2026-12-26"], ["holidays/2027/", "2026-12-26"], ["holidays/2027/january/", "2026-12-26"], ["hi/holidays/2027/january/", "2026-12-26"], ["hi/holidays/2027/bihar/", "2026-12-26"], ["holidays/2027/uttar-pradesh/", "2026-12-26"], ["holidays/2027/long-weekends/", "2026-12-26"], ["hi/holidays/2027/bank/", "2026-12-26"],
+  const NEW_PAGES = [["tools/pension-calculator/", "2026-12-28"], ["tools/ups-vs-nps-calculator/", "2026-12-28"], ["tools/8th-pay-commission-pension-calculator/", "2026-12-28"], ["tools/commutation-of-pension-calculator/", "2026-12-28"], ["tools/gratuity-calculator/", "2026-12-28"], ["tools/leave-encashment-calculator/", "2026-12-28"], ["hi/tools/pension-calculator/", "2026-12-28"], ["hi/tools/", "2026-12-28"],
+    ["da/", "2026-12-27"], ["hi/da/", "2026-12-27"], ["da/cpi-iw-index/", "2026-12-27"], ["da/bank/", "2026-12-27"], ["da/rates/", "2026-12-27"], ["da/ida/", "2026-12-27"], ["holidays/2027/bank/", "2026-12-26"], ["holidays/2027/", "2026-12-26"], ["holidays/2027/january/", "2026-12-26"], ["hi/holidays/2027/january/", "2026-12-26"], ["hi/holidays/2027/bihar/", "2026-12-26"], ["holidays/2027/uttar-pradesh/", "2026-12-26"], ["holidays/2027/long-weekends/", "2026-12-26"], ["hi/holidays/2027/bank/", "2026-12-26"],
     ["hi/tools/kruti-dev-to-unicode/", "2026-11-30"], ["hi/tools/hindi-typing-test/", "2026-11-30"], ["hi/tools/unicode-to-kruti-dev/", "2026-11-30"], ["tools/job-eligibility-finder/", "2026-11-09"], ["tools/da-arrears-calculator/", "2026-11-02"], ["", "2026-10-31"], ["about/", "2026-10-31"],   // homepage + About: brand-first title and Organization data
     ["vacancy-tracker/", "2026-10-30"], ["tools/kruti-dev-to-unicode/", "2026-10-30"], ["tools/unicode-to-kruti-dev/", "2026-10-30"], ["tools/hindi-typing-test/", "2026-10-30"], ["tools/english-typing-test/", "2026-10-30"],
     ["walk-in-interview/", "2026-10-30"], ["jobs-without-exam/", "2026-10-30"], ["apprentice/", "2026-10-30"]];
@@ -2986,7 +2992,7 @@ function buildGuide(g) {
 </main>` + foot();
 }
 let ALL_GUIDES = [];
-let TOOL_DEFS = [];
+let TOOL_DEFS = [], TOOL_NEW = [];   // TOOL_NEW: tool pages with a date of their own (the recently added ones)
 const NO_HOL = () => ({ pages: [], files: [], years: [], home: () => "", stateLink: () => "", foot: () => "" });
 let HOL = NO_HOL();   // holiday-pages.js
 let DA = NO_HOL();    // da-pages.js
@@ -3220,6 +3226,7 @@ function main() {
   for (const tp of HI_TOOL_PAGES) write(tp.path, tp.html);
   TOOLS.pages.push(...HI_TOOL_PAGES);
   TOOL_DEFS = TOOLS.defs;
+  TOOL_NEW = TOOLS.pages.filter((p) => p.date).map((p) => ({ rel: p.path.replace(/index\.html$/, ""), date: p.date }));
   console.log(`Tools: ${TOOLS.defs.length} tools + ${TOOLS.levels.length} pay-level pages.`);
 
   // state x qualification pages that will be built (job pages link to them, so this is known before they are rendered)

@@ -7,6 +7,7 @@
      /da/ida/             CPSE staff on IDA scales, quarterly
    All numbers and most sentences are computed, so a new index or order rewrites the pages. Expected figures are always
    called expected; a rate is "announced" only when it is in data/da.json. */
+const { HI_TOOL_SLUGS } = require("./tools.js");
 const A = require("./da.js"), H = require("./holidays.js");
 const { num, key } = A;
 const SINCE = "2026-12-25";                                              // first day of the section
@@ -45,7 +46,8 @@ function build(ctx, D = A.load()) {
   const nav = (K, here) => `<section class="related">${sect(K.t("More on DA and pay", "डीए और वेतन की और जानकारी"), chips(K.t("DA", "डीए"), [
     [`${K.base}`, K.t(`Expected DA, ${K.monS(nx)}`, `संभावित डीए, ${K.monS(nx)}`), here === ""], [`${K.base}cpi-iw-index/`, K.t("CPI-IW index", "सीपीआई-आईडब्ल्यू सूचकांक"), here === "cpi-iw-index"], [`${K.base}rates/`, K.t("DA rates since 2016", "2016 से डीए की दरें"), here === "rates"],
     ["/da/bank/", K.t("Bank DA", "बैंक डीए"), here === "bank"], ["/da/ida/", K.t("IDA for PSU staff", "पीएसयू का आईडीए"), here === "ida"]])
-    + chips(K.t("Calculators", "कैलकुलेटर"), [["/tools/da-arrears-calculator/", K.t("DA arrears", "डीए एरियर")], ["/tools/7th-pay-commission-salary-calculator/", K.t("7th CPC salary", "7वां वेतन आयोग वेतन")], ["/tools/8th-pay-commission-salary-calculator/", K.t("8th CPC estimate", "8वां वेतन आयोग अनुमान")], ["/tools/income-tax-calculator/", K.t("Income tax", "आयकर")]]))}</section>`;
+    + chips(K.t("Calculators", "कैलकुलेटर"), [["da-arrears-calculator", K.t("DA arrears", "डीए एरियर")], ["7th-pay-commission-salary-calculator", K.t("7th CPC salary", "7वां वेतन आयोग वेतन")], ["pension-calculator", K.t("Pension", "पेंशन")], ["gratuity-calculator", K.t("Gratuity", "ग्रेच्युटी")], ["8th-pay-commission-salary-calculator", K.t("8th CPC salary estimate", "8वां वेतन आयोग: वेतन")], ["8th-pay-commission-pension-calculator", K.t("8th CPC pension estimate", "8वां वेतन आयोग: पेंशन")], ["income-tax-calculator", K.t("Income tax", "आयकर")]]
+      .map(([s, n]) => [`${K.lang === "hi" && HI_TOOL_SLUGS.includes(s) ? "/hi" : ""}/tools/${s}/`, n])))}</section>`;
   const put = (K, slug, p) => { const r = `${K.lang === "hi" ? "hi/" : ""}da/${slug ? slug + "/" : ""}`, both = URLS.includes("/hi/da/" + (slug ? slug + "/" : ""));
     out.pages.push(X.page({ lang: K.lang, rel: r, twin: both ? (K.lang === "hi" ? r.slice(3) : "hi/" + r) : "", nav: nav(K, slug), published: SINCE, modified: F.stamp, image: ogImage(`og/da/${slug || "expected"}.png`),
       trail: [[K.t("Home", "होम"), K.lang === "hi" ? "/hi/" : "/"], [K.t("DA", "डीए"), K.base], ...(slug ? [[p.crumb, `/${r}`]] : [])],
