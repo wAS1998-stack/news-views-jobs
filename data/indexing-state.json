@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-24",
   "tz": "PT",
-  "used": 136,
+  "used": 138,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -27366,5 +27366,13 @@
  "https://news-views.in/jobs/upsrtc-conductor-2026/": {
   "sentAt": "2026-12-24T22:57:49.366Z",
   "hash": "609faa3169ec"
+ },
+ "https://news-views.in/jobs/iiit-naya-raipur-project-assistant-walkin-2026/": {
+  "sentAt": "2026-12-25T01:06:10.368Z",
+  "hash": "aac9bf24fb22"
+ },
+ "https://news-views.in/jobs/iit-jammu-junior-research-fellow-jrf-2026/": {
+  "sentAt": "2026-12-25T01:06:10.632Z",
+  "hash": "3bd92c123f15"
  }
 }
