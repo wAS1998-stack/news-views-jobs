@@ -2,7 +2,7 @@
   "date": "2026-12-25",
   "runs": {},
   "notify": {
-    "at": "2026-12-25T05:48:20.722Z",
+    "at": "2026-12-25T08:03:59.776Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -14,24 +14,24 @@
   },
   "note": "Written by the automation after each step so run health can be checked without opening Actions logs.",
   "indexing-api": {
-    "at": "2026-12-25T05:48:22.366Z",
+    "at": "2026-12-25T08:04:01.448Z",
     "ok": true,
     "submitted": 3,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 143,
+    "usedToday": 3,
     "log": [
-      "Indexing API: 3 to send (3 updated, 0 deleted); 140/200 used in Google's day 2026-12-24 (Pacific).",
+      "Indexing API: 3 to send (3 updated, 0 deleted); 0/200 used in Google's day 2026-12-25 (Pacific).",
       "Indexing API: sent 3."
     ]
   },
   "push": {
-    "at": "2026-12-25T05:49:31.555Z",
+    "at": "2026-12-25T08:04:46.176Z",
     "ok": true,
-    "sent": 150,
+    "sent": 62,
     "log": [
-      "push-notify: 150 sent\n  job npcc-walkin-junior-engineer-site-engineer-2026 en [('s-gujarat' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job npcc-walkin-junior-engineer-site-engineer-2026 en [('s-gujarat' in topics || 's-any' in topics) && 'q-engineering-diplo"
+      "push-notify: 62 sent\n  job acic-push-mts-chief-executive-officer-2026 en ['s-central' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job acic-push-mts-chief-executive-officer-2026 hi ['s-central' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  follow o-mppsc mppsc-pre-"
     ]
   },
   "fetch": {

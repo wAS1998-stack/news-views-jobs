@@ -1,8 +1,8 @@
 {
  "_day": {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "tz": "PT",
-  "used": 143,
+  "used": 3,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -27394,5 +27394,17 @@
  "https://news-views.in/jobs/iiitn-project-associate-i-2026/": {
   "sentAt": "2026-12-25T05:48:22.240Z",
   "hash": "9f466abe81c6"
+ },
+ "https://news-views.in/jobs/mppsc-pre-2027/": {
+  "sentAt": "2026-12-25T08:04:00.824Z",
+  "hash": "5dbf256db094"
+ },
+ "https://news-views.in/jobs/nit-warangal-group-a-including-principal-scientific-2027/": {
+  "sentAt": "2026-12-25T08:04:01.058Z",
+  "hash": "cebde315e9a2"
+ },
+ "https://news-views.in/jobs/pmmmh-senior-resident-walk-on-december-2027/": {
+  "sentAt": "2026-12-25T08:04:01.321Z",
+  "hash": "838c292de37b"
  }
 }
