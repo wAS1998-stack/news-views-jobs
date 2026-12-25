@@ -1,20 +1,15 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "property": "https://news-views.in/",
  "range": [
-  "2026-11-25",
-  "2026-12-22"
+  "2026-11-26",
+  "2026-12-23"
  ],
  "totals": {
-  "clicks": 7,
-  "impressions": 351
+  "clicks": 8,
+  "impressions": 355
  },
  "daily": [
-  {
-   "date": "2026-11-25",
-   "clicks": 0,
-   "impressions": 15
-  },
   {
    "date": "2026-11-26",
    "clicks": 0,
@@ -149,6 +144,11 @@
    "date": "2026-12-22",
    "clicks": 2,
    "impressions": 16
+  },
+  {
+   "date": "2026-12-23",
+   "clicks": 1,
+   "impressions": 19
   }
  ],
  "home": {
@@ -156,12 +156,12 @@
   "clicks": 0,
   "impressions": 16,
   "ctr": 0,
-  "position": 18.3
+  "position": 18.5
  },
  "brand": {
   "range": [
-   "2026-09-24",
-   "2026-12-22"
+   "2026-09-25",
+   "2026-12-23"
   ],
   "rows": []
  },
@@ -169,22 +169,22 @@
   {
    "page": "/jobs/esic-hospital-peenya-walkin-senior-resident-2026/",
    "clicks": 2,
-   "impressions": 31,
-   "ctr": 6.45,
-   "position": 5.6
+   "impressions": 30,
+   "ctr": 6.67,
+   "position": 5.5
   },
   {
    "page": "/jobs/jhdc-latehar-rural-home-guard-urban-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 2,
-   "impressions": 48,
-   "ctr": 4.17,
+   "impressions": 41,
+   "ctr": 4.88,
    "position": 2.8
   },
   {
    "page": "/jobs/naval-dockyard-visakhapatnam-apprentice-fitter-2027/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 1,
-   "impressions": 5,
-   "ctr": 20,
+   "impressions": 10,
+   "ctr": 10,
    "position": 2
   },
   {
@@ -193,6 +193,13 @@
    "impressions": 24,
    "ctr": 4.17,
    "position": 3
+  },
+  {
+   "page": "/jobs/tgpsc-technical-2026/",
+   "clicks": 1,
+   "impressions": 1,
+   "ctr": 100,
+   "position": 13
   },
   {
    "page": "/jobs/tgpsc-technical-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
@@ -206,7 +213,7 @@
    "clicks": 0,
    "impressions": 16,
    "ctr": 0,
-   "position": 18.3
+   "position": 18.5
   },
   {
    "page": "/guides/how-to-prepare-ssc-cgl/",
@@ -228,13 +235,6 @@
    "impressions": 4,
    "ctr": 0,
    "position": 5.8
-  },
-  {
-   "page": "/jobs/as-cfms-consultant-it-expert-project-2026/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 20
   },
   {
    "page": "/jobs/barc-scientific-assistant-walkin-2026/",
@@ -267,9 +267,9 @@
   {
    "page": "/jobs/esic-hospital-tiruppur-walkin-specialist-senior-2026/",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 1,
    "ctr": 0,
-   "position": 4.3
+   "position": 7
   },
   {
    "page": "/jobs/esic-walkin-senior-resident-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
@@ -309,9 +309,9 @@
   {
    "page": "/jobs/igntu-junior-research-fellow-project-fellow-2026/",
    "clicks": 0,
-   "impressions": 13,
+   "impressions": 12,
    "ctr": 0,
-   "position": 3.2
+   "position": 3.3
   },
   {
    "page": "/jobs/iit-delhi-walkin-senior-project-engineer-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
@@ -365,9 +365,9 @@
   {
    "page": "/jobs/nmdc-announced-jr-engineer-jr-associate-2027/",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 7,
    "ctr": 0,
-   "position": 3
+   "position": 4
   },
   {
    "page": "/jobs/rajasthan-safai-karamchari-2026/",
@@ -379,9 +379,16 @@
   {
    "page": "/jobs/rrc-bhubaneswar-level-1-provisional-panel-out-2024/",
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 15,
    "ctr": 0,
-   "position": 4.3
+   "position": 6
+  },
+  {
+   "page": "/jobs/rrc-chennai-provisional-part-panel-out-2026/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
   },
   {
    "page": "/jobs/rrc-nr-act-apprentice-2026/",
@@ -403,13 +410,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 4
-  },
-  {
-   "page": "/jobs/supreme-court-india-court-assistant-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 6
   },
   {
    "page": "/jobs/supreme-court-india-recruit-court-master/",
@@ -505,18 +505,18 @@
   {
    "page": "/updates/wbssc-group-c-and-d-cut-off-2026-check-region-category-and-qualifying-/",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 5,
    "ctr": 0,
-   "position": 61.3
+   "position": 64
   }
  ],
  "topQueries": [
   {
    "query": "esic hospital vacancy 2026",
    "clicks": 1,
-   "impressions": 4,
-   "ctr": 25,
-   "position": 4.8
+   "impressions": 3,
+   "ctr": 33.33,
+   "position": 3.7
   },
   {
    "query": "jharkhand government jobs vacancy 2026",
@@ -561,6 +561,13 @@
    "position": 3
   },
   {
+   "query": "ap govt jobs in the last 3 days",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
    "query": "assistant probation officer",
    "clicks": 0,
    "impressions": 1,
@@ -598,9 +605,9 @@
   {
    "query": "dgafms group c cut off",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0,
-   "position": 57.3
+   "position": 62
   },
   {
    "query": "divyangjan recruitment 2026",
@@ -622,13 +629,6 @@
    "impressions": 2,
    "ctr": 0,
    "position": 89
-  },
-  {
-   "query": "esic hospital job vacancy 2026",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 3
   },
   {
    "query": "esic hospital recruitment 2026",
@@ -668,7 +668,7 @@
   {
    "query": "free job alert jharkhand",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 4,
    "ctr": 0,
    "position": 3
   },
@@ -717,9 +717,9 @@
   {
    "query": "govt job",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 3
+   "position": 2.5
   },
   {
    "query": "govt job in west bengal",
@@ -827,6 +827,13 @@
    "position": 3
   },
   {
+   "query": "iti diesel mechanic jobs in government",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
    "query": "jharkhand government job",
    "clicks": 0,
    "impressions": 2,
@@ -835,13 +842,6 @@
   },
   {
    "query": "jharkhand government jobs",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
-  },
-  {
-   "query": "jharkhand home guard vacancy 2026",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
@@ -869,13 +869,6 @@
    "position": 3
   },
   {
-   "query": "job alert 2026",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
-  },
-  {
    "query": "job alert in west bengal",
    "clicks": 0,
    "impressions": 1,
@@ -885,7 +878,7 @@
   {
    "query": "job alert jharkhand",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 3,
    "ctr": 0,
    "position": 3
   },
@@ -1002,13 +995,6 @@
    "position": 3
   },
   {
-   "query": "recruitment supreme court of india",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 6
-  },
-  {
    "query": "surat municipal corporation in the last 3 days",
    "clicks": 0,
    "impressions": 2,
@@ -1049,13 +1035,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 89
-  },
-  {
-   "query": "vacancy in jharkhand 2026",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
   },
   {
    "query": "vmmc junior resident vacancy",
@@ -1164,9 +1143,9 @@
   {
    "page": "/jobs/esic-hospital-peenya-walkin-senior-resident-2026/",
    "clicks": 2,
-   "impressions": 31,
-   "ctr": 6.45,
-   "position": 5.6,
+   "impressions": 30,
+   "ctr": 6.67,
+   "position": 5.5,
    "queries": [
     {
      "q": "esic hospital recruitment 2026",
@@ -1175,8 +1154,8 @@
     },
     {
      "q": "esic hospital vacancy 2026",
-     "impressions": 5,
-     "position": 4.6
+     "impressions": 4,
+     "position": 3.8
     },
     {
      "q": "part time jobs in peenya",
@@ -1210,12 +1189,26 @@
    "clicks": 0,
    "impressions": 16,
    "ctr": 0,
-   "position": 18.3,
+   "position": 18.5,
    "queries": [
     {
      "q": "chb clerk previous year cut off",
      "impressions": 1,
      "position": 91
+    }
+   ]
+  },
+  {
+   "page": "/jobs/rrc-bhubaneswar-level-1-provisional-panel-out-2024/",
+   "clicks": 0,
+   "impressions": 15,
+   "ctr": 0,
+   "position": 6,
+   "queries": [
+    {
+     "q": "east coast railway bhubaneswar vacancy",
+     "impressions": 1,
+     "position": 5
     }
    ]
   },
@@ -1374,6 +1367,7 @@
   "/jobs/rrb-section-controller-cen-from-july-2026/",
   "/jobs/rrb-technician-indian-railways-govt-alert-2025/",
   "/jobs/rrc-bhubaneswar-level-1-provisional-panel-out-2024/",
+  "/jobs/rrc-chennai-provisional-part-panel-out-2026/",
   "/jobs/rrc-nr-act-apprentice-2026/",
   "/jobs/rri-engineer-2026/",
   "/jobs/saudi-aramco-gulf-2025/",
