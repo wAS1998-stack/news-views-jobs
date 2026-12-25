@@ -3,14 +3,19 @@
 /* Keeps data/da.json current without any AI call:
      index   the month's CPI-IW from the Labour Bureau's own data feed; if that is late, from StaffNews, which copies the
              press release (the official figure overrides it later). Asked every run from the release day on, else twice a day.
-     rates   newly announced DA (central), bank DA and IDA. A rate is taken only when the announcement and our own
-             calculation from the published index agree; anything else is written to the run log and changes nothing.
+     rates   newly announced DA: the Cabinet's press release in the Press Information Bureau's list of the day, else the
+             newspapers' headlines (four or more must report it as decided), else the ministry's order list. Bank DA and IDA
+             from StaffNews when it answers (it refuses GitHub's servers), else by the formula. A rate is taken only when
+             the announcement and our own calculation from the published index agree; anything else is written to the run
+             log and changes nothing.
    A new month or rate also puts the DA pages on the list of pages to publish and announce. */
 const fs = require("fs"), path = require("path");
 const L = require("./lib.js"), A = require("./da.js");
 const { MONTHS, num, key } = A;
 const STAFF = "https://www.staffnews.in/wp-json/wp/v2/posts?_fields=id,date,link,title,content&orderby=date&order=desc";
 const DOE = "https://doe.gov.in/orders-circulars/27?page=0";
+const PIB = "https://www.pib.gov.in/allRel.aspx?reg=3&lang=1", RELEASE = "https://www.pib.gov.in/PressReleasePage.aspx?PRID=";
+const PAPERS = `https://news.google.com/rss/search?q=${encodeURIComponent("cabinet approves dearness allowance central government employees when:9d")}&hl=en-IN&gl=IN&ceid=IN:en`;
 const M3 = MONTHS.map((m) => m.slice(0, 3).toLowerCase());
 const plain = (h) => L.decodeEntities(String(h || "").replace(/<(script|style)[\s\S]*?<\/\1>/gi, " ").replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
 const posts = (json) => JSON.parse(json).map((p) => ({ date: String(p.date || "").slice(0, 10), link: p.link, title: plain(p.title && p.title.rendered), text: plain(p.content && p.content.rendered) }));
@@ -45,14 +50,35 @@ const SKIP = /expected|\b[568]th\b|\bVI{0,2}\b ?(CPC|BPS)|\bXI BPS|railway|varia
 const halfOf = (m, y) => { const i = /^\d/.test(m) ? Number(m) : M3.indexOf(m.slice(0, 3).toLowerCase()) + 1; return i === 1 || i === 7 ? `${y}-0${i}` : ""; };
 /** Central DA in a post: { start: "2027-01", da: 68, cabinet: true } or null. cur = the rate paid now. */
 function centralIn(p, cur) {
-  if (!/dearness allowance|\bDA\b/i.test(p.title) || SKIP.test(p.title.replace(/and pensioners?|pensioners? and|dearness relief/gi, ""))) return null;
+  if (!/dearness allowance|\bDA\b/i.test(p.title) || SKIP.test(p.title.replace(/(?:and|to) pensioners?|pensioners? and|dearness relief/gi, ""))) return null;
   const cab = /cabinet/i.test(p.title), when = `${p.title} ${p.text}`;
   const s = when.match(/(?:from|w\.?e\.?f\.?|effective|effect from)[^.@%]{0,12}?0?1(?:st)?[ .](0?1|0?7|jan\w*|jul\w*)[ .,]*(20\d\d)/i) || p.title.match(/effective (?:from )?(jan\w*|jul\w*)[ .,]*(20\d\d)/i);
   if (!s) return null;
   const start = halfOf(s[1], s[2]), t = p.title.match(/@ ?(\d{1,3}) ?%/);
-  const o = p.text.match(/existing rate of (\d{1,3}) ?% to (\d{1,3}) ?% of the basic pay/i), c = p.text.match(/(\d{1,2}) ?(?:%|per ?cent)[^.]{0,40}over the existing rate of (\d{1,3}) ?(?:%|per ?cent)/i);
+  const o = p.text.match(/existing rates? of (\d{1,3}) ?% to (\d{1,3}) ?% of the basic pay/i), c = p.text.match(/(\d{1,2}) ?(?:%|per ?cent)[^.]{0,40}over the existing rates? of (\d{1,3}) ?(?:%|per ?cent)/i);
   const da = o && Number(o[1]) === cur ? Number(o[2]) : c && Number(c[2]) === cur ? cur + Number(c[1]) : t && Number(t[1]) > cur ? Number(t[1]) : cab && t && Number(t[1]) <= 12 ? cur + Number(t[1]) : 0;
   return start && da > cur && da < cur + 15 ? { start, da, cabinet: cab } : null;
+}
+/** Number of the Cabinet's release on DA in the Press Information Bureau's list of the day, or "". */
+function releaseIn(html) {
+  for (const [, id, t] of String(html).matchAll(/href=['"][^'"]*PRID=(\d+)[^'"]*['"][^>]*>([\s\S]*?)<\/a>/g)) if (/cabinet/i.test(t) && /dearness allowance/i.test(t) && /central government/i.test(t)) return id;
+  return "";
+}
+/** What the newspapers report as decided. xml = Google News feed. { date, papers, against } or null; `date` is the Indian day of
+    the first report. Only headlines that say the Centre or the Cabinet has approved it count, never a question, a forecast or a state's DA. */
+const DECIDED = /\b(?:approve[sd]|clear(?:s|ed)|hike[sd]|raise[sd]|increase[sd]|nod)\b/i, CENTRE = /\b(?:union|modi|centre|central|govt|government|cabinet)\b/i;
+const NOT_YET = /\?|\b(?:will|may|might|could|can|likely|expected|expect|soon|when|why|how|demand\w*|skips?|without|wait\w*|proposal|passes)\b/i;
+const STATES = /\b(?:Andhra|Telangana|Arunachal|Assam|Bihar|Chhattisgarh|Goa|Gujarat|Haryana|Himachal|Jharkhand|Karnataka|Kerala|Madhya Pradesh|MP|Maharashtra|Manipur|Meghalaya|Mizoram|Nagaland|Odisha|Punjab|Rajasthan|Sikkim|Tamil ?Nadu|TN|Tripura|Uttar Pradesh|UP|Uttarakhand|Bengal|J&K|Jammu|Kashmir|Ladakh|Delhi|Puducherry|Chandigarh|state|6th|5th|bank|IDA|railway)\b/i;
+function papersIn(xml, cur, da) {
+  const yes = new Set(), no = new Set(); let first = Infinity;
+  for (const b of String(xml).match(/<item>[\s\S]*?<\/item>/g) || []) {
+    const pick = (t) => plain((b.match(new RegExp(`<${t}[^>]*>([\\s\\S]*?)</${t}>`)) || [])[1]), paper = pick("source"), t = pick("title").replace(/ - [^-]*$/, ""), at = Date.parse(pick("pubDate"));
+    if (!paper || !at || !/\b(?:DA|dearness)\b/i.test(t) || !DECIDED.test(t) || !CENTRE.test(t) || NOT_YET.test(t) || STATES.test(t)) continue;
+    const all = (t.match(/\bto (\d{2,3}) ?(?:%|per ?cent|pc)/i) || [])[1], up = (t.replace(/\b(?:to|from) \d{2,3} ?(?:%|per ?cent|pc)/gi, "").match(/(\d{1,2}) ?(?:%|per ?cent|pc)/i) || [])[1];
+    if (!all && !up) continue;
+    if (all ? Number(all) === da : Number(up) === da - cur) { yes.add(paper); first = Math.min(first, at); } else no.add(paper);
+  }
+  return yes.size < 4 || no.size * 4 > yes.size ? null : { date: new Date(first + 5.5 * 3600000).toISOString().slice(0, 10), papers: yes.size, against: no.size };
 }
 /** Bank DA (12th settlement) in a post: { start: "2027-02", da: 33.67, no, date } or null. */
 function bankIn(p) {
@@ -100,11 +126,11 @@ function orderIn(html, from) {
   return null;
 }
 
-/** Bank and IDA quarters that are over without an announcement seen: the formula (never wrong so far) fills them, marked
-    by: "index", so the page moves on to the next quarter. The central rate is never filled in: only the Cabinet sets it. */
+/** Bank and IDA quarters that began three weeks ago without an announcement seen: the formula (never wrong so far) fills
+    them, marked by: "index", so the page moves on. The central rate is never filled in: only the Cabinet sets it. */
 function fillQuarters(D, today) {
   const done = [];
-  for (const kind of ["bank", "ida"]) for (let q = A.next(D, kind); `${key(num(q) + 3)}-01` <= today; q = A.next(D, kind)) {
+  for (const kind of ["bank", "ida"]) for (let q = A.next(D, kind); `${q}-22` <= today; q = A.next(D, kind)) {
     const w = A.work(D, kind, q); if (w.missing.length) break;
     D[kind][q] = { da: w.da, by: "index" }; done.push(`${kind} ${w.da}% from ${q} (by the index)`);
   }
@@ -120,6 +146,18 @@ async function main() {
   const done = [], notes = [], add = (x) => done.push(...x);
   try { add(mergeIndex(D, parseIndex((await L.fetchText(D.source, 20000)).text), true)); } catch (e) { notes.push("official index feed: " + e.message.slice(0, 200)); }
   if (today >= due && D.last < nextM) try { add(mergeIndex(D, parseIndexPosts(posts((await L.fetchText(`${STAFF}&tags=342&per_page=8`, 20000, { allowProxy: false })).text)), false)); } catch (e) { notes.push("StaffNews index: " + e.message.slice(0, 160)); }
+  // the central rate, once every month it needs is published: the Cabinet's own press release, then the newspapers
+  const nc = A.next(D, "central"), wc = A.work(D, "central", nc);
+  if (!wc.missing.length) {
+    try {
+      const id = releaseIn((await L.fetchText(PIB, 20000)).text);
+      if (id) add(mergeRates(D, [{ date: today, link: RELEASE + id, title: "Cabinet approves Dearness Allowance", text: plain((await L.fetchText(RELEASE + id, 20000)).text) }], notes));
+    } catch (e) { notes.push("press bureau: " + e.message.slice(0, 160)); }
+    if (A.next(D, "central") === nc) try {
+      const r = papersIn((await L.fetchText(PAPERS, 20000, { allowProxy: false })).text, last.da, wc.da);
+      if (r) { D.rates.push({ from: `${nc}-01`, da: wc.da, cabinet: r.date }); add([`DA ${wc.da}% from ${nc} (reported by ${r.papers} papers)`]); }
+    } catch (e) { notes.push("newspapers: " + e.message.slice(0, 160)); }
+  }
   try { add(mergeRates(D, posts((await L.fetchText(`${STAFF}&search=dearness+allowance&per_page=30`, 25000, { allowProxy: false })).text), notes)); } catch (e) { notes.push("StaffNews rates: " + e.message.slice(0, 160)); }
   add(fillQuarters(D, today));
   // The ministry's own list: number, date and PDF of the latest rate. An order for the next rate that no news post told us
@@ -141,4 +179,4 @@ async function main() {
   L.logRun("da", { ok: !done.some((x) => /^REJECTED/.test(x)), latest: `${D.last} ${D.series[D.last]}`, changed: done, notes });
 }
 if (require.main === module) main().catch((e) => { console.log("DA: skipped this run: " + e.message); });
-module.exports = { parseIndex, parseIndexPosts, mergeIndex, centralIn, bankIn, idaIn, mergeRates, fillQuarters, orderIn, posts, plain };
+module.exports = { main, parseIndex, parseIndexPosts, mergeIndex, centralIn, releaseIn, papersIn, bankIn, idaIn, mergeRates, fillQuarters, orderIn, posts, plain };

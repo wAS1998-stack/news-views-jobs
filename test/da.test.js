@@ -78,10 +78,10 @@ test("a rate is taken only when all months are known and the index gives the sam
   assert.equal(F.mergeRates(D, post(68)).length, 0);                                // once
 });
 
-test("a missed quarterly circular is filled by the index only once the quarter is over", () => {
+test("a quarterly circular nobody saw is filled by the index three weeks into the quarter", () => {
   const D = copy(), q = A.next(D, "bank"); while (A.work(D, "bank", q).missing.length) add(D, D.series[D.last]);
   assert.equal(F.fillQuarters(D, `${q}-20`).filter((x) => x.startsWith("bank")).length, 0);
-  assert.equal(F.fillQuarters(D, `${key(num(q) + 3)}-01`).filter((x) => x.startsWith("bank")).length, 1);
+  assert.equal(F.fillQuarters(D, `${q}-22`).filter((x) => x.startsWith("bank")).length, 1);
   assert.equal(D.bank[q].by, "index"); assert.equal(A.next(D, "bank"), key(num(q) + 3));
 });
 
@@ -110,11 +110,26 @@ test("pages say what is known: months missing, all months out, rate announced, i
   const D0 = copy(); if (A.next(D0, "central") !== "2027-01" || D0.last !== "2026-10") return;      // written for this half-year
   let o = render(copy(), "2026-12-26"); assert.match(o.text["da/"], /points to a DA of 68% from 1 January 2027, 5 points above the 63% paid now\. Two of the twelve/); assert.match(o.text["hi/da/"], /दो महीनों के आंकड़े आने बाकी हैं/);
   o = render(copy(), "2027-01-02"); sane(o, "late"); assert.match(o.text["da/cpi-iw-index/"], /was due on 31 December 2026 and is not out yet/);
-  o = render(add(copy(), 157), "2027-01-02"); sane(o, "one month"); assert.match(o.text["da/"], /One of the twelve monthly figures is still to come/); assert.match(o.text["da/ida/"], /has yet to issue its order/);
+  o = render(add(copy(), 157), "2027-01-02"); sane(o, "one month"); assert.match(o.text["da/"], /One of the twelve monthly figures is still to come/); assert.match(o.text["da/ida/"], /which settles the rate; the Department of Public Enterprises confirms it in an order/);
   let D = add(copy(), [157, 157.4]); o = render(D, "2027-02-02"); sane(o, "all out");
-  assert.match(o.text["da/"], /All twelve index figures are out, and DA from 1 January 2027 works out to 68%/); assert.doesNotMatch(o.text["da/"], /What can still change/); assert.match(o.text["da/bank/"], /has yet to issue its circular/);
+  assert.match(o.text["da/"], /All twelve index figures are out, and DA from 1 January 2027 works out to 68%/); assert.doesNotMatch(o.text["da/"], /What can still change/); assert.match(o.text["da/bank/"], /which settles the rate; the Indian Banks' Association confirms it in a circular/);
   o = render(D, "2027-02-02"); assert.match(o.text["da/bank/"], /Last circular/);
   D.rates.push({ from: "2027-01-01", da: 68, cabinet: "2027-03-20" }); add(D, 158); o = render(D, "2027-03-25"); sane(o, "announced");
   assert.match(o.text["da/"], /DA is 68% from 1 January 2027, up from 63%\. The Cabinet approved it on 20 March 2027\./); assert.match(o.heads[0].title, /Expected DA from July 2027/); assert.match(o.text["da/rates/"], /68% \+5 Cabinet, 20 March 2027/);
   assert.equal(A.payRates({}, D).daPercent, 68); assert.equal(A.payRates({}, D).daPrevious, 63); assert.equal(A.payRates({}, D).daEffective, "1 January 2027");
+});
+
+test("the Cabinet's decision is found in the press bureau's list and in the newspapers", () => {
+  assert.equal(F.releaseIn(`<a title='PM' href='/PressReleaseDetail.aspx?PRID=1' target="_blank">Cabinet approves two rail projects</a><a title='x' href='/PressReleaseDetail.aspx?PRID=2355999' target="_blank">Cabinet approves Dearness Allowance to Central Government employees and Dearness Relief to Pensioners </a>`), "2355999");
+  assert.equal(F.releaseIn("<a href='/PressReleaseDetail.aspx?PRID=7'>Dearness allowance of bank staff</a>"), "");
+  // the release of 28 October 2026, word for word
+  const text = "The Union Cabinet chaired by the Prime Minister Shri Narendra Modi today has approved to release an additional instalment of Dearness Allowance (DA) to Central Government employees and Dearness Relief (DR) to pensioners w.e.f. 01.07.2026 representing an increase of 3% over the existing rates of 60% of the Basic Pay/Pension, to compensate against price rise.";
+  assert.deepEqual(F.centralIn({ title: "Cabinet approves Dearness Allowance to Central Government employees and Dearness Relief to Pensioners", text }, 60), { start: "2026-07", da: 63, cabinet: true });
+  const feed = (L) => L.map(([t, s, d = "Wed, 28 Oct 2026 10:40:00 GMT"]) => `<item><title>${t} - ${s}</title><pubDate>${d}</pubDate><source url="https://x">${s}</source></item>`).join("");
+  const real = [["Cabinet approves 3% hike in dearness allowance for central government employees", "The Hindu"], ["Govt hikes DA, DR to 63% from 60%, benefiting 11.75 million people", "Business Standard"], ["Cabinet approves 3 pc hike in dearness allowance for central govt employees", "Greater Kashmir", "Wed, 28 Oct 2026 09:55:00 GMT"], ["Ahead of Diwali, Union Cabinet approves 3 per cent DA, DR hike for Central Government employees, pensioners", "The Statesman"]];
+  const talk = [["DA hike July 2026: Will cabinet approve 4% dearness allowance increase for central government employees on October 28?", "Livemint"], ["Tamil Nadu announces 3% hike in DA for state govt staff, pensioners", "DT Next"], ["Bihar Cabinet approves 5% DA hike for employees", "Moneycontrol.com"], ["DA Hike 2026: October 21 Cabinet meeting passes without announcement of 3%", "Mint"]];
+  assert.deepEqual(F.papersIn(feed([...real, ...talk]), 60, 63), { date: "2026-10-28", papers: 4, against: 0 });
+  assert.equal(F.papersIn(feed(real), 60, 64), null);                              // the index gives another rate: wait for the order
+  assert.equal(F.papersIn(feed([...real.slice(0, 3), ...talk]), 60, 63), null);    // three papers are not enough
+  assert.equal(F.papersIn(feed([...real, ["Cabinet approves 4% DA hike for central staff", "A"], ["Centre hikes DA by 4%", "B"]]), 60, 63), null);
 });
