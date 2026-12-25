@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-24",
   "tz": "PT",
-  "used": 140,
+  "used": 143,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -27382,5 +27382,17 @@
  "https://news-views.in/jobs/wmd-uttarakhand-consultant-hydro-geologist-more-2026/": {
   "sentAt": "2026-12-25T03:09:23.336Z",
   "hash": "758c96fd62a9"
+ },
+ "https://news-views.in/jobs/ccras-accountant-deputy-director-more-2026/": {
+  "sentAt": "2026-12-25T05:48:21.778Z",
+  "hash": "9c4fb072679a"
+ },
+ "https://news-views.in/jobs/csir-iiim-project-associate-project-assistant-advt-49-2026/": {
+  "sentAt": "2026-12-25T05:48:22.023Z",
+  "hash": "9283ed0ed2f1"
+ },
+ "https://news-views.in/jobs/iiitn-project-associate-i-2026/": {
+  "sentAt": "2026-12-25T05:48:22.240Z",
+  "hash": "9f466abe81c6"
  }
 }
