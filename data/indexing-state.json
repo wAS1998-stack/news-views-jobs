@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-24",
   "tz": "PT",
-  "used": 138,
+  "used": 140,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -27374,5 +27374,13 @@
  "https://news-views.in/jobs/iit-jammu-junior-research-fellow-jrf-2026/": {
   "sentAt": "2026-12-25T01:06:10.632Z",
   "hash": "3bd92c123f15"
+ },
+ "https://news-views.in/jobs/aiims-deoghar-walkin-research-associate-field-2026/": {
+  "sentAt": "2026-12-25T03:09:23.099Z",
+  "hash": "0cb5a6189ce6"
+ },
+ "https://news-views.in/jobs/wmd-uttarakhand-consultant-hydro-geologist-more-2026/": {
+  "sentAt": "2026-12-25T03:09:23.336Z",
+  "hash": "758c96fd62a9"
  }
 }
