@@ -114,6 +114,9 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: node tools-dev/telegram-info.js || true
 
+      - name: Price index and DA rates (Labour Bureau, no AI; asks often only while something is due)
+        run: node fetch-da.js
+
       - name: Daily freshness heartbeat (keeps the published date current)
         run: node heartbeat.js
 

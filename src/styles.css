@@ -1014,10 +1014,33 @@ h1, h2, h3, .lede { overflow-wrap: break-word; }
 .hol-pic { margin: 26px 0; }
 .hol-pic img { width: 100%; max-width: 460px; height: auto; border: 1px solid var(--line); border-radius: 12px; display: block; }
 .hol-pic figcaption { font-size: .85rem; color: var(--muted); margin-top: 6px; }
+/* line charts drawn by the build (da-pages.js) */
+.plot-fig { margin: 14px 0 46px; }
+.plot-fig figcaption { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: .85rem; color: var(--muted); margin-bottom: 14px; }
+.plot-fig figcaption i { display: inline-block; width: 18px; border-top: 2px solid var(--c); vertical-align: middle; margin-right: 7px; }
+.plot-fig figcaption i.dash { border-top-style: dashed; }
+.plot { position: relative; height: 250px; margin: 0 46px 30px 36px; touch-action: pan-y; }
+.plot:focus-visible { outline: 2px solid var(--azure); outline-offset: 8px; }
+.plot svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.plot path { fill: none; vector-effect: non-scaling-stroke; }
+.plot .g { stroke: var(--line); stroke-width: 1; }
+.plot .p { stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.plot .p.dash { stroke-dasharray: 2 5; }
+.plot span.yt, .plot span.xt { position: absolute; font-size: .75rem; line-height: 1; color: var(--muted); font-variant-numeric: tabular-nums; }
+.plot .yt { right: calc(100% + 8px); transform: translateY(-50%); }
+.plot .xt { top: calc(100% + 9px); transform: translateX(-50%); }
+.plot .dot { position: absolute; width: 10px; height: 10px; margin: -5px 0 0 -5px; border-radius: 50%; background: var(--c); box-shadow: 0 0 0 2px var(--paper); }
+.plot .end { position: absolute; margin-left: 10px; transform: translateY(-75%); font-size: .95rem; line-height: 1; }
+.plot .end.below { transform: translateY(-25%); }
+.plot .cross { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--muted); }
+.plot .tip { position: absolute; top: 0; display: grid; margin-left: 10px; padding: 6px 10px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 4px 14px rgba(20, 33, 61, .12); font-size: .82rem; line-height: 1.45; white-space: nowrap; pointer-events: none; }
+.plot .tip.l { transform: translateX(-100%); margin-left: -10px; }
+.plot .tip[hidden], .plot .cross[hidden] { display: none; }
 .hol-jobs { font-weight: 600; }
 @media (max-width: 560px) {
   .hol th, .hol td { padding: 8px 9px; } .hol { font-size: .92rem; } .hol-facts { grid-template-columns: 1fr 1fr; }
   /* date | holiday, then "Banks closed: …" and "Offices closed: …" below it */
+  .hol.tight th, .hol.tight td { padding: 8px 6px; }
   .hol.stack thead { display: none; }
   .hol.stack tr { display: grid; grid-template-columns: 66px 1fr; padding: 8px 0; border-bottom: 1px solid var(--line); }
   .hol.stack tr:last-child { border-bottom: 0; }

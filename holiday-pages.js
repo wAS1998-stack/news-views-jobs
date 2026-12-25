@@ -71,7 +71,7 @@ function sheetOf(l, site) {
 }
 
 function build(ctx) {
-  const { head, foot, esc, SITE, IST_DATE, breadcrumbLd, faqLd, adSlot, ogImage = () => undefined, stateCounts = new Map() } = ctx;
+  const { esc, SITE, IST_DATE, adSlot, ogImage = () => undefined, stateCounts = new Map() } = ctx;
   const years = H.load().map(prepare);
   const out = { pages: [], files: [], years };
   out.home = out.stateLink = out.foot = () => "";
@@ -80,12 +80,7 @@ function build(ctx) {
   out.current = cur;
 
   /* ---- Parts shared by the pages ---- */
-  const facts = (items) => `<dl class="hol-facts">${items.filter(Boolean).map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>`;
-  const sect = (h, html, id) => html ? `<h2 class="section-h"${id ? ` id="${id}"` : ""}>${h}</h2>${html}` : "";
-  const table = (heads, rows, cls = "") => `<div class="table-wrap"><table class="hol${cls}"><thead><tr>${heads.map((h) => `<th>${h}</th>`).join("")}</tr></thead><tbody>${rows.join("")}</tbody></table></div>`;
-  const tag = (s) => ` <small class="tag">${esc(s)}</small>`;
-  const faqHtml = (K, faq) => sect(K.t("Questions people ask", "अक्सर पूछे जाने वाले सवाल"), `<div class="faq">${faq.map((x) => `<details class="faq-item"><summary>${esc(x.q)}</summary><div class="faq-a">${esc(x.a)}</div></details>`).join("")}</div>`);
-  const chips = (label, L) => `<nav class="chips hol-chips" aria-label="${esc(label)}"><span class="chips-label">${esc(label)}</span>${L.map(([u, s, on]) => on ? `<span class="chip on">${esc(s)}</span>` : `<a class="chip" href="${u}">${esc(s)}</a>`).join("")}</nav>`;
+  const X = require("./parts.js")(ctx), { facts, sect, table, tag, chips, inline } = X;
   const nav = (o, K, here) => {
     const root = `${K.base}${o.year}/`, S = K.lang === "hi" ? o.lists.filter(hiOf) : o.lists;
     return `<section class="related">${sect(K.t(`All holiday lists for ${o.year}`, `${o.year} की छुट्टियों की सभी सूचियां`),
@@ -94,27 +89,9 @@ function build(ctx) {
       + chips(K.t("Months", "महीने"), MSLUG.map((s, m) => [`${root}${s}/`, MONTHS[K.lang][m], here === s])))}</section>`;
   };
   const page = (o, K, p) => {
-    const rel = `${K.lang === "hi" ? "hi/" : ""}holidays/${o.year}/${p.slug ? p.slug + "/" : ""}`, url = `${SITE.url}/${rel}`, twin = p.twin ? `${SITE.url}/${K.lang === "hi" ? rel.slice(3) : "hi/" + rel}` : "";
-    const en = K.lang === "hi" ? twin : url, hi = K.lang === "hi" ? url : twin;
-    const trail = [[K.t("Home", "होम"), K.lang === "hi" ? "/hi/" : "/"], [K.t(`Holidays ${o.year}`, `छुट्टियां ${o.year}`), `${K.base}${o.year}/`], ...(p.slug ? [[p.crumb, `/${rel}`]] : [])];
-    const title = `${p.title} | ${SITE.name}`.length <= 68 ? `${p.title} | ${SITE.name}` : p.title;
-    const image = ogImage(`og/holidays/${o.year}-${p.slug || "central"}.png`);
-    out.pages.push({ path: `${rel}index.html`, url, rel, date: o.checked, hi: K.lang === "hi", html: head({ title, desc: p.desc, canonical: url, lang: K.lang === "hi" ? "hi" : undefined, image, published: o.checked, modified: o.checked,
-      alternates: twin ? [{ hreflang: "en", href: en }, { hreflang: "hi", href: hi }, { hreflang: "x-default", href: en }] : [], langSwitch: twin ? twin.replace(SITE.url, "") : undefined,
-      ld: [breadcrumbLd(trail.map(([name, u]) => ({ name, url: SITE.url + u }))),
-        { "@context": "https://schema.org", "@type": "WebPage", name: p.h1, description: p.desc, url, inLanguage: K.t("en-IN", "hi-IN"), datePublished: o.checked, dateModified: o.checked, ...(p.basedOn ? { isBasedOn: p.basedOn } : {}), publisher: { "@type": "Organization", name: SITE.brand, url: SITE.url + "/" } },
-        faqLd(p.faq)] }) + `
-<main class="wrap article hol-page" id="main">
-  <p class="crumb">${trail.slice(0, p.slug ? 2 : 1).map(([n, u]) => `<a href="${u}">${esc(n)}</a>`).join(" &nbsp;&rsaquo;&nbsp; ")}</p>
-  <article>
-    <h1>${esc(p.h1)}</h1>
-    <p class="lede">${esc(p.lede)}</p>
-    ${p.body.filter(Boolean).join("\n    ")}
-    ${faqHtml(K, p.faq)}
-    ${nav(o, K, p.slug || "central")}
-    ${p.source ? `<p class="tool-note">${p.source}</p>` : ""}
-  </article>
-</main>` + foot() });
+    const rel = `${K.lang === "hi" ? "hi/" : ""}holidays/${o.year}/${p.slug ? p.slug + "/" : ""}`;
+    out.pages.push(X.page({ ...p, lang: K.lang, rel, twin: p.twin ? (K.lang === "hi" ? rel.slice(3) : "hi/" + rel) : "", nav: nav(o, K, p.slug || "central"), image: ogImage(`og/holidays/${o.year}-${p.slug || "central"}.png`), modified: o.checked,
+      trail: [[K.t("Home", "होम"), K.lang === "hi" ? "/hi/" : "/"], [K.t(`Holidays ${o.year}`, `छुट्टियां ${o.year}`), `${K.base}${o.year}/`], ...(p.slug ? [[p.crumb, `/${rel}`]] : [])] }));
   };
   const source = (o, K, l) => {
     const host = (l.source.match(/^https?:\/\/(?:www\.)?([^/]+)/) || [])[1] || "", official = /\.(gov|nic)\.in$/.test(host);
@@ -127,7 +104,6 @@ function build(ctx) {
     return `<div class="cal-m"><p>${MONTHS[K.lang][m]}</p><div class="cal-d">${DAYS[K.lang].map((d) => `<b>${K.lang === "hi" ? ({ "गुरुवार": "गु" }[d] || d.slice(0, d.startsWith("सो") || d.startsWith("मं") || d.startsWith("बु") || d.startsWith("शु") ? 2 : 1)) : d[0]}</b>`).join("")}${
       Array.from({ length: daysIn(y, m) }, (_, i) => { const d = isoOf(y, m, i + 1), [c, why] = mark(d) || []; return `<i${i ? "" : lead ? ` style="grid-column-start:${lead + 1}"` : ""}${c ? ` class="${c}"` : dow(d) === 0 ? ` class="s"` : ""}${why ? ` title="${esc(why)}"` : ""}>${i + 1}</i>`; }).join("")}</div></div>`; }).join("")}</div>`;
   const SATS = (K) => [["all", K.t("Saturday and Sunday", "शनिवार और रविवार")], ["24", K.t("Sunday, 2nd and 4th Saturday", "रविवार, दूसरा और चौथा शनिवार")], ["2", K.t("Sunday and 2nd Saturday", "रविवार और दूसरा शनिवार")], ["none", K.t("Sunday only", "केवल रविवार")]];
-  const inline = (x) => JSON.stringify(x).replace(/</g, "\\u003c");
   /** The long-weekend planner. L: the lists the reader can choose (one, or all of them). */
   const planner = (o, K, L) => {
     const W = H.WORDS[K.lang], l0 = L[0], one = L.length === 1;

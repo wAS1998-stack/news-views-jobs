@@ -2,7 +2,7 @@
 /**
  * priority.js — did this run find something big enough to publish now instead of waiting for the next regular
  * build slot? Yes for a new recruitment with 500+ posts, or a new result / admit card / answer key / exam date of a
- * major exam. Compares the working tree's data with origin/main. Prints "yes" or "no" (details on stderr).
+ * major exam, or a new price index / DA rate. Compares the working tree's data with origin/main. Prints "yes" or "no" (details on stderr).
  * The commit step allows at most 2 such builds a day, at least 30 minutes apart, to protect the
  * Cloudflare Pages build budget (500 a month).
  */
@@ -28,5 +28,8 @@ const big = [
   ...newJobs().filter((j) => !seenJ.has(j.id) && (Number(j.total_vacancies) || 0) >= 500),
   ...now("data/updates.json").filter((u) => !seenU.has(u.id) && BIG.test(`${u.title} ${u.org_short || ""}`)),
 ];
+// A new price index or DA rate (data/da.json, fetch-da.js): people search for it within the hour.
+const daSize = (t) => { try { const d = JSON.parse(t); return ["series", "rates", "bank", "ida"].reduce((n, k) => n + Object.keys(d[k]).length, 0); } catch { return 0; } };
+if (daSize((() => { try { return fs.readFileSync("data/da.json", "utf8"); } catch { return ""; } })()) > (daSize(sh("git show origin/main:data/da.json")) || Infinity)) big.push({ title: "new price index or DA rate" });
 if (big.length) console.error("priority: " + big.slice(0, 5).map((x) => x.title).join(" | "));
 console.log(big.length ? "yes" : "no");

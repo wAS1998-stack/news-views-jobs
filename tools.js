@@ -340,7 +340,7 @@ function buildDefs(rates) {
     <label class="chk"><input id="sl-nps" type="checkbox" checked> NPS / UPS deduction (10%)</label>
   </div>
   <div class="result" id="sl-res"></div>
-  <p class="tool-note">DA ${DA}% from ${rates.daEffective || ""}. ${rates.daNextExpected || ""} — change the DA box to preview it. CGEGIS is an approximate group-wise figure; income tax and professional tax are not deducted here.</p>
+  <p class="tool-note">DA ${DA}% from ${rates.daEffective || ""}. ${rates.daNextExpected || ""} Change the DA box to preview another rate, or see <a href="/da/">how the next DA is worked out</a>. CGEGIS is an approximate group-wise figure; income tax and professional tax are not deducted here.</p>
 </div>
 <script>
 ${SALARY_JS}
@@ -455,7 +455,7 @@ ${SALARY_JS}
 })();
 </script>`,
     article: [
-      ["What changed", `Dearness Allowance (DA) for central government employees and Dearness Relief (DR) for central government pensioners went up from ${DA_PREV}% to ${DA}% of basic pay / basic pension with effect from ${rates.daEffective}, as approved by the Union Cabinet. DA is revised twice a year (1 January and 1 July) on the basis of the All-India Consumer Price Index for Industrial Workers. ${rates.daNextExpected || ""}`],
+      ["What changed", `Dearness Allowance (DA) for central government employees and Dearness Relief (DR) for central government pensioners went up from ${DA_PREV}% to ${DA}% of basic pay / basic pension with effect from ${rates.daEffective}, as approved by the Union Cabinet. DA is revised twice a year (1 January and 1 July) on the basis of the All-India Consumer Price Index for Industrial Workers. ${rates.daNextExpected || ""} <a href="/da/">See the scenarios and dates</a>, or <a href="/da/rates/">every rate since 2016</a>.`],
       ["How DA and arrears are calculated", `DA is a percentage of basic pay only — it does not include HRA or other allowances. For a basic pay of ₹35,400 (Level 6, first cell), DA rises from ${inr(35400 * DA_PREV / 100)} to ${inr(35400 * DA / 100)} a month. Transport allowance is paid with DA on it, so it rises too. Because the new rate applies from ${rates.daEffective} but is usually paid some months later, the difference for the months already paid at the old rate is paid as arrears. Enter that number of months above.`],
       ["State government employees", "State governments announce their own DA rates and dates, often following the Centre after some weeks or months. Check your state finance department's order before using a new rate for state pay; you can type any old and new rate into the calculator."],
     ],
@@ -891,7 +891,7 @@ function buildToolPages(ctx) {
     ${L.cells.length > 1 ? `<h2 class="section-h">Level ${L.level} pay matrix (all cells)</h2>
     <div class="cells">${L.cells.map((c, i) => `<span><small>Cell ${i + 1}</small>${inr(c)}</span>`).join("")}</div>` : ""}
     <div class="prose"><h2 class="section-h">How pay grows at Level ${L.level}</h2>
-    <p>Each year on 1 January or 1 July you move one cell down the column — a raise of about 3%, rounded to the nearest ₹100. DA is revised twice a year based on inflation (the next revision, ${esc(rates.daNextExpected || "")}), and promotions move you to the next level at the cell equal to or just above your current pay.</p></div>
+    <p>Each year on 1 January or 1 July you move one cell down the column — a raise of about 3%, rounded to the nearest ₹100. DA is revised every January and July from the price index (<a href="/da/">see what the next rate works out to</a>), and promotions move you to the next level at the cell equal to or just above your current pay.</p></div>
     ${faqSection(faq)}
     <p class="cta-row">${prev ? `<a class="btn btn-ghost" href="/salary/pay-level-${prev.level.toLowerCase()}/">&larr; Level ${prev.level}</a>` : ""} ${next ? `<a class="btn btn-ghost" href="/salary/pay-level-${next.level.toLowerCase()}/">Level ${next.level} &rarr;</a>` : ""} <a class="btn btn-primary" href="/tools/8th-pay-commission-salary-calculator/">8th CPC estimate</a></p>
   </article>

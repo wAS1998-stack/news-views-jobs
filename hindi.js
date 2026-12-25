@@ -230,6 +230,7 @@ function buildHindi(ctx) {
   <section class="related"><h2 class="section-h">राज्य और योग्यता के अनुसार</h2><p class="tagrow">${["uttar-pradesh", "bihar", "rajasthan", "madhya-pradesh", "haryana", "delhi", "jharkhand", "uttarakhand", "all-india"].map((s) => `<a class="chip" href="/hi/state/${s}/">${esc(s === "all-india" ? "केंद्र सरकार" : HI_STATES[s])}</a>`).join("")}<a class="chip" href="/hi/state/">सभी राज्य &rarr;</a></p>
   <p class="tagrow">${Object.entries(HI_QUALS).map(([k, q]) => `<a class="chip" href="/hi/qualification/${k}/">${esc(q.name)} नौकरी</a>`).join("")}</p></section>
   <section class="related"><h2 class="section-h">परीक्षा के अनुसार देखें</h2><p class="tagrow">${["ssc-cgl", "ssc-gd", "ssc-chsl", "ssc-mts", "rrb-ntpc", "rrb-group-d", "rrb-alp", "ibps-po", "sbi-po", "upsc-cse", "police-constable", "ctet", "india-post-gds", "agniveer"].map((s) => { const e = require("./exams.js").EXAMS.find((x) => x.slug === s); return e ? `<a class="chip" href="/hi/exam/${s}/">${esc(e.name)}</a>` : ""; }).join("")}<a class="chip" href="/hi/exam/">सभी परीक्षाएँ &rarr;</a></p></section>
+  ${ctx.DA ? ctx.DA.home("hi") : ""}
   ${ctx.HOL ? ctx.HOL.home("hi") : ""}
   <section class="home-tools"><h2 class="section-h">🧰 मुफ़्त टूल्स</h2><ul class="tool-list">
     <li><a class="tool-card" href="/hi/tools/photo-resizer/"><b>फोटो और सिग्नेचर रिसाइज़र</b><span>SSC, IBPS, RRB फॉर्म के लिए सही साइज़ (20–50 KB) में फोटो बनाएं — बिना अपलोड।</span></a></li>
