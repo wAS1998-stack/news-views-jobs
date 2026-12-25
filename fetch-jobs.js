@@ -35,10 +35,19 @@ function classify(title) {
   if (/प्रवेश ?पत्र|एडमिट कार्ड|हॉल टिकट/i.test(s)) return "admit-card";
   if (/परिणाम|रिजल्ट|मेरिट सूची|चयन सूची|कट ?ऑफ/i.test(s)) return "result";
   if (/परीक्षा (तिथि|कार्यक्रम)|साक्षात्कार (कार्यक्रम|तिथि)/i.test(s)) return "exam-date";
-  if (/admit card|call letter|hall ticket|city intimation|exam city|application status|mock test/i.test(s)) return "admit-card";
+  if (/\bomr\b/i.test(s)) return "answer-key";
+  if (/admit card|call letter|interview letter|hall ticket|city intimation|exam city|application status|mock test/i.test(s)) return "admit-card";
   if (/date (change|extended|postponed)|postpone|reschedul|revised (exam )?(date|schedule)|exam.{0,20}date/i.test(s) && !/recruit|advt|advertisement|vacanc/i.test(s)) return "exam-date";
   if (/result|merit list|rank list|cut[- ]?off|short ?list|marks (obtained|of)|score ?card|marks? list|provisional marks|\bfinal marks\b|\bmarks\b.{0,12}\b(out|released|list|pdf)\b|reserve list|select(ion)? list|final selection|waiting list|selection panel|eligib(le|ility) (candidates? )?list|(eligible|ineligible) (and|&) (not eligible|ineligible)|scrutiny list/i.test(s)) return "result";
   if (/exam date|exam schedule|exam from|interview schedule|interview date|dv schedule|document verification|certificate verification|\bdv date|walk-?in date|exam city/i.test(s)) return "exam-date";
+  // lists and panels of a recruitment that is over ("GPSC Opt-Out Provisional List 2026 Out", "RRC Level-1 Part Panel"):
+  // 46 such notices stood among the jobs on 25 Dec 2026, 31 of them "open" with job markup
+  if (/opt[- ]?out|provisional (part )?(list|panel)|\b(part|first|second) panel\b|(candidates?|applicants?|interview|waiting|wait|dv|verification|eligibility) ?list\b|final vacanc(y|ies)\b/i.test(s)) return "result";
+  if (/(interview|driving test|skill test|screening test).{0,25}\bdate/i.test(s) && !/walk/i.test(s)) return "exam-date";
+  // "… 2026 Out - Download/Check …" without a word of recruitment: a later stage or a calendar, never a new job
+  if (/\bout\b\s*[-–—:]\s*(download|check|direct|raise)|\breleased\b\s*[-–—:]\s*(check|download)|\blist\b.{0,14}\b(out|released)\b|\b(exam|annual|recruitment) calendar\b/i.test(s)
+      && (/\bcalendar\b/i.test(s) || !/recruit(?!ment exam)|vacanc|\bapply\b|notification|online form|\badvt\b/i.test(s)))
+    return /\b(date|schedule|calendar|routine|venue)\b/i.test(s) && !/\blist\b/i.test(s) ? "exam-date" : "result";
   // notices about a recruitment that is already listed, even when the title names it ("… Recruitment 2026 Correction Form")
   if (/correction (form|window|facility|link|date)|application (form )?correction|edit (form|window)|\b(cancel+ed|cancel+ation|postponed|deferred|withdrawn)\b/i.test(s)) return "exam-date";
   // later stages of a recruitment that is already listed (skill/typing/physical tests, document upload, correction window)

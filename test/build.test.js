@@ -23,7 +23,9 @@ test("JobPosting: no 'India' locality, sameAs only the official website, no gues
   assert.strictEqual(ld.hiringOrganization.sameAs, undefined);
   assert.strictEqual(ld.educationRequirements, undefined);
   const ld2 = B.jobLd({ id: "y", title: "Y", organization: "Y", location: "Patna, Bihar", official_website: "https://y.gov.in/", qualification: "B.E. or Diploma", published: "2026-11-01" });
-  assert.strictEqual(ld2.jobLocation.address.addressLocality, "Patna, Bihar");
+  assert.strictEqual(ld2.jobLocation.address.addressLocality, "Patna");
+  assert.strictEqual(ld2.jobLocation.address.addressRegion, "Bihar");
+  assert.strictEqual(ld2.applicantLocationRequirements, undefined, "Google's field for work-from-home jobs only");
   assert.strictEqual(ld2.hiringOrganization.sameAs, "https://y.gov.in/");
   assert.strictEqual(ld2.educationRequirements.credentialCategory, "professional certificate");   // the lowest level asked
 });
@@ -116,6 +118,45 @@ test("the facts FAQ names the right way to apply; the app gets the same FAQ and 
   assert.match(how({ ...base, title: "X Recruitment 2026 – Apply Offline" }), /offline/);
   assert.match(how({ ...base, title: "X Recruitment 2026 – Apply Online" }), /online/);
   assert.match(B.faqsBase({ ...base, title: "X Walk-in 2026" })[0].a, /walk-in date/);
-  assert.ok(B.prepTipList({ title: "SSC CGL 2026", organization: "SSC" }).length >= 3, "tips without AI tips");
+  assert.match(B.faqsBase({ ...base, total_vacancies: 1 })[1].a, /1 post\./, "not '1 vacancies'");
+  assert.ok(B.prepTipList({ title: "SSC CGL 2026", organization: "SSC" }).length >= 3, "exam tips without AI tips");
+  assert.deepStrictEqual(B.prepTipList({ title: "X Accounts Assistant Recruitment 2026", organization: "X", selection_process: ["Interview"] }), [], "no exam, no exam tips");
   assert.deepStrictEqual(B.prepTipList({ title: "T", preparation_tips: ["a", "b", "c"] }), ["a", "b", "c"]);
+});
+
+test("job page text: only what the notice says or what follows from it", () => {
+  const j = { id: "x", title: "X Recruitment 2026 – Apply Online for 5 Clerk Posts", organization: "X", published: "2026-12-01", application_end: "2027-01-10", age_min: 18, age_max: 27,
+    summary: "X invites applications for 5 Clerk posts.", eligibility_notes: "Age is counted as on 01.01.2027.", qualification: "Graduate" };
+  const e = B.eligibilityProse(j);
+  assert.match(e, /born between 2 Jan 2000 and 1 Jan 2009/, "UPSC's own convention: not earlier than cut-off minus 27 years plus a day");
+  assert.doesNotMatch(B.eligibilityProse({ ...j, eligibility_notes: "The age limit is not mentioned in the notice." }), /not mentioned|born/);
+  // pay: the central matrix only where it applies and is named; a fixed figure is never a "level"
+  assert.deepStrictEqual(B.payLevelOf({ title: "T", organization: "AIIMS Patna", salary: "Level 11 (Rs. 67,700 - 2,08,700)" }), { level: "11", start: 67700, max: 208700 });
+  assert.strictEqual(B.payLevelOf({ title: "T", organization: "IIT Roorkee", salary: "18000" }), null);
+  assert.strictEqual(B.payLevelOf({ title: "T", organization: "AIIMS Patna", salary: "Rs. 67,700 consolidated" }), null);
+  assert.strictEqual(B.payLevelOf({ title: "T", organization: "NIT Goa", salary: "Pay Level 4 to 13" }), null);
+  assert.strictEqual(B.payLevelOf({ title: "T", organization: "NIT Goa", salary: "Academic Pay Level 11 (68,900)" }), null);
+  assert.strictEqual(B.payLevelOf({ title: "T", organization: "Maharashtra Jeevan Pradhikaran", salary: "Rs. 19,900 to Rs. 63,200" }), null, "a state body has its own DA and HRA");
+  assert.doesNotMatch(B.salaryProse({ title: "T", organization: "X", salary: "₹20,000 per month" }), /DA|HRA/);
+  // FAQ: not the table again
+  const f = B.faqsFor({ ...j, faq: [{ q: "What is the last date to apply?", a: "10 January 2027." }, { q: "How many vacancies are there?", a: "5 posts." }, { q: "Which documents are needed?", a: "Marksheet, Aadhaar card, caste certificate and two photographs." },
+    { q: "What is the selection process?", a: "It will be mentioned in the detailed notification." }] });
+  assert.deepStrictEqual(f.map((x) => x.q), ["Which documents are needed?"]);
+});
+
+test("a contract post is not announced to Google as permanent full-time work", () => {
+  const e = (o) => B.employmentTypeOf({ title: "DHS Thiruvarur Recruitment 2026", ...o });
+  assert.strictEqual(e({ summary: "Ten temporary contract posts under the NHM scheme are open." }), "CONTRACTOR");
+  assert.strictEqual(e({ summary: "Applications are invited on a contractual basis for four posts." }), "CONTRACTOR");
+  assert.strictEqual(e({ summary: "Applications are invited for the post.", salary: "Honorarium of Rs. 16,500" }), "TEMPORARY");
+  assert.strictEqual(e({ summary: "Applications are invited for the post of Contract Manager in the works department." }), "FULL_TIME");
+  assert.strictEqual(e({ title: "Powergrid Engineer Trainee Recruitment 2026" }), "FULL_TIME");
+});
+
+test("a walk-in is shown with its day, never with a 'last date to apply'", () => {
+  const j = { id: "w", title: "GMC Recruitment 2099 – Walk in for 3 Senior Resident Posts", organization: "GMC", published: B.jobLd ? new Date().toISOString().slice(0, 10) : "", application_end: "2099-12-26", total_vacancies: 3,
+    summary: "GMC is holding walk-in interviews for 3 Senior Resident posts on 26 December 2099.", how_to_apply: ["Attend the walk-in interview on 26 December 2099."], qualification: "MD" };
+  const h = B.buildJob(j, [j]);
+  assert.match(h, /Walk-in date/); assert.doesNotMatch(h, /Last date to apply|invited online applications/);
+  assert.match(B.seoTitle(j), /Walk-in 26 Dec/);
 });

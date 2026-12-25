@@ -33,3 +33,16 @@ test("a taken id held by a different recruitment gets a distinguisher", () => {
 });
 
 test("fetch-jobs self-test passes", () => { F.selfTest(); });
+
+test("classify: lists, panels and answer sheets of a recruitment that is over are updates, recruitments stay jobs", () => {
+  for (const t of ["GPSC Opt-Out Provisional List 2026 Out - Download Medical Officer PDF", "RRC Jaipur Level-1 Provisional Part Panel 1 2026 Out",
+    "SSC MTS / Havaldar Final Vacancy Notice 2026", "ZP Satara Medical Officer Interview List 2026 Out", "GMRC DV List 2026 Out - Download Junior Engineer PDF",
+    "Pulwama KGBV Candidate List 2026 Out", "IOB SO Waitlist 2026 Out"]) assert.strictEqual(F.classify(t), "result", t);
+  assert.strictEqual(F.classify("TNPSC OMR Answer Sheet 2026 Out - Download CTS Paper-I"), "answer-key");
+  assert.strictEqual(F.classify("IBPS CRP PO/ MT 16th Interview Letter 2026"), "admit-card");
+  assert.strictEqual(F.classify("DLSA Vidisha Driver Interview and Driving Test Date 2026 Out"), "exam-date");
+  for (const t of ["UPSSSC Exam Calendar 2027", "RRC WR Sports Quota DV and Trial Schedule 2026 Out - Download Discipline-Wise Date PDF"]) assert.strictEqual(F.classify(t), "exam-date", t);
+  for (const t of ["KEA ESI Pharmacy Officer KK Score List 2026 Out - Download Provisional Score List PDF", "AIIMS Bhubaneswar Eligibility Status 2026 Out - Download PDF"]) assert.strictEqual(F.classify(t), "result", t);
+  for (const t of ["OSSC CGL Recruitment 2026 - 1,133 Group B and C Posts Notification Out", "SSC GD Constable 2027 Out - Apply Online for 25487 Posts", "ESIC Hospital Recruitment 2026 – Walk-in for 12 Senior Resident Posts", "NHM Recruitment 2026 – Apply Online for 200 Provisional Posts",
+    "Control Panel Operator Recruitment 2026 – 5 Posts", "Panel Lawyer Recruitment 2026 – Apply Offline", "UPSC Special List Recruitment 2026 – 10 Posts"]) assert.strictEqual(F.classify(t), "job", t);
+});

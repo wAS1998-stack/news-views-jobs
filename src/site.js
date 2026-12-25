@@ -34,7 +34,7 @@
     [".stats", ".glance", ".tagrow", ".chips", ".edu-browse", ".home-updates", ".home-news", ".home-guides", ".home-about", ".state-browse", ".home-tools"].forEach(function (sel) {
       var el = document.querySelector(sel); if (el) el.style.display = searching ? "none" : "";
     });
-    if (lh) lh.textContent = searching ? "Search results" : "Latest government jobs";
+    if (lh) lh.textContent = searching ? "Search results" : "New government jobs";
   }
   function run() {
     var term = q.value.trim().toLowerCase();

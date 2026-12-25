@@ -26,6 +26,7 @@ hurting users or breaking Google's policies.
 | `enrich-jobs.js`, `due.js`, `hindi.js` | AI enrichment (summaries, eligibility, Hindi) within daily cost caps |
 | `push-notify.js` | Firebase topic alerts to the app after each build (topics `s-central` for central/all-India jobs — the app's "Central Government" choice, on by default — `s-<state>`/`s-any`, `q-<level>`, `l-en`/`l-hi`, `results`, `o-<department>` for followers — same slug rule in the app's `orgSlug` — and `digest`, one evening summary per state a day. Budgets are per audience: ≤2 jobs per state per build, ≤4 per state and ≤5 central per IST day, "All states" phones (`s-any`) the biggest ≤2 per build / ≤4 per day of the state jobs (`ja:<id>` in pushed.json; until 12 Nov every state job carried the s-any clause and default phones got 53–96 alerts a day), results 3/6, followers results-first ≤5 per department a day; headline-only jobs (`L.factless`) wait until their notice is read; "Result declared" only from the English headline; quiet hours 22:00–07:00 IST, unsent items stay eligible for a day) |
 | `notify-search.js`, `indexnow.js`, `gsc.js`, `google.js` | IndexNow, Search Console data, Google APIs |
+| `places.js` | Town / district / state found in a notice's own text (`placesIn`, `abroad`), for JobPosting `jobLocation` |
 | `districts.js` | District → state table and state-government web addresses, used by `statesOf()` (build.js) only where a job would otherwise fall into All India / Central (that bucket feeds the default-on `s-central` alert). Central bodies (`CENTRAL_BODY`) and national banks never use it. Leave out names shared by two states or that are common words; `test/districts.test.js` checks |
 | `tools.js`, `krutidev.js`, `typingtest.js` | Tool pages (salary calculators, Kruti Dev converter, typing tests) |
 | `functions/api/relay.js` | The only server code: a Pages Function that fetches .gov.in/.nic.in pages for the fetchers. Optional `RELAY_KEY` (Cloudflare Pages env var + GitHub secret, same value): then it answers only requests with that `x-relay-key` header, which lib.js/apply-links.js send to the site's own relay only |
@@ -280,11 +281,22 @@ hurting users or breaking Google's policies.
   with impressions in 90 days, written by gsc.js) are archived LAST. watch.js: a notice under an earlier year's
   advertisement ("Advt 01/2025" in Dec 2026) with no last date and no post count is a later stage (`prevYearOnly`);
   one such KVS listing retired. The real fix is a paid Cloudflare plan + `"maxFiles": 100000` (owner's cost decision).
-- **25 Dec (owner: "traffic, anything, fully automated"):** sitemaps now list only job pages worth Google's small crawl
-  (`sitemapWorthy()` in build.js: 5+ posts — config `minSitemapPosts` —, a major recruiter (`MAJOR_RECRUITER`), or a page in
-  `SEARCH_PAGES`): 1,545 instead of 3,931; small listings stay live, linked and pinged to Google for Jobs. New evergreen tool
-  pages: resize image to 10/30/40/150/300/500 KB, passport-size photo maker, CGPA-to-percentage calculator (tools.js).
-  Telegram posting has been dead since mid-October: the TELEGRAM_BOT_TOKEN secret is 10 characters (a bot token is ~46),
-  every call answers 404 — owner must replace it (data/telegram.json shows the check).
+- **25 Dec (owner: "traffic, anything, fully automated") — what the data says** (`data/gsc-deep.json`, `data/crawl-report.json`; refresh with
+  inspect.yml mode `deep` / `crawl`): 27 Aug–24 Dec ≈ 54 clicks / 1,400 impressions, nearly all from Google's jobs box, i.e. from pages that were
+  crawled normally. Of 4,145 jobs listed since 25 Nov only 9 had an impression, 8 of them with 200+ posts. Google fetches our sitemaps within
+  seconds but crawls few pages; tools, state and qualification pages do get indexed. **The Indexing API pings are unproven:** publish answers 200, but a
+  metadata lookup knows none of the ~6,900 URLs sent (0 of 84). Google wants its approval form filled in by the owner — the biggest single lever.
+  Hence: few strong links everywhere, small listings stay live but are not pushed.
+  - Sitemaps: `sitemapWorthy()` = 10+ posts (config `minSitemapPosts`), a `MAJOR_RECRUITER` with 4+ or an unknown count, or a page in `SEARCH_PAGES`;
+    updates of 14 days (`updateWorthy`), organisations from 8 listings (`MIN_ORG_SITEMAP`), tool pages dated by `TOOLS_DATE` or their own `date`.
+  - Home, footer and "related" lists show the strongest open recruitments (`strength()`, `strongJobs()`, `strongUpdates()`), not the newest.
+  - Job pages: facts computed per job, no filler (`salaryProse`, `eligibilityProse`, `faqsFor`); JobPosting place from `places.js` (town/district/state from the
+    notice text, never guessed), honest `employmentType`. A walk-in closes on its walk-in day: always use `L.closesOn(j)`, never `application_end` alone.
+  - Age rule everywhere: "18–27 as on 1 Aug 2026" = born 2 Aug 1999 to 1 Aug 2008 (cut-off minus the upper age, plus a day). The app has not been checked for this yet.
+  - Later-stage notices (lists, panels, schedules, calendars) are not jobs: `classify()` + `node tools-dev/later-stage.js [--write]`. Twins without a shared PDF:
+    `L.strongTwin` / `L.otherAdvt` (+ `tools-dev/dedupe.js`). `L.addRedirects` flattens chains.
+  - The app's detail feed `/app/v1/j/<id>` answered 404 on the live site on 25 Dec (Pages Function) — fix before the app is published.
+  - Telegram posting has been dead since mid-October: the TELEGRAM_BOT_TOKEN secret is 10 characters (a bot token is ~46),
+    every call answers 404 — owner must replace it (data/telegram.json shows the check).
 - Ideas with the biggest upside: faster coverage of big notifications (SSC, RRB, IBPS, state PSCs), results/admit-card
   pages that rank, Hindi coverage once English pages are indexed, app retention through relevant alerts.

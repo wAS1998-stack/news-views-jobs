@@ -51,7 +51,7 @@ function plan({ jobs, redirects, state, newUrls, today, budget, drainLeft = DRAI
   // a job listed from its headline only (lib.js factless) has no JobPosting on its page yet — the Indexing API is for
   // JobPosting pages; it is sent when its notice has been read (enrich-jobs.js puts it back into new-urls.txt)
   const live = (j) => j && B.statusOf(j).live && !L.factless(j);
-  const daysLeft = (j) => (j.application_end ? Math.round((Date.parse(j.application_end) - Date.parse(today)) / 86400000) : null);
+  const daysLeft = (j) => { const end = L.closesOn(j); return end ? Math.round((Date.parse(end) - Date.parse(today)) / 86400000) : null; };
   const out = [], seen = new Set(), deferred = [];
   const add = (url, type, keep = false) => {
     if (seen.has(url)) return false;

@@ -232,9 +232,9 @@ function buildDefs(rates) {
     var dob=new Date($("ag-dob").value+"T00:00:00"),on=new Date($("ag-on").value+"T00:00:00");
     if(isNaN(dob)||isNaN(on)){$("ag-res").innerHTML="";return;}
     var a=diff(dob,on),mn=+$("ag-min").value||0,mx=(+$("ag-max").value||0)+(+$("ag-cat").value||0);
-    // Eligible if born on/after (on - (mx+1) years + 1 day) and on/before (on - mn years)
+    // SSC, UPSC, RRB and IBPS print "18-27 years as on 01-08-2026" as "born 02-08-1999 to 01-08-2008": on minus max years plus a day
     var latest=new Date(on);latest.setFullYear(on.getFullYear()-mn);
-    var earliest=new Date(on);earliest.setFullYear(on.getFullYear()-mx-1);earliest.setDate(earliest.getDate()+1);
+    var earliest=new Date(on);earliest.setFullYear(on.getFullYear()-mx);earliest.setDate(earliest.getDate()+1);
     var ok=dob>=earliest&&dob<=latest;
     $("ag-res").innerHTML='<p class="big">'+a[0]+' years, '+a[1]+' months, '+a[2]+' days</p>'+
       '<p class="'+(ok?"ok":"no")+'">'+(ok?"✓ Eligible":"✗ Not eligible")+' for an age limit of '+mn+'–'+mx+' years (after relaxation) as on '+fmt(on)+'.</p>'+
@@ -244,12 +244,12 @@ function buildDefs(rates) {
 })();
 </script>`,
     article: [
-      ["How the cut-off date works", "Your age is counted on a fixed date written in the notification — not on the day you apply. If an exam says 18–27 years as on 1 August, a candidate born on 2 August 1999 is 26 on that date and eligible, while someone born on 1 August 1998 has already turned 28 and is not. The calculator also gives the exact range of birth dates that qualify, which is how most notifications phrase it (\"born not before … and not later than …\")."],
+      ["How the cut-off date works", "Your age is counted on a fixed date written in the notification — not on the day you apply. If an exam says 18–27 years as on 1 August 2026, you must be born between 2 August 1999 and 1 August 2008: a candidate born on 2 August 1999 is still 26 on that date and eligible, while one born on 1 August 1999 turns 27 that day and is not. The calculator gives this exact range of birth dates, which is how most notifications phrase it (\"born not before … and not later than …\")."],
       ["Standard age relaxation", "Under central-government rules the upper age limit is relaxed by 3 years for OBC (non-creamy layer), 5 years for SC/ST, and 10 years for Persons with Benchmark Disabilities (13 for PwBD-OBC, 15 for PwBD-SC/ST). EWS candidates get no age relaxation in central recruitment. Ex-servicemen usually get their military service plus 3 years, and departmental or state-specific rules vary."],
     ],
     faq: [
       { q: "How is age calculated for SSC exams?", a: "SSC fixes a crucial date, usually 1 January or 1 August of the exam year. Enter that date in 'Age as on' and the minimum and maximum age for your post to see if you are eligible." },
-      { q: "Is the upper age limit inclusive?", a: "Yes. An upper limit of 27 years means you are eligible until the day before your 28th birthday falls on or before the cut-off date — the calculator applies this rule." },
+      { q: "If the maximum age is 27, can I apply at 27 years and 3 months?", a: "No, not under the rule SSC, UPSC, RRB and IBPS use. A limit of 27 years means you must not have reached 27 by the cut-off date (SSC CGL 2026: born on or after 2 August 1999 for a cut-off of 1 August 2026), unless your category has a relaxation. Go by the birth dates printed in your notification." },
       { q: "Do EWS candidates get age relaxation?", a: "Not in central government recruitment. Some states give EWS relaxation, so check the state notification." },
     ],
   });
@@ -624,12 +624,13 @@ ${SALARY_JS}
     if(st&&j.z.length&&j.z.indexOf(st)<0&&j.z.indexOf("all-india")<0)return false;
     if(j.q.length){var ok=false;for(var i=0;i<j.q.length;i++){var r=RANK[j.q[i]]||0;if(r===3?tech:r<=q)ok=true}if(!ok)return false}
     return true}
-  function card(j){var bits=[];if(j.v)bits.push(j.v+(j.v===1?" post":" posts"));if(j.d)bits.push("Last date "+j.d);if(j.ma)bits.push("Age "+(j.mi?j.mi+"–":"up to ")+j.ma);else bits.push("Age limit not listed");
+  function card(j){var bits=[];if(j.v)bits.push(j.v+(j.v===1?" post":" posts"));if(j.d)bits.push("Last date "+j.d);if(j.ma)bits.push("Age "+(j.mi?j.mi+"–":"up to ")+j.ma+(j.near?" (you are past it today: check the notice's cut-off date)":""));else bits.push("Age limit not listed");
     return '<li><a class="job" href="/jobs/'+encodeURIComponent(j.i)+'/"><div class="job-top"><span class="org-tag">'+esc(j.o)+'</span></div><h2>'+esc(j.t)+'</h2><p class="post">'+esc(bits.join(" · "))+'</p></a></li>'}
   function more(){var list=$("ef-list"),next=rows.slice(shown,shown+PAGE);list.insertAdjacentHTML("beforeend",next.map(card).join(""));shown+=next.length;$("ef-more").hidden=shown>=rows.length}
   function run(){var v=$("ef-dob").value;if(!v)return;var b=new Date(v+"T00:00:00");if(isNaN(b))return;load(function(){
     var a=age(b),rx=+$("ef-cat").value,q=+$("ef-q").value,tech=$("ef-tech").checked,st=$("ef-st").value;
     if(a<14||a>70){$("ef-res").innerHTML="<p>Please check the date of birth.</p>";$("ef-list").innerHTML="";$("ef-more").hidden=true;return}
+    data.jobs.forEach(function(j){j.near=!!j.ma&&a>=j.ma+rx});
     rows=data.jobs.filter(function(j){return match(j,a,rx,q,tech,st)}).sort(function(x,y){return (x.e||"9999").localeCompare(y.e||"9999")});
     $("ef-res").innerHTML="<p>You are <b>"+a+"</b> years old today. <b>"+rows.length.toLocaleString("en-IN")+"</b> of "+data.jobs.length.toLocaleString("en-IN")+" open jobs may fit you, closest last date first.</p>";
     $("ef-list").innerHTML="";shown=0;more()})}
@@ -914,7 +915,7 @@ function buildToolPages(ctx) {
   return { pages, defs, levels: LV };
 }
 
-module.exports = { buildToolPages, MATRIX, nvSalary };
+module.exports = { buildToolPages, LEVELS, MATRIX, nvSalary };
 
 /* ==================================================================
    Hindi versions of the most-searched tools. Same tested widget, Hindi
@@ -955,11 +956,12 @@ const HI_TOOLS = {
     desc: "SSC, UPSC, रेलवे, बैंक और राज्य परीक्षाओं के लिए कट-ऑफ तिथि पर अपनी सटीक उम्र निकालें और OBC, SC/ST, दिव्यांग आयु छूट के साथ पात्रता जाँचें।",
     intro: "हर नोटिफिकेशन में एक कट-ऑफ तिथि (जैसे 1 जनवरी या 1 अगस्त) और न्यूनतम-अधिकतम आयु तय होती है। अपनी जन्मतिथि और नोटिफिकेशन की जानकारी डालें — आपकी सटीक उम्र और छूट के बाद पात्रता तुरंत दिखेगी।",
     article: [
-      ["कट-ऑफ तिथि कैसे काम करती है", "उम्र आवेदन के दिन नहीं, बल्कि नोटिफिकेशन में लिखी तय तारीख पर गिनी जाती है। अगर परीक्षा में 1 अगस्त को 18–27 वर्ष की सीमा है, तो उस तारीख को 27 वर्ष पूरे कर चुके लेकिन 28 के न हुए उम्मीदवार पात्र हैं। कैलकुलेटर पात्र जन्मतिथियों की पूरी रेंज भी बताता है, जैसा नोटिफिकेशन में लिखा होता है।"],
+      ["कट-ऑफ तिथि कैसे काम करती है", "उम्र आवेदन के दिन नहीं, बल्कि नोटिफिकेशन में लिखी तय तारीख पर गिनी जाती है। अगर परीक्षा में 1 अगस्त 2026 को 18–27 वर्ष की सीमा है, तो जन्मतिथि 2 अगस्त 1999 से 1 अगस्त 2008 के बीच होनी चाहिए: 2 अगस्त 1999 को जन्मा उम्मीदवार उस दिन 26 वर्ष का है और पात्र है, जबकि 1 अगस्त 1999 को जन्मा उम्मीदवार उसी दिन 27 का हो जाता है और पात्र नहीं है। कैलकुलेटर पात्र जन्मतिथियों की यही रेंज बताता है, जैसा नोटिफिकेशन में लिखा होता है।"],
       ["आयु में छूट के नियम", "केंद्र सरकार के नियमों के अनुसार अधिकतम आयु में OBC (नॉन-क्रीमी लेयर) को 3 वर्ष, SC/ST को 5 वर्ष और दिव्यांग (PwBD) को 10 वर्ष की छूट मिलती है (PwBD-OBC को 13, PwBD-SC/ST को 15)। केंद्रीय भर्तियों में EWS को आयु छूट नहीं मिलती। पूर्व सैनिकों और राज्यों के नियम अलग हो सकते हैं।"],
     ],
     faq: [
       { q: "SSC परीक्षा में उम्र कैसे गिनी जाती है?", a: "SSC एक तय तारीख (आमतौर पर 1 जनवरी या 1 अगस्त) पर उम्र गिनता है। 'Age as on' में वही तारीख डालें और अपने पद की आयु सीमा भरें।" },
+      { q: "अधिकतम आयु 27 वर्ष है, क्या 27 वर्ष 3 महीने की उम्र में आवेदन कर सकते हैं?", a: "नहीं। SSC, UPSC, RRB और IBPS के नियम में 27 वर्ष की सीमा का मतलब है कि कट-ऑफ तिथि तक 27 वर्ष पूरे न हुए हों, जब तक आपकी श्रेणी को छूट न हो। नोटिफिकेशन में छपी जन्मतिथि की रेंज ही मानें।" },
       { q: "क्या EWS को आयु में छूट मिलती है?", a: "केंद्र सरकार की भर्तियों में नहीं। कुछ राज्य EWS को छूट देते हैं, इसलिए राज्य का नोटिफिकेशन देखें।" },
     ],
   },

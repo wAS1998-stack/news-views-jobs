@@ -191,7 +191,7 @@ async function findFor(job) {
 
 async function main() {
   let jobs; try { jobs = L.loadJobs(); } catch (e) { console.log("apply-links: cannot read the jobs: " + e.message); return; }
-  const open = (j) => !j.application_end || j.application_end >= TODAY;
+  const open = (j) => { const end = L.closesOn(j); return !end || end >= TODAY; };
   const due = (j) => !j.apply_checked || (j.apply_tries || 0) < 3 && (Date.parse(TODAY) - Date.parse(j.apply_checked)) >= 7 * 86400000;
   const todo = jobs.filter((j) => open(j) && ["website", "careers"].includes(L.applyInfo(j).cta) && due(j))
     .sort((a, b) => String(a.apply_checked || "").localeCompare(String(b.apply_checked || "")) || String(b.published || "").localeCompare(String(a.published || "")))

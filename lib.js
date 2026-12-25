@@ -576,7 +576,7 @@ function logRun(section, info) {
 }
 
 /** Not government-job content at all: syllabus/exam-pattern explainers, admissions & counselling, university semester results. */
-const OFF_TOPIC_BASE = /\b(recruitment|jobs?) notifications? list\b|\bsyllabus\b|exam pattern|seat matrix|choice (filling|locking)|counsel+ing\b(?!\s*(psycholog|officer|assistant|coordinator|expert|staff))|\badmission\b|\bmerit list for admission\b|re-?valuation|\btime ?table\b|\bdate ?sheet\b|(?<!\b(ntpc|rrb|cbt|level|10\+2)[\s(-]*)\b(sem(ester)?|b\.?tech|m\.?tech|b\.?sc|m\.?sc|b\.?com|m\.?com|bams|bhms|mbbs|bds|bpt|b\.?ed|ph\.?d|llb|bca|mca|ug|pg|\d(st|nd|rd|th) prof(essional)?|professional)\b[^–—:]*\bresults?\b|\bresults?\b[^–—:]*\b(sem(ester)?|ug and pg|ug & pg|ph\.?d|mbbs|bams|b\.?sc|m\.?sc)\b|\b(university|vishwavidyalaya)\b(?![^–—:]*\b(recruitment|vacanc\w*|non[- ]?teaching|faculty|assistant professors?|posts?|clerks?|assistants?|officers?|stenographers?|junior|staff|technicians?|drivers?|mts)\b)[^–—:]*\bresults?\b|\bresults?\b[^–—:]*\b(b\.e|b\.?pharm|m\.?pharm|bph|diploma|b\.?a\.?|m\.?a\.?|bba|mba|ug|pg)\b(?![^–—:]*\b(post|recruitment|vacanc|clerk|teacher|assistant|officer)\w*)|\b(gtu|aktu|rgpv|vtu|ccsu|ignou|rtmnu|sppu|cbse|icse)\b(?![^–—:]*\b(recruitment|vacanc\w*|posts?|junior|assistants?|clerks?|officers?|stenographers?|superintendents?|teachers?|staff|non[- ]?teaching|drivers?|accountants?|pgt|tgt|prt)\b)[^–—:]*\bresults?\b|\btime-table\b|\bmarks memo\b|\bph\.?d fellowship\b|\bcurrent affairs\b|\bjee main|\bnift\b(?![^–—:]*\b(recruitment|vacanc|posts?)\b)|\bneet\b(?![^–—:]*\b(recruitment|vacanc|posts?)\b)|\biit jam\b|\bjam 20\d\d\b|stray (vacancy )?round|(?<!\b(selection|recruitment|promotion|services?|subordinate)\s)\bboard exam(ination)?s?\b(?![^–—:]*\b(recruitment|vacanc|posts?)\b)|\b(matric|inter|10th|12th) (exam )?form\b|\bentrance (test|exam(ination)?)\b(?![^–—:]*\b(recruitment|vacanc|posts?)\b)|(?<!\b(ntpc|rrb|cbt|level|10\+2)[\s(-]*)\b(sem(ester)?|ug|pg|b\.?a|m\.?a|b\.?sc|m\.?sc|b\.?com|m\.?com|b\.?ed|ph\.?d|llb|bca|mca|bba|mba)\b(?![^–—:]*\b(teachers?|lecturers?|recruitment|vacanc\w*|posts?|tgt|pgt|assistant|officer)\b)[^–—:]*\b(admit card|hall ticket|exam (form|dates?))\b|\b(university|vishwavidyalaya)\b[^–—:]*\b(admit card|hall ticket|exam form)\b|\b(snap|xat|cmat|nmat|cuet|clat|ailet|gmat)\s*(20\d\d|ug|pg)\b|\bcat 20\d\d\b/i;   // + semester/university hall tickets and admission tests (CUET, CLAT, SNAP …)
+const OFF_TOPIC_BASE = /\b(recruitment|jobs?) notifications? list\b|\bseating plan\b|\bexam(ination)? routine\b|\b(seat|college[- ]wise) allotments?\b|\b(ayush|mbbs|dnb|nursing|b\.?ed|bams|neet)\b[^–—:]*\ballotments?\b|\bsyllabus\b|exam pattern|seat matrix|choice (filling|locking)|counsel+ing\b(?!\s*(psycholog|officer|assistant|coordinator|expert|staff))|\badmission\b|\bmerit list for admission\b|re-?valuation|\btime ?table\b|\bdate ?sheet\b|(?<!\b(ntpc|rrb|cbt|level|10\+2)[\s(-]*)\b(sem(ester)?|b\.?tech|m\.?tech|b\.?sc|m\.?sc|b\.?com|m\.?com|bams|bhms|mbbs|bds|bpt|b\.?ed|ph\.?d|llb|bca|mca|ug|pg|\d(st|nd|rd|th) prof(essional)?|professional)\b[^–—:]*\bresults?\b|\bresults?\b[^–—:]*\b(sem(ester)?|ug and pg|ug & pg|ph\.?d|mbbs|bams|b\.?sc|m\.?sc)\b|\b(university|vishwavidyalaya)\b(?![^–—:]*\b(recruitment|vacanc\w*|non[- ]?teaching|faculty|assistant professors?|posts?|clerks?|assistants?|officers?|stenographers?|junior|staff|technicians?|drivers?|mts)\b)[^–—:]*\bresults?\b|\bresults?\b[^–—:]*\b(b\.e|b\.?pharm|m\.?pharm|bph|diploma|b\.?a\.?|m\.?a\.?|bba|mba|ug|pg)\b(?![^–—:]*\b(post|recruitment|vacanc|clerk|teacher|assistant|officer)\w*)|\b(gtu|aktu|rgpv|vtu|ccsu|ignou|rtmnu|sppu|cbse|icse)\b(?![^–—:]*\b(recruitment|vacanc\w*|posts?|junior|assistants?|clerks?|officers?|stenographers?|superintendents?|teachers?|staff|non[- ]?teaching|drivers?|accountants?|pgt|tgt|prt)\b)[^–—:]*\bresults?\b|\btime-table\b|\bmarks memo\b|\bph\.?d fellowship\b|\bcurrent affairs\b|\bjee main|\bnift\b(?![^–—:]*\b(recruitment|vacanc|posts?)\b)|\bneet\b(?![^–—:]*\b(recruitment|vacanc|posts?)\b)|\biit jam\b|\bjam 20\d\d\b|stray (vacancy )?round|(?<!\b(selection|recruitment|promotion|services?|subordinate)\s)\bboard exam(ination)?s?\b(?![^–—:]*\b(recruitment|vacanc|posts?)\b)|\b(matric|inter|10th|12th) (exam )?form\b|\bentrance (test|exam(ination)?)\b(?![^–—:]*\b(recruitment|vacanc|posts?)\b)|(?<!\b(ntpc|rrb|cbt|level|10\+2)[\s(-]*)\b(sem(ester)?|ug|pg|b\.?a|m\.?a|b\.?sc|m\.?sc|b\.?com|m\.?com|b\.?ed|ph\.?d|llb|bca|mca|bba|mba)\b(?![^–—:]*\b(teachers?|lecturers?|recruitment|vacanc\w*|posts?|tgt|pgt|assistant|officer)\b)[^–—:]*\b(admit card|hall ticket|exam (form|dates?))\b|\b(university|vishwavidyalaya)\b[^–—:]*\b(admit card|hall ticket|exam form)\b|\b(snap|xat|cmat|nmat|cuet|clat|ailet|gmat)\s*(20\d\d|ug|pg)\b|\bcat 20\d\d\b/i;   // + semester/university hall tickets and admission tests (CUET, CLAT, SNAP …)
 
 // Board, school and professional-course exams are not government jobs: ICAI/ICSI/ICMAI (CA, CS, CMA) exams, NIOS,
 // MSBTE, West Bengal Madhyamik / Uchcha Madhyamik, class 6/9/10/12 board exams and results, JNVST (Navodaya class 6/9
@@ -750,6 +750,11 @@ const normPost = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9 ]/g, " "
   .replace(/\b(posts?|vacanc(y|ies)|recruitment|and|of|the|for)\b/g, " ").replace(/\s+/g, " ").trim();
 /** "Advt. No. 05/2026" → "05/2026" style key for comparing advertisement numbers. */
 const advtKey = (s) => String(s || "").toLowerCase().replace(/\b(advt|advertisement|notification|no|number|employment notice|cen)\b\.?/g, " ").replace(/[^a-z0-9]+/g, "").replace(/^0+(?=\d)/, "");
+/** The distinguishing numbers in it, without the year: "5 of Year 2026", "Advertisement 5 of 2026" → 5; "HRM/2026-27/05" → 5.
+    Compared letter by letter, "86/2026" and "86/UKSSSC/2026", or a Hindi and an English spelling of "PRPB-B 18/2026",
+    were two recruitments: on 25 Dec 2026 that had let 20 twins through, three pages for one UP Police notice. */
+const advtNums = (s) => [...new Set(String(s || "").replace(/20[0-4]\d\s*[-–/]\s*(20)?[2-4]\d(?!\d)/g, " ").match(/\d+/g) || [])].map((n) => n.replace(/^0+(?=\d)/, "")).filter((n) => !/^20[0-4]\d$/.test(n));
+const otherAdvt = (a, b) => { const A = advtNums(a), B = advtNums(b); return A.length > 0 && B.length > 0 && !A.some((n) => B.includes(n)); };
 /** Do two post names describe the same posts? Unknown counts as "maybe" (true); otherwise at least half of the shorter
     name's distinctive words must appear in the other ("Assistant", "Officer", "Junior" alone prove nothing). */
 const POST_GENERIC = new Set("assistant officer junior senior grade other staff cum level class group multiple more".split(" "));
@@ -764,6 +769,37 @@ const postsOverlap = (a, b, { any = false } = {}) => {
   return any ? shared > 0 : shared * 2 >= s.length;
 };
 const DAY = 86400000;
+/* Two spellings of one body ("United India Insurance Company Ltd." / "UIIC", "TN NHM" / "National Health Mission – Tamil
+   Nadu"): they share a short form or a word that is not in half of all names. */
+const ORG_COMMON = new Set("india indian national state states central government govt department office institute institution university college school limited board commission council corporation authority society research district centre center ministry public service services bank mission health development company union selection recruitment".split(" "));
+const orgWords = (x) => new Set(`${x.organization || ""} ${x.org_short || ""}`.toLowerCase().replace(/[()]/g, " ").split(/[^a-z]+/).filter((w) => w.length >= 4 && !ORG_COMMON.has(w)));
+const orgsRelated = (a, b) => { if (sameFamily(a, b)) return true; const B = orgWords(b); return [...orgWords(a)].some((w) => B.has(w)); };
+/* One department's drives in two districts (village panchayat secretary: Namakkal 44, Ariyalur 44, same last date) are
+   two recruitments: both name a place and the places differ. */
+const otherPlace = (a, b) => {
+  const P = require("./places.js"), f = (x) => new Set(P.placesIn(`${x.organization || ""}; ${x.location || ""}`, [], 9).map((p) => p.name));
+  const A = f(a), B = f(b); return A.size > 0 && B.size > 0 && ![...A].some((n) => B.has(n));
+};
+/** One recruitment from two sources: the same notice file, or — sure enough to need no notice link — the same count (30+)
+    and the same last date (one of them unknown: the same opening date, or 100+ posts within ten days), published within
+    45 days, by bodies whose names are related, for overlapping posts, not in two different districts. */
+function strongTwin(a, b) {
+  const v = Number(a.total_vacancies) || 0, apart = Math.abs(Date.parse(a.published || "") - Date.parse(b.published || ""));
+  if (!(v > 0) || !(apart < 45 * DAY)) return false;
+  const count = Number(b.total_vacancies) === v;
+  // one notice file under two folders of one site ("…/files/general/Advertisement_12092026.pdf", "…/files/careers/…")
+  const nf = noticeFile(a.official_notification);
+  if (nf && noticeFile(b.official_notification) === nf && ((count && v >= 10) || (sameFamily(a, b) && postsOverlap(a.post_name, b.post_name, { any: true })))) return true;
+  if (!count || v < 30) return false;
+  const e1 = a.application_end, e2 = b.application_end;
+  const dates = e1 && e2 ? e1 === e2 : (!!a.application_start && a.application_start === b.application_start) || (v >= 100 && apart <= 10 * DAY);
+  return dates && orgsRelated(a, b) && postsOverlap(a.post_name, b.post_name) && !otherPlace(a, b);
+}
+/** The notice's file name with its site, when the name is long enough to be its own ("Advt_State_Service_Exam_2027.pdf"). */
+function noticeFile(u) {
+  const m = /^([^/]+)\/(?:.*\/)?([^/]+\.pdf)$/i.exec(noticeKey(u));
+  return m && m[2].length >= 16 && /\d/.test(m[2]) ? `${m[1]}|${m[2].toLowerCase()}` : "";
+}
 /** Is `job` a twin of one of `list`? Returns the existing record or null. `onExtend(hit, newEnd)` is called when an
     extension notice carries a later last date for the existing listing. */
 function isDuplicate(job, list, { onExtend } = {}) {
@@ -776,13 +812,14 @@ function isDuplicate(job, list, { onExtend } = {}) {
     const dt = Math.abs(new Date(x.published || 0).getTime() - t);
     if (dt >= 60 * DAY) return false;
     const xv = Number(x.total_vacancies) || 0;
+    if (strongTwin(job, x)) return true;
     // Different advertisement numbers are different recruitments, whatever else matches.
-    const an = advtKey(job.advt_no), xn = advtKey(x.advt_no);
-    if (an && xn && an !== xn) return false;
+    if (otherAdvt(job.advt_no, x.advt_no)) return false;
     // The same official notice: one PDF (or one specific page on the official site) is one recruitment.
     // (A PDF only — OPSC serves several recruitments from one view_content page — of the same body, with overlapping
     // posts: one combined district PDF can announce unrelated posts.)
-    if (nk && /\.pdf($|\?)/i.test(nk) && noticeKey(x.official_notification) === nk && sameFamily(job, x) && postsOverlap(job.post_name, x.post_name, { any: true })) return true;
+    if (nk && /\.pdf($|\?)/i.test(nk) && noticeKey(x.official_notification) === nk && sameFamily(job, x)
+      && ((v >= 100 && xv === v) || postsOverlap(job.post_name, x.post_name, { any: true }))) return true;
     // Two different official PDFs on the same site with clearly different counts are two notices, even when the body
     // closes both on the same day: the same-last-date rules below merged "District Judge" into "Civil Judge" (one shared
     // word) and the second notice was dropped unseen. (A corrigendum within 5% of the count still matches.)
@@ -886,6 +923,70 @@ function applyMode(job = {}) {
   if (/walk[- ]?in/i.test(body)) return "walkin";
   if (mail) return "email";
   return "unknown";
+}
+/* ---- the day a walk-in happens ----
+   A walk-in has no "last date to apply": the day printed in the notice (or the last of its days) IS the closing day. The
+   extraction files it under exam_date or leaves it in the text, so on 25 Dec 2026 825 of 3,237 "open" jobs were walk-ins
+   whose day had passed (still "Open", still a JobPosting for Google, which bans expired jobs). */
+const WALK_MONTH = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
+const WALK_MON = "(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)";
+/** Every date written in a text → [{ iso, at }] ("26 December 2026", "December 29 and 30, 2026", "02.12.2026", and, when
+    `near` (YYYY-MM-DD) is given, "29 December" without a year → the occurrence nearest after that day). */
+function datesIn(text, near = "") {
+  const s = String(text || ""), out = [];
+  const add = (y, m, d, at) => { const iso = `${y}-${String(m).padStart(2, "0")}-${String(d).padStart(2, "0")}`; const t = new Date(iso + "T00:00:00Z"); if (!isNaN(t) && t.toISOString().slice(0, 10) === iso) out.push({ iso, at }); };
+  let m;
+  const dmy = new RegExp(`\\b(\\d{1,2})(?:st|nd|rd|th)?(?:\\s+of)?[\\s.,-]*${WALK_MON}\\.?[\\s.,'-]*(20\\d\\d)?(?!\\d)`, "gi");
+  while ((m = dmy.exec(s))) { const mo = WALK_MONTH[m[2].toLowerCase().slice(0, 3)]; if (m[3]) add(+m[3], mo, +m[1], m.index); else if (near) addNear(mo, +m[1], m.index); }
+  const mdy = new RegExp(`\\b${WALK_MON}\\.?\\s+(?:\\d{1,2}(?:st|nd|rd|th)?\\s*(?:,|and|&|to|or|-|–|—)\\s*)*(\\d{1,2})(?:st|nd|rd|th)?,?\\s+(20\\d\\d)\\b`, "gi");
+  while ((m = mdy.exec(s))) add(+m[3], WALK_MONTH[m[1].toLowerCase().slice(0, 3)], +m[2], m.index);
+  const num = /\b(\d{1,2})[./-](\d{1,2})[./-](20\d\d)\b/g;
+  while ((m = num.exec(s))) if (+m[2] <= 12) add(+m[3], +m[2], +m[1], m.index);
+  const iso = /\b(20\d\d)-(\d{2})-(\d{2})\b/g;
+  while ((m = iso.exec(s))) add(+m[1], +m[2], +m[3], m.index);
+  function addNear(mo, d, at) { const y = +near.slice(0, 4); for (const yy of [y, y + 1]) { const x = `${yy}-${String(mo).padStart(2, "0")}-${String(d).padStart(2, "0")}`; if (daysBetween(near, x) >= -20) return add(yy, mo, d, at); } }
+  return out;
+}
+const WALK_LINE = /walk|interview|attend|appear|report|proceed|reach|arrive|venue|regist|held|conducted|counsell?ing|select(ed|ion)|take place|scheduled|\bdrive\b|rozgar mela/i;
+// a walk-in that repeats has no single closing day: it stays open for as long as an undated notice does ("daily wage",
+// "each month" of pay and "starting from 10:30 am" are not repeats)
+const WEEKDAY = "(?:mon|tues|wednes|thurs|fri|satur)days?";
+const WALK_REPEATS = new RegExp([`\\b(?:every|each|any|all|subsequent)\\s+(?:\\w+\\s+){0,2}(?:working days?|weeks?|${WEEKDAY})\\b`, `\\b(?:first|second|third|last|1st|2nd|3rd) (?:and \\w+ )?${WEEKDAY} of\\b`, `\\bon (?:all )?working days\\b`, `\\b(?:mon|tues|wednes|thurs|fri)days\\b`,
+  `\\bdaily (?:between|from|walk|interview|at)\\b|\\b(?:held|conducted|interviews?) daily\\b`, `\\b(?:till|until|unless)\\s+(?:\\w+\\s+){0,5}(?:filled|fill(?:ed)? up)\\b`, `\\bas and when\\b`,
+  `\\bstarting (?:from|on) (?:\\d{1,2}(?:st|nd|rd|th)? [a-z]|(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)|\\d{1,2}[./-]\\d)`, `\\bonwards?\\b`].join("|"), "i");
+/** Is the date at the end of `before` an end of contract, an age or an experience date rather than the walk-in's day? */
+const WALK_NOT = /(\b(till|until|up ?to|upto|ending( on)?|ends? on|valid (till|upto|until)|extend(ed|able) (till|to|upto)|expir\w+( on)?)\s*(the\s+)?|\b(as on|as of|born (on|before|after|between)|w\.?\s?e\.?\s?f\.?|since|dated)\s*)$/i;
+/** The last day of a walk-in, from the notice's own words; "" when it names no day or the walk-in repeats. */
+function walkinDay(job = {}) {
+  if (applyMode(job) !== "walkin") return "";
+  const list = (x) => (Array.isArray(x) ? x : x ? [x] : []);
+  const lines = [job.title, job.summary, ...list(job.how_to_apply), ...list(job.selection_process)].map((x) => String(x || ""))
+    .flatMap((x) => x.split(/(?<=[a-z)\]]{2}\.)\s+(?=[A-Z])/)).filter((x) => WALK_LINE.test(x));
+  // "from 9:30 AM onwards" / "10 AM onwards" is a time of day, not a repeating walk-in
+  const repeats = lines.some((x) => WALK_REPEATS.test(x.replace(/\b\d{1,2}([:.]\d{2})?\s*(a\.?m\.?|p\.?m\.?|hrs?|hours|noon)?\.?\s*onwards?\b/gi, " ")));
+  const pub = isoDate(job.published) || todayIST();
+  const ex = String(job.exam_date || "").slice(0, 10);
+  const contract = (x) => /contract|tenure|engage|project|period|duration|appointment/i.test(x);
+  const found = lines.flatMap((x) => datesIn(x, pub).filter((d) => { const m = x.slice(0, d.at).match(WALK_NOT); return !m || (/^(till|until|up)/i.test(m[0]) && !contract(x.slice(0, d.at))); }).map((d) => d.iso))
+    // the day the extraction read as the interview day wins; the text may add the other days of the same walk-in
+    .filter((d) => !ex || Math.abs(daysBetween(ex, d)) <= 10);
+  if (repeats) {   // "every Friday from 20-11-2026 to 18-12-2026" ends on the 18th; "every Tuesday" has no end
+    const ends = lines.flatMap((x) => datesIn(x, pub).filter((d) => /(\bto|\btill|\buntil|\bup ?to|\bthrough|[-–—])\s*(the\s+)?$/i.test(x.slice(0, d.at)) && !contract(x.slice(0, d.at))).map((d) => d.iso)).sort();
+    return ends[ends.length - 1] || "";
+  }
+  if (ex) found.push(ex);
+  // believable days only: from a month before we listed it to four months after
+  const ok = found.filter((d) => { const n = daysBetween(pub, d); return n >= -31 && n <= 120; }).sort();
+  return ok[ok.length - 1] || "";
+}
+/** The day a job stops accepting candidates: its last date; for a walk-in without one, the walk-in's (last) day; for a job
+    without a last date whose exam or interview day has passed, that day. "" when the notice gives none. */
+function closesOn(job = {}) {
+  if (job.application_end) return String(job.application_end).slice(0, 10);
+  const w = walkinDay(job);
+  if (w) return w;
+  const ex = String(job.exam_date || "").slice(0, 10);
+  return ex && ex < todayIST() && applyMode(job) !== "walkin" ? ex : "";
 }
 /** Does a deep link look like the application itself (form, login, registration, portal) rather than an information page? */
 const APPLY_PATH = /apply|regist|online|login|signin|sign-in|candidate|application|onlineapp|portal/i;
@@ -1142,6 +1243,9 @@ function addRedirects(pairs, file = path.join(ROOT, "data", "redirects.json")) {
   const have = new Set(red.map((r) => r[0]));
   let added = 0;
   for (const [from, to] of pairs) if (from && to && from !== to && !have.has(from)) { red.push([from, to]); have.add(from); added++; }
+  // one hop only: a rule whose target was retired later goes straight to the final page
+  const at = new Map(red);
+  for (const r of red) for (let n = 0; n < 6 && at.has(r[1]) && at.get(r[1]) !== r[0]; n++) { r[1] = at.get(r[1]); added++; }
   if (added) fs.writeFileSync(file, JSON.stringify(red, null, 2) + "\n");
   return added;
 }
@@ -1223,6 +1327,6 @@ function dropRetired() {
 /** Today's date in India (the automation runs on UTC machines; between 00:00 and 05:30 IST UTC is still yesterday). */
 function todayIST() { return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date()); }
 
-module.exports = { sanitizeJob, aiJobFields, toText, unhideEmails, fixHiddenEmail, todayIST, linkKind, applyMode, applyInfo, isGenericList, GENERIC_LIST, fetchWithAIA, CHAIN_ERR, CONFIG, ROOT, UA, HDRS, decodeEntities, stripTags, cleanTitle, orgFromTitle, fetchText, parseFeed, fetchFeed, hostOf, isAggregator,
+module.exports = { walkinDay, closesOn, datesIn, sanitizeJob, aiJobFields, toText, unhideEmails, fixHiddenEmail, todayIST, linkKind, applyMode, applyInfo, isGenericList, GENERIC_LIST, fetchWithAIA, CHAIN_ERR, CONFIG, ROOT, UA, HDRS, decodeEntities, stripTags, cleanTitle, orgFromTitle, fetchText, parseFeed, fetchFeed, hostOf, isAggregator,
   extractOfficialLinks, pickLinksHeuristic, validateLinks, hostFromTitle, isBadOfficial, hostMatches, articleRegion, AI, AI_LABEL, askAI, aiDown, aiStatus, aiHealth, aiBudget, addRedirects, mergeTwin, dropRetired, relayKeyFor, factless, factsPending, GENERIC_STEPS, GENERIC_STEPS_HI, isGenericSteps, parseJson, strArr, faqArr, logRun, logTail, OFF_TOPIC, NON_GOVT, isNonGovt, JUNK_TITLE, STRONG_OFFICIAL, updateKey, isDupUpdate, officialHomeFor, OFF_TOPIC_EXAMS, SPECULATIVE, isSpeculative, noticeStatusOf, matchNoticeStatus, applyNoticeStatus, saveUpdates, readUpdatesArchive, retiredUpdateIds, UPDATES_KEEP, loadJobs, saveJobs, retiredJobIds, jobShard,
-  isDuplicate, sameOrg, normPost, postsOverlap, advtKey, noticeKey, joinStageNumbers, stageNum, romanWord, ROMAN, STAGE_WORD };
+  isDuplicate, strongTwin, noticeFile, orgsRelated, otherAdvt, sameOrg, normPost, postsOverlap, advtKey, noticeKey, joinStageNumbers, stageNum, romanWord, ROMAN, STAGE_WORD };

@@ -122,7 +122,8 @@ async function main() {
   for (const id of ids) {
     if (posted.has(id) || queue.some((j) => j.id === id)) continue;
     const job = jobs.find((j) => j.id === id);
-    const closed = job && job.application_end && String(job.application_end).slice(0, 10) < require("./lib.js").todayIST();
+    const LX = require("./lib.js"), ends = job ? LX.closesOn(job) : "";   // last date, or a walk-in's interview day
+    const closed = !!ends && ends < LX.todayIST();
     if (job && job.title && !closed) queue.push(job);   // never announce a job whose last date has passed
     if (queue.length >= MAX_POSTS) break;
   }

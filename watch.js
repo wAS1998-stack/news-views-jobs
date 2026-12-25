@@ -271,6 +271,8 @@ async function main() {
       if (!o.post_name || !(Number(o.total_vacancies) > 0 || /^\d{4}-\d{2}-\d{2}$/.test(String(o.application_end || "")) || o.advt_no)) { skipped.push("too thin: " + link.text.slice(0, 50)); continue; }
       const title = L.cleanTitle(o.headline);
       if (L.OFF_TOPIC.test(title) || L.JUNK_TITLE.test(title) || L.OFF_TOPIC.test(`${o.post_name || ""} | ${o.organization || ""}`)) { skipped.push("off-topic: " + title); continue; }
+      // the headline written after reading the notice says it is a list, panel or result of a recruitment that is over
+      if (F.classify(title) !== "job") { skipped.push("later-stage notice: " + title); continue; }
       // an old notice re-surfacing (headline or advertisement number from two or more years ago) is not news, unless
       // its application window is still open
       if (oldYear(`${o.headline} ${o.advt_no || ""}`) && !(String(o.application_end || "") >= today())) { skipped.push("old notice: " + title); continue; }

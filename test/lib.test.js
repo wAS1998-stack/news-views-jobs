@@ -241,3 +241,52 @@ test("isDuplicate: a short notice and the full notice of one recruitment are twi
   // two full notices with close counts are not caught by this rule, nor are small notices
   assert.strictEqual(L.isDuplicate({ ...f, id: "h", total_vacancies: 40 }, [{ ...s, total_vacancies: 41 }]), null);
 });
+
+test("walk-ins close on their interview day; ranges, 'every Tuesday' and contract periods are read right", () => {
+  const w = (summary, o = {}) => L.closesOn({ title: "X Recruitment 2026 – Walk in", published: "2026-12-01", summary, ...o });
+  assert.strictEqual(w("Candidates may attend the walk-in interview on 26 December 2026 at 10 AM."), "2026-12-26");
+  assert.strictEqual(w("Walk-in interviews are on December 29 and 30, 2026."), "2026-12-30");
+  assert.strictEqual(w("Interviews will be held from 21.12.2026 to 23.12.2026."), "2026-12-23");
+  assert.strictEqual(w("Attend the interview on 14th December."), "2026-12-14", "the year of the notice");
+  assert.strictEqual(w("Walk-in interview every Tuesday till the posts are filled."), "", "repeats: no closing day");
+  assert.strictEqual(w("Walk-in interview on 18 December 2026. The contract is till 31 March 2027."), "2026-12-18", "not the contract's end");
+  assert.strictEqual(w("Attend the walk-in. Date of birth on or before 01.01.2008."), "", "not a birth date");
+  assert.strictEqual(w("Walk-in on 26 December 2026.", { application_end: "2026-12-28" }), "2026-12-28", "a printed last date wins");
+  // not a walk-in: only a past exam date closes it, never an interview date in the text
+  assert.strictEqual(L.closesOn({ title: "X Recruitment 2026 – Apply Online", published: "2026-12-01", summary: "Interview on 5 December 2026." }), "");
+  assert.strictEqual(L.closesOn({ title: "X Recruitment 2020 – Apply Online", published: "2020-01-01", exam_date: "2020-02-01" }), "2020-02-01");
+});
+
+test("twins: advertisement numbers are compared by their number, not letter by letter", () => {
+  for (const [a, b] of [["5 of Year 2026", "Advertisement 5 of 2026"], ["86/2026", "86/UKSSSC/2026"], ["पीआरपीबी-बी (आरक्षी संवर्ग)-18/2026", "PRPB-B 18/2026"],
+    ["17/2026 to 21/2026", "17-21/2026"], ["B16/65753/2025-26", "B16/65753/2025-26 (NKK & KK)"], ["", "7/2026"]]) assert.strictEqual(L.otherAdvt(a, b), false, `${a} | ${b}`);
+  for (const [a, b] of [["05/2026", "06/2026"], ["Advt 1/2026-27", "Advt 2/2026-27"], ["12/2026", "2/2026"]]) assert.strictEqual(L.otherAdvt(a, b), true, `${a} | ${b}`);
+});
+
+test("strongTwin: same count, last date and body under two spellings; not two districts, not two bodies", () => {
+  const u = { id: "a", organization: "United India Insurance Company Ltd.", org_short: "UIICL", total_vacancies: 400, post_name: "Assistant", application_end: "2027-01-14", published: "2026-12-24" };
+  assert.ok(L.strongTwin(u, { ...u, id: "b", organization: "United India Insurance (UIIC)", org_short: "UIIC", published: "2026-12-26" }));
+  assert.ok(L.isDuplicate({ ...u, id: "b", advt_no: "1/2026" }, [{ ...u, advt_no: "2/2026" }]), "a misread number does not split it");
+  const v = (d) => ({ id: d, organization: `Rural Development and Panchayat Raj Department, ${d} District`, org_short: "TNRD", location: `${d}, Tamil Nadu`, total_vacancies: 44, post_name: "Village Panchayat Secretary", application_end: "2026-12-18", published: "2026-11-20" });
+  assert.strictEqual(L.strongTwin(v("Namakkal"), v("Ariyalur")), false);
+  assert.strictEqual(L.strongTwin(u, { ...u, organization: "Reserve Bank of India", org_short: "RBI" }), false);
+  assert.strictEqual(L.strongTwin(u, { ...u, application_end: "2027-01-15" }), false);
+  assert.strictEqual(L.strongTwin({ ...u, total_vacancies: 12 }, { ...u, total_vacancies: 12 }), false, "a small count proves nothing");
+});
+
+test("strongTwin: one notice file under two addresses; umbrella notices without a last date", () => {
+  const a = { id: "a", organization: "ISRO Propulsion Complex (IPRC)", org_short: "IPRC", total_vacancies: 22, post_name: "Technical Assistant, Cook", published: "2026-10-15", official_notification: "https://www.iprc.gov.in/files/general/Advertisement_12092026.pdf" };
+  assert.ok(L.strongTwin(a, { ...a, id: "b", organization: "Indian Space Research Organisation", org_short: "ISRO", published: "2026-09-21", official_notification: "https://www.iprc.gov.in/files/careers/Advertisement_12092026.pdf" }));
+  assert.strictEqual(L.noticeFile("https://x.gov.in/a/notice.pdf"), "", "a common file name proves nothing");
+  const n = { id: "n", organization: "NMDC Limited", org_short: "NMDC", total_vacancies: 408, post_name: "Junior Engineer, Maintenance Assistant", application_start: "2026-12-24", published: "2026-12-17" };
+  assert.ok(L.strongTwin(n, { ...n, id: "m", organization: "NMDC Limited, Ministry of Steel, Government of India" }));
+  assert.strictEqual(L.strongTwin(n, { ...n, id: "m", application_start: "2026-11-01", published: "2026-11-05" }), false);
+});
+
+test("addRedirects: a rule whose target is retired later goes straight to the final page", () => {
+  const f = require("path").join(require("os").tmpdir(), `nv-red-${process.pid}.json`);
+  require("fs").writeFileSync(f, JSON.stringify([["/jobs/a/", "/jobs/b/"]]));
+  L.addRedirects([["/jobs/b/", "/jobs/c/"], ["/jobs/c/", "/updates/"]], f);
+  assert.deepStrictEqual(JSON.parse(require("fs").readFileSync(f, "utf8")), [["/jobs/a/", "/updates/"], ["/jobs/b/", "/updates/"], ["/jobs/c/", "/updates/"]]);
+  require("fs").unlinkSync(f);
+});

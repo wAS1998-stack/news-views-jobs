@@ -84,4 +84,4 @@ function domainState(url) {
   return (m && OWNER.get(m[1])) || "";
 }
 
-module.exports = { districtState, domainState, _shared: SHARED, _count: OWNER.size };
+module.exports = { districtState, domainState, entries: () => OWNER.entries(), _shared: SHARED, _count: OWNER.size };

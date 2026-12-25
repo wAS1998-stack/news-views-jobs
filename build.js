@@ -41,7 +41,7 @@ const BUILD_ID = `${(process.env.CF_PAGES_COMMIT_SHA || process.env.GITHUB_SHA |
 try {
   const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, "config.json"), "utf8"));
   for (const k of ["url", "email", "adsenseId", "adsenseSlot", "admob", "appAds", "brand", "name", "tagline", "staleDays",
-    "adsTxtExtra", "webAdsHead", "crawlHindiDetail", "minOrgIndex", "minComboJobs", "androidCertSha256", "trackingSince", "sitemapHindi", "sitemapClosedDays", "minSitemapPosts", "homeMax", "hubMaxLines", "playUrl", "adsenseSlots", "appMinVersion",
+    "adsTxtExtra", "webAdsHead", "crawlHindiDetail", "minOrgIndex", "minComboJobs", "androidCertSha256", "trackingSince", "sitemapHindi", "payRates", "sitemapClosedDays", "minSitemapPosts", "homeMax", "hubMaxLines", "playUrl", "adsenseSlots", "appMinVersion",
     "ogMaxJobs", "ogMaxUpdates", "hiClosedDays", "maxFiles"]) {
     if (cfg[k] !== undefined && cfg[k] !== "") SITE[k] = cfg[k];
   }
@@ -60,6 +60,7 @@ const slug = (s) =>
 
 const LIB = require("./lib.js");
 const DISTRICTS = require("./districts.js");
+const PLACES = require("./places.js");
 /* ---- Organisation key: a clean short name, never a headline ---- */
 const ORG_JUNK = /recruitment|apply|vacanc|notification|\bjobs?\b|walk-?in|careers?|\[|\]|\||admit|result|\d{3,}|online|offline|interview/i;
 function orgKey(job) {
@@ -115,7 +116,7 @@ function seoTitle(job) {
   const bits = [];
   if (v > 0 && !new RegExp("\\b" + v.toLocaleString("en-IN").replace(/,/g, ",?") + "\\b").test(base) && !new RegExp("\\b" + v + "\\b").test(base)) bits.push(`${inr(v)} Post${v === 1 ? "" : "s"}`);
   const dl = daysLeft(job.application_end);
-  if (job.application_end && dl !== null && dl >= 0) { const d = new Date(job.application_end + "T00:00:00"); bits.push(`Last Date ${d.getDate()} ${MONTHS[d.getMonth()]}`); }
+  if (job.application_end && dl !== null && dl >= 0) { const d = new Date(job.application_end + "T00:00:00"); bits.push(`${isWalkin(job) ? "Walk-in" : "Last Date"} ${d.getDate()} ${MONTHS[d.getMonth()]}`); }
   else if (dl !== null && dl < 0) bits.push("Closed");
   let t = base + (bits.length ? ` – ${bits.join(", ")}` : "");
   if (t.length > 70) t = base + (bits[0] ? ` – ${bits[0]}` : "");
@@ -152,11 +153,12 @@ function seoDesc(job) {
   const org = full && full.length <= 45 ? full : (String(job.org_short || "").trim() || full.slice(0, 45).replace(/\s+\S*$/, ""));
   const post = String(job.post_name || "").trim();
   parts.push(v > 0 || post ? `${org}${place ? " " + place : ""} vacancy ${year}: ${v > 0 ? inr(v) + " " : ""}${post ? post + " " : ""}post${v === 1 ? "" : "s"}.` : `${org}${place ? " " + place : ""} recruitment ${year}.`);
-  if (job.application_end) parts.push(`Last date ${fmtDate(job.application_end)}.`);
+  if (job.application_end) parts.push(`${isWalkin(job) ? "Walk-in on" : "Last date"} ${fmtDate(job.application_end)}.`);
   const hiPost = job.hi && typeof job.hi.post_name === "string" ? job.hi.post_name.replace(/\s*\(.*?\)\s*/g, " ").trim() : "";
   if (hiPost && hiPost.length <= 40 && /[\u0900-\u097F]/.test(hiPost) && [HINDI_BELT, HINDI_BELT_ABBR].some((re) => re.test(`${job.location || ""} ${job.state_hint || ""} ${job.organization || ""} ${job.title || ""}`))) parts.push(`${hiPost} भर्ती ${year}.`);
   if (job.qualification) parts.push(`Qualification: ${String(job.qualification).slice(0, 60)}.`);
-  parts.push("Eligibility, salary, selection process & official apply link.");
+  if (job.salary && !/[{}[\]]/.test(String(job.salary)) && String(job.salary).length <= 60) parts.push(`Pay: ${String(job.salary).replace(/\.$/, "")}.`);
+  parts.push(isWalkin(job) ? "Venue, documents & official notice." : "Eligibility, how to apply & official link.");
   let d = parts.join(" ");
   if (d.length > 160) d = d.slice(0, 157).replace(/\s+\S*$/, "") + "…";
   return d;
@@ -179,6 +181,9 @@ function daysLeft(endIso) {
   return Math.round((end - TODAY_IST_MS) / 86400000);
 }
 function ageDays(iso) { if (!iso) return null; const t = new Date(String(iso).slice(0, 10) + "T00:00:00+05:30"); return isNaN(t) ? null : (BUILT - t) / 86400000; }
+const WALK_MEMO = new WeakMap();
+/** A walk-in: there is no "last date to apply", people come on the day the notice prints. */
+function isWalkin(job) { if (!job || typeof job !== "object") return false; if (!WALK_MEMO.has(job)) WALK_MEMO.set(job, LIB.applyMode(job) === "walkin"); return WALK_MEMO.get(job); }
 const STATUS_MEMO = new WeakMap();   // one answer per record per build (it depends only on the record and the build date)
 function statusOf(job) {
   if (job && typeof job === "object" && STATUS_MEMO.has(job)) return STATUS_MEMO.get(job);
@@ -190,11 +195,12 @@ function statusOfUncached(job) {
   // a cancellation / postponement notice of this recruitment (lib.js matchNoticeStatus): not accepting applications
   if (job.notice_status === "cancelled") return { cls: "closed", label: "Cancelled", live: false };
   if (job.notice_status === "postponed") return { cls: "closed", label: "Postponed", live: false };
-  const d = daysLeft(job.application_end);
+  // the last date, or a walk-in's interview day (lib.js closesOn): 820 walk-ins had stayed "Open" after their day passed
+  const d = daysLeft(LIB.closesOn(job)), walk = isWalkin(job);
   // No last date known: treat as open only while the notice is recent; an undated 2025 notice is not "open" forever.
   if (d === null) { const a = ageDays(job.published); return a !== null && a > STALE_DAYS ? { cls: "closed", label: "Closed", live: false } : { cls: "open", label: "Open", live: true }; }
   if (d < 0) return { cls: "closed", label: "Closed", live: false };
-  if (d <= 7) return { cls: "soon", label: d === 0 ? "Last day today" : d === 1 ? "Closes tomorrow" : `${d} days left`, live: true };
+  if (d <= 7) return { cls: "soon", label: walk ? (d === 0 ? "Walk-in today" : d === 1 ? "Walk-in tomorrow" : `Walk-in in ${d} days`) : d === 0 ? "Last day today" : d === 1 ? "Closes tomorrow" : `${d} days left`, live: true };
   return { cls: "open", label: "Open", live: true };
 }
 // A job is "stale" once its deadline passed more than STALE_DAYS ago.
@@ -562,7 +568,7 @@ function makeShareImages(jobs, updates) {
   const newest = (a, b) => String(b.published || b.date || "").localeCompare(String(a.published || a.date || ""));
   const items = [
     ...jobs.filter((j) => statusOf(j).live).sort(newest).slice(0, OG_MAX_JOBS).map((j) => ({ file: `og/jobs/${j.id}.png`, kicker: `${orgKey(j) || "Govt job"} · Recruitment`, title: j.title,
-      facts: [fact(Number(j.total_vacancies), Number(j.total_vacancies) === 1 ? "post" : "posts"), j.application_end ? `Last date ${fmtDate(j.application_end)}` : "", levelsOf(j)[0] || ""] })),
+      facts: [fact(Number(j.total_vacancies), Number(j.total_vacancies) === 1 ? "post" : "posts"), j.application_end ? `${isWalkin(j) ? "Walk-in" : "Last date"} ${fmtDate(j.application_end)}` : "", levelsOf(j)[0] || ""] })),
     ...updates.filter((u) => UPDATE_TYPES[u.type]).slice(0, OG_MAX_UPDATES).map((u) => ({ file: `og/updates/${u.id}.png`, kicker: `${u.org_short || "Update"} · ${UPDATE_TYPES[u.type].label}`,
       title: u.title, facts: [UPDATE_TYPES[u.type].label, u.date ? fmtDate(String(u.date).slice(0, 10)) : ""] })),
   ];
@@ -578,14 +584,24 @@ function makeShareImages(jobs, updates) {
 let TG = null;
 function readTelegram() { try { const t = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "telegram.json"), "utf8")); return t && t.link ? t : null; } catch { return null; } }
 const tgCta = (what) => TG ? `<p class="tg-cta"><a href="${esc(TG.link)}" target="_blank" rel="noopener">📢 Get ${what} first on Telegram — join ${esc(TG.username ? "@" + TG.username : (TG.title || "our channel"))}${TG.members >= 100 ? ` (${inr(TG.members)} members)` : ""} &rarr;</a></p>` : "";
-// Newest pages, linked from the footer of every page. Googlebot spends most of its visits re-reading pages it already
-// knows; this way each of those visits also passes it the newest jobs and results (set once per build in main()).
+/* Which pages the home page and the footer of every page point at. Search Console, 25 Dec 2026: of the 4,145 jobs listed
+   in the last month Google had shown 9, and 8 of those had 200+ posts, while the home page spread its weight over 323 job
+   links and the footer named the newest eight, most of them single posts. So both name the strongest pages now. */
+function strength(j) {
+  const left = j.application_end ? daysLeft(j.application_end) : null, age = Math.max(0, -(daysLeft(j.published) || 0));
+  return Math.log10((Number(j.total_vacancies) || 0) + 1) * 10 + (MAJOR_RECRUITER.test(`${j.org_short || ""} ${j.title || ""}`) ? 5 : 0) - age * 0.5 - (left !== null && left < 3 ? 15 : 0);
+}
+const strongJobs = (jobs, n, days = Infinity) => jobs.filter((j) => statusOf(j).live && !LIB.factless(j) && !j.notice_status && -(daysLeft(j.published) || 0) <= days)
+  .map((j) => [strength(j), j]).sort((a, b) => b[0] - a[0]).slice(0, n).map((x) => x[1]);
+/** Results and admit cards of the last week, the big exams and commissions first. */
+const strongUpdates = (updates, n, type) => (updates || []).filter((u) => (!type || u.type === type) && -(daysLeft(String(u.date || "").slice(0, 10)) || 0) <= 7)
+  .map((u, i) => [MAJOR_RECRUITER.test(`${u.org_short || ""} ${u.title || ""}`) ? 0 : 1, i, u]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).slice(0, n).map((x) => x[2]);
 let FOOT_LATEST = "";
 function footLatest(jobs, updates) {
-  const J = jobs.filter((j) => statusOf(j).live).sort((a, b) => String(b.published || "").localeCompare(String(a.published || ""))).slice(0, 8);
-  const U = updates.slice(0, 6);
+  const J = strongJobs(jobs, 8, 4);
+  const U = strongUpdates(updates, 6);
   return `<nav class="foot-latest" aria-label="Latest notifications">
-    <div><h2>Latest jobs</h2><ul>${J.map((j) => `<li><a href="/jobs/${esc(j.id)}/">${esc(j.title)}</a></li>`).join("")}</ul></div>
+    <div><h2>New recruitments</h2><ul>${J.map((j) => `<li><a href="/jobs/${esc(j.id)}/">${esc(j.title)}</a></li>`).join("")}</ul></div>
     <div><h2>Latest results &amp; admit cards</h2><ul>${U.map((u) => `<li><a href="/updates/${esc(u.id)}/">${esc(u.title)}</a></li>`).join("")}</ul></div>
   </nav>`;
 }
@@ -666,7 +682,7 @@ function breadcrumbLd(trail) {
    matters on Indian mobile networks and for Core Web Vitals. Search runs on /search.json, not on page markup. */
 function jobLine(job) {
   const st = statusOf(job);
-  const meta = [job.total_vacancies ? `${inr(job.total_vacancies)} posts` : "", st.cls === "closed" ? "closed" : job.application_end ? `last date ${fmtDate(job.application_end)}` : ""].filter(Boolean).join(" &middot; ");
+  const meta = [job.total_vacancies ? plural(job.total_vacancies, "post") : "", st.cls === "closed" ? "closed" : job.application_end ? `${isWalkin(job) ? "walk-in" : "last date"} ${fmtDate(job.application_end)}` : ""].filter(Boolean).join(" &middot; ");
   return `<li><a href="/jobs/${esc(job.id)}/">${esc(job.title)}</a>${meta ? ` <span class="jl-meta${st.cls === "soon" ? " soon" : ""}">${meta}</span>` : ""}</li>`;
 }
 /** One responsive ad unit after the 6th card of a list (only when the list goes on after it, and only with ad IDs). */
@@ -695,9 +711,9 @@ function jobCard(job) {
     <h2>${esc(job.title)}</h2>
     <p class="post">${esc(job.post_name || "")}</p>
     <div class="meta">
-      <span class="stat"><span class="n">${inr(job.total_vacancies)}</span><span class="l">Posts</span></span>
-      <span class="stat"><span class="n">${job.age_max ? (job.age_min ? job.age_min + "&ndash;" : "up to ") + job.age_max : "&mdash;"}</span><span class="l">Age</span></span>
-      <span class="deadline${st.cls === "soon" ? " soon" : ""}">${st.cls === "closed" && job.application_end ? "Closed on" : "Last date"} <b>${fmtDate(job.application_end)}</b></span>
+      ${job.total_vacancies ? `<span class="stat"><span class="n">${inr(job.total_vacancies)}</span><span class="l">${Number(job.total_vacancies) === 1 ? "Post" : "Posts"}</span></span>` : ""}
+      ${job.age_max ? `<span class="stat"><span class="n">${(job.age_min ? job.age_min + "&ndash;" : "up to ") + job.age_max}</span><span class="l">Age</span></span>` : ""}
+      <span class="deadline${st.cls === "soon" ? " soon" : ""}">${job.application_end ? `${st.cls === "closed" ? "Closed on" : isWalkin(job) ? "Walk-in" : "Last date"} <b>${fmtDate(job.application_end)}</b>` : `Published <b>${fmtDate(job.published)}</b>`}</span>
     </div>
   </a></li>`;
 }
@@ -1214,7 +1230,7 @@ function buildVacancyTracker(jobs, updates) {
     <div class="stat-box"><span class="n">${inr(updM.length)}</span><span class="l">Results, admit cards &amp; keys</span></div>
   </div>
   <h2 class="section-h">Biggest recruitments this month</h2>
-  <ol class="top-list">${top.map((j) => `<li><a href="/jobs/${esc(j.id)}/">${esc(j.title)}</a> <span class="jl-meta">${inr(posts(j))} posts${j.application_end ? ` &middot; last date ${fmtDate(j.application_end)}` : ""}</span></li>`).join("")}</ol>
+  <ol class="top-list">${top.map((j) => `<li><a href="/jobs/${esc(j.id)}/">${esc(j.title)}</a> <span class="jl-meta">${inr(posts(j))} posts${j.application_end ? ` &middot; ${isWalkin(j) ? "walk-in" : "last date"} ${fmtDate(j.application_end)}` : ""}</span></li>`).join("")}</ol>
   <h2 class="section-h">Posts by state</h2>
   ${bars(byState.slice(0, 20), (r) => r.p, fmtNP)}
   <h2 class="section-h">Top recruiting departments</h2>
@@ -1498,6 +1514,16 @@ function stateSection(stateCounts) {
     </nav>
   </section>`;
 }
+/* The evergreen pages, straight from the home page: Google had never opened the /tools/ hub two months after launch. */
+const HOME_TOOLS = ["photo-resizer", "signature-resizer", "passport-size-photo-maker", "resize-image-to-50kb", "hindi-typing-test", "english-typing-test", "kruti-dev-to-unicode", "unicode-to-kruti-dev",
+  "age-calculator", "job-eligibility-finder", "7th-pay-commission-salary-calculator", "8th-pay-commission-salary-calculator", "da-arrears-calculator", "income-tax-calculator", "percentage-calculator", "cgpa-to-percentage-calculator"];
+function homeTools() {
+  const L = HOME_TOOLS.map((sl) => TOOL_DEFS.find((d) => d.slug === sl)).filter(Boolean);
+  return L.length ? `<section class="home-tools">
+    <div class="hu-head"><h2 class="section-h">Free tools for your form and exam</h2><a class="backlink" href="/tools/">All tools &rarr;</a></div>
+    <ul class="link-grid">${L.map((d) => `<li><a href="/tools/${d.slug}/">${esc(d.short || d.h1)}</a></li>`).join("")}<li><a href="/salary/">Salary by pay level</a></li><li><a href="/quiz/">Daily quiz</a></li></ul>
+  </section>` : "";
+}
 function buildHome(jobs, levels, orgs, guides, qualCounts, updates, stateCounts, news) {
   const sorted = [...jobs].sort(liveFirst);
   // Brand first, and the same name everywhere Google reads it on the homepage (title, header, og:site_name, WebSite
@@ -1508,20 +1534,25 @@ function buildHome(jobs, levels, orgs, guides, qualCounts, updates, stateCounts,
       name: title, url: SITE.url + "/",
       mainEntity: {
         "@type": "ItemList",
-        itemListElement: sorted.slice(0, 50).map((j, i) => ({
+        itemListElement: strongJobs(jobs, 20).map((j, i) => ({
           "@type": "ListItem", position: i + 1, url: `${SITE.url}/jobs/${j.id}/`, name: j.title,
         })),
       } },
     breadcrumbLd([{ name: "Jobs", url: SITE.url + "/" }]),
   ];
   const live = sorted.filter((j) => statusOf(j).cls !== "closed");
-  const closingSoon = sorted.filter((j) => statusOf(j).cls === "soon");
   const totalPosts = live.reduce((s, j) => s + (Number(j.total_vacancies) || 0), 0);   // open jobs only, like /jobs/
   const homeDesc = `${SITE.brand}: ${live.length} live government job notifications (Sarkari Naukri ${BUILT.getFullYear()}), ${totalPosts ? inr(totalPosts) + "+ vacancies" : "all vacancies"}, results, admit cards & answer keys — in English and Hindi.`;
   const glanceCol = (t, href, items) => `<section class="glance-col"><h2><a href="${href}">${t}</a></h2><ul>${items.join("")}</ul><a class="glance-more" href="${href}">View all &rarr;</a></section>`;
-  const byType = (t) => (updates || []).filter((u) => u.type === t).slice(0, 10).map((u) => `<li><a href="/updates/${esc(u.id)}/">${esc(u.title)}</a>${isNew(u.date) ? ` <span class="new-badge">NEW</span>` : ""}</li>`);
+  const byType = (t) => strongUpdates(updates, 10, t).map((u) => `<li><a href="/updates/${esc(u.id)}/">${esc(u.title)}</a>${isNew(u.date) ? ` <span class="new-badge">NEW</span>` : ""}</li>`);
+  // ~50 job links instead of 323 (see strength()): the biggest open ones, then the strongest of the last three days
+  const big = strongJobs(jobs, 10), shown = new Set(big.map((j) => j.id));
+  const fresh = strongJobs(jobs, 60, 3).filter((j) => !shown.has(j.id)).slice(0, Number(SITE.homeMax || 36));
+  for (const j of fresh) shown.add(j.id);
+  const soon = live.filter((j) => { const d = daysLeft(j.application_end); return d !== null && d >= 0 && d <= 7 && !shown.has(j.id) && !LIB.factless(j); })
+    .sort((a, b) => (Number(b.total_vacancies) || 0) - (Number(a.total_vacancies) || 0)).slice(0, 8);
   const glance = `<div class="glance" aria-label="Latest at a glance">
-    ${glanceCol("Latest Jobs", "/latest/", live.slice(0, 10).map((j) => `<li><a href="/jobs/${esc(j.id)}/">${esc(j.title)}</a>${isNew(j.published) ? ` <span class="new-badge">NEW</span>` : ""}</li>`))}
+    ${glanceCol("Biggest open jobs", "/jobs/", big.map((j) => `<li><a href="/jobs/${esc(j.id)}/">${esc(j.title)}</a>${isNew(j.published) ? ` <span class="new-badge">NEW</span>` : ""}</li>`))}
     ${glanceCol("Results", "/updates/result/", byType("result"))}
     ${glanceCol("Admit Cards", "/updates/admit-card/", byType("admit-card"))}
   </div>`;
@@ -1529,7 +1560,7 @@ function buildHome(jobs, levels, orgs, guides, qualCounts, updates, stateCounts,
     alternates: jobs.filter((j) => j.hi && j.hi.title).length < 5 ? [] : [{ hreflang: "en", href: SITE.url + "/" }, { hreflang: "hi", href: SITE.url + "/hi/" }, { hreflang: "x-default", href: SITE.url + "/" }] }) + `
 <main class="wrap" id="main">
   <section class="hero">
-    <p class="eyebrow">${esc(SITE.brand)} &middot; Updated <time datetime="${BUILT.toISOString()}">${fmtDate(IST_DATE)}, ${IST_TIME} IST</time></p>
+    <p class="eyebrow">Updated <time datetime="${BUILT.toISOString()}">${fmtDate(IST_DATE)}, ${IST_TIME}</time></p>
     <h1>Government jobs, without the clutter.</h1>
     <p>${esc(SITE.tagline)}</p>
     <div class="search-row">
@@ -1554,14 +1585,20 @@ function buildHome(jobs, levels, orgs, guides, qualCounts, updates, stateCounts,
   ${glance}
   <nav class="tagrow" aria-label="Popular exams"><b>Popular exams:</b> ${require("./exams.js").EXAMS.slice(0, 22).map((e) => `<a class="chip" href="/exam/${e.slug}/">${esc(e.name)}</a>`).join("")} <a class="chip" href="/exam/">All exams &rarr;</a></nav>
 
-  ${(updates && updates.length) ? `<section class="home-updates">
-    <div class="hu-head"><h2 class="section-h">📢 Latest updates</h2><a class="backlink" href="/updates/">All updates &rarr;</a></div>
-    <ul class="updates">${updates.slice(0,6).map(updateCard).join("")}</ul>
-  </section>` : ""}
+  <div id="results" hidden></div>
+  ${homeTools()}
 
-  ${(news && news.length) ? `<section class="home-news">
-    <div class="hu-head"><h2 class="section-h">📰 News &amp; Views</h2><a class="backlink" href="/news/">All news &rarr;</a></div>
-    <ul class="updates">${news.slice(0,4).map(newsCard).join("")}</ul>
+  ${live.length ? `<div id="home-list"><h2 class="section-h list-h" id="list-h">New government jobs</h2>
+    ${jobList(fresh, { id: "list", moreTitle: "More new jobs", ad: "list-inline", rich: 8 })}
+    <p class="cta-row"><a class="btn btn-ghost" href="/latest/">All new jobs &rarr;</a> <a class="btn btn-ghost" href="/jobs/">All ${inr(live.length)} open jobs &rarr;</a></p>
+  </div>
+  <p class="empty" id="empty" hidden>No jobs match your search — try a department (SSC, RRB), a post, or a qualification.</p>` :
+  `<p class="empty">New job notifications are being added automatically and will appear here shortly.</p>`}
+
+  ${soon.length ? `<section class="closing" id="closing-sec">
+    <h2 class="section-h">Closing this week</h2>
+    <ul class="joblines">${soon.map(jobLine).join("")}</ul>
+    <p class="backlink"><a href="/closing-soon/">All jobs closing soon &rarr;</a></p>
   </section>` : ""}
 
   ${eduSection(qualCounts)}
@@ -1570,25 +1607,14 @@ function buildHome(jobs, levels, orgs, guides, qualCounts, updates, stateCounts,
 
   ${chips(levels, orgs)}
 
-  ${closingSoon.length ? `<section class="closing" id="closing-sec">
-    <h2 class="section-h">⏳ Closing soon</h2>
-    <ul class="jobs">${closingSoon.slice(0,3).map(jobCard).join("\n")}</ul>
+  ${(updates && updates.length) ? `<section class="home-updates">
+    <div class="hu-head"><h2 class="section-h">Exam dates &amp; answer keys</h2><a class="backlink" href="/updates/">All updates &rarr;</a></div>
+    <ul class="updates">${[...strongUpdates(updates, 3, "exam-date"), ...strongUpdates(updates, 3, "answer-key")].map(updateCard).join("")}</ul>
   </section>` : ""}
 
-  <h2 class="section-h list-h" id="list-h">Latest government jobs</h2>
-  <div id="results" hidden></div>
-  ${live.length ? `<div id="home-list">${jobList(live.slice(0, Number(SITE.homeMax || 300)), { id: "list", moreTitle: "More open jobs", ad: "list-inline" })}
-    <p class="cta-row"><a class="btn btn-ghost" href="/jobs/">See all ${live.length} open jobs &rarr;</a> <a class="btn btn-ghost" href="/updates/">Results &amp; admit cards &rarr;</a></p>
-  </div>
-  <p class="empty" id="empty" hidden>No jobs match your search — try a department (SSC, RRB), a post, or a qualification.</p>` :
-  `<p class="empty">New job notifications are being added automatically and will appear here shortly.</p>`}
-
-  ${TOOL_DEFS.length ? `<section class="home-tools">
-    <h2 class="section-h">🧰 Free tools</h2>
-    <ul class="tool-list">${["photo-resizer", "job-eligibility-finder", "hindi-typing-test", "kruti-dev-to-unicode", "age-calculator", "income-tax-calculator", "7th-pay-commission-salary-calculator"]
-      .map((sl) => TOOL_DEFS.find((d) => d.slug === sl)).filter(Boolean)
-      .map((d) => `<li><a class="tool-card" href="/tools/${d.slug}/"><b>${esc(d.h1)}</b><span>${esc(d.desc.slice(0, 96))}…</span></a></li>`).join("")}</ul>
-    <p class="backlink"><a href="/tools/">All tools &rarr;</a> &nbsp; <a href="/salary/">Salary by pay level &rarr;</a></p>
+  ${(news && news.length) ? `<section class="home-news">
+    <div class="hu-head"><h2 class="section-h">News &amp; Views</h2><a class="backlink" href="/news/">All news &rarr;</a></div>
+    <ul class="updates">${news.slice(0,4).map(newsCard).join("")}</ul>
   </section>` : ""}
 
   ${(guides && guides.length) ? `<section class="home-guides">
@@ -1653,7 +1679,13 @@ function employmentTypeOf(job) {
   // apprentices, interns and student/project-type trainees only: a PSU "Engineer Trainee" or "Management Trainee" is a
   // regular post (Google Jobs showed Powergrid's 319 Engineer Trainee posts as internships)
   if (/\bapprentice|\binternship\b|\bintern\b|\b(student|industrial|research|project|proficiency|summer|graduate apprentice) trainee\b/.test(t)) return "INTERN";
-  if (/\bwalk-?in\b|\bproject\b|\bcontract(ual)?\b|\bconsultant\b|\bresearch (fellow|associate|assistant)\b|\bjrf\b|\bsrf\b|\bguest\b|\bad[- ]?hoc\b|\btemporary\b|\bpart[- ]time\b/.test(t)) return /\bpart[- ]time\b/.test(t) ? "PART_TIME" : "TEMPORARY";
+  if (/\bpart[- ]time\b/.test(t)) return "PART_TIME";
+  // the headline rarely says it ("DHS Thiruvarur Recruitment 2026"); the notice does ("temporary contract posts under the
+  // NHM"): 1,395 such jobs were announced to Google as permanent full-time work until 25 Dec 2026
+  const body = `${job.summary || ""} ${job.salary || ""}`.toLowerCase();
+  if (/\bcontract(ual)?\b|\boutsourc\w+/.test(t) || /\b(on|under) (a |an |purely |temporary |full[- ]time )*(\w+[- ](year|month)s? )?contract(ual)?\b|\bcontract(ual)? (basis|post|position|vacanc|staff|engagement|appointment|role|faculty|job)|\bcontractual\b|\boutsourc\w+/.test(body)) return "CONTRACTOR";
+  if (/\bwalk-?in\b|\bproject\b|\bconsultant\b|\bresearch (fellow|associate|assistant)\b|\bjrf\b|\bsrf\b|\bguest\b|\bad[- ]?hoc\b|\btemporary\b/.test(t) ||
+      /\btemporary\b|\bad[- ]?hoc\b|\bco-?terminus\b|\bhonorari\w+|\bproject (post|position|staff|associate|assistant)/.test(body)) return "TEMPORARY";
   return "FULL_TIME";
 }
 /** The job's town/district for JobPosting, or "" when the location is only the country ("India", "All India", "Pan India"). */
@@ -1664,19 +1696,50 @@ function localityOf(job) {
   if (!l || /^(india|all india|pan[- ]india|across india|anywhere in india|all over india|various (places|locations)( in india)?|bharat)\.?$/i.test(l)) return "";
   return l.length > 120 ? l.slice(0, 117).replace(/[,;\s]+\S*$/, "") + "…" : l;
 }
-function regionOf(job) {
-  const s = statesOf(job).filter((x) => x.slug !== "all-india");
-  return s.length === 1 ? { addressRegion: s[0].name } : {};
+/* Where the job is, as Google for Jobs wants it: real towns with their state, one Place per town. The workplace comes from
+   the notice's location; only when that is missing or names just the state, an institution named after its town ("NIT
+   Jamshedpur", "Zilla Parishad, Akola") says it — never a recruiting commission, whose office is not where people work. */
+const WORKPLACE = /\b(institute|university|vidyapeeth|vishwavidyalaya|college|hospital|school|vidyalaya|laborator\w+|AIIMS|IITs?|NITs?|IIITs?|IIMs?|IISERs?|NIPERs?|zil+a|zila|district|municipal\w*|nagar (nigam|parishad|palika|panchayat)|collector\w*|cantonment|port|refinery|steel plant|railway|division)\b/i;
+const RECRUITER = /\b(commission|aayog|ayog|board|authority|recruit\w+|selection|corporation|bank|directorate|department|ministry|mission|secretariat)\b/i;
+function jobPlaces(job) {
+  const slugs = statesOf(job).map((s) => s.slug);
+  let p = PLACES.placesIn(job.location, slugs);
+  const org = String(job.organization || "");
+  if (!p.length && WORKPLACE.test(org) && !RECRUITER.test(org) && !/\b(any|various|different|across|multiple|all)\b/i.test(String(job.location || ""))) p = PLACES.placesIn(org, slugs, 1);
+  return p;
+}
+function jobLocationLd(job) {
+  const loc = String(job.location || "").replace(/\s+/g, " ").trim(), away = PLACES.abroad(loc);
+  if (away) return { "@type": "Place", address: { "@type": "PostalAddress", ...(away.town ? { addressLocality: away.town } : {}), addressCountry: away.country } };
+  const places = jobPlaces(job);
+  if (places.length) {
+    const pin = (loc.replace(/\s/g, "").match(/(?<!\d)[1-9]\d{5}(?!\d)/) || [""])[0];
+    // the full address as the notice gives it ("Department of Nephrology, AIIMS, New Delhi"), when it is one place
+    const street = places.length === 1 && loc.includes(",") && loc.length > 25 && loc.length <= 160 ? { streetAddress: loc } : {};
+    const all = places.map((p) => ({ "@type": "Place", address: { "@type": "PostalAddress", ...street, addressLocality: p.name, addressRegion: p.region, ...(pin && places.length === 1 ? { postalCode: pin } : {}), addressCountry: "IN" } }));
+    return all.length === 1 ? all[0] : all;
+  }
+  const st = statesOf(job).filter((x) => x.slug !== "all-india"), town = localityOf(job);
+  const ut = Object.values(PLACES.REGION).find((r) => loc.toLowerCase().includes(r.toLowerCase())) || (/andaman|nicobar/i.test(loc) ? PLACES.REGION.andaman : "");
+  const region = st.length === 1 ? PLACES.REGION[st[0].slug] : ut;
+  // a short place name the town list does not know ("Porvorim") is still the notice's own place; a sentence or a state is not
+  const named = town && town.length <= 40 && !/\d/.test(town) ? town.split(",")[0].trim() : "";
+  const place = named && !Object.values(PLACES.REGION).some((r) => r.toLowerCase() === named.toLowerCase()) && !STATES.some((s) => s.name.toLowerCase() === named.toLowerCase()) && !WORKPLACE.test(named) && !RECRUITER.test(named) && !PLACE_BROAD.test(named) && region && !/\b(limited|operations?|complex|cadre|bureau|observatory|campus|mahavidyalaya|specified|islands?|taluka|mauja|and|kashmir|karnataka|project|plant|unit)\b/i.test(named) &&
+    /^[A-Z][a-z]{2,}(?:[ -][A-Z]?[a-z]+){0,2}$/.test(named) ? { addressLocality: named } : {};
+  return { "@type": "Place", address: { "@type": "PostalAddress", ...place, ...(region ? { addressRegion: region } : {}), addressCountry: "IN" } };
 }
 function jobLd(job) {
   const sal = parseSalary(job.salary);
+  const li = (k, v) => (v ? `<li>${k}: ${esc(String(v))}</li>` : "");
+  const list = (h, x) => { const y = (Array.isArray(x) ? x : []).filter(Boolean); return y.length ? `<p><b>${h}</b></p><ul>${y.map((v) => `<li>${esc(String(v))}</li>`).join("")}</ul>` : ""; };
   const descHtml =
     `<p>${esc(job.summary || job.title)}</p>` +
-    (job.qualification ? `<p><b>Qualification:</b> ${esc(job.qualification)}</p>` : "") +
-    (job.age_max ? `<p><b>Age limit:</b> ${job.age_min ? job.age_min + "-" : "up to "}${job.age_max} years</p>` : "") +
-    (job.fee ? `<p><b>Application fee:</b> ${esc(job.fee)}</p>` : "") +
-    ((job.how_to_apply||[]).length
-      ? `<p><b>How to apply:</b></p><ol>${job.how_to_apply.map((s)=>`<li>${esc(s)}</li>`).join("")}</ol>` : "");
+    (Array.isArray(job.overview) ? job.overview.map((x) => `<p>${esc(String(x))}</p>`).join("") : "") +
+    `<ul>${li("Employer", job.organization)}${li("Post", job.post_name)}${li("Number of posts", job.total_vacancies ? inr(job.total_vacancies) : "")}${li("Qualification", job.qualification)}${
+      li("Age limit", job.age_max ? `${job.age_min ? `${job.age_min} to ` : "up to "}${job.age_max} years` : "")}${li("Pay", job.salary)}${li("Place of work", job.location)}${li("Application fee", job.fee)}${
+      li(isWalkin(job) ? "Walk-in date" : "Last date to apply", job.application_end ? fmtDate(job.application_end) : "")}</ul>` +
+    (job.eligibility_notes ? `<p><b>Who can apply</b></p><p>${esc(String(job.eligibility_notes))}</p>` : "") +
+    list("Selection process", job.selection_process) + list("How to apply", job.how_to_apply);
   const ld = {
     "@context": "https://schema.org",
     "@type": "JobPosting",
@@ -1688,10 +1751,8 @@ function jobLd(job) {
     identifier: { "@type": "PropertyValue", name: job.organization, value: job.id },
     // sameAs is the organisation's own website only (an application portal or a PDF is not the organisation)
     hiringOrganization: { "@type": "Organization", name: job.organization, ...(/^https?:\/\//i.test(job.official_website || "") ? { sameAs: job.official_website } : {}) },
-    // a real place only: "India" / "All India" is not a locality (the country is already addressCountry)
-    jobLocation: { "@type": "Place",
-      address: { "@type": "PostalAddress", ...(localityOf(job) ? { addressLocality: localityOf(job) } : {}), ...regionOf(job), addressCountry: "IN" } },
-    applicantLocationRequirements: { "@type": "Country", name: "India" },
+    // (applicantLocationRequirements is Google's field for work-from-home jobs only: an on-site job must not carry it)
+    jobLocation: jobLocationLd(job),
   };
   // without a printed last date the listing is treated as closed STALE_DAYS after publication — tell Google the same
   ld.validThrough = (job.application_end || addDays(job.published, Number(SITE.staleDays || 45))) + "T23:59:59+05:30";
@@ -1708,24 +1769,35 @@ function jobLd(job) {
     value: { "@type": "QuantitativeValue", minValue: sal.min, maxValue: sal.max, unitText: sal.unit } };
   return ld;
 }
-// The candidate pool is sorted once per list (live first, newest first), not once per job page.
-const SORTED_POOL = new WeakMap();
+/* The open jobs, indexed once per build (a search through 8,000 jobs for each of 8,000 pages took minutes). */
+const NEXT_POOL = new WeakMap();
+const groupBy = (list, key) => { const m = new Map(); for (const x of list) { const k = key(x); if (!m.has(k)) m.set(k, []); m.get(k).push(x); } return m; };
+function nextPool(all) {
+  if (NEXT_POOL.has(all)) return NEXT_POOL.get(all);
+  const sorted = [...all].sort(liveFirst), open = sorted.filter((j) => statusOf(j).live && !LIB.factless(j));
+  // the bigger recruitments first: more people can use them
+  const big = [...open].sort((a, b) => (Number(b.total_vacancies) || 0) - (Number(a.total_vacancies) || 0));
+  const pool = { org: groupBy(sorted, (j) => slug(orgKey(j))), open: big, state: groupBy(big, (j) => (oneStateOf(j) || {}).slug || ""), levels: new Map(open.map((j) => [j, new Set(levelsOf(j))])) };
+  NEXT_POOL.set(all, pool);
+  return pool;
+}
+/** Where to look next: other open jobs of this state and qualification, then this employer's other notices (open first). */
 function relatedList(job, all) {
-  const lvls = new Set(levelsOf(job));
-  if (!SORTED_POOL.has(all)) SORTED_POOL.set(all, [...all].sort(liveFirst));
-  const pool = SORTED_POOL.get(all).filter((j) => j.id !== job.id);
-  const ok = slug(orgKey(job));
-  const sameOrg = ok ? pool.filter((j) => slug(orgKey(j)) === ok) : [];
-  // after the same organisation, the same state (a job in one state links to more jobs in that state)
-  const st = oneStateOf(job);
-  const sameState = st ? pool.filter((j) => !sameOrg.includes(j) && statusOf(j).live && statesOf(j).some((x) => x.slug === st.slug)) : [];
-  const sameLvl = pool.filter((j) => !sameOrg.includes(j) && !sameState.includes(j) && levelsOf(j).some((l) => lvls.has(l)));
-  const picks = [...sameOrg, ...sameState, ...sameLvl].slice(0, 3);
-  if (!picks.length) return "";
-  return `<section class="related">
-    <h2 class="section-h">Related jobs</h2>
-    <ul class="jobs">${picks.map(jobCard).join("\n")}</ul>
-  </section>`;
+  const P = nextPool(all), ok = slug(orgKey(job)), st = oneStateOf(job), lvls = levelsOf(job);
+  const orgJobs = (ok && P.org.get(ok)) || [], sameOrg = [];
+  for (const j of orgJobs) { if (!statusOf(j).live) break; if (j.id !== job.id && !LIB.factless(j)) sameOrg.push(j); if (sameOrg.length === 4) break; }   // open ones come first in the list
+  const inState = (st && P.state.get(st.slug)) || [];
+  const fits = (j) => !lvls.length || lvls.some((l) => P.levels.get(j).has(l));
+  const pick = (list, ok2) => { const out = []; for (const j of list) { if (j.id !== job.id && !sameOrg.includes(j) && ok2(j)) out.push(j); if (out.length === 6) break; } return out; };
+  let picks = pick(inState, fits);
+  if (picks.length < 3) picks = pick(inState, () => true);
+  const where = picks.length ? st.name : "";
+  if (!picks.length) picks = pick(P.open, fits);
+  const q = qualsOf(job)[0];
+  return (picks.length ? `<section class="related"><h2 class="section-h">${esc(where ? `More open jobs in ${where}` : "More open government jobs")}</h2><ul class="joblines">${picks.map(jobLine).join("")}</ul>
+    <p class="more-links">${where ? `<a href="/state/${st.slug}/">All ${inState.length > 6 ? inr(inState.length) + " " : ""}open jobs in ${esc(where)}</a> &middot; ` : ""}${q ? `<a href="/qualification/${q.slug}/">Jobs for ${esc(q.name)}</a> &middot; ` : ""}<a href="/closing-soon/">Closing this week</a></p></section>` : "") +
+    (sameOrg.length ? `<section class="related"><h2 class="section-h">Other open jobs at ${esc(orgKey(job) || job.organization)}</h2><ul class="joblines">${sameOrg.map(jobLine).join("")}</ul></section>` : "") +
+    (ORG_PAGES.has(ok) && orgJobs.length > 3 ? `<p class="more-links"><a href="/organization/${ok}/">All ${inr(orgJobs.length)} notices from ${esc(orgKey(job) || job.organization)}</a></p>` : "");
 }
 function helpfulGuidesForJob(job) {
   if (!ALL_GUIDES || !ALL_GUIDES.length) return "";
@@ -1746,37 +1818,33 @@ function helpfulGuidesForJob(job) {
     const g = ALL_GUIDES.find((x) => x.slug === u);
     if (g && !picks.includes(g)) picks.push(g);
   }
-  picks = picks.slice(0, 4);
+  picks = picks.slice(0, 3);
   if (!picks.length) return "";
-  return `<section class="related">
-    <h2 class="section-h">Helpful guides for this job</h2>
-    <ul class="guides">${picks.map((g) => `<li><a class="guide-card" href="/guides/${g.slug}/"><h3>${esc(g.meta.title)}</h3><p>${esc(g.meta.description || "")}</p><span class="readmore">Read guide &rarr;</span></a></li>`).join("")}</ul>
-  </section>`;
+  return `<p class="more-links"><b>Guides:</b> ${picks.map((g) => `<a href="/guides/${g.slug}/">${esc(String(g.meta.title).split(/\s+[—–]\s+/)[0])}</a>`).join(" &middot; ")}</p>`;
 }
+/** Preparation tips: the ones written from this notice, or — for a recruitment that has a written exam and is one of the
+    big exams — what that exam rewards. Nothing for the rest: an interview post has no "previous years' papers". */
+const EXAM_TIPS = [
+  [/\b(NDA|CDS|AFCAT|INET)\b/, [`Prepare for the SSB interview along with the written paper: both decide selection.`, `Revise mathematics and general science from NCERT books first, then solve past papers with a timer.`, `Read a newspaper daily: current affairs count in the general ability paper and in the interview.`]],
+  [/\bSSC\b|\bCGL\b|\bCHSL\b/, [`Practise quantitative aptitude and reasoning every day; add short, regular sessions for general awareness and English.`, `Solve SSC's own previous papers with a timer to learn the question types and the pace.`, `Practise typing early if the post has a skill test: it is a qualifying stage.`]],
+  [/\bIBPS\b|\bSBI\b|\bRBI\b|\bNABARD\b|\bbank\b/i, [`Banking exams have sectional time limits: practise quantitative and reasoning sets against the clock.`, `Read banking and economic news daily for the general / financial awareness section.`, `Take full-length mock tests and review every wrong answer the same day.`]],
+  [/\bRRBs?\b|\bRRC\b|\brailway\b/i, [`Railway exams test mathematics, reasoning and general awareness, and general science for technical and Level 1 posts: revise NCERT science of classes 9–10.`, `Practise arithmetic without a calculator until your speed is steady.`, `Check the medical standard of each post before you give your preferences: you must meet it to be appointed.`]],
+  [/\b(police (constable|si|sub.?inspector)|constable|sub.?inspector|agniveer|CRPF|BSF|CISF|ITBP|assam rifles)\b/i, [`Train for the physical test along with the written exam: it is qualifying.`, `Practise previous papers of this force or state, and revise the state's own general knowledge.`, `Check the height, chest and vision standards in the notice before you apply.`]],
+  [/\b(UPSC|[A-Z]{1,4}PSC|civil services?)\b/, [`Build the static subjects from standard books first, then add daily current affairs.`, `Practise writing full answers to time if the exam has a mains paper, not only objective questions.`, `Read the last five years' papers before choosing what to study in depth.`]],
+];
 function prepTipList(job) {
-  const t = `${job.title} ${job.organization} ${job.org_short || ""} ${job.qualification || ""}`.toLowerCase();
-  const generic = [
-    `Read the official notification end to end before applying — eligibility, exam pattern, syllabus and the fee are all defined there, and small details often decide selection.`,
-    `Build your preparation around previous years' question papers; they reveal the real difficulty level and the topics that repeat most often.`,
-    `Keep a simple weekly routine that covers the whole syllabus and leaves time for revision and full-length mock tests, which build both speed and accuracy.`,
-  ];
-  const extra = [];
-  if (/ssc|cgl|chsl|mts/.test(t)) extra.push(`For SSC exams, quantitative aptitude and reasoning reward daily practice, while general awareness and English can be improved steadily with short, consistent study.`);
-  if (/bank|ibps|sbi|rbi/.test(t)) extra.push(`For banking exams, focus on speed in the quantitative and reasoning sections, and stay current with banking awareness and recent economic news.`);
-  if (/rrb|railway|technician|loco|group d|ntpc/.test(t)) extra.push(`For railway exams, mathematics, general science and general awareness carry significant weight, so revise NCERT-level science and practise arithmetic regularly.`);
-  if (/police|constable|si|defence|army|navy|air force|agniveer/.test(t)) extra.push(`For uniformed posts, start physical preparation early — the physical efficiency and endurance tests are as decisive as the written exam.`);
-  if (/upsc|pcs|psc|civil/.test(t)) extra.push(`For civil-services-style exams, build a strong foundation in current affairs and standard reference books, and practise structured answer writing.`);
-  if (/engineer|je|technical|diploma|iti|drdo|isro|psu/.test(t)) extra.push(`For technical posts, revise your core branch subjects thoroughly, since the technical section usually carries the highest weight.`);
-  const aiTips = Array.isArray(job.preparation_tips)
-    ? job.preparation_tips.map((x) => String(x || "").trim()).filter(Boolean) : [];
-  return aiTips.length >= 3 ? aiTips.slice(0, 5) : [...extra, ...generic].slice(0, 4);
+  const own = (Array.isArray(job.preparation_tips) ? job.preparation_tips : []).map((x) => String(x || "").trim()).filter(Boolean);
+  if (own.length >= 3) return own.slice(0, 5);
+  if (isWalkin(job) || !(hasWrittenExam(job) || require("./exams.js").examOf(job.title))) return [];
+  const t = `${job.title} ${job.organization || ""}`, hit = EXAM_TIPS.find(([re]) => re.test(job.title)) || EXAM_TIPS.find(([re]) => re.test(t));
+  return hit ? hit[1] : [];
 }
 function prepTips(job) {
-  const all = prepTipList(job);
-  return `<div class="prose"><h2 class="section-h">How to prepare for ${esc(orgKey(job) || job.organization)} ${esc(job.post_name || "this exam")}</h2>
-    <p>Preparation for ${esc(job.title)} is most effective when it is planned and consistent. A few practical pointers:</p>
-    <ul>${all.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
-    <p>For a fuller, step-by-step plan, see the helpful guides linked below — they cover exam strategy, subject-wise tips and common mistakes in detail.</p>
+  const own = (Array.isArray(job.preparation_tips) ? job.preparation_tips : []).filter(Boolean).length >= 3, all = prepTipList(job);
+  if (!all.length) return "";
+  return `<div class="prose"><h2 class="section-h">${own && !hasWrittenExam(job) ? "Prepare for the selection" : "How to prepare"}</h2>
+    <ul>${all.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>${hasWrittenExam(job) ? `
+    <p class="tagrow"><a class="chip" href="/quiz/">Daily quiz</a><a class="chip" href="/tools/exam-score-calculator/">Score calculator</a></p>` : ""}
   </div>`;
 }
 /* In-content ad unit. Renders only when adsenseId is set, so the site stays
@@ -1795,7 +1863,7 @@ function jobShareText(job, lang = "en") {
   const hi = lang === "hi";
   const t = hi && job.hi && job.hi.title ? job.hi.title : job.title;
   return [t, job.total_vacancies ? `${hi ? "कुल पद" : "Posts"}: ${inr(job.total_vacancies)}` : "",
-    job.application_end ? `${hi ? "अंतिम तिथि" : "Last date"}: ${hi ? hiDateKF(job.application_end) : fmtDate(job.application_end)}` : ""].filter(Boolean).join("\n");
+    job.application_end ? `${isWalkin(job) ? (hi ? "वॉक-इन तिथि" : "Walk-in") : hi ? "अंतिम तिथि" : "Last date"}: ${hi ? hiDateKF(job.application_end) : fmtDate(job.application_end)}` : ""].filter(Boolean).join("\n");
 }
 /** The job's one real state (not "All India", not overseas), or null when it lists none or several. */
 function oneStateOf(job) {
@@ -1804,13 +1872,6 @@ function oneStateOf(job) {
   return s.length === 1 ? s[0] : null;
 }
 let COMBO_PAGES = new Set();   // "state/qual" pairs that get a page (set before job pages are rendered)
-function stateChips(job) {
-  const st = oneStateOf(job);
-  if (!st) return "";
-  const combos = qualsOf(job).filter((q) => COMBO_PAGES.has(`${st.slug}/${q.slug}`))
-    .map((q) => `<a class="chip" href="/state/${st.slug}/${q.slug}/">${esc(st.name)} jobs for ${esc(q.name)}</a>`).join("");
-  return `<p class="tagrow"><a class="chip" href="/state/${st.slug}/">More ${esc(st.name)} government jobs</a>${combos}</p>`;
-}
 function adSlot(label, { format = "in-article", tag = "aside" } = {}) {
   // A manual unit needs its ad-unit ID: config.json "adsenseSlots" per placement ({"job-top", "job-mid", "job-end",
   // "update-mid", "quiz-end", "guide-inline", "news-inline", "list-inline", "tool-result"}, so AdSense reports each
@@ -1920,11 +1981,11 @@ function ctaHtml(job, lang = "en", { hint = true } = {}) {
 function keyFacts(job, lang = "en", { cta = true } = {}) {
   const hi = lang === "hi", T = CTA_TEXT[lang];
   const d = daysLeft(job.application_end);
-  const left = d === null ? "" : d < 0 ? (hi ? "बंद" : "closed") : d === 0 ? (hi ? "आज अंतिम दिन" : "last day today") : (hi ? `${d} दिन बाकी` : `${d} day${d === 1 ? "" : "s"} left`);
+  const left = d === null ? "" : d < 0 ? (hi ? "बंद" : "closed") : d === 0 ? (isWalkin(job) ? (hi ? "आज" : "today") : hi ? "आज अंतिम दिन" : "last day today") : (hi ? `${d} दिन बाकी` : `${d} day${d === 1 ? "" : "s"} left`);
   const date = (x) => (hi ? hiDateKF(x) : fmtDate(x));
   const facts = [
     job.total_vacancies ? [hi ? "कुल पद" : "Posts", inr(job.total_vacancies)] : null,
-    job.application_end ? [hi ? "अंतिम तिथि" : "Last date", `${date(job.application_end)}${left ? `<small class="kf-left ${d !== null && d <= 7 ? "soon" : ""}">${left}</small>` : ""}`] : null,
+    job.application_end ? [isWalkin(job) ? (hi ? "वॉक-इन तिथि" : "Walk-in date") : hi ? "अंतिम तिथि" : "Last date", `${date(job.application_end)}${left ? `<small class="kf-left ${d !== null && d <= 7 ? "soon" : ""}">${left}</small>` : ""}`] : null,
     job.age_max ? [hi ? "आयु सीमा" : "Age limit", `${job.age_min ? job.age_min + "–" : (hi ? "" : "Up to ")}${job.age_max}${hi ? " वर्ष" : " years"}`] : null,
     qualsOf(job).length ? [hi ? "योग्यता" : "Qualification", esc(qualsOf(job).map((q) => (hi ? QUAL_HI_KF[q.slug] : "") || q.name).slice(0, 2).join(" / "))] : null,
     T.modes[LIB.applyMode(job)] ? [hi ? "आवेदन का तरीका" : "How to apply", T.modes[LIB.applyMode(job)]] : null,
@@ -1967,13 +2028,12 @@ function buildJob(job, all) {
   ])];
   const src = srcHostOf(job), upd = updatedOf(job);
   if (faqs.length) ld.push(faqLd(faqs));
-  const lvlLinks = qualsOf(job)
-    .map((q) => `<a class="chip" href="/qualification/${q.slug}/">${esc(q.name)}</a>`).join("");
   const selection = Array.isArray(job.selection_process) && job.selection_process.length
     ? `<h2 class="section-h">Selection process</h2><ol class="steps">${job.selection_process.map((s)=>`<li>${esc(s)}</li>`).join("")}</ol>`
     : "";
   const elig = eligibilityProse(job);
-  const between = !!(selection || salaryProse(job) || steps);   // a content block between job-mid and the Apply bar
+  const pay = salaryProse(job), overview = overviewProse(job);
+  const between = !!(selection || pay || steps);   // a content block between job-mid and the Apply bar
 
   const hiAlt = hasHiPage(job) ? { ...(SITE.crawlHindiDetail ? { alternates: [{ hreflang: "en", href: canonical }, { hreflang: "hi", href: `${SITE.url}/hi/jobs/${job.id}/` }, { hreflang: "x-default", href: canonical }] } : {}), langSwitch: `/hi/jobs/${job.id}/` } : {};
   // headline-only (its notice is read again within the daily AI budget): noindex until it has its facts
@@ -1992,7 +2052,7 @@ function buildJob(job, all) {
     <p class="provenance">${src ? `Source: ${esc(src)} &middot; ` : ""}Published ${fmtDate(job.published)}${upd ? ` &middot; Updated ${fmtDate(upd)}` : ""}</p>
     ${job.via === "official" ? `<p class="verified">✓ Verified from the official website${job.official_website ? ` — <a href="${esc(job.official_website)}" rel="nofollow noopener" target="_blank">${esc(hostOf(job.official_website))}</a>` : ""}</p>` : ""}
     ${job.notice_status ? statusBanner(job, "en") : ""}
-    ${!job.notice_status && isStale(job) ? `<div class="closed-notice"><strong>This recruitment has closed.</strong> ${job.application_end ? `The last date to apply was ${fmtDate(job.application_end)}.` : `Its notice is more than ${Number(SITE.staleDays || 45)} days old.`} This page is kept for reference — <a href="/">browse current open jobs</a> or check the <a href="/updates/">latest results &amp; admit cards</a>.</div>` : ""}
+    ${!job.notice_status && isStale(job) ? `<div class="closed-notice"><strong>This recruitment has closed.</strong> ${job.application_end ? (isWalkin(job) ? `The walk-in was on ${fmtDate(job.application_end)}.` : `The last date to apply was ${fmtDate(job.application_end)}.`) : `Its notice is more than ${Number(SITE.staleDays || 45)} days old.`} This page is kept for reference — <a href="/">browse current open jobs</a> or check the <a href="/updates/">latest results &amp; admit cards</a>.</div>` : ""}
     ${keyFacts(job, "en", { cta: statusOf(job).live })}
     <p class="lede">${esc(job.summary || "")}</p>
     ${(job.summary_hindi || (job.hi && job.hi.summary)) ? `<p class="hindi" lang="hi">${esc(job.summary_hindi || job.hi.summary)}</p>` : ""}
@@ -2007,37 +2067,39 @@ function buildJob(job, all) {
   <div class="spec"><dl>
     ${row("Organisation", esc(job.organization))}
     ${row("Post name", esc(job.post_name))}
-    ${row("Total vacancies", `<span class="mono">${inr(job.total_vacancies)}</span>`)}
+    ${row("Total vacancies", job.total_vacancies ? `<span class="mono">${inr(job.total_vacancies)}</span>` : "")}
     ${row("Qualification", esc(job.qualification))}
     ${row("Age limit", job.age_max ? `${job.age_min ? job.age_min + "&ndash;" : "Up to "}${job.age_max} years` : "")}
     ${row("Salary", esc(job.salary))}
     ${row("Application fee", esc(job.fee))}
     ${row("Job location", esc(job.location))}
-    ${row("Application starts", fmtDate(job.application_start), true)}
-    ${row("Last date to apply", `<b>${fmtDate(job.application_end)}</b>`)}
-    ${row("Exam date", fmtDate(job.exam_date), true)}
+    ${row("Advertisement no.", esc(job.advt_no && String(job.advt_no).length <= 80 ? job.advt_no : ""))}
+    ${row("Application starts", job.application_start ? fmtDate(job.application_start) : "", true)}
+    ${row(isWalkin(job) ? "Walk-in date" : "Last date to apply", job.application_end ? `<b>${fmtDate(job.application_end)}</b>` : "")}
+    ${row(examDateLabel(job), job.exam_date && !(isWalkin(job) && (!job.application_end || job.exam_date <= job.application_end)) ? fmtDate(job.exam_date) : "", true)}
   </dl></div>
   ${shareRow({ url: canonical, title: job.title, text: jobShareText(job) })}
 
-  ${elig ? `<div class="prose"><h2 class="section-h">Eligibility criteria</h2>${elig}${lvlLinks ? `<p class="tagrow">Eligibility: ${lvlLinks}</p>` : ""}</div>` : ""}
+  ${elig ? `<div class="prose"><h2 class="section-h">Who can apply</h2>${elig}</div>` : ""}
 
   ${elig && between ? adSlot("job-mid") : ""}
 
   ${selection}
 
-  ${salaryProse(job) ? `<div class="prose"><h2 class="section-h">Salary &amp; benefits</h2>${salaryProse(job)}</div>` : ""}
+  ${pay ? `<div class="prose"><h2 class="section-h">Salary in hand</h2>${pay}</div>` : ""}
 
   ${steps ? `<h2 class="section-h">How to apply</h2><ol class="steps">${steps}</ol>` : ""}
+  ${steps && LIB.applyMode(job) === "online" && statusOf(job).live ? `<p class="more-links"><b>For the form:</b> <a href="/tools/photo-resizer/">resize your photo</a> &middot; <a href="/tools/signature-resizer/">signature</a> &middot; <a href="/tools/passport-size-photo-maker/">passport-size photo</a>, to the size the form asks for.</p>` : ""}
 
   ${statusOf(job).live
     ? (ctaHtml(job, "en", { hint: false }) ? `<div class="apply-bar">${ctaHtml(job, "en", { hint: false })}</div>` : "")
     : (job.official_notification ? `<div class="apply-bar"><a class="btn btn-ghost" href="${esc(job.official_notification)}" target="_blank" rel="noopener nofollow">Official notification (for reference)</a></div>` : "")}
 
-  <div class="prose">
+  ${overview ? `<div class="prose">
     <h2 class="section-h">About this recruitment</h2>
-    ${overviewProse(job)}
-  </div>
-  <p class="note">Always verify dates and eligibility on the official website before applying. ${esc(SITE.brand)} aggregates publicly available notifications and is not a government body.</p>
+    ${overview}
+  </div>` : ""}
+  <p class="note">Check dates and eligibility in the official notice before you apply. ${esc(SITE.brand)} is not a government website.</p>
   ${tgCta("new government jobs")}
 
   ${(() => { const ex = require("./exams.js").examOf(job.title); return ex ? `<p class="cta-row"><a class="btn btn-ghost" href="/exam/${ex.slug}/">All ${esc(ex.name)} updates — admit card, answer key, result &rarr;</a></p>` : ""; })()}
@@ -2047,10 +2109,8 @@ function buildJob(job, all) {
 
   ${faqSection(faqs)}
 
-  ${helpfulGuidesForJob(job)}
-
-  ${stateChips(job)}
   ${relatedList(job, all)}
+  ${helpfulGuidesForJob(job)}
 </main>` + foot();
 }
 /** Red banner on a cancelled / postponed recruitment, with the official notice (EN + HI). */
@@ -2080,18 +2140,22 @@ function build404() {
 }
 
 /* ---- Feeds ------------------------------------------------------ */
-/* Which job pages the sitemaps offer Google (25 Dec 2026). Google crawls a young, low-trust site only a little, and by
-   December it had left almost every new job page "Discovered – not indexed" (1 of 84). So the sitemaps carry the pages
-   most worth that crawl: recruitments with 5+ posts (config minSitemapPosts), any notice of a major recruiter, and every
-   page Google already shows in search (SEARCH_PAGES). The small listings stay live, linked from the hubs, and are still
-   sent to Google for Jobs through the Indexing API (ping-google.js), which brings almost all of the site's clicks. */
+/* Which pages the sitemaps offer Google (25 Dec 2026). Google downloads our sitemaps within seconds of every update and
+   then opens almost nothing: it had never seen the address of UPSRTC Conductor or of 8 of 15 recruitments with 100+
+   posts, and of 4,145 jobs listed in a month it showed 9 (8 of them 200+ posts). So they carry only what is worth its few
+   visits: recruitments with 10+ posts (config minSitemapPosts), a major recruiter's notice, and every page Google already
+   shows (SEARCH_PAGES). The rest stays live and linked. ping-google.js also announces new jobs through the Indexing API,
+   but Google keeps no record of those pings (0 of 84 looked up): do not count on it for anything left out here. */
 const MAJOR_RECRUITER = /\b(SSC|UPSC|RRBs?|RRC|IBPS|SBI|RBI|NABARD|SEBI|LIC|NIACL|EPFO|ESIC|FCI|DSSSB|[A-Z]{1,4}PSC|[A-Z]{1,4}SSC|[A-Z]{1,4}SSSC|HSSC|BPSC|JSSC|OSSSC|PSSSB|KVS|NVS|AIIMS|DRDO|ISRO|BARC|BEL|BHEL|NTPC|ONGC|IOCL|HPCL|BPCL|GAIL|SAIL|Coal India|Indian Army|Army|Navy|Air Force|Agniveer|CRPF|BSF|CISF|ITBP|SSB|Assam Rifles|Police|High Court|Supreme Court|India Post|Railway)\b/;
-const MIN_SITEMAP_POSTS = Number(SITE.minSitemapPosts ?? 5);
+const MIN_SITEMAP_POSTS = Number(SITE.minSitemapPosts ?? 10);
 function sitemapWorthy(j) {
   if (SEARCH_PAGES.has(`/jobs/${j.id}/`)) return true;
-  if ((Number(j.total_vacancies) || 0) >= MIN_SITEMAP_POSTS) return true;
-  return MAJOR_RECRUITER.test(`${j.org_short || ""} ${j.organization || ""} ${j.title || ""}`);
+  const v = Number(j.total_vacancies) || 0;
+  if (v >= MIN_SITEMAP_POSTS) return true;
+  return (v === 0 || v >= 4) && MAJOR_RECRUITER.test(`${j.org_short || ""} ${j.title || ""}`);   // not the one-post notices of AIIMS or ESIC
 }
+/** An update page: the last two weeks, or what Google already shows. Nobody searches for a result months later here. */
+const updateWorthy = (u) => SEARCH_PAGES.has(`/updates/${u.id}/`) || -(daysLeft(String(u.date || "").slice(0, 10)) ?? -999) <= 14;
 function buildSitemap(jobs, cats, extra = [], mods = new Map()) {
   // lastmod must be honest: a page's own date, not "today" on every build (Google stops trusting a
   // sitemap whose dates are all today). Hubs genuinely change daily and keep today's date.
@@ -2105,7 +2169,7 @@ function buildSitemap(jobs, cats, extra = [], mods = new Map()) {
   const urls = [
     { loc: SITE.url + "/", mod: today },
     ...extra.map((u) => ({ loc: `${SITE.url}/${u}`, mod: mods.get(u) || today })),
-    ...cats.filter((c) => !c.noindex).map((c) => ({ loc: `${SITE.url}/${c.kind}/${c.slug ? c.slug + "/" : ""}`, mod: mods.get(`${c.kind}/${c.slug ? c.slug + "/" : ""}`) || today })),
+    ...cats.filter((c) => !c.noindex).map((c) => ({ loc: `${SITE.url}/${c.kind}/${c.slug ? c.slug + "/" : ""}`, mod: mods.get(`${c.kind}/${c.slug ? c.slug + "/" : ""}`) || c.mod || today })),
     ...mapJobs.map((j) => ({ loc: `${SITE.url}/jobs/${j.id}/`, mod: j.published || today })),
   ];
   return `<?xml version="1.0" encoding="UTF-8"?>
@@ -2512,45 +2576,104 @@ function frontmatter(raw) {
 }
 
 /* ---- Job article prose + FAQ ------------------------------------ */
+/* ---- what a job page says ----
+   (25 Dec 2026) Every page carried the same ~300 words of template text, and much of it was untrue for the job on it: a
+   walk-in on a fixed ₹20,000 "invited online applications", promised DA and HRA, scheduled an "examination" and told
+   accounts assistants to "start physical preparation early" (4,833 pages). Rule since then: a sentence is on the page
+   only if THIS notice says it, or it is computed from this notice. No filler; a section without facts is not printed. */
+const plural = (n, one, many) => `${inr(n)} ${Number(n) === 1 ? one : many || one + "s"}`;
+const cleanEnd = (t) => String(t || "").trim().replace(/[\s.;,]+$/, "");
+const WRITTEN = /\b(written|cbt|computer[- ]based|omr|prelim\w*|mains?|tier[- ]?(i+|[1-4])|objective|competitive exam\w*|online (exam\w*|test)|screening test|entrance)\b/i;
+/** Does this recruitment have a written / computer exam, by its own selection process? */
+const hasWrittenExam = (job) => !isWalkin(job) && WRITTEN.test(selText(job));
+/** What exam_date is: the notice's exam, or (no exam in the selection) its interview. */
+const examDateLabel = (job) => (/\binterview|counsell?ing|selection (day|drive)/.test(selText(job)) && !WRITTEN.test(selText(job)) && !/\b(exam|test)\b/.test(selText(job)) ? "Interview date" : "Exam date");
+
 function overviewProse(job) {
-  const live = statusOf(job).live;
-  // Prefer AI-written overview paragraphs when the extractor produced them.
-  const ai = Array.isArray(job.overview) ? job.overview : (typeof job.overview === "string" && job.overview.trim() ? [job.overview] : null);
-  if (ai && ai.length) {
-    const facts = [];
-    if (job.total_vacancies) facts.push(`<strong>${inr(job.total_vacancies)} vacancies</strong>`);
-    if (job.application_end) facts.push(`last date <strong>${fmtDate(job.application_end)}</strong>`);
-    return ai.map((p) => `<p>${esc(String(p))}</p>`).join("") +
-      (facts.length ? `<p class="fact-line">Key facts: ${facts.join(" &middot; ")}.</p>` : "") +
-      (job.about_organization ? `<p>${esc(String(job.about_organization))}</p>` : "");
-  }
-  const bits = [];
-  bits.push(`The ${esc(job.organization)}${job.org_short ? ` (${esc(job.org_short)})` : ""} has invited online applications for <strong>${esc(job.title)}</strong>${job.post_name ? `, for the post of ${esc(job.post_name)}` : ""}.`);
-  if (job.total_vacancies) bits.push(`A total of <strong>${inr(job.total_vacancies)} vacancies</strong> are to be filled through this recruitment.`);
-  if (job.application_end) bits.push(`The online application window ${live ? "is open" : "was open"}${job.application_start ? ` from ${fmtDate(job.application_start)}` : ""} until <strong>${fmtDate(job.application_end)}</strong>.`);
-  if (job.exam_date) bits.push(`The examination is scheduled for ${fmtDate(job.exam_date)}.`);
-  bits.push(`Candidates who meet the eligibility conditions explained below should apply through the official website before the last date.`);
-  return `<p>${bits.join(" ")}</p>`;
+  // Overview paragraphs written from the notice. (The page's opening summary and the details table say the rest.)
+  const ai = Array.isArray(job.overview) ? job.overview : (typeof job.overview === "string" && job.overview.trim() ? [job.overview] : []);
+  return ai.map((p) => `<p>${esc(String(p))}</p>`).join("") + (ai.length && job.about_organization ? `<p>${esc(String(job.about_organization))}</p>` : "");
 }
+
+/* The date the age is counted on, when the notice states it ("as on 01.01.2027", "as on the last date"). */
+const AGE_ON = /\b(?:as on|as of|as at|reckoned (?:on|as on|from)|calculated (?:on|as on)|on or before)\b/i;
+function ageCutoff(job) {
+  const t = [job.eligibility_notes, job.summary, ...(Array.isArray(job.overview) ? job.overview : [])].map((x) => String(x || ""));
+  for (const text of t) for (const sent of text.split(/(?<=[a-z)\]]{2}\.)\s+/)) {
+    const m = sent.match(AGE_ON); if (!m || !/\bage|years|born\b/i.test(sent)) continue;
+    const tail = sent.slice(m.index), d = LIB.datesIn(tail)[0];
+    if (d && d.at <= 40 && Math.abs((Date.parse(d.iso) - Date.parse(String(job.published || IST_DATE).slice(0, 10))) / 86400000) <= 400) return d.iso;
+    if (job.application_end && /^[^.]{0,30}\b(last|closing) date\b/i.test(tail)) return job.application_end;
+    if (job.application_end && isWalkin(job) && /^[^.]{0,30}\b(interview|walk)/i.test(tail)) return job.application_end;
+  }
+  return "";
+}
+const shiftYears = (iso, y, d = 0) => { const t = new Date(iso + "T00:00:00Z"); t.setUTCFullYear(t.getUTCFullYear() - y); t.setUTCDate(t.getUTCDate() + d); return t.toISOString().slice(0, 10); };
+/** Extra eligibility facts beyond the details table: the notice's notes, and the date-of-birth window its age limit means. */
 function eligibilityProse(job) {
   const p = [];
-  if (job.eligibility_notes) p.push(esc(String(job.eligibility_notes)));
-  if (job.qualification) p.push(`To apply for ${esc(job.title)}, a candidate must have ${esc(job.qualification)}.`);
-  if (job.age_max) p.push(`The age of applicants should generally be <strong>${job.age_min ? `between ${job.age_min} and ${job.age_max} years` : `up to ${job.age_max} years`}</strong> as on the cut-off date mentioned in the official notification. Age relaxation is provided to candidates from SC, ST, OBC, PwD and other reserved categories as per government rules.`);
-  if (job.location) p.push(`The posts are based in ${esc(job.location)}.`);
-  if (!p.length) return "";
-  return `<p>${p.join(" ")}</p>`;
+  // "No age limit is mentioned; check the official notification" tells nobody anything
+  const notes = String(job.eligibility_notes || "").split(/(?<=[a-z0-9)\]]{2}\.)\s+(?=[A-Z])/)
+    .filter((x) => x.trim() && !/\b(check|refer to|see|consult|review|visit)\b[^.]{0,40}\b(official|full|detailed)\b[^.]{0,20}\b(notification|notice|website|advertisement)\b/i.test(x) && !/\b(not|no|nor)\b[^.]{0,60}\b(mentioned|specified|stated|provided|indicated|listed)\b/i.test(x)).join(" ").trim();
+  if (notes) p.push(`<p>${esc(notes)}</p>`);
+  if (job.age_max) {
+    const on = ageCutoff(job);
+    if (on) {
+      const from = shiftYears(on, Number(job.age_max), 1), to = job.age_min ? shiftYears(on, Number(job.age_min)) : "";
+      p.push(`<p><strong>Date of birth:</strong> an age limit of ${job.age_min ? `${job.age_min}–${job.age_max}` : `${job.age_max}`} years counted on ${fmtDate(on)} means born ${to ? `between ${fmtDate(from)} and ${fmtDate(to)}` : `on or after ${fmtDate(from)}`}, before any relaxation the notice allows for your category.</p>`);
+    } else p.push(`<p>Check your exact age on the notice's cut-off date, with SC/ST, OBC and PwBD relaxation, in the <a href="/tools/age-calculator/">age calculator</a>.</p>`);
+  }
+  return p.join("");
+}
+
+/* Pay in hand for a central pay level: basic + DA + HRA + transport allowance − NPS, from the official 7th CPC rules
+   (tools.js nvSalary, the same function as the salary calculator). Only when the notice names one level of the central
+   matrix and its own figures agree with it: states use the same words for other scales. */
+const FIXED_PAY = /consolidated|fixed|lump|honorari|stipend|per (day|hour|lecture|visit|class|session|case|month for)|daily|contract|outsourc|remuneration|retainer/i;
+const CENTRAL_PAY = /\bN\.?\s?C\.?\s?T\.?\b|\bgovt\.? of delhi\b|\bgovernment of delhi\b/i;      // Delhi's own staff are paid by the central rules
+function payLevelOf(job) {
+  const t = String(job.salary || ""), org = `${job.organization || ""} ${job.org_short || ""}`;
+  // "Level 4 to 13", "Level 10-11": several posts; "Academic Level 14" is another matrix
+  if (/\blevels?\s*[-–:]?\s*\d{1,2}[A-Z]?\s*(?:to|and|&|\/|,|-|–)\s*(?:levels?\s*[-–:]?\s*)?\d{1,2}[A-Z]?\b(?![\d,])|academic|\bAL\b/i.test(t)) return null;
+  if (!t || FIXED_PAY.test(t) || FIXED_PAY.test(job.title || "") || !(CENTRAL_BODY.test(org) || CENTRAL_PAY.test(org))) return null;
+  const { LEVELS } = require("./tools.js");
+  const named = [...t.matchAll(/\blevels?\s*[-–:]?\s*0?(\d{1,2}[A-Z]?\d?)\b/gi)].map((m) => m[1].toUpperCase());
+  const nums = [...t.replace(/,/g, "").matchAll(/\d{5,6}/g)].map((m) => Number(m[0]));
+  if (new Set(named).size > 1 || nums.length > 2 || (!named.length && nums.length !== 2)) return null;      // several posts, or one bare figure (often a fixed pay)
+  const row = named.length ? LEVELS.find((x) => x[0] === named[0]) : LEVELS.find((x) => x[1] === nums[0] && x[2] === nums[1]);
+  if (!row || (nums.length && nums[0] !== row[1]) || (nums.length === 2 && nums[1] !== row[2])) return null;      // "Level 11 (68,900…)" is the academic matrix
+  return { level: row[0], start: row[1], max: row[2] };
 }
 function salaryProse(job) {
-  if (!job.salary) return "";
-  return `<p>Selected candidates will receive a pay of <strong>${esc(job.salary)}</strong>. Government employees are also generally entitled to allowances such as Dearness Allowance (DA), House Rent Allowance (HRA) and other benefits applicable to the post and pay level.</p>`;
+  const lv = payLevelOf(job);
+  if (!lv) return "";
+  const { nvSalary } = require("./tools.js"), da = Number((SITE.payRates || {}).daPercent) || 0;
+  if (!da) return "";
+  const x = nvSalary(lv.start, lv.level, "X", true, da, true), z = nvSalary(lv.start, lv.level, "Z", false, da, true);
+  const r = (n) => "₹" + inr(Math.round(n / 100) * 100);
+  return `<p>Pay Level ${lv.level} starts at a basic of <strong>₹${inr(lv.start)}</strong>. With ${da}% dearness allowance, house rent and transport allowance, and after the 10% NPS deduction, that is about <strong>${r(x.net)} a month in hand</strong> in a big (X) city and ${r(z.net)} in a small (Z) town, before income tax. This is our estimate from the central pay rules, not a figure from the notice.</p>
+    <p class="tagrow"><a class="chip" href="/salary/pay-level-${lv.level.toLowerCase()}/">Pay Level ${lv.level}: full salary chart</a><a class="chip" href="/tools/7th-pay-commission-salary-calculator/">Salary calculator</a></p>`;
 }
+
+/* FAQ: answers the notice gives to questions the page has not already answered. The last date, number of posts, pay… are in
+   the tables above; repeating them as questions was a quarter of every page. An answer whose words are nearly all on the
+   page already is a repeat too, and so is one that only says "see the notification". */
+const FAQ_REPEAT = /^(what|when|how|is|are|can|where|who)\b.*\b(last date|closing date|deadline|how many|vacanc\w*|number of posts|age limit|application fee|salary|pay scale)\b|^how many\b|^(how|where) (can|do|does|to|should|must) (i|we|you|one|(interested |eligible )?(candidates?|applicants?))? ?(apply|submit)\b/i;
+const FAQ_EMPTY = /\b(not|no|nor|does not|doesn't)\b[^.]{0,60}\b(mention|specif|stat|provid|indicat)\w*|\bwill be (mentioned|outlined|specified|provided|given|detailed|announced|communicated|available|notified)\b|\b(check|refer to|see|consult|visit)\b[^.]{0,40}\b(official|detailed|full)\b[^.]{0,20}\b(notification|notice|website|advertisement)\b/i;
+const STOP = new Set("the and for are you your with must have has this that from will can any all may not who what when how is was were been being its their they them his her our out into upon per via post posts position candidate candidates applicant applicants should need needs required requirement requirements apply application applications recruitment notice official".split(" "));
+const words = (x) => (String(x || "").toLowerCase().match(/[a-z0-9]{3,}/g) || []).filter((w) => !STOP.has(w));
 function faqsFor(job) {
-  const searchFaq = Array.isArray(job.faq_search) ? job.faq_search.filter((x) => x && x.q && x.a) : [];
-  const base = faqsBase(job);
-  const seen = new Set(searchFaq.map((x) => x.q.toLowerCase()));
-  return [...searchFaq, ...base.filter((x) => !seen.has(x.q.toLowerCase()))].slice(0, 10);
+  const own = (Array.isArray(job.faq_search) ? job.faq_search : []).filter((x) => x && x.q && x.a);
+  const read = (Array.isArray(job.faq) ? job.faq : Array.isArray(job.faqs) ? job.faqs : [])
+    .map((x) => ({ q: String(x && (x.q || x.question) || "").trim(), a: String(x && (x.a || x.answer) || "").trim() }))
+    .filter((x) => x.q && x.a && !FAQ_REPEAT.test(x.q) && !FAQ_EMPTY.test(x.a));
+  const page = new Set(words([job.title, job.summary, job.organization, job.post_name, job.qualification, job.salary, job.fee, job.location, job.eligibility_notes, job.total_vacancies,
+    fmtDate(job.application_end), fmtDate(job.application_start), ...[job.how_to_apply, job.selection_process, job.overview].flatMap((x) => (Array.isArray(x) ? x : x ? [x] : []))].join(" ")));
+  const fresh = (x) => { const w = [...new Set(words(x.a))]; return w.length && w.filter((k) => !page.has(k)).length / w.length > 0.3; };
+  const seen = new Set(own.map((x) => x.q.toLowerCase()));
+  return [...own, ...read.filter((x) => !seen.has(x.q.toLowerCase()) && fresh(x))].slice(0, 6);
 }
+/** Question-and-answer facts for the app (its job screen has no tables of its own beyond the key facts). */
 function faqsBase(job) {
   const aiFaq = Array.isArray(job.faq) ? job.faq : (Array.isArray(job.faqs) ? job.faqs : null);
   if (aiFaq && aiFaq.length) {
@@ -2561,12 +2684,14 @@ function faqsBase(job) {
   }
   const f = [];
   const mode = LIB.applyMode(job);
-  if (job.application_end) f.push({ q: `What is the last date to apply for ${job.title}?`, a: mode === "walkin" ? `The walk-in date given in the notice is ${fmtDate(job.application_end)}. Check the official notification for the time and venue.` : `The last date to apply is ${fmtDate(job.application_end)}.` });
-  if (job.total_vacancies) f.push({ q: `How many vacancies are there in ${job.title}?`, a: `There are ${inr(job.total_vacancies)} vacancies in this recruitment.` });
-  if (job.qualification) f.push({ q: `What is the educational qualification required?`, a: `Candidates must have ${job.qualification}.` });
-  if (job.age_max) f.push({ q: `What is the age limit for this recruitment?`, a: `The age limit is generally ${job.age_min ? job.age_min + "–" : "up to "}${job.age_max} years, with relaxation for reserved categories as per government norms.` });
-  if (job.fee) f.push({ q: `What is the application fee?`, a: `The application fee is ${job.fee}.` });
-  if (job.salary) f.push({ q: `What is the salary for ${job.post_name || job.title}?`, a: `The pay offered is ${job.salary}.` });
+  if (job.application_end) f.push(mode === "walkin"
+    ? { q: `When is the walk-in for ${job.title}?`, a: `The walk-in date given in the notice is ${fmtDate(job.application_end)}. Check the official notification for the time and venue.` }
+    : { q: `What is the last date to apply for ${job.title}?`, a: `The last date to apply is ${fmtDate(job.application_end)}.` });
+  if (job.total_vacancies) f.push({ q: `How many vacancies are there in ${job.title}?`, a: `The notice lists ${plural(job.total_vacancies, "post")}.` });
+  if (job.qualification) f.push({ q: `What is the educational qualification required?`, a: `The notice asks for: ${cleanEnd(job.qualification)}.` });
+  if (job.age_max) f.push({ q: `What is the age limit for this recruitment?`, a: `${job.age_min ? `${job.age_min}–${job.age_max}` : `Up to ${job.age_max}`} years. The notice gives any relaxation by category.` });
+  if (job.fee) f.push({ q: `What is the application fee?`, a: `${cleanEnd(job.fee)}.` });
+  if (job.salary) f.push({ q: `What is the salary for ${job.post_name || job.title}?`, a: `${cleanEnd(job.salary)}.` });
   const how = { online: "Applications are made online on the official website.", offline: "Applications are sent offline: download the notice and the form, fill it in and send it as the notice says.",
     email: "Applications are sent by e-mail, to the address given in the official notice.", walkin: "This is a walk-in: candidates attend on the date and at the venue given in the official notice, with the documents it lists." }[mode]
     || "Apply in the way the official notification describes.";
@@ -2858,6 +2983,7 @@ let ALL_JOBS = [];
 let ALL_UPDATES = [];   // recent + archived updates (set in main before any page is rendered)
 let ORG_PAGES = new Set();   // org slugs that actually get a page (active jobs only)
 let ORG_UPDATES = new Map(); // org slug -> updates of that body (recent + archived)
+const TOOLS_DATE = "2026-12-25";   // the day the tool pages without a date of their own were last changed
 const SITEMAP_CUTOFF = new Date(BUILT.getTime() - Number(SITE.sitemapClosedDays || 15) * 86400000).toISOString().slice(0, 10);
 function relatedGuidesHtml(current) {
   const others = ALL_GUIDES.filter((x) => x.slug !== current.slug);
@@ -2953,6 +3079,9 @@ function main() {
       if (m === "email") o.hi = { ...o.hi, title: o.hi.title.replace(/ऑनलाइन आवेदन/, "ईमेल से आवेदन") };
       else if (m === "offline") o.hi = { ...o.hi, title: o.hi.title.replace(/ऑनलाइन आवेदन/, "ऑफलाइन आवेदन") };
     }
+    // A walk-in's interview day is its closing day (lib.js closesOn): lists, alerts and Google see one date, and no "exam".
+    if (!o.application_end) { const day = LIB.closesOn(o); if (day) o.application_end = day; }
+    if (o.exam_date && o.application_end && LIB.applyMode(o) === "walkin" && o.exam_date <= o.application_end) delete o.exam_date;
     // Guarantee a URL-safe id no matter what's in the data (spaces/unicode/empty).
     const safeId = String(o.id || o.title || "")
       .toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "")
@@ -3082,7 +3211,7 @@ function main() {
   write("updates/index.html", buildUpdatesIndex(updates));
   for (const u of allUpdates) write(`updates/${u.id}/index.html`, buildUpdatePage(u, updates));
   for (const k of Object.keys(UPDATE_TYPES)) write(`updates/${k}/index.html`, buildUpdateTypeIndex(k, updates.filter((u) => u.type === k)));
-  const HINDI = require("./hindi.js").buildHindi({ hiPageOk: hasHiPage, head, foot, esc, SITE, BUILT, breadcrumbLd, faqLd, statusOf, daysLeft, isStale, adSlot, jobs, updates: allUpdates, archivedUpdateIds: ARCHIVED_UPD, STATES, QUALS, statesOf, qualsOf, keyFacts, ctaHtml,
+  const HINDI = require("./hindi.js").buildHindi({ hiPageOk: hasHiPage, isWalkin, head, foot, esc, SITE, BUILT, breadcrumbLd, faqLd, statusOf, daysLeft, isStale, adSlot, jobs, updates: allUpdates, archivedUpdateIds: ARCHIVED_UPD, STATES, QUALS, statesOf, qualsOf, keyFacts, ctaHtml,
     shareRow, jobShareText, oneStateOf, statusBanner, srcHostOf, updatedOf });
   HI_BROWSE = HINDI.hiBrowse;
   for (const hp of HINDI.pages) write(hp.path, hp.html);
@@ -3097,6 +3226,7 @@ function main() {
   write("vacancy-tracker/index.html", buildVacancyTracker(jobs, updates));
 
   const cats = [];
+  const newestDay = (list) => list.reduce((m, j) => (String(j.published || "") > m ? String(j.published).slice(0, 10) : m), "") || undefined;   // a list page changed when its newest job came
   cats.push({ kind: "news", slug: "" });
   for (const a of news) cats.push({ kind: "news", slug: a.id, noindex: isAnalysis(a) });   // analysis pages: out of the sitemap
   for (const q of QUALS) {
@@ -3118,26 +3248,26 @@ function main() {
   for (const st of STATES) {
     const stJobs = stateMap.get(st.slug) || [];
     write(`state/${st.slug}/index.html`, buildStatePage(st, stJobs));
-    cats.push({ kind: "state", slug: st.slug });
+    cats.push({ kind: "state", slug: st.slug, mod: newestDay(stJobs) });
     // Long-tail: "<State> government jobs for <qualification>"
     for (const q of QUALS) {
       const list = stJobs.filter((j) => qualsOf(j).some((x) => x.slug === q.slug));
       if (!COMBO_PAGES.has(`${st.slug}/${q.slug}`)) continue;
       write(`state/${st.slug}/${q.slug}/index.html`, buildStateQualPage(st, q, list));
-      cats.push({ kind: "state", slug: `${st.slug}/${q.slug}` });
+      cats.push({ kind: "state", slug: `${st.slug}/${q.slug}`, mod: newestDay(list) });
       comboCount++;
     }
   }
   if (comboCount) console.log(`Long-tail: ${comboCount} state x qualification page(s) (min ${MIN_COMBO} live jobs each).`);
   // A body with fewer than 3 listings makes a thin page (~80 words, 1-2 links): visitors still get it, but it stays
   // out of Google's index and the sitemap until it has 3, so crawling goes to pages with substance.
-  const MIN_ORG_INDEX = Number(SITE.minOrgIndex || 3);
+  const MIN_ORG_INDEX = Number(SITE.minOrgIndex || 3), MIN_ORG_SITEMAP = 8;
   let thinOrgs = 0;
   for (const { short, jobs: list } of orgMap.values()) {
     const s = slug(short), thin = list.length < MIN_ORG_INDEX;
     if (thin) thinOrgs++;
     write(`organization/${s}/index.html`, buildCategory("organization", short, s, list, { noindex: thin, updates: ORG_UPDATES.get(s) || [] }));
-    cats.push({ kind: "organization", slug: s, noindex: thin });
+    cats.push({ kind: "organization", slug: s, noindex: thin || (list.length < MIN_ORG_SITEMAP && !SEARCH_PAGES.has(`/organization/${s}/`)), mod: newestDay(list) });
   }
   if (thinOrgs) console.log(`Organisation pages: ${thinOrgs} with fewer than ${MIN_ORG_INDEX} listings kept out of the index.`);
 
@@ -3167,14 +3297,14 @@ function main() {
     "quiz/",
     ...HINDI.pages.filter((p) => !p.noindex).map((p) => p.path.replace(/index\.html$/, "")),
     ...EXAMP.pages.map((p) => p.path.replace(/index\.html$/, "")),
-    ...ALL_QUIZ.map((z) => `quiz/${z.id}/`),
+    ...ALL_QUIZ.slice(0, 14).map((z) => `quiz/${z.id}/`),
     ...TOOLS.pages.map((p) => p.path.replace(/index\.html$/, "")),
     "closing-soon/",
     ...TOPIC_HUBS.map((t) => `${t.slug}/`),
     "vacancy-tracker/",
     ...Object.keys(UPDATE_TYPES).map((k) => `updates/${k}/`),
     // archived updates leave the sitemap like closed jobs (sitemapClosedDays after their date); pages stay live
-    ...allUpdates.filter((u) => !ARCHIVED_UPD.has(u.id) || String(u.date || "") >= SITEMAP_CUTOFF).map((u) => `updates/${u.id}/`),
+    ...allUpdates.filter((u) => updateWorthy(u) && (!ARCHIVED_UPD.has(u.id) || String(u.date || "") >= SITEMAP_CUTOFF)).map((u) => `updates/${u.id}/`),
     ...guides.map((g) => `guides/${g.slug}/`),
     ...Object.keys(pages).map((s) => `${s}/`),
   ];
@@ -3187,6 +3317,7 @@ function main() {
   for (const a of news) if (d(a.date)) mods.set(`news/${a.id}/`, d(a.date));
   for (const z of ALL_QUIZ) if (d(z.date)) mods.set(`quiz/${z.id}/`, d(z.date));
   for (const g of guides) if (d(g.meta && g.meta.date)) mods.set(`guides/${g.slug}/`, d(g.meta.date));
+  for (const p of TOOLS.pages) mods.set(p.path.replace(/index\.html$/, ""), p.date || TOOLS_DATE);
   const cutoff60 = new Date(BUILT.getTime() - 60 * 86400000).toISOString().slice(0, 10);
   const oldClosed = new Set(jobs.filter((j) => j.application_end && j.application_end < cutoff60).map((j) => `hi/jobs/${j.id}/`));
   for (const u of archivedUpdates) if (String(u.date || "") < SITEMAP_CUTOFF) oldClosed.add(`hi/updates/${u.id}/`);
@@ -3337,4 +3468,4 @@ function main() {
 
 // `node build.js` builds the site; tests require() the pure helpers without building anything.
 if (require.main === module) main();
-module.exports = {parseSalary, qualsOf, shortTitle, jobLd, localityOf, ctaOf, statusOf, statesOf, orderRedirects, isDynamicRedirect, fitToBudget, hasHiPage, seoTitle, placeOf, faqsBase, prepTipList };
+module.exports = {parseSalary, qualsOf, shortTitle, jobLd, localityOf, ctaOf, statusOf, statesOf, orderRedirects, isDynamicRedirect, fitToBudget, hasHiPage, seoTitle, placeOf, faqsBase, prepTipList, faqsFor, eligibilityProse, salaryProse, payLevelOf, ageCutoff, employmentTypeOf, jobLocationLd, isWalkin, buildJob };

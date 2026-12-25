@@ -67,17 +67,19 @@ function buildHindi(ctx) {
 
   const faqHtml = (faq) => faq && faq.length ? `<h2 class="section-h">अक्सर पूछे जाने वाले सवाल</h2><div class="faq">${faq.map((x) =>
     `<details class="faq-item"><summary>${esc(x.q)}</summary><div class="faq-a">${esc(x.a)}</div></details>`).join("")}</div>` : "";
+  // a walk-in has an interview day, not a "last date to apply" (build.js isWalkin)
+  const walk = (j) => !!(ctx.isWalkin && ctx.isWalkin(j)), endHi = (j) => (walk(j) ? "वॉक-इन तिथि" : "अंतिम तिथि");
   const statusHi = (j) => { const st = statusOf(j); const d = daysLeft(j.application_end);
-    return { cls: st.cls, label: st.cls === "closed" ? "बंद" : st.cls === "soon" ? (d === 0 ? "आज अंतिम दिन" : `${d} दिन बाकी`) : "आवेदन जारी" }; };
+    return { cls: st.cls, label: st.cls === "closed" ? "बंद" : st.cls === "soon" ? (d === 0 ? (walk(j) ? "वॉक-इन आज" : "आज अंतिम दिन") : `${d} दिन बाकी`) : walk(j) ? "वॉक-इन" : "आवेदन जारी" }; };
   const row = (k, v) => v ? `<dt>${k}</dt><dd>${v}</dd>` : "";
   const jobCardHi = (j) => { const st = statusHi(j); return `<li><a class="job" href="/hi/jobs/${esc(j.id)}/">
     <div class="job-top"><span class="org-tag">${esc(j.hi.organization || j.organization)}</span><span class="status ${st.cls}">${esc(st.label)}</span></div>
     <h2>${esc(j.hi.title)}</h2>
     <p class="post">${esc(j.hi.post_name || "")}</p>
     <div class="meta">${j.total_vacancies ? `<span class="stat"><span class="n">${inr(j.total_vacancies)}</span><span class="l">पद</span></span>` : ""}
-      <span class="deadline${st.cls === "soon" ? " soon" : ""}">अंतिम तिथि <b>${hiDate(j.application_end)}</b></span></div></a></li>`; };
+      <span class="deadline${st.cls === "soon" ? " soon" : ""}">${j.application_end ? `${endHi(j)} <b>${hiDate(j.application_end)}</b>` : `प्रकाशित <b>${hiDate(j.published)}</b>`}</span></div></a></li>`; };
   // Long lists: rich cards for the first 40, then one line per job (keeps every job linked, pages light).
-  const jobLineHi = (j) => { const st = statusHi(j); const meta = [j.total_vacancies ? `${inr(j.total_vacancies)} पद` : "", j.application_end ? `अंतिम तिथि ${hiDate(j.application_end)}` : ""].filter(Boolean).join(" &middot; ");
+  const jobLineHi = (j) => { const st = statusHi(j); const meta = [j.total_vacancies ? `${inr(j.total_vacancies)} पद` : "", j.application_end ? `${endHi(j)} ${hiDate(j.application_end)}` : ""].filter(Boolean).join(" &middot; ");
     return `<li><a href="/hi/jobs/${esc(j.id)}/">${esc(j.hi.title)}</a>${meta ? ` <span class="jl-meta${st.cls === "soon" ? " soon" : ""}">${meta}</span>` : ""}</li>`; };
   const jobListHi = (list, rich = 40) => `<ul class="jobs">${list.slice(0, rich).map(jobCardHi).join("")}</ul>` +
     (list.length > rich ? `<h2 class="section-h more-h">और भर्तियाँ <span class="grp-count">${list.length - rich}</span></h2><ul class="joblines">${list.slice(rich).map(jobLineHi).join("")}</ul>` : "");
@@ -113,7 +115,7 @@ function buildHindi(ctx) {
     <h1>${esc(h.title)}</h1>
     <p class="provenance">${srcH ? `स्रोत: ${esc(srcH)} &middot; ` : ""}प्रकाशित ${hiDate(j.published)}${updH ? ` &middot; अपडेट ${hiDate(updH)}` : ""}</p>
     ${j.notice_status && ctx.statusBanner ? ctx.statusBanner(j, "hi") : ""}
-    ${st.cls === "closed" && !j.notice_status ? `<div class="closed-notice"><strong>यह भर्ती बंद हो चुकी है।</strong> ${j.application_end ? `आवेदन की अंतिम तिथि ${hiDate(j.application_end)} थी।` : "इसका नोटिस 45 दिन से अधिक पुराना है।"} <a href="/hi/">नई सरकारी नौकरियाँ देखें</a>।</div>` : ""}
+    ${st.cls === "closed" && !j.notice_status ? `<div class="closed-notice"><strong>यह भर्ती बंद हो चुकी है।</strong> ${j.application_end ? `${walk(j) ? "वॉक-इन की तिथि" : "आवेदन की अंतिम तिथि"} ${hiDate(j.application_end)} थी।` : "इसका नोटिस 45 दिन से अधिक पुराना है।"} <a href="/hi/">नई सरकारी नौकरियाँ देखें</a>।</div>` : ""}
     ${ctx.keyFacts ? ctx.keyFacts(j, "hi", { cta: st.cls !== "closed" }) : ""}
     <p class="lede">${esc(h.summary)}</p>
   </div>
@@ -130,7 +132,7 @@ function buildHindi(ctx) {
     ${row("आवेदन शुल्क", esc(h.fee || j.fee || ""))}
     ${row("नौकरी का स्थान", esc(h.location || j.location || ""))}
     ${row("आवेदन शुरू", j.application_start ? hiDate(j.application_start) : "")}
-    ${row("अंतिम तिथि", j.application_end ? `<b>${hiDate(j.application_end)}</b>` : "")}
+    ${row(endHi(j), j.application_end ? `<b>${hiDate(j.application_end)}</b>` : "")}
     ${row("परीक्षा तिथि", j.exam_date ? hiDate(j.exam_date) : "")}
   </dl></div>
   ${ctx.shareRow ? ctx.shareRow({ url: canonical, title: h.title, text: ctx.jobShareText(j, "hi"), lang: "hi" }) : ""}
@@ -150,7 +152,9 @@ function buildHindi(ctx) {
   ${(() => { const sts = statesOf(j).filter((st) => HI_STATES[st.slug]); const qs = qualsOf(j).filter((q) => HI_QUALS[q.slug]);
     return sts.length || qs.length ? `<p class="tagrow">${sts.map((st) => `<a class="chip" href="/hi/state/${st.slug}/">${esc(st.slug === "all-india" ? "केंद्र सरकार की नौकरी" : (st1 && st1.slug === st.slug ? "और " + HI_STATES[st.slug] + " सरकारी नौकरियाँ" : HI_STATES[st.slug] + " सरकारी नौकरी"))}</a>`).join("")}${qs.map((q) => `<a class="chip" href="/hi/qualification/${q.slug}/">${esc(HI_QUALS[q.slug].name)} नौकरी</a>`).join("")}</p>` : ""; })()}
   <p class="cta-row"><a class="btn btn-ghost" href="/hi/tools/age-calculator/">आयु कैलकुलेटर</a> <a class="btn btn-ghost" href="/hi/tools/photo-resizer/">फोटो-सिग्नेचर रिसाइज़र</a></p>
-  ${(() => { const rel = openJobs.filter((x) => x.id !== j.id).slice(0, 3); return rel.length ? `<section class="related"><h2 class="section-h">और सरकारी नौकरियाँ</h2><ul class="jobs">${rel.map(jobCardHi).join("")}</ul></section>` : ""; })()}
+  ${(() => { const same = st1 ? openJobs.filter((x) => x.id !== j.id && (ctx.oneStateOf(x) || {}).slug === st1.slug) : [];
+    const rel = (same.length >= 3 ? same : openJobs.filter((x) => x.id !== j.id)).slice(0, 6);
+    return rel.length ? `<section class="related"><h2 class="section-h">${same.length >= 3 ? `${esc(st1Hi)} की और नौकरियाँ` : "और सरकारी नौकरियाँ"}</h2><ul class="joblines">${rel.map(jobLineHi).join("")}</ul></section>` : ""; })()}
 </main>` + foot() });
   }
 

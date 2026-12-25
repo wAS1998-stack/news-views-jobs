@@ -35,7 +35,8 @@ function needsLinks(j) { return badLink(j.apply_link) && badLink(j.official_noti
 // A page needs written content when it has no overview of 50+ words. (Its FAQ is written from the facts by build.js.)
 const words = (list) => (Array.isArray(list) ? list.join(" ") : "").split(/\s+/).filter(Boolean).length;
 function needsContent(j) { return words(j.overview) < 50; }
-const isOpenJob = (j) => !j.application_end || new Date(j.application_end + "T23:59:59+05:30") >= new Date();
+// a walk-in closes on its interview day (lib.js closesOn): no AI money for a job nobody can attend any more
+const isOpenJob = (j) => { const end = L.closesOn(j); return !end || end >= L.todayIST(); };
 // the daily AI budget goes furthest on the recruitments most people look for: most posts first, then the newest
 const byValue = (a, b) => (Number(b.total_vacancies) || 0) - (Number(a.total_vacancies) || 0) || String(b.published || "").localeCompare(String(a.published || ""));
 // "partial" = read once and no steps came back: one more reading within two weeks (then "partial-2", final). An update
