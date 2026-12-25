@@ -2,7 +2,7 @@
   "date": "2026-12-25",
   "runs": {},
   "notify": {
-    "at": "2026-12-25T08:03:59.776Z",
+    "at": "2026-12-25T10:02:46.062Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -14,24 +14,24 @@
   },
   "note": "Written by the automation after each step so run health can be checked without opening Actions logs.",
   "indexing-api": {
-    "at": "2026-12-25T08:04:01.448Z",
+    "at": "2026-12-25T10:02:51.144Z",
     "ok": true,
-    "submitted": 3,
+    "submitted": 21,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 3,
+    "usedToday": 24,
     "log": [
-      "Indexing API: 3 to send (3 updated, 0 deleted); 0/200 used in Google's day 2026-12-25 (Pacific).",
-      "Indexing API: sent 3."
+      "Indexing API: 21 to send (21 updated, 0 deleted); 3/200 used in Google's day 2026-12-25 (Pacific).",
+      "Indexing API: sent 21."
     ]
   },
   "push": {
-    "at": "2026-12-25T08:04:46.176Z",
+    "at": "2026-12-25T10:03:32.056Z",
     "ok": true,
-    "sent": 62,
+    "sent": 44,
     "log": [
-      "push-notify: 62 sent\n  job acic-push-mts-chief-executive-officer-2026 en ['s-central' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job acic-push-mts-chief-executive-officer-2026 hi ['s-central' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  follow o-mppsc mppsc-pre-"
+      "push-notify: 44 sent\n  job nusrl-ranchi-professor-assistant-professor-2026 en ['s-jharkhand' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job nusrl-ranchi-professor-assistant-professor-2026 hi ['s-jharkhand' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job deputy-"
     ]
   },
   "fetch": {
