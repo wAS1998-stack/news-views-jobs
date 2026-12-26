@@ -69,14 +69,14 @@ const WRITTEN = /written|\bcbt\b|computer[- ]based|online (?:test|exam)|\bexam|s
 const sits = (j) => { const S = JSON.stringify([].concat(j.selection_process || [])); return WRITTEN.test((S.length > 4 ? S : JSON.stringify([j.summary, j.title, j.how_to_apply])).replace(/(?:medical|physical|health|dental|eye)\s+(?:fitness\s+)?exam\w*|(?:sslc|matric\w*|board|degree|qualifying|passed?|class \w+)\s+(?:the\s+)?exam\w*/gi, "")); };
 
 function noticeRows(updates, jobs, today) {
-  const rows = [], old = add(today, -150);
+  const rows = [], old = add(today, -150), older = add(today, -250);        // a notice may move an exam that is eight months away
   for (const u of updates || []) {
-    if (!/^(exam-date|admit-card)$/.test(u.type || "") || String(u.date || "") < old || OTHER.test(u.title) || STAGES.test(u.title)) continue;
+    if (!/^(exam-date|admit-card)$/.test(u.type || "") || String(u.date || "") < older || OTHER.test(u.title) || STAGES.test(u.title)) continue;
     const t = examName(u.title); if (!t) continue;
     const text = [u.summary, ...[].concat(u.details || []), ...[].concat(u.steps || [])].map((x) => typeof x === "string" ? x : JSON.stringify(x || "")).join(" ");
-    const days = examDays(text, add(String(u.date).slice(0, 10), -2)); if (!days || days[days.length - 1][1] < today || days[0][0] > add(String(u.date).slice(0, 10), 240)) continue;
+    const days = examDays(text, add(String(u.date).slice(0, 10), -2)); if (!days || days[0][0] > add(String(u.date).slice(0, 10), 240)) continue;
     if (days[0][0].slice(0, 7) !== days[days.length - 1][1].slice(0, 7) && Date.parse(days[days.length - 1][1]) - Date.parse(days[0][0]) > 60 * DAY) continue;
-    rows.push({ t, days, id: u.id, on: String(u.date).slice(0, 10), src: "updates", org: [u.org_short, u.organization].filter(Boolean).join(" ") });
+    rows.push({ t, days, id: u.id, on: String(u.date).slice(0, 10), src: "updates", y: (u.title.match(/\b20\d\d\b/) || [""])[0], ...(days[days.length - 1][1] < today ? { over: 1 } : {}), org: [u.org_short, u.organization].filter(Boolean).join(" ") });
   }
   for (const j of jobs || []) {
     const d = String(j.exam_date || "").match(/^20\d\d-\d\d-\d\d$/), p = Number(j.total_vacancies) || 0;

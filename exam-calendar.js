@@ -1,9 +1,10 @@
 "use strict";
 /* Exam calendar (/exam-calendar/ and one page per exam body, Hindi under /hi/): on which day each government exam is held.
    data/exam-calendar.json holds the dates typed from the official calendars; exam-dates.js adds the exams our own notices
-   and jobs give a date for, and moves a listed exam when a later notice names another day. Everything else (order, days
-   left, weekday, same-day exams, questions, calendar files) is computed at each build. */
-const fs = require("fs"), path = require("path"), H = require("./holidays.js"), E = require("./exam-dates.js");
+   and jobs give a date for, and moves a listed exam when a later notice names another day; watch-calendars.js adds the
+   calendars that come out later (SSC 2027-28 …). Everything else (order, days left, weekday, same-day exams, questions,
+   calendar files) is computed at each build. */
+const fs = require("fs"), path = require("path"), H = require("./holidays.js"), E = require("./exam-dates.js"), LATER = require("./watch-calendars.js");
 const { add } = E, FILE = path.join(__dirname, "data", "exam-calendar.json"), BORN = "2026-12-26";
 const load = () => JSON.parse(fs.readFileSync(FILE, "utf8"));
 const fit = (L) => L.reduce((s, x) => s && (s + " " + x).length > 158 ? s : s ? s + " " + x : x, "");                // as many whole sentences as a search result shows
@@ -31,6 +32,9 @@ const words = (s) => uniq(String(s).toLowerCase().replace(/[^a-z0-9]+/g, " ").sp
 const alike = (a, b) => { const A = words(a), B = words(b), n = A.filter((w) => B.includes(w)).length; return n / Math.max(1, Math.min(A.length, B.length)) >= 0.6; };
 const meet = (p, q) => p.some(([a, z]) => q.some(([c, d]) => a <= d && c <= z));
 const stage = (s) => /\bmains?\b|मुख्य/i.test(s) ? "main" : /\bpre(?:lims?|liminary)?\b|प्रारंभिक/i.test(s) ? "pre" : "";
+const yearIn = (s) => (String(s).match(/\b20\d\d\b/) || [""])[0], step = (s) => { const m = String(s).match(/\b(?:tier|paper|phase|cbt)[\s-]*(1|2|i|ii)\b/i); return m ? (/^(1|i)$/i.test(m[1]) ? 1 : 2) : 0; };
+/** Could this headline mean this row? Not when it names another year, tier or stage. */
+const sameStep = (t, n) => (!stage(t) || !stage(n) || stage(t) === stage(n)) && (!step(t) || !step(n) || step(t) === step(n)) && (!yearIn(t) || !yearIn(n) || yearIn(t) === yearIn(n));
 /** The name a notice gives an exam, without "Recruitment 2026 Notification Out". */
 const tidy = (n) => { let t = String(n).replace(/\s*[-–—:|,(]*\s*\b(?:Recruitment|Notification|Short Notification|Online (?:Application|Correction)? ?Form|Vacancy Increased|Application Status|Various Posts?|Exam on)\b.*$/i, "").replace(/\s+20\d\d(?:-\d\d)?$/, "").replace(/^Railway RRB\b/, "RRB").replace(/^IIT GATE$/, "GATE").replace(/^India Seeds\b/, "NSC").trim(); return t.replace(/\bNDA\/ NA\b/, "NDA/NA"); };
 
@@ -44,12 +48,17 @@ function gather(D, now) {
   for (const n of N) n.b = bodyOf(n) || "";
   for (const [slug, b] of Object.entries(D.bodies)) for (const r of b.rows) {
     let x = shape(slug, b, r); const mine = N.filter((n) => n.b === slug), on = (b.docs[r.doc || 0] || b.docs[0]).d || D.read;
-    if (r.job) { const re = new RegExp(r.job, "i"), j = now.jobs.filter((v) => re.test(v.title) && String(v.published || "") > b.docs[0].d).sort((p, q) => String(q.published).localeCompare(String(p.published)))[0]; if (j) { x.jobs = [j]; x.c = null; } }
+    if (r.job) { const re = new RegExp(r.job, "i"), j = now.jobs.filter((v) => re.test(v.title) && String(v.published || "") > on).sort((p, q) => String(q.published).localeCompare(String(p.published)))[0]; if (j) { x.jobs = [j]; x.c = null; } }
     // a later notice names another day for this exam
     if (x.days.length && r.re && !r.k) {
-      const re = new RegExp(r.re, "i"), late = mine.filter((n) => n.src === "updates" && n.on > on && re.test(n.t) && (!stage(n.t) || !stage(r.n) || stage(n.t) === stage(r.n)) && !meet(n.days, x.days) && Math.abs(gap(x.a, n.days[0][0])) <= 150).sort((p, q) => q.on.localeCompare(p.on))[0];
+      const re = new RegExp(r.re, "i"), late = mine.filter((n) => n.src === "updates" && n.on > on && re.test(n.t) && sameStep(n.t, r.n) && !meet(n.days, x.days) && Math.abs(gap(x.a, n.days[0][0])) <= 150).sort((p, q) => q.on.localeCompare(p.on))[0];
       const newest = mine.filter((n) => re.test(n.t) && n.on >= (late || {}).on && meet(n.days, x.days))[0];
       if (late && !newest && !b.rows.some((q) => q !== r && q.d && meet(shape(slug, b, q).days, late.days) && alike(q.n, late.t))) { const from = x.a; x = { ...shape(slug, b, { ...r, d: late.days.map(([a, z]) => a === z ? a : `${a}..${z}`).join(","), len: 0 }), was: from, up: late.id, byOn: late.on }; moved.push(`${slug}: ${r.n}: ${from} -> ${x.a} (${late.id})`); }
+    }
+    // the calendar gave only the month, a later notice gives the days
+    if (!x.days.length && r.re && !r.k) {
+      const re = new RegExp(r.re, "i"), mid = `${x.m[0]}-15`, late = mine.filter((n) => n.src === "updates" && n.on > on && re.test(n.t) && sameStep(n.t, r.n) && (!n.y || !yearIn(r.n) || n.y === yearIn(r.n)) && n.days[0][0] > n.on && gap(mid, n.days[0][0]) >= -75 && gap(mid, n.days[0][0]) <= 300).sort((p, q) => q.on.localeCompare(p.on))[0];
+      if (late) { x = { ...shape(slug, b, { ...r, m: "", wk: "", d: late.days.map(([a, z]) => a === z ? a : `${a}..${z}`).join(",") }), plan: x.m, up: late.id, byOn: late.on, c: null }; used.add(late); for (const n of mine) if (re.test(n.t) && sameStep(n.t, r.n) && n.on <= late.on) used.add(n); }
     }
     const twin = b.rows.some((q) => q !== r && q.d && !q.k && meet(shape(slug, b, q).days, x.days));
     if (x.days.length && !r.k) for (const n of mine) if (meet(n.days, x.days)) { used.add(n); const fits = alike(n.t, r.n) || (r.re && new RegExp(r.re, "i").test(n.t)); if (n.src === "updates" && (fits || !twin) && (!x.up || (!r.up && !x.byOn && fits && n.on > (x.upOn || "")))) { x.up = n.id; x.upOn = n.on; } }
@@ -62,7 +71,7 @@ function gather(D, now) {
   // two rows of one body on the same day share the jobs of that day: keep those whose name fits
   for (const x of rows) if (x.jobs && x.jobs.length) { const twins = rows.filter((y) => y !== x && y.b === x.b && y.a === x.a && !y.k); x.jobs = (twins.length ? x.jobs.filter((j) => alike(j.title, x.n) && !twins.some((y) => alike(j.title, y.n))) : x.jobs).filter((j, i, A) => A.findIndex((q) => alike(q.title, j.title)) === i).slice(0, 3); }
   // exams no official calendar here lists
-  for (const n of N.filter((v) => !used.has(v) && !(v.b && v.src === "updates" && words(tidy(v.t)).length < 2)).sort((p, q) => (p.src === "jobs") - (q.src === "jobs") || q.on.localeCompare(p.on))) {
+  for (const n of N.filter((v) => !v.over && !used.has(v) && !(v.b && v.src === "updates" && words(tidy(v.t)).length < 2)).sort((p, q) => (p.src === "jobs") - (q.src === "jobs") || q.on.localeCompare(p.on))) {
     const src = (n.src === "jobs" ? now.jobs : now.updates).find((v) => v.id === n.id) || {}; let t = tidy(n.t);
     if (words(t).length < 2) { const two = String(n.src === "jobs" ? src.post_name || "" : src.exam_name || "").split(/[,;(]/).map((v) => v.trim()), alt = two.length === 2 && two.every((v) => v.length > 3 && v.length < 26 && !/\)/.test(v)) ? two.join(" and ") : two[0]; if (alt.length < 4) continue; t = alike(alt, t) && alt.length > t.length ? tidy(alt) : `${t} ${tidy(alt)}`; }
     if (words(t).length < 2) continue;
@@ -108,7 +117,7 @@ function leftSay(d, T, hi) {
 /** The ad stands after the first section below the download button, never next to the button; no section, no ad. */
 const adAfter = (ad, list) => { const L = list.filter(Boolean); return L.length ? [L[0], ad, ...L.slice(1)] : []; };
 function build(ctx, now) {
-  const D = load(), T = ctx.IST_DATE, { esc, SITE, adSlot, ogImage = () => undefined } = ctx, X = require("./parts.js")(ctx), HP = require("./holiday-pages.js"), G = gather(D, { ...now, today: T });
+  const T = ctx.IST_DATE, D = LATER.apply(load(), now.watch || LATER.load(), { today: T, updates: now.updates, belongs: (b, u) => ofBody(b, [u.org_short, u.organization].filter(Boolean).join(" "), u.title) }), { esc, SITE, adSlot, ogImage = () => undefined } = ctx, X = require("./parts.js")(ctx), HP = require("./holiday-pages.js"), G = gather(D, { ...now, today: T });
   const Y = D.year, pages = [], files = [], B = D.bodies, slugs = Object.keys(B).filter((k) => !B[k].hub);
   const live = G.rows.filter((x) => !over(x, T)), written = (x) => !x.k || x.k === "written", of = (k) => G.rows.filter((x) => x.b === k), hiOf = (k) => !!B[k].hi;
   const url = (k, lang) => `${lang === "hi" && (!k || hiOf(k)) ? "/hi" : ""}/exam-calendar/${k ? k + "/" : ""}`, jobUrl = (j) => `/jobs/${j.id}/`;
@@ -117,7 +126,7 @@ function build(ctx, now) {
   const inDays = (d, K) => `<small class="ec-in" data-d="${d}">${leftSay(d, T, K.lang === "hi")}</small>`, daysStr = (x) => x.len > 3 ? `${x.a}..${x.z}` : x.days.map(([a, z]) => a === z ? a : `${a}..${z}`).join(",");
   const left = (x, K) => x.days.length ? inDays(daysStr(x), K) : "";
   const label = (k, K) => K.t(...B[k].n), site = SITE.url.replace(/^https?:\/\//, "");
-  const lastOn = (k) => [D.read, ...of(k).filter((x) => x.byOn || x.own).map((x) => x.on), ...of(k).filter((x) => x.days.length && over(x, T)).map((x) => x.z)].filter((d) => d <= T).sort().pop();
+  const readOn = (k) => B[k].read || D.read, lastOn = (k) => [readOn(k), (B[k].newer || {}).on, ...D.pending.filter((p) => p.b === k && p.out).map((p) => p.out.on), ...of(k).filter((x) => x.byOn || x.own).map((x) => x.on), ...of(k).filter((x) => x.days.length && over(x, T)).map((x) => x.z)].filter((d) => d && d <= T).sort().pop();
 
   /** What stands under an exam's name. */
   const under = (x, K, hub) => {
@@ -127,6 +136,7 @@ function build(ctx, now) {
     if (x.tm) L.push(esc(t(...x.tm) || x.tm[0])); if (x.len > 3) L.push(t(`${x.len} days`, `${x.len} दिन`));
     if (L.filter(Boolean).length) S.push(L.filter(Boolean).join(" · "));
     if (x.c && !hub) S.push(esc(t(...x.c)));
+    if (x.plan) S.push(t(`Planned for ${when({ days: [], m: x.plan }, K)}`, `कैलेंडर में ${when({ days: [], m: x.plan }, K)}`));
     if (x.was) S.push(`<b class="ec-new">${t("New date", "नई तारीख")}</b> ${t(`(was ${K.dn(x.was)})`, `(पहले ${K.dn(x.was)})`)}`);
     if (x.ad && !hub && x.a >= T) S.push(t(`Admission ticket from ${K.dn(x.ad)}`, `प्रवेश पत्र ${K.dn(x.ad)} से`));
     const A = [], own = x.jobs && x.jobs[0];
@@ -146,7 +156,10 @@ function build(ctx, now) {
     const K = HP.kit(lang), { t } = K, hi = lang === "hi", home = [t("Home", "होम"), hi ? "/hi/" : "/"], hubT = t("Exam calendar", "परीक्षा कैलेंडर");
     const full = (x) => `${esc(nameOf(x, K))}`, on = (x) => `${when(x, K)}${x.days.length === 1 && x.days[0][0] === x.days[0][1] ? ` (${H.DAYS[lang][H.dow(x.a)]})` : ""}`, onE = (x) => `${!x.days.length ? "planned for " : x.len > 3 || x.from ? "" : "on "}${on(x)}`, stageT = (x) => x.k && x.k !== "written" ? t(` ${KIND[x.k][0].toLowerCase()}`, `, ${KIND[x.k][1]}`) : "", said = (x) => brief(x, K) + stageT(x);
     const cards = (skip) => X.chips(t("More exam calendars", "दूसरे परीक्षा कैलेंडर"), [[url("", lang), t(`All exams ${Y}`, `सभी परीक्षाएं ${Y}`)], ...slugs.filter((k) => k !== skip).map((k) => [url(k, lang), label(k, K)])]);
-    const pend = (P) => t(`${P.who[0]} has not published its ${P.y} calendar yet (checked on ${K.dy(D.read).split(", ")[1]}).`, `${P.who[1]} ने ${P.y} का कैलेंडर अभी जारी नहीं किया है (${K.dy(D.read).split(", ")[1]} को जांचा गया)।`);
+    const dl = (d) => K.dy(d).split(", ")[1];
+    const pend = (P) => P.out ? t(`The ${P.who[0]} calendar ${P.y} is out (reported on ${dl(P.out.on)}).`, `${P.who[1]} का ${P.y} कैलेंडर आ गया है (${dl(P.out.on)} की सूचना)।`) : t(`${P.who[0]} has not published its ${P.y} calendar yet (checked on ${dl(P.asked)}).`, `${P.who[1]} ने ${P.y} का कैलेंडर अभी जारी नहीं किया है (${dl(P.asked)} को जांचा गया)।`);
+    const open = (P) => { const L = [P.out.u && `<a href="${esc(P.out.u)}" rel="nofollow noopener" target="_blank">${t("Open the official calendar", "आधिकारिक कैलेंडर खोलें")}</a>`, P.out.id && `<a href="/updates/${P.out.id}/">${t("Read the notice", "सूचना पढ़ें")}</a>`].filter(Boolean), site = P.site || (P.b && B[P.b].site); return L.length ? L.join(" · ") : `<a href="${esc(site)}" rel="nofollow noopener" target="_blank">${esc(site.replace(/^https?:\/\/(www\.)?|\/$/g, ""))}</a>`; };
+    const isOut = (P) => ({ q: t(`Is the ${P.who[0]} exam calendar ${P.y} out?`, `क्या ${P.who[1]} का ${P.y} परीक्षा कैलेंडर आ गया है?`), a: P.out ? t(`Yes. ${P.who[0]} published it; we saw the notice on ${dl(P.out.on)}. The official document is linked on this page.`, `हां। ${P.who[1]} ने इसे जारी कर दिया है; सूचना ${dl(P.out.on)} को मिली। आधिकारिक दस्तावेज़ का लिंक इस पेज पर है।`) : `${pend(P)} ${t(`Earlier ones came out like this: ${past(P)}.`, `पिछले कैलेंडर: ${past(P)}।`)}` });
     const past = (P) => K.and(P.was.map(([y, d, by]) => t(`the ${y} calendar ${by ? "by" : "on"} ${K.dn(d)} ${d.slice(0, 4)}`, `${y} का कैलेंडर ${K.dn(d)} ${d.slice(0, 4)} ${by ? "तक" : "को"}`)));
 
     for (const k of slugs) {
@@ -167,7 +180,7 @@ function build(ctx, now) {
       const faq = [
         ...keys.slice(0, 4).map((x) => ({ q: x.k && x.k !== "written" ? t(`When is the ${KIND[x.k][0].toLowerCase()} for ${brief(x, K)}?`, `${brief(x, K)} ${x.k === "pet" ? "की" : "का"} ${KIND[x.k][1]} कब है?`) : t(`When is ${!/exam|test|prelim|mains?\b|\b(group|phase|tier|cbt|services?|set|neet|jee|cuet|cmat|gate)\b/i.test(brief(x, K)) ? `the ${N} exam for ` : /\bexam(ination)?\b/i.test(brief(x, K)) ? "the " : ""}${brief(x, K)}?`, `${brief(x, K)} कब है?`), a: t(`${x.days.length ? `On ${on(x)}`.replace("On from", "From") : `Planned for ${when(x, K)}; the exact day is not announced yet`}${x.len > 1 ? `, for ${x.len} days` : ""}.${x.no ? ` Notification ${K.dn(x.no)} ${x.no.slice(0, 4)}${x.last ? `, last date to apply ${K.dn(x.last)} ${x.last.slice(0, 4)}` : ""}.` : x.nm ? ` The notification is planned for ${when({ days: [], m: [x.nm, x.nm] }, K)}.` : ""}${x.was ? ` It was first planned for ${K.dn(x.was)}.` : ""}`,
           `${x.days.length ? on(x) : `${when(x, K)} में प्रस्तावित; सही तारीख अभी घोषित नहीं हुई है`}${x.len > 1 ? `, ${x.len} दिन` : ""}।${x.no ? ` अधिसूचना ${K.dn(x.no)} ${x.no.slice(0, 4)}${x.last ? `, आवेदन की अंतिम तारीख ${K.dn(x.last)} ${x.last.slice(0, 4)}` : ""}।` : x.nm ? ` अधिसूचना ${when({ days: [], m: [x.nm, x.nm] }, K)} में आनी है।` : ""}${x.was ? ` पहले यह ${K.dn(x.was)} को थी।` : ""}`) })),
-        ...P.map((p) => ({ q: t(`Is the ${p.who[0]} exam calendar ${p.y} out?`, `क्या ${p.who[1]} का ${p.y} परीक्षा कैलेंडर आ गया है?`), a: `${pend(p)} ${t(`Earlier ones came out like this: ${past(p)}.`, `पिछले कैलेंडर: ${past(p)}।`)}` })),
+        ...P.map(isOut), b.season && { q: t(`Is the ${LATER.RIGHT[k]} exam calendar ${b.season} out?`, `क्या ${LATER.RIGHT[k]} का ${b.season} परीक्षा कैलेंडर आ गया है?`), a: t(`Yes, since ${dl(doc.d)}. All its exams are in the table on this page.`, `हां, ${dl(doc.d)} से। उसकी सभी परीक्षाएं इस पेज की तालिका में हैं।`) },
         next && !keys.slice(0, 4).includes(next) && { q: t(`Which ${N} exam is next?`, `${N} की अगली परीक्षा कौन सी है?`), a: t(`${said(next)[0].toUpperCase() + said(next).slice(1)} ${onE(next)}.`, `${said(next)}: ${on(next)}।`) },
         ...(b.ask || []).map(([n, p]) => ({ q: t(`When is ${n[0]}?`, `${n[1]} कब है?`), a: t(...p) })),
         soon && { q: t(`Which ${N} form opens next?`, `${N} का अगला फ़ॉर्म कब आएगा?`), a: t(`${brief(soon, K)}: notification on ${K.dn(soon.no)} ${soon.no.slice(0, 4)}${soon.last ? `, apply until ${K.dn(soon.last)}` : ""}.`, `${brief(soon, K)}: अधिसूचना ${K.dn(soon.no)} ${soon.no.slice(0, 4)}${soon.last ? `, आवेदन ${K.dn(soon.last)} तक` : ""}।`) },
@@ -177,14 +190,15 @@ function build(ctx, now) {
       const cell = (c) => Array.isArray(c) ? esc(t(...c)) : /^20\d\d-\d\d(\.\.|$)/.test(c) ? when({ days: [], m: [c.split("..")[0], c.split("..")[1] || c] }, K) : /^20\d\d-\d\d-\d\d/.test(c) ? when(shape("", null, { n: "", d: c }), K) : c ? esc(c) : "–";
       pages.push(X.page({ lang, rel, twin: hiOf(k) ? (hi ? `exam-calendar/${k}/` : `hi/exam-calendar/${k}/`) : "", published: BORN, modified: mod, image: ogImage(`og/exam-calendar/${k}.png`), basedOn: b.docs.map((d) => d.u), faq, lede, h1, title,
         trail: [home, [hubT, url("", lang)], [h1, `/${rel}`]],
-        desc: fit([P.length ? t(`${N1} exam dates for ${Y} announced so far, and whether the ${P[0].y} calendar is out.`, `${N} की ${Y} की अब तक घोषित परीक्षा तारीखें, और ${P[0].y} का कैलेंडर आया या नहीं।`) : t(`All ${N} exam dates ${Y} from the official calendar.`, `${N} के आधिकारिक कैलेंडर से ${Y} की सभी परीक्षा तारीखें।`),
+        desc: fit([P.length ? P[0].out ? t(`The ${P[0].who[0]} calendar ${P[0].y} is out: official link and all ${N} exam dates known so far.`, `${P[0].who[1]} का ${P[0].y} कैलेंडर आ गया है: आधिकारिक लिंक और ${N} की अब तक की परीक्षा तारीखें।`) : t(`${N1} exam dates for ${Y} announced so far, and whether the ${P[0].y} calendar is out.`, `${N} की ${Y} की अब तक घोषित परीक्षा तारीखें, और ${P[0].y} का कैलेंडर आया या नहीं।`) : t(`All ${N} exam dates ${Y} from the official calendar.`, `${N} के आधिकारिक कैलेंडर से ${Y} की सभी परीक्षा तारीखें।`),
           ...uniq([...(run.length ? [run[0]] : [next]), ...keys]).filter(Boolean).slice(0, 3).map((x) => `${lean(said(x))}: ${when(x, K, true)}.`), t("Same-day exams and phone calendar.", "एक ही दिन की परीक्षाएं और मोबाइल कैलेंडर।")]),
         body: [
           X.facts([next && [t("Next exam", "अगली परीक्षा"), `${esc(when(next, K, true))}<small>${esc(said(next))}</small>${left(next, K)}`],
             [t(`Exams in ${Y}`, `${Y} की परीक्षाएं`), `${year.length}<small>${year.length > 1 ? esc(t(`${inY(year[0], true)} to ${inY(lastOf(year), true, true)}`, `${inY(year[0], true)} से ${inY(lastOf(year), true, true)}`)) : year.length ? esc(inY(year[0], true)) : ""}</small>`],
             form ? [form.no <= T && form.last ? t("Apply until", "आवेदन की अंतिम तारीख") : t("Notification", "अधिसूचना"), `${K.ds(form.no <= T && form.last || form.no)} ${(form.no <= T && form.last || form.no).slice(0, 4)}<small>${esc(brief(form, K))}</small>`] : null,
             doc.d ? [t("Calendar issued", "कैलेंडर जारी"), `${K.ds(doc.d)} ${doc.d.slice(0, 4)}<small>${P.length ? esc(t(...doc.t)) : t("dates are tentative", "तारीखें संभावित हैं")}</small>`] : null]),
-          ...P.map((p) => `<div class="closed-notice ec-wait"><strong>${t(`${p.who[0]} calendar ${p.y}:`, `${p.who[1]} कैलेंडर ${p.y}:`)}</strong> ${esc(t(`not published yet, checked on ${K.dn(D.read)} ${D.read.slice(0, 4)}. Earlier: ${past(p)}.`, `अभी जारी नहीं हुआ, ${K.dn(D.read)} ${D.read.slice(0, 4)} को जांचा गया। पहले: ${past(p)}।`))}</div>`),
+          ...P.map((p) => `<div class="closed-notice ec-wait"><strong>${t(`${p.who[0]} calendar ${p.y}:`, `${p.who[1]} कैलेंडर ${p.y}:`)}</strong> ${p.out ? `${t(`out, reported on ${dl(p.out.on)}.`, `आ गया है, ${dl(p.out.on)} की सूचना।`)} ${open(p)}. ${t("The table below has the dates announced before it.", "नीचे की तालिका में उससे पहले घोषित तारीखें हैं।")}` : esc(t(`not published yet, checked on ${dl(p.asked)}. Earlier: ${past(p)}.`, `अभी जारी नहीं हुआ, ${dl(p.asked)} को जांचा गया। पहले: ${past(p)}।`))}</div>`),
+          b.newer ? `<div class="closed-notice ec-wait"><strong>${t("Newer calendar:", "नया कैलेंडर:")}</strong> ${t(`a notice of ${dl(b.newer.on)} brings a newer version.`, `${dl(b.newer.on)} की सूचना में नया कैलेंडर आया है।`)} <a href="/updates/${b.newer.id}/">${t("Read the notice", "सूचना पढ़ें")}</a>. ${doc.d ? t(`The table below follows the calendar of ${dl(doc.d)}.`, `नीचे की तालिका ${dl(doc.d)} के कैलेंडर से है।`) : ""}</div>` : "",
           X.sect(P.length ? t(`${N1} exam dates announced so far`, `${N}: अब तक घोषित परीक्षा तारीखें`) : t(`${N1} exam dates ${Y}`, `${N} परीक्षा की तारीखें ${Y}`), X.table([t("Date", "तारीख"), t("Exam", "परीक्षा"), ...(apply ? [t("Form", "आवेदन")] : [])], R.map((x) => `<tr${over(x, T) ? ' class="ec-old"' : ""}><td>${dateCell(x, K)}</td><td><b>${full(x)}</b>${x.k ? X.tag(t(...KIND[x.k])) : x.adm ? X.tag(t("Entrance", "प्रवेश")) : ""}${under(x, K)}</td>${apply ? ((c) => `<td${c === "–" ? ' class="nil"' : /^(?:Notifi|अधिसूचना)/.test(c) ? "" : ` data-l="${t("Form", "आवेदन")}: "`}>${c}</td>`)(applyCell(x, K)) : ""}</tr>`), apply ? " ec ec-f" : " ec"), "dates"),
           `<p class="cta-row"><a class="btn btn-ghost" href="/${ics}" download>${t("Add to phone calendar", "मोबाइल कैलेंडर में जोड़ें")}</a> <a class="btn btn-ghost" href="${url("", lang)}#my">${t("Make my exam list", "मेरी परीक्षा सूची बनाएं")}</a></p>`,
           ...adAfter(adSlot(hi ? "hi-guide-inline" : "guide-inline"), [
@@ -197,7 +211,7 @@ function build(ctx, now) {
           b.note ? `<p class="tool-note">${esc(t(...b.note) || b.note[0])}</p>` : "",
         ],
         nav: `<section class="related">${cards(k)}</section>${clockJs(lang)}`,
-        source: `${t("Source:", "स्रोत:")} ${src.join("; ")}. ${t(`Read on ${K.dn(D.read)} ${D.read.slice(0, 4)}. Later changes come from the notices linked in the table. ${SITE.brand} is not a government website.`, `${K.dn(D.read)} ${D.read.slice(0, 4)} को पढ़ा गया। बाद के बदलाव तालिका में दी गई सूचनाओं से हैं। ${SITE.brand} सरकारी वेबसाइट नहीं है।`)}` }));
+        source: `${t("Source:", "स्रोत:")} ${src.join("; ")}. ${t(`Read on ${dl(readOn(k))}. Later changes come from the notices linked in the table. ${SITE.brand} is not a government website.`, `${dl(readOn(k))} को पढ़ा गया। बाद के बदलाव तालिका में दी गई सूचनाओं से हैं। ${SITE.brand} सरकारी वेबसाइट नहीं है।`)}` }));
     }
 
     /* the hub: every exam, month by month */
@@ -205,12 +219,14 @@ function build(ctx, now) {
     const next = L.filter((x) => x.days.length && x.a >= T), big = L.filter((x) => x.top && x.a > T && x !== next[0]), busy = Object.entries(at).map(([d, R]) => [d, R, uniq(R.map((x) => x.b || x.org)).length]).filter(([d, , n]) => d >= T && n >= 3).sort((p, q) => q[2] - p[2] || p[0].localeCompare(q[0])).slice(0, 12).sort((p, q) => p[0].localeCompare(q[0]));
     const rel = `${hi ? "hi/" : ""}exam-calendar/`, row = (x) => `<tr data-k="${esc(x.id)}" data-g="${x.b ? B[x.b].g : "state"}" data-b="${x.b}"${hi && x.h ? ` data-n="${esc(x.n)}"` : ""}${x.days.length && x.short ? " data-s" : ""}><td>${dateCell(x, K, (x.a < T ? T : x.a).slice(0, 4))}</td><td><b>${esc(nameOf(x, K))}</b>${under(x, K, true)}</td><td class="ec-s"><button type="button" aria-label="${esc(t("Save", "सहेजें"))}: ${esc(nameOf(x, K))}" aria-pressed="false">☆</button></td></tr>`;
     const modified = slugs.map(lastOn).concat(L.filter((x) => x.own).map((x) => x.on)).filter((d) => d <= T).sort().pop(), keyList = K.and(big.slice(0, 4).map((x) => `${brief(x, K)} (${when(x, K, true)})`));
+    const waiting = D.pending.filter((p) => !p.out), fresh = [...D.pending.filter((p) => p.out).map((p) => [t(...p.who), p.y, p.out.on, open(p)]), ...slugs.filter((k) => B[k].season || B[k].newer).map((k) => { const b = B[k]; return b.newer ? [t(...b.n), Y, b.newer.on, `<a href="/updates/${b.newer.id}/">${t("Read the notice", "सूचना पढ़ें")}</a> · <a href="${url(k, lang)}">${t("Exam dates", "परीक्षा की तारीखें")}</a>`] : [LATER.RIGHT[k], b.season, b.docs[0].d, `<a href="${url(k, lang)}">${t("All exam dates", "सभी परीक्षा तारीखें")}</a>`]; })].sort((p, q) => q[2].localeCompare(p[2]));
     const none = t(`No exam with a date is left in the ${Y} calendars.`, `${Y} के कैलेंडरों में तारीख वाली कोई परीक्षा बाकी नहीं है।`);
     const faq = [
       { q: t("Which government exam is next?", "अगली सरकारी परीक्षा कौन सी है?"), a: !next.length ? none : t(`${next.slice(0, 3).map((x) => `${brief(x, K)} ${onE(x)}`).join("; ")}.`, `${next.slice(0, 3).map((x) => `${brief(x, K)}, ${when(x, K)}`).join("; ")}।`) },
       ...["upsc-cse", "gate"].map((s) => L.find((x) => x.x === s)).filter(Boolean).concat(L.filter((x) => /^NEET|^JEE \(Main\) Session 1/.test(x.n))).map((x) => ({ q: t(`When is ${/^(GATE|NEET|JEE)/.test(x.n) ? "" : "the "}${x.n}?`, `${nameOf(x, K)} कब है?`), a: t(`${x.days.length === 1 && x.days[0][0] === x.days[0][1] ? "On " : ""}${on(x)}.`, `${on(x)}।`) })),
       { q: t("Which exams have the same date?", "कौन सी परीक्षाएं एक ही दिन हैं?"), a: busy.length ? t(`${busy.slice(0, 3).map(([d, R]) => `${K.dn(d)} ${d.slice(0, 4)}: ${uniq(R.map((x) => brief(x, K))).slice(0, 4).join(", ")}`).join(". ")}.`, `${busy.slice(0, 3).map(([d, R]) => `${K.dn(d)} ${d.slice(0, 4)}: ${uniq(R.map((x) => brief(x, K))).slice(0, 4).join(", ")}`).join("। ")}।`) : t("None of the listed exams share a day at the moment.", "अभी सूची की कोई दो परीक्षाएं एक ही दिन नहीं हैं।") },
-      ...D.pending.slice(0, 3).map((p) => ({ q: t(`When will the ${p.who[0]} exam calendar ${p.y} come out?`, `${p.who[1]} का ${p.y} परीक्षा कैलेंडर कब आएगा?`), a: `${pend(p)} ${t(`Earlier ones: ${past(p)}.`, `पिछले कैलेंडर: ${past(p)}।`)}` })),
+      ...D.pending.filter((p) => p.out).slice(0, 2).map((p) => { const f = isOut(p); return { q: f.q, a: f.a.replace("on this page", "under “New calendars” on this page").replace("इस पेज पर है", "इस पेज पर “नए कैलेंडर” में है") }; }),
+      ...waiting.slice(0, 3).map((p) => ({ q: t(`When will the ${p.who[0]} exam calendar ${p.y} come out?`, `${p.who[1]} का ${p.y} परीक्षा कैलेंडर कब आएगा?`), a: `${pend(p)} ${t(`Earlier ones: ${past(p)}.`, `पिछले कैलेंडर: ${past(p)}।`)}` })),
       { q: t("Are these exam dates final?", "क्या ये तारीखें अंतिम हैं?"), a: t("No. Almost every calendar calls its dates tentative. The notification and your admit card decide; check them before you book a ticket.", "नहीं। लगभग हर कैलेंडर अपनी तारीखों को संभावित बताता है। अंतिम तारीख अधिसूचना और आपके प्रवेश पत्र पर होती है; टिकट बुक करने से पहले उन्हें देखें।") }];
     pages.push(X.page({ lang, rel, twin: hi ? "exam-calendar/" : "hi/exam-calendar/", published: BORN, modified, image: ogImage("og/exam-calendar/all.png"), faq, basedOn: slugs.map((k) => B[k].docs[0].u),
       trail: [home, [hubT, `/${rel}`]], h1: t(`Government Exam Calendar ${Y}`, `सरकारी परीक्षा कैलेंडर ${Y}`), title: t(`Government Exam Calendar ${Y}: All Exam Dates by Month`, `सरकारी परीक्षा कैलेंडर ${Y}: सभी परीक्षाओं की तारीखें`),
@@ -222,7 +238,8 @@ function build(ctx, now) {
         ...months.map((m, i) => `<section class="ec-m">${X.sect(t(`Exams in ${mn(m)}`, `${mn(m)} की परीक्षाएं`), X.table([t("Date", "तारीख"), t("Exam", "परीक्षा"), ""], inM(m).map(row), " ec"), `m-${m}`)}</section>${i === 0 ? adSlot(hi ? "hi-guide-inline" : "guide-inline") : ""}`),
         busy.length ? X.sect(t("Days with several exams", "एक ही दिन कई परीक्षाएं"), `<p>${t("Exams of three or more bodies fall on these days.", "इन दिनों तीन या अधिक आयोगों की परीक्षाएं हैं।")}</p>` + X.table([t("Date", "तारीख"), t("Exams", "परीक्षाएं")], busy.map(([d, R]) => `<tr><td><b>${K.ds(d)}${d.startsWith(String(Y)) ? "" : " " + d.slice(0, 4)}</b><small>${H.DAYS[lang][H.dow(d)]}</small></td><td>${uniq(R).map((x) => esc(brief(x, K))).join("<br>")}</td></tr>`), " ec"), "same-day") : "",
         X.sect(t("Calendars by exam body", "आयोग के हिसाब से कैलेंडर"), X.table([t("Calendar", "कैलेंडर"), t("Next exam", "अगली परीक्षा"), t("Left", "बाकी")], slugs.map((k) => { const R = L.filter((x) => x.b === k), n = R.find((x) => x.days.length && x.a >= T) || R[0]; return `<tr><td><a href="${url(k, lang)}"><b>${esc(label(k, K))}</b></a><small>${esc(t(...B[k].full))}</small></td><td>${n ? `${esc(brief(n, K))}<small>${esc(when(n, K))}</small>` : "–"}</td><td>${R.length}</td></tr>`; }), " ec"), "bodies"),
-        X.sect(t("Calendars not published yet", "जो कैलेंडर अभी नहीं आए"), X.table([t("Body", "आयोग"), t("Waiting for", "इंतज़ार"), t("Earlier ones came on", "पिछले कब आए")], D.pending.map((p) => `<tr><td><b>${esc(t(...p.who))}</b></td><td>${esc(p.y)}</td><td>${esc(p.was.map(([y, d, by]) => `${y}: ${by ? t("by ", "") : ""}${K.dn(d)} ${d.slice(0, 4)}${by ? t("", " तक") : ""}`).join("; "))}</td></tr>`), " ec") + `<p>${t(`Checked on ${K.dn(D.read)} ${D.read.slice(0, 4)}.`, `${K.dn(D.read)} ${D.read.slice(0, 4)} को जांचा गया।`)}</p>`, "waiting"),
+        fresh.length ? X.sect(t("New calendars", "नए कैलेंडर"), X.table([t("Body", "आयोग"), t("Calendar", "कैलेंडर"), t("Out since", "कब आया"), ""], fresh.map(([n, y, d, a]) => `<tr><td><b>${esc(n)}</b></td><td>${esc(y).replace("-", "&#8209;")}</td><td>${K.dn(d)} ${d.slice(0, 4)}</td><td>${a}</td></tr>`), " ec"), "new") : "",
+        !waiting.length ? "" : X.sect(t("Calendars not published yet", "जो कैलेंडर अभी नहीं आए"), X.table([t("Body", "आयोग"), t("Waiting for", "इंतज़ार"), t("Earlier ones came on", "पिछले कब आए")], waiting.map((p) => `<tr><td><b>${esc(t(...p.who))}</b></td><td>${esc(p.y)}</td><td>${esc(p.was.map(([y, d, by]) => `${y}: ${by ? t("by ", "") : ""}${K.dn(d)} ${d.slice(0, 4)}${by ? t("", " तक") : ""}`).join("; "))}</td></tr>`), " ec") + `<p>${t(`Checked on ${dl(waiting[0].asked)}.`, `${dl(waiting[0].asked)} को जांचा गया।`)}</p>`, "waiting"),
       ],
       nav: `<section class="related">${X.chips(t("Related", "और देखें"), [[`${hi ? "/hi" : ""}/exam/`, t("All exams: notification, admit card, result", "सभी परीक्षाएं: अधिसूचना, प्रवेश पत्र, परिणाम")], [`${hi ? "/hi" : ""}/tools/exam-photo-signature-size/`, t("Photo and signature size", "फ़ोटो और सिग्नेचर साइज़")], [`${hi ? "/hi" : ""}/salary/`, t("Salary by post", "पद के हिसाब से वेतन")], ["/updates/admit-card/", t("Admit cards", "प्रवेश पत्र")]])}</section>
     ${clockJs(lang)}<script>(${listUi})(${X.inline(uiWords(lang))})</script>`,
@@ -287,7 +304,7 @@ function listUi(W) {
 
 /** The pictures shown when a page is shared (og.js). */
 function images() {
-  const D = load(), Y = D.year, card = (slug, title, facts) => ({ file: `og/exam-calendar/${slug}.png`, kicker: `Exam calendar ${Y}`, title, facts });
+  const D = LATER.apply(load(), LATER.load(), { today: new Date(Date.now() + 198e5).toISOString().slice(0, 10), updates: [], belongs: () => false }), Y = D.year, card = (slug, title, facts) => ({ file: `og/exam-calendar/${slug}.png`, kicker: `Exam calendar ${Y}`, title, facts });
   return [card("all", `Government Exam Calendar ${Y}`, ["UPSC, SSC, RRB, banks, states", "Month by month", "Same-day exams"]), ...Object.entries(D.bodies).filter(([, b]) => !b.hub).map(([k, b]) => card(k, b.h1 ? b.h1[0] : `${b.n[0]} Exam Calendar ${Y}`, [b.rows.length > 1 ? `${b.rows.length} dates` : "Exam dates", "Official calendar", "Same-day exams"]))];
 }
-module.exports = { build, images, load, gather, shape, when, leftSay, listUi, uiWords, alike, tidy };
+module.exports = { build, images, load, ofBody, gather, shape, when, leftSay, listUi, uiWords, alike, tidy };

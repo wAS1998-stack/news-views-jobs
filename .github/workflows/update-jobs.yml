@@ -132,6 +132,11 @@ jobs:
         continue-on-error: true
         run: node watch-forms.js
 
+      - name: Exam calendars (is the next one of SSC, IBPS, RRB, UPPSC, RPSC or MPSC out, and what does it say; new days in UPSC's and NTA's; no AI)
+        timeout-minutes: 6
+        continue-on-error: true
+        run: node watch-calendars.js
+
       - name: Daily freshness heartbeat (keeps the published date current)
         run: node heartbeat.js
 
