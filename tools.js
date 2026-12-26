@@ -25,7 +25,7 @@ function cells(start, cap) {
   }
   return out;
 }
-const RETIRE = require("./retire.js");
+const RETIRE = require("./retire.js"), FORMS = require("./formtools.js");
 const MATRIX = LEVELS.map(([lv, start, cap]) => ({ level: lv, cells: cells(start, cap) }));
 
 /* Posts commonly placed at each level — only well-established examples. */
@@ -69,137 +69,11 @@ const nvSalary = new Function(SALARY_JS + "; return nvSalary;")();
 const inr = (n) => "₹" + Math.round(n).toLocaleString("en-IN");
 
 /* ---- tool definitions ------------------------------------------- */
-function photoTool({ slug, h1, title, desc, presetKey, intro, extraFaq = [] }) {
-  return {
-    slug, h1, title, desc, cat: "Documents",
-    intro,
-    body: `
-<div class="tool" id="resizer" data-preset="${presetKey}">
-  <label class="drop" for="rz-file"><input id="rz-file" type="file" accept="image/*"><span><b>Choose a photo</b> or drop it here<br><small>JPG, PNG or phone photo — it never leaves your device</small></span></label>
-  <div class="tool-grid">
-    <label>Preset<select id="rz-preset">
-      <option value="photo">Photograph — 200×230 px, 20–50 KB</option>
-      <option value="sign">Signature — 140×60 px, 10–20 KB</option>
-      <option value="thumb">Left thumb impression — 240×240 px, 20–50 KB</option>
-      <option value="decl">Handwritten declaration — 800×400 px, 50–100 KB</option>
-      <option value="passport">Passport-size photo — 413×531 px (3.5×4.5 cm), 20–100 KB</option>
-      <option value="kb10">Any image under 10 KB</option>
-      <option value="kb20">Any image under 20 KB</option>
-      <option value="kb30">Any image under 30 KB</option>
-      <option value="kb40">Any image under 40 KB</option>
-      <option value="kb50">Any image under 50 KB</option>
-      <option value="kb100">Any image under 100 KB</option>
-      <option value="kb150">Any image under 150 KB</option>
-      <option value="kb200">Any image under 200 KB</option>
-      <option value="kb300">Any image under 300 KB</option>
-      <option value="kb500">Any image under 500 KB</option>
-      <option value="custom">Custom size…</option>
-    </select></label>
-    <label>Width (px)<input id="rz-w" type="number" min="20" max="4000"></label>
-    <label>Height (px)<input id="rz-h" type="number" min="20" max="4000"></label>
-    <label>Min KB<input id="rz-min" type="number" min="0" max="5000"></label>
-    <label>Max KB<input id="rz-max" type="number" min="5" max="5000"></label>
-    <label class="chk"><input id="rz-crop" type="checkbox" checked> Crop to fit exactly</label>
-  </div>
-  <div class="rz-out" id="rz-out" hidden>
-    <img id="rz-img" alt="Resized preview">
-    <p class="rz-meta" id="rz-meta"></p>
-    <a class="btn btn-primary" id="rz-dl" download="photo.jpg">Download JPG</a>
-  </div>
-  <p class="tool-note">Sizes above are the most common requirements in SSC, IBPS, RRB, UPSC and state commission forms. Always match the exact size stated in your notification.</p>
-</div>
-<script>
-(function(){
-  var P={photo:[200,230,20,50],sign:[140,60,10,20],thumb:[240,240,20,50],decl:[800,400,50,100],passport:[413,531,20,100],
-    kb10:[0,0,2,10],kb20:[0,0,4,20],kb30:[0,0,6,30],kb40:[0,0,8,40],kb50:[0,0,10,50],kb100:[0,0,20,100],kb150:[0,0,30,150],kb200:[0,0,40,200],kb300:[0,0,60,300],kb500:[0,0,100,500],custom:[300,300,10,100]};
-  var $=function(i){return document.getElementById(i)}, img=null;
-  function setPreset(k){var p=P[k];$("rz-preset").value=k;$("rz-w").value=p[0]||"";$("rz-h").value=p[1]||"";$("rz-min").value=p[2];$("rz-max").value=p[3];
-    $("rz-w").placeholder=p[0]?"":"keep";$("rz-h").placeholder=p[1]?"":"keep";}
-  setPreset(document.getElementById("resizer").dataset.preset||"photo");
-  function draw(w,h){var c=document.createElement("canvas");c.width=w;c.height=h;var x=c.getContext("2d");
-    x.fillStyle="#fff";x.fillRect(0,0,w,h);x.imageSmoothingQuality="high";
-    var sw=img.naturalWidth,sh=img.naturalHeight;
-    if($("rz-crop").checked){var r=Math.max(w/sw,h/sh),cw=w/r,ch=h/r;x.drawImage(img,(sw-cw)/2,(sh-ch)/2,cw,ch,0,0,w,h);}
-    else{var r2=Math.min(w/sw,h/sh),dw=sw*r2,dh=sh*r2;x.drawImage(img,0,0,sw,sh,(w-dw)/2,(h-dh)/2,dw,dh);}
-    return c;}
-  function toBlob(c,q){return new Promise(function(res){c.toBlob(res,"image/jpeg",q)});}
-  async function run(){
-    if(!img)return;
-    var W=parseInt($("rz-w").value,10),H=parseInt($("rz-h").value,10);
-    var mn=(parseFloat($("rz-min").value)||0)*1024,mx=(parseFloat($("rz-max").value)||200)*1024;
-    if(!W||!H){W=img.naturalWidth;H=img.naturalHeight;var lim=Math.max(400,Math.min(1600,Math.round(Math.sqrt(mx)*5)));if(Math.max(W,H)>lim){var s=lim/Math.max(W,H);W=Math.round(W*s);H=Math.round(H*s);}}
-    var c=draw(W,H),best=null,lo=0.05,hi=0.95,b;
-    for(var i=0;i<9;i++){var q=(lo+hi)/2;b=await toBlob(c,q);if(b.size>mx){hi=q;}else{best=b;lo=q;}}
-    var scale=1;
-    while(!best&&scale>0.15){scale*=0.85;c=draw(Math.round(W*scale),Math.round(H*scale));
-      lo=0.05;hi=0.85;for(var j=0;j<7;j++){var q2=(lo+hi)/2;b=await toBlob(c,q2);if(b.size>mx){hi=q2;}else{best=b;lo=q2;}}}
-    if(!best)best=b;
-    if(best.size<mn){var hb=await toBlob(c,0.98);if(hb.size<=mx)best=hb;}
-    var url=URL.createObjectURL(best);$("rz-img").src=url;$("rz-dl").href=url;
-    var kb=(best.size/1024).toFixed(1);
-    $("rz-meta").innerHTML="<b>"+c.width+"×"+c.height+" px</b> · <b>"+kb+" KB</b>"+(best.size<mn?" — below the minimum: the image has little detail; try a larger photo or turn off cropping.":best.size>mx?" — still above the limit; try smaller dimensions.":" ✓ within limits");
-    $("rz-out").hidden=false;}
-  function load(f){if(!f)return;var r=new FileReader();r.onload=function(){img=new Image();img.onload=run;img.src=r.result};r.readAsDataURL(f);}
-  $("rz-file").addEventListener("change",function(e){load(e.target.files[0])});
-  var d=document.querySelector(".drop");["dragover","dragenter"].forEach(function(t){d.addEventListener(t,function(e){e.preventDefault();d.classList.add("on")})});
-  ["dragleave","drop"].forEach(function(t){d.addEventListener(t,function(e){e.preventDefault();d.classList.remove("on")})});
-  d.addEventListener("drop",function(e){load(e.dataTransfer.files[0])});
-  $("rz-preset").addEventListener("change",function(e){setPreset(e.target.value);run()});
-  ["rz-w","rz-h","rz-min","rz-max","rz-crop"].forEach(function(i){$(i).addEventListener("change",run)});
-})();
-</script>`,
-    article: [
-      ["Why online forms reject photos", "Recruitment portals check three things automatically: the file type (almost always JPG/JPEG), the pixel dimensions and the file size in kilobytes. A phone photo is usually 3–5 MB and thousands of pixels wide, so it fails all three. This tool crops the image to the exact pixel size, then adjusts JPEG quality until the file lands inside the KB range — all inside your browser."],
-      ["Photo checklist for government exam forms", "Use a recent colour photo with a plain white or light background, face centred and covering about 70% of the frame, eyes open and looking at the camera, no cap or dark glasses. Scan or photograph your signature in black ink on white paper, cropping tightly around it. Many recent notifications (SSC, IBPS) also ask for a left-thumb impression and a handwritten declaration — presets for both are included."],
-      ["Privacy", "Your photo is processed with the browser's own canvas — nothing is uploaded to any server. You can even switch to airplane mode after the page loads and it will still work."],
-    ],
-    faq: [
-      { q: "What size photo is required for SSC and IBPS forms?", a: "Most notifications ask for a JPG photograph of about 200×230 pixels between 20 and 50 KB and a signature of about 140×60 pixels between 10 and 20 KB. Always confirm the exact limits in your notification, as some exams differ." },
-      { q: "Is my photo uploaded anywhere?", a: "No. The resizing happens entirely in your browser using the canvas API; the image never leaves your device." },
-      { q: "The result is below the minimum KB — what should I do?", a: "Very plain images compress extremely well. Start from a higher-resolution photo, or untick 'Crop to fit' so more detail is kept; the tool already uses near-maximum quality when a file is under the minimum." },
-      ...extraFaq,
-    ],
-  };
-}
-
 function buildDefs(rates) {
   const DA = Number(rates.daPercent || 60);
   const defs = [];
 
-  defs.push(photoTool({
-    slug: "photo-resizer", presetKey: "photo",
-    h1: "Photo & Signature Resizer for Govt Exam Forms",
-    title: "Photo Resizer for SSC, IBPS, RRB Forms – 20 KB to 50 KB",
-    desc: "Resize your photo, signature, thumb impression and declaration to the exact pixel size and KB limit for SSC, IBPS, RRB and UPSC forms. Free, instant, no upload.",
-    intro: "Get your photograph and signature accepted on the first try. Pick a preset, choose your image and download a JPG at the exact pixel size and file size the application portal expects.",
-  }));
-  defs.push(photoTool({
-    slug: "signature-resizer", presetKey: "sign",
-    h1: "Signature Resizer — 10 KB to 20 KB, 140×60 px",
-    title: "Signature Resize to 20 KB (140×60) for Online Forms",
-    desc: "Resize a scanned or photographed signature to 140×60 pixels and 10–20 KB for SSC, IBPS, RRB and other online application forms. Free and private.",
-    intro: "Sign in black ink on plain white paper, take a well-lit photo, and this tool crops it to 140×60 pixels and compresses it into the 10–20 KB range most recruitment forms require.",
-  }));
-  defs.push(photoTool({
-    slug: "passport-size-photo-maker", presetKey: "passport",
-    h1: "Passport Size Photo Maker — 3.5 × 4.5 cm",
-    title: "Passport Size Photo Maker Online – 3.5×4.5 cm JPG, Free",
-    desc: "Make a passport-size photo (3.5 × 4.5 cm, 413×531 pixels at 300 dpi) from any phone photo for online forms and printing. Free, instant, nothing is uploaded.",
-    intro: "Choose a clear front-facing photo with a plain light background. The tool crops it to the 3.5 × 4.5 cm passport-size ratio at 413×531 pixels and saves a JPG you can upload or print.",
-    extraFaq: [{ q: "What is passport size photo size in pixels?", a: "3.5 × 4.5 cm at 300 dpi is about 413 × 531 pixels, which is what this tool produces. Some forms ask for other pixel sizes — choose Custom and type the size your form states." }],
-  }));
-
-  // every size people search for ("resize image to 30 kb", "… 500 kb"): one page each, the same in-browser tool
-  for (const kb of [10, 20, 30, 40, 50, 100, 150, 200, 300, 500]) {
-    defs.push(photoTool({
-      slug: `resize-image-to-${kb}kb`, presetKey: `kb${kb}`,
-      h1: `Resize Image to ${kb} KB Online`,
-      title: `Resize Image to ${kb} KB – Free Photo Compressor (JPG)`,
-      desc: `Compress any photo or document image to under ${kb} KB in seconds, keeping it sharp. Ideal for exam forms, scholarship portals and job applications. No upload.`,
-      intro: `Upload limits like "maximum ${kb} KB" are common on government portals. Choose your image and this tool finds the highest quality that still fits under ${kb} KB, or set exact pixel dimensions too.`,
-      extraFaq: [{ q: `How do I reduce a photo to ${kb} KB without losing quality?`, a: `The tool lowers JPEG quality step by step and only shrinks the dimensions if quality alone cannot reach ${kb} KB, so you get the sharpest image that fits.` }],
-    }));
-  }
+  defs.push(...FORMS.tools("en"));   // photo, signature and document tools, one page per exam form (formtools.js)
 
   defs.push({
     slug: "age-calculator", cat: "Eligibility",
@@ -807,6 +681,8 @@ function levelPages(rates) {
    between it and the tool's Start / Calculate / Download buttons. Nothing without ad IDs (build.js adSlot). */
 /** Article text: a plain paragraph, or HTML that starts with its own block. */
 const para = (p) => (/^\s*<(p|div|table|ul|ol)\b/.test(p) ? p : `<p>${p}</p>`);
+/** A card's text: whole words only. */
+const clip = (s, n) => (s.length <= n ? s : s.slice(0, n).replace(/[\s,;:.।–-]*\S*$/, "") + "…");
 function withToolAd(sections, adSlot, label) {
   const ad = adSlot ? adSlot(label) : "";
   return ad && sections.length ? [sections[0], ad, ...sections.slice(1)].join("") : sections.join("");
@@ -819,7 +695,7 @@ function buildToolPages(ctx) {
 
   for (const d of defs) {
     const canonical = `${SITE.url}/tools/${d.slug}/`;
-    const related = defs.filter((x) => x.slug !== d.slug).sort((a, b) => (b.cat === d.cat) - (a.cat === d.cat)).slice(0, 4);
+    const related = d.related ? d.related.map((sl) => defs.find((x) => x.slug === sl)).filter(Boolean) : defs.filter((x) => x.slug !== d.slug && !FORMS.GRID.includes(x.cat)).sort((a, b) => (b.cat === d.cat) - (a.cat === d.cat)).slice(0, 4);
     const ld = [
       breadcrumbLd([{ name: "Home", url: SITE.url + "/" }, { name: "Tools", url: SITE.url + "/tools/" }, { name: d.h1, url: canonical }]),
       { "@context": "https://schema.org", "@type": "WebApplication", name: d.h1, url: canonical, description: d.desc,
@@ -837,8 +713,8 @@ function buildToolPages(ctx) {
     ${d.body}
     <div class="prose">${withToolAd(d.article.map(([h, p]) => `<h2 class="section-h">${esc(h)}</h2>${para(p)}`), adSlot, "tool-result")}</div>
     ${faqSection(d.faq)}
-    <section class="related"><h2 class="section-h">More free tools</h2>
-      <ul class="tool-list">${related.map((r) => `<li><a class="tool-card" href="/tools/${r.slug}/"><b>${esc(r.h1)}</b><span>${esc(r.desc.slice(0, 110))}…</span></a></li>`).join("")}</ul>
+    <section class="related"><h2 class="section-h">${esc(d.relatedTitle || "More free tools")}</h2>
+      <ul class="tool-list">${related.map((r) => `<li><a class="tool-card" href="/tools/${r.slug}/"><b>${esc(r.h1)}</b><span>${esc(clip(r.desc, 110))}</span></a></li>`).join("")}</ul>
       <p class="backlink"><a href="/tools/">All tools &rarr;</a></p>
     </section>
   </article>
@@ -861,7 +737,7 @@ function buildToolPages(ctx) {
     <h1>Tools for exam aspirants &amp; government employees</h1>
     <p class="lede">Everything you need around an application form or a pay slip: resize your photo to the exact KB limit, check your age, practise typing, and work out your salary, tax, pension or gratuity.</p>
   </section>
-  ${cats.map((c) => `<h2 class="section-h">${esc(c)}</h2><ul class="tool-list">${defs.filter((d) => d.cat === c).map((r) => `<li><a class="tool-card" href="/tools/${r.slug}/"><b>${esc(r.h1)}</b><span>${esc(r.desc.slice(0, 120))}…</span></a></li>`).join("")}</ul>`).join("")}
+  ${cats.map((c) => `<h2 class="section-h">${esc(c)}</h2>${FORMS.GRID.includes(c) ? `<ul class="link-grid">${defs.filter((d) => d.cat === c).map((r) => `<li><a href="/tools/${r.slug}/">${esc(r.short)}</a></li>`).join("")}</ul>` : `<ul class="tool-list">${defs.filter((d) => d.cat === c).map((r) => `<li><a class="tool-card" href="/tools/${r.slug}/"><b>${esc(r.h1)}</b><span>${esc(clip(r.desc, 120))}</span></a></li>`).join("")}</ul>`}`).join("")}
   <h2 class="section-h">Salary by pay level</h2>
   <p class="tagrow">${MATRIX.map((m) => `<a class="chip" href="/salary/pay-level-${m.level.toLowerCase()}/">Level ${m.level}</a>`).join("")}</p>
 </main>` + foot() });
@@ -940,22 +816,6 @@ const KD_LABELS = [
       ['" words · "', '" शब्द · "'], ['" characters converted"', '" अक्षर बदले गए"'],
     ];
 const HI_TOOLS = {
-  "photo-resizer": {
-    h1: "सरकारी फॉर्म के लिए फोटो और सिग्नेचर रिसाइज़र",
-    title: "फोटो साइज कम करें – SSC, IBPS, RRB फॉर्म (20–50 KB)",
-    desc: "SSC, IBPS, RRB, UPSC फॉर्म के लिए फोटो, सिग्नेचर, अंगूठा निशान और डिक्लेरेशन को सही पिक्सल और KB साइज़ में बदलें। मुफ़्त, तुरंत, बिना अपलोड।",
-    intro: "फॉर्म भरते समय फोटो रिजेक्ट होने की परेशानी खत्म करें। प्रीसेट चुनें, अपनी फोटो चुनें और ठीक उसी पिक्सल व KB साइज़ में JPG डाउनलोड करें जो पोर्टल माँगता है।",
-    article: [
-      ["ऑनलाइन फॉर्म फोटो क्यों रिजेक्ट करते हैं", "भर्ती पोर्टल तीन चीज़ें अपने-आप जाँचते हैं: फाइल टाइप (लगभग हमेशा JPG), पिक्सल में साइज़ और KB में फाइल साइज़। मोबाइल की फोटो आमतौर पर 3–5 MB की होती है, इसलिए तीनों में फेल हो जाती है। यह टूल फोटो को सही पिक्सल में क्रॉप करता है और फिर क्वालिटी इतनी एडजस्ट करता है कि फाइल तय KB सीमा में आ जाए — सब कुछ आपके ब्राउज़र में।"],
-      ["फोटो के लिए ज़रूरी बातें", "हाल की रंगीन फोटो लें, पीछे सफ़ेद या हल्का बैकग्राउंड हो, चेहरा बीच में और फ्रेम का लगभग 70% हिस्सा घेरे, आँखें खुली हों, टोपी या काला चश्मा न हो। सिग्नेचर सफ़ेद कागज़ पर काले पेन से करें और पास से क्रॉप करें। SSC और IBPS जैसे नए नोटिफिकेशन में बाएँ अंगूठे का निशान और हाथ से लिखा डिक्लेरेशन भी माँगा जाता है — दोनों के प्रीसेट दिए गए हैं।"],
-      ["आपकी प्राइवेसी", "आपकी फोटो किसी सर्वर पर अपलोड नहीं होती। सारा काम ब्राउज़र के अंदर होता है — पेज खुलने के बाद इंटरनेट बंद करके भी यह टूल चलता है।"],
-    ],
-    faq: [
-      { q: "SSC और IBPS फॉर्म के लिए फोटो का साइज़ क्या होना चाहिए?", a: "ज़्यादातर नोटिफिकेशन में लगभग 200×230 पिक्सल की JPG फोटो 20 से 50 KB के बीच और लगभग 140×60 पिक्सल का सिग्नेचर 10 से 20 KB के बीच माँगा जाता है। सही सीमा हमेशा अपने नोटिफिकेशन में देखें।" },
-      { q: "क्या मेरी फोटो कहीं अपलोड होती है?", a: "नहीं। रिसाइज़ पूरी तरह आपके ब्राउज़र में होता है, फोटो आपके फ़ोन या कंप्यूटर से बाहर नहीं जाती।" },
-      { q: "फाइल न्यूनतम KB से कम आ रही है, क्या करूँ?", a: "ज़्यादा रेज़ोल्यूशन वाली फोटो लें या 'Crop to fit' का निशान हटा दें, ताकि ज़्यादा डिटेल बनी रहे।" },
-    ],
-  },
   "age-calculator": {
     h1: "सरकारी परीक्षा के लिए आयु कैलकुलेटर",
     title: "आयु कैलकुलेटर – कट-ऑफ तिथि पर उम्र और पात्रता जाँचें",
@@ -1066,9 +926,6 @@ const HI_TOOLS = {
   },
 };
 const HI_LABELS = [
-  ["<b>Choose a photo</b> or drop it here", "<b>फोटो चुनें</b> या यहाँ खींचकर छोड़ें"], ["JPG, PNG or phone photo — it never leaves your device", "JPG, PNG या मोबाइल फोटो — आपके डिवाइस से बाहर नहीं जाती"],
-  [">Preset<", ">प्रीसेट<"], ["Width (px)", "चौड़ाई (px)"], ["Height (px)", "ऊँचाई (px)"], ["Min KB", "न्यूनतम KB"], ["Max KB", "अधिकतम KB"], ["Crop to fit exactly", "सही साइज़ में क्रॉप करें"],
-  ["Download JPG", "JPG डाउनलोड करें"], ["Photograph — ", "फोटो — "], ["Signature — ", "सिग्नेचर — "], ["Left thumb impression — ", "बाएँ अंगूठे का निशान — "], ["Handwritten declaration — ", "हस्तलिखित डिक्लेरेशन — "],
   ["Date of birth", "जन्मतिथि"], ["Age as on (cut-off date)", "इस तिथि पर आयु (कट-ऑफ)"], ["Minimum age", "न्यूनतम आयु"], ["Maximum age (General)", "अधिकतम आयु (सामान्य)"], [">Category<", ">श्रेणी<"],
   ["Annual gross salary / income (₹)", "सालाना कुल सैलरी / आय (₹)"], [">Age<", ">आयु<"], ["Salaried / pensioner (standard deduction)", "वेतनभोगी / पेंशनर (स्टैंडर्ड डिडक्शन)"],
   ["Old-regime deductions (ignored in new regime)", "पुरानी व्यवस्था के डिडक्शन (नई व्यवस्था में लागू नहीं)"],
@@ -1077,12 +934,12 @@ const HI_LABELS = [
   ["approx. in-hand / month", "लगभग इन-हैंड / माह"], ["<h3>New regime</h3>", "<h3>नई व्यवस्था</h3>"], ["<h3>Old regime</h3>", "<h3>पुरानी व्यवस्था</h3>"],
   ["Taxable income ", "टैक्सेबल आय "], [" per month", " प्रति माह"], ["Both regimes give the same tax.", "दोनों व्यवस्थाओं में टैक्स बराबर है।"],
   ['"The <b>"+better+" regime</b> saves you <b>"', '"<b>"+(better==="new"?"नई":"पुरानी")+" व्यवस्था</b> में सालाना बचत: <b>"'], ['"</b> a year."', '"</b>"'],
-  [" ✓ within limits", " ✓ सीमा के अंदर"], ["Gross salary", "कुल सैलरी"], ["In-hand (before tax)", "इन-हैंड (टैक्स से पहले)"], ["Annual gross: ", "सालाना कुल: "],
+  ["Gross salary", "कुल सैलरी"], ["In-hand (before tax)", "इन-हैंड (टैक्स से पहले)"], ["Annual gross: ", "सालाना कुल: "],
   ["Pay level<", "पे लेवल<"], ["Basic pay (cell)", "बेसिक पे (सेल)"], ["City class (HRA)", "शहर श्रेणी (HRA)"], ["NPS / UPS deduction (10%)", "NPS / UPS कटौती (10%)"],
 ];
 
-const HI_TOOL_SLUGS = [...Object.keys(HI_TOOLS), ...RETIRE.SLUGS];
-const CAT_HI = { "Documents": "फोटो और दस्तावेज़", "Eligibility": "पात्रता", "Salary & Tax": "वेतन और टैक्स", "Pension & retirement": "पेंशन और रिटायरमेंट", "Exams": "परीक्षा", "Typing & Hindi fonts": "टाइपिंग और हिंदी फ़ॉन्ट" };
+const HI_TOOL_SLUGS = [...FORMS.SLUGS, ...Object.keys(HI_TOOLS), ...RETIRE.SLUGS];
+const CAT_HI = { "Documents": "फोटो और दस्तावेज़", "Photo size by exam": "परीक्षा के अनुसार फोटो साइज़", "Resize to a KB limit": "फोटो को KB में छोटा करें", "Eligibility": "पात्रता", "Salary & Tax": "वेतन और टैक्स", "Pension & retirement": "पेंशन और रिटायरमेंट", "Exams": "परीक्षा", "Typing & Hindi fonts": "टाइपिंग और हिंदी फ़ॉन्ट" };
 /** Every tool that has a Hindi page, in one shape: the translated ones above and the retirement calculators (retire.js). */
 function hindiDefs(rates) {
   const defs = buildDefs(rates), esc = (x) => String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -1091,14 +948,14 @@ function hindiDefs(rates) {
     let body = d.body; for (const [en, hi] of [...(H.labels || []), ...HI_LABELS]) body = body.split(en).join(hi);
     return { ...H, slug, cat: d.cat, body, article: H.article.map(([h, p]) => [h, esc(p)]) };
   }).filter(Boolean);
-  return [...L, ...RETIRE.tools("hi", rates, MATRIX)];
+  return [...FORMS.tools("hi"), ...L, ...RETIRE.tools("hi", rates, MATRIX)];
 }
 function buildHindiTools(ctx) {
   const { head, foot, esc, SITE, breadcrumbLd, faqLd, rates, adSlot } = ctx, L = hindiDefs(rates), hub = `${SITE.url}/hi/tools/`;
-  const card = (o) => `<li><a class="tool-card" href="/hi/tools/${o.slug}/"><b>${esc(o.h1)}</b><span>${esc(o.desc.slice(0, 100))}…</span></a></li>`;
+  const card = (o) => `<li><a class="tool-card" href="/hi/tools/${o.slug}/"><b>${esc(o.h1)}</b><span>${esc(clip(o.desc, 100))}</span></a></li>`;
   const alt = (path) => ({ alternates: [{ hreflang: "en", href: `${SITE.url}/${path}` }, { hreflang: "hi", href: `${SITE.url}/hi/${path}` }, { hreflang: "x-default", href: `${SITE.url}/${path}` }], langSwitch: `/${path}` });
   const pages = L.map((H) => {
-    const canonical = `${hub}${H.slug}/`, others = L.filter((o) => o.slug !== H.slug).sort((a, b) => (b.cat === H.cat) - (a.cat === H.cat)).slice(0, 6);
+    const canonical = `${hub}${H.slug}/`, others = H.related ? H.related.map((sl) => L.find((o) => o.slug === sl)).filter(Boolean) : L.filter((o) => o.slug !== H.slug && !FORMS.GRID.includes(o.cat)).sort((a, b) => (b.cat === H.cat) - (a.cat === H.cat)).slice(0, 6);
     return { path: `hi/tools/${H.slug}/index.html`, url: canonical, date: H.date, html: head({ lang: "hi", title: `${H.title} | ${SITE.name}`.length <= 72 ? `${H.title} | ${SITE.name}` : H.title, desc: H.desc, canonical,
       ld: [breadcrumbLd([{ name: "होम", url: SITE.url + "/hi/" }, { name: "टूल्स", url: hub }, { name: H.h1, url: canonical }]),
         { "@context": "https://schema.org", "@type": "WebApplication", name: H.h1, url: canonical, inLanguage: "hi", applicationCategory: "UtilitiesApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "INR" } },
@@ -1111,7 +968,7 @@ function buildHindiTools(ctx) {
     ${H.body}
     <div class="prose">${withToolAd(H.article.map(([h, p]) => `<h2 class="section-h">${esc(h)}</h2>${para(p)}`), adSlot, "hi-tool-result")}</div>
     <h2 class="section-h">अक्सर पूछे जाने वाले सवाल</h2><div class="faq">${H.faq.map((x) => `<details class="faq-item"><summary>${esc(x.q)}</summary><div class="faq-a">${esc(x.a)}</div></details>`).join("")}</div>
-    <section class="related"><h2 class="section-h">और मुफ़्त टूल्स</h2><ul class="tool-list">${others.map(card).join("")}</ul><p class="backlink"><a href="/hi/tools/">सभी टूल्स &rarr;</a></p></section>
+    <section class="related"><h2 class="section-h">${esc(H.relatedTitle || "और मुफ़्त टूल्स")}</h2><ul class="tool-list">${others.map(card).join("")}</ul><p class="backlink"><a href="/hi/tools/">सभी टूल्स &rarr;</a></p></section>
   </article>
 </main>` + foot() };
   });
@@ -1126,7 +983,7 @@ function buildHindiTools(ctx) {
     <h1>सरकारी फॉर्म, परीक्षा और पेंशन के लिए मुफ़्त टूल्स</h1>
     <p class="lede">फोटो को सही KB में बदलें, टाइपिंग का अभ्यास करें, आयु और पात्रता जाँचें, और अपनी सैलरी, पेंशन या ग्रेच्युटी का हिसाब लगाएँ।</p>
   </section>
-  ${cats.map((k) => `<h2 class="section-h">${CAT_HI[k] || k}</h2><ul class="tool-list">${L.filter((o) => o.cat === k).map(card).join("")}</ul>`).join("")}
+  ${cats.map((k) => `<h2 class="section-h">${CAT_HI[k] || k}</h2>${FORMS.GRID.includes(k) ? `<ul class="link-grid">${L.filter((o) => o.cat === k).map((o) => `<li><a href="/hi/tools/${o.slug}/">${esc(o.short)}</a></li>`).join("")}</ul>` : `<ul class="tool-list">${L.filter((o) => o.cat === k).map(card).join("")}</ul>`}`).join("")}
 </main>` + foot() });
   return pages;
 }

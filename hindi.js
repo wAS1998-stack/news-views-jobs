@@ -233,13 +233,16 @@ function buildHindi(ctx) {
   ${ctx.DA ? ctx.DA.home("hi") : ""}
   ${ctx.HOL ? ctx.HOL.home("hi") : ""}
   <section class="home-tools"><h2 class="section-h">🧰 मुफ़्त टूल्स</h2><ul class="tool-list">
-    <li><a class="tool-card" href="/hi/tools/photo-resizer/"><b>फोटो और सिग्नेचर रिसाइज़र</b><span>SSC, IBPS, RRB फॉर्म के लिए सही साइज़ (20–50 KB) में फोटो बनाएं — बिना अपलोड।</span></a></li>
+    <li><a class="tool-card" href="/hi/tools/photo-resizer/"><b>फोटो और सिग्नेचर रिसाइज़र</b><span>अपना फॉर्म चुनें और फोटो, हस्ताक्षर सही पिक्सल और KB में बनाएँ, बिना अपलोड।</span></a></li>
+    <li><a class="tool-card" href="/hi/tools/exam-photo-signature-size/"><b>किस फॉर्म में फोटो कितने KB की?</b><span>NEET, JEE, CUET, UPSC, SSC, रेलवे, IBPS और राज्य परीक्षाओं की आधिकारिक सीमाएँ।</span></a></li>
     <li><a class="tool-card" href="/hi/tools/age-calculator/"><b>आयु कैलकुलेटर</b><span>कट-ऑफ तिथि पर अपनी सटीक आयु और OBC/SC/ST छूट के साथ पात्रता जाँचें।</span></a></li>
     <li><a class="tool-card" href="/hi/tools/7th-pay-commission-salary-calculator/"><b>सैलरी कैलकुलेटर (7वां वेतन आयोग)</b><span>बेसिक, DA, HRA, TA और इन-हैंड सैलरी हर लेवल के लिए।</span></a></li>
     <li><a class="tool-card" href="/hi/tools/kruti-dev-to-unicode/"><b>कृतिदेव से यूनिकोड कन्वर्टर</b><span>Kruti Dev 010 टेक्स्ट को मंगल (यूनिकोड) में और यूनिकोड को कृतिदेव में बदलें — बिना अपलोड।</span></a></li>
     <li><a class="tool-card" href="/hi/tools/hindi-typing-test/"><b>हिंदी टाइपिंग टेस्ट</b><span>कृतिदेव / रेमिंगटन लेआउट पर स्किल टेस्ट का अभ्यास: नेट-ग्रॉस स्पीड और एक्यूरेसी।</span></a></li>
     <li><a class="tool-card" href="/quiz/"><b>डेली करंट अफेयर्स क्विज़</b><span>रोज़ 10 सवाल, उत्तर और व्याख्या के साथ।</span></a></li>
   </ul>
+  <h2 class="section-h">परीक्षा के अनुसार फोटो और हस्ताक्षर का साइज़</h2>
+  <ul class="link-grid">${require("./formtools.js").EXAMS.filter((e) => ["neet", "jee-main", "cuet-ug", "cuet-pg", "upsc", "ssc", "rrb", "ibps", "sbi", "ctet", "ugc-net", "gds", "uppsc", "upsssc", "bpsc", "rajasthan", "mp-esb", "pan", "driving-licence", "passport"].includes(e.id)).map((e) => `<li><a href="/hi/tools/${e.slug}/">${esc(e.short[1])} फोटो साइज़</a></li>`).join("")}</ul>
   <h2 class="section-h">पेंशन और रिटायरमेंट के कैलकुलेटर</h2>
   <ul class="link-grid">${require("./retire.js").tools("hi", SITE.payRates || {}, require("./tools.js").MATRIX).map((d) => `<li><a href="/hi/tools/${d.slug}/">${esc(d.short)}</a></li>`).join("")}</ul>
   <p class="cta-row"><a class="btn btn-ghost" href="/hi/tools/">सभी टूल्स &rarr;</a></p></section>

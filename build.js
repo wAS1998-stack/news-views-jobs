@@ -633,6 +633,7 @@ function foot() {
     <a href="/exam/">All exams</a>
     <a href="/jobs/">All jobs</a>
     <a href="/tools/photo-resizer/">Photo resizer</a>
+    <a href="/tools/exam-photo-signature-size/">Photo size by exam</a>
     <a href="/tools/income-tax-calculator/">Income tax calculator</a>
     <a href="/salary/">7th pay matrix</a>
     <a href="/tools/pension-calculator/">Pension calculator</a>
@@ -1531,7 +1532,8 @@ function stateSection(stateCounts) {
 }
 /* The evergreen pages, straight from the home page: Google had never opened the /tools/ hub two months after launch. */
 const HOME_TOOLS = [
-  ["Free tools for your form and exam", ["photo-resizer", "signature-resizer", "passport-size-photo-maker", "resize-image-to-50kb", "hindi-typing-test", "english-typing-test", "kruti-dev-to-unicode", "unicode-to-kruti-dev", "age-calculator", "job-eligibility-finder", "percentage-calculator", "cgpa-to-percentage-calculator"], [["/quiz/", "Daily quiz"]]],
+  ["Photo and signature size for your form", ["neet-photo-signature-size", "jee-main-photo-signature-size", "cuet-photo-signature-size", "cuet-pg-photo-signature-size", "upsc-photo-signature-size", "ssc-photo-signature-size", "rrb-photo-signature-size", "ibps-photo-signature-size", "sbi-photo-signature-size", "gate-photo-signature-size", "ctet-photo-signature-size", "ugc-net-photo-signature-size", "gds-photo-signature-size", "pan-card-photo-signature-size", "passport-photo-size"], [["/tools/exam-photo-signature-size/", "All forms side by side"]]],
+  ["Free tools for your form and exam", ["photo-resizer", "signature-resizer", "passport-size-photo-maker", "resize-image-to-50kb", "resize-image-to-20kb", "jpg-to-pdf", "photo-signature-joiner", "add-name-date-on-photo", "increase-image-size-in-kb", "signature-background-cleaner", "hindi-typing-test", "english-typing-test", "kruti-dev-to-unicode", "unicode-to-kruti-dev", "age-calculator", "job-eligibility-finder", "percentage-calculator", "cgpa-to-percentage-calculator"], [["/quiz/", "Daily quiz"]]],
   ["Salary, tax and pension calculators", ["7th-pay-commission-salary-calculator", "8th-pay-commission-salary-calculator", "da-arrears-calculator", "income-tax-calculator", "pension-calculator", "commutation-of-pension-calculator", "gratuity-calculator", "leave-encashment-calculator", "ups-vs-nps-calculator", "8th-pay-commission-pension-calculator"], [["/salary/", "Salary by pay level"]]],
 ];
 function homeTools() {
@@ -2108,7 +2110,7 @@ function buildJob(job, all) {
   ${pay ? `<div class="prose"><h2 class="section-h">Salary in hand</h2>${pay}</div>` : ""}
 
   ${steps ? `<h2 class="section-h">How to apply</h2><ol class="steps">${steps}</ol>` : ""}
-  ${steps && LIB.applyMode(job) === "online" && statusOf(job).live ? `<p class="more-links"><b>For the form:</b> <a href="/tools/photo-resizer/">resize your photo</a> &middot; <a href="/tools/signature-resizer/">signature</a> &middot; <a href="/tools/passport-size-photo-maker/">passport-size photo</a>, to the size the form asks for.</p>` : ""}
+  ${steps && LIB.applyMode(job) === "online" && statusOf(job).live ? `<p class="more-links"><b>For the form:</b> ${((fm) => fm ? `<a href="/tools/${fm.slug}/">${esc(fm.short[0])} photo and signature size</a> &middot; ` : "")(require("./formspecs.js").forOrg(orgKey(job) || job.organization, job.title))}<a href="/tools/photo-resizer/">photo resizer</a> &middot; <a href="/tools/signature-resizer/">signature</a> &middot; <a href="/tools/jpg-to-pdf/">certificates as PDF</a></p>` : ""}
 
   ${statusOf(job).live
     ? (ctaHtml(job, "en", { hint: false }) ? `<div class="apply-bar">${ctaHtml(job, "en", { hint: false })}</div>` : "")
@@ -2523,7 +2525,8 @@ function buildIndexQueue({ jobs, updates }) {
     .slice(0, 12).map((u) => `${SITE.url}/updates/${u.id}/`);
   // New evergreen pages go first for their first ten days, so the daily requests reach them once (the task skips
   // anything it requested in the last 14 days).
-  const NEW_PAGES = [["tools/pension-calculator/", "2026-12-28"], ["tools/ups-vs-nps-calculator/", "2026-12-28"], ["tools/8th-pay-commission-pension-calculator/", "2026-12-28"], ["tools/commutation-of-pension-calculator/", "2026-12-28"], ["tools/gratuity-calculator/", "2026-12-28"], ["tools/leave-encashment-calculator/", "2026-12-28"], ["hi/tools/pension-calculator/", "2026-12-28"], ["hi/tools/", "2026-12-28"],
+  const NEW_PAGES = [["tools/exam-photo-signature-size/", "2026-12-30"], ["tools/cuet-pg-photo-signature-size/", "2026-12-30"], ["tools/neet-photo-signature-size/", "2026-12-30"], ["tools/cuet-photo-signature-size/", "2026-12-30"], ["tools/jee-main-photo-signature-size/", "2026-12-30"], ["tools/ssc-photo-signature-size/", "2026-12-30"], ["tools/upsc-photo-signature-size/", "2026-12-30"], ["hi/tools/exam-photo-signature-size/", "2026-12-30"],
+    ["tools/pension-calculator/", "2026-12-28"], ["tools/ups-vs-nps-calculator/", "2026-12-28"], ["tools/8th-pay-commission-pension-calculator/", "2026-12-28"], ["tools/commutation-of-pension-calculator/", "2026-12-28"], ["tools/gratuity-calculator/", "2026-12-28"], ["tools/leave-encashment-calculator/", "2026-12-28"], ["hi/tools/pension-calculator/", "2026-12-28"], ["hi/tools/", "2026-12-28"],
     ["da/", "2026-12-27"], ["hi/da/", "2026-12-27"], ["da/cpi-iw-index/", "2026-12-27"], ["da/bank/", "2026-12-27"], ["da/rates/", "2026-12-27"], ["da/ida/", "2026-12-27"], ["holidays/2027/bank/", "2026-12-26"], ["holidays/2027/", "2026-12-26"], ["holidays/2027/january/", "2026-12-26"], ["hi/holidays/2027/january/", "2026-12-26"], ["hi/holidays/2027/bihar/", "2026-12-26"], ["holidays/2027/uttar-pradesh/", "2026-12-26"], ["holidays/2027/long-weekends/", "2026-12-26"], ["hi/holidays/2027/bank/", "2026-12-26"],
     ["hi/tools/kruti-dev-to-unicode/", "2026-11-30"], ["hi/tools/hindi-typing-test/", "2026-11-30"], ["hi/tools/unicode-to-kruti-dev/", "2026-11-30"], ["tools/job-eligibility-finder/", "2026-11-09"], ["tools/da-arrears-calculator/", "2026-11-02"], ["", "2026-10-31"], ["about/", "2026-10-31"],   // homepage + About: brand-first title and Organization data
     ["vacancy-tracker/", "2026-10-30"], ["tools/kruti-dev-to-unicode/", "2026-10-30"], ["tools/unicode-to-kruti-dev/", "2026-10-30"], ["tools/hindi-typing-test/", "2026-10-30"], ["tools/english-typing-test/", "2026-10-30"],
@@ -3153,7 +3156,7 @@ function main() {
   fs.rmSync(DIST, { recursive: true, force: true });
   fs.mkdirSync(DIST, { recursive: true });
 
-  for (const f of ["styles.css", "site.js", "sw.js", "favicon.svg", "og.png", "icon-512.png", "icon-192.png", "icon-180.png", "site.webmanifest", "_headers", "761d3fa6bfbb9013f7da584d6b8b4eaa.txt", "googledb93c44ec31e6b4b.html"]) {
+  for (const f of ["styles.css", "site.js", "imgkit.js", "sw.js", "favicon.svg", "og.png", "icon-512.png", "icon-192.png", "icon-180.png", "site.webmanifest", "_headers", "761d3fa6bfbb9013f7da584d6b8b4eaa.txt", "googledb93c44ec31e6b4b.html"]) {
     const src = path.join(ROOT, "src", f);
     if (fs.existsSync(src)) fs.copyFileSync(src, path.join(DIST, f));
   }

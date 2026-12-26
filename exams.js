@@ -189,7 +189,7 @@ function buildExamPages(ctx) {
     const title = `${e.name} ${year}: ${kw.join(", ")}${kw.length < 3 ? (e.level.length ? ", Eligibility & Salary" : ", Eligibility & Selection") : ""}`;
     const tools = [
       `<a class="chip" href="/tools/age-calculator/">Age calculator</a>`,
-      `<a class="chip" href="/tools/photo-resizer/">Photo & signature resizer</a>`,
+      ((fm) => fm ? `<a class="chip" href="/tools/${fm.slug}/">${esc(fm.short[0])} photo &amp; signature size</a>` : `<a class="chip" href="/tools/photo-resizer/">Photo &amp; signature resizer</a>`)(require("./formspecs.js").forExam(e.slug)),
       `<a class="chip" href="/tools/exam-score-calculator/">Score calculator</a>`,
       ...e.level.map((l) => `<a class="chip" href="/salary/pay-level-${l.toLowerCase()}/">Level ${l} salary</a>`),
     ].join("");

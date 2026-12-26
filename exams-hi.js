@@ -177,7 +177,7 @@ function buildHindiExamPages(ctx, EXAMS, items) {
     if (title.length > 70) title = `${e.name} ${year}: ${kw.join(", ")}`;
     const tools = [
       `<a class="chip" href="/hi/tools/age-calculator/">आयु कैलकुलेटर</a>`,
-      `<a class="chip" href="/hi/tools/photo-resizer/">फोटो-सिग्नेचर रिसाइज़र</a>`,
+      ((fm) => fm ? `<a class="chip" href="/hi/tools/${fm.slug}/">${esc(fm.short[1])} फोटो-सिग्नेचर साइज़</a>` : `<a class="chip" href="/hi/tools/photo-resizer/">फोटो-सिग्नेचर रिसाइज़र</a>`)(require("./formspecs.js").forExam(e.slug)),
       e.level.length ? `<a class="chip" href="/hi/tools/7th-pay-commission-salary-calculator/">सैलरी कैलकुलेटर</a>` : "",
     ].join("");
     index.push({ e, h, n: list.length, open: open.length, latest: list[0] });
