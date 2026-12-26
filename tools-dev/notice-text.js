@@ -14,8 +14,8 @@ const L = require("../lib.js");
 const SITE = (L.CONFIG.url || "https://news-views.in").replace(/\/$/, "");
 const KEY = String(process.env.RELAY_KEY || "").trim();
 const GREP = new RegExp(process.env.GREP || String.raw`\b\d{1,4} ?(?:kb|k\.b\.|kilo ?bytes?)\b|\b\d{2,4} ?(?:[x×*]|by) ?\d{2,4} ?(?:pixels?|px)|\b\d(?:\.\d)? ?cm ?[x×*]|live photo`, "i");
-const NEAR = new RegExp(process.env.NEAR || "photo|signature|thumb|scan|image|jpe?g", "i");
-const AROUND = Number(process.env.AROUND || 320), MAX = Number(process.env.MAX || 14);
+const NEAR = new RegExp(process.env.NEAR || (process.env.GREP ? "." : "photo|signature|thumb|scan|image|jpe?g"), "i");   // own pattern: every match counts
+const AROUND = Number(process.env.AROUND || 320), MAX = Number(process.env.MAX || (process.env.GREP ? 40 : 14));
 
 async function get(url, headers, ms) {
   const r = await fetch(url, { headers, signal: AbortSignal.timeout(ms), redirect: "follow" });
