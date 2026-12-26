@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-26",
   "tz": "PT",
-  "used": 142,
+  "used": 146,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -28362,5 +28362,21 @@
  "https://news-views.in/jobs/srtmun-dean-assistant-professor-more-2026/": {
   "sentAt": "2026-12-26T15:53:03.628Z",
   "hash": "de35334c6d34"
+ },
+ "https://news-views.in/jobs/aiims-jodhpur-walkin-project-nurse-project-2026/": {
+  "sentAt": "2026-12-26T17:53:55.559Z",
+  "hash": "b41f3554eca9"
+ },
+ "https://news-views.in/jobs/bsnvpg-college-assistant-professor-2026/": {
+  "sentAt": "2026-12-26T17:53:55.774Z",
+  "hash": "675b36967b92"
+ },
+ "https://news-views.in/jobs/fdc-teacher-2026/": {
+  "sentAt": "2026-12-26T17:53:55.973Z",
+  "hash": "9cf4044a46b1"
+ },
+ "https://news-views.in/jobs/jkssb-sub-inspector-sub-inspector-2026/": {
+  "sentAt": "2026-12-26T17:53:56.190Z",
+  "hash": "0aa5d208b0a4"
  }
 }

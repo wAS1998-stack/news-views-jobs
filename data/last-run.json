@@ -230,7 +230,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-26T15:53:00.188Z",
+    "at": "2026-12-26T17:53:54.411Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -241,24 +241,25 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-26T15:53:03.972Z",
+    "at": "2026-12-26T17:53:56.317Z",
     "ok": true,
-    "submitted": 12,
+    "submitted": 4,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 142,
+    "usedToday": 146,
     "log": [
-      "Indexing API: 12 to send (12 updated, 0 deleted); 130/200 used in Google's day 2026-12-26 (Pacific).",
-      "Indexing API: sent 12."
+      "Indexing API: 4 to send (4 updated, 0 deleted); 142/200 used in Google's day 2026-12-26 (Pacific).",
+      "Indexing API: sent 4."
     ]
   },
   "push": {
-    "at": "2026-12-26T15:53:42.062Z",
+    "at": "2026-12-26T17:54:12.558Z",
     "ok": true,
-    "sent": 30,
+    "sent": 0,
+    "quiet": true,
     "log": [
-      "push-notify: 30 sent\n  job dfo-latehar-team-leader-rs-gis-2026 en ['s-jharkhand' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job dfo-latehar-team-leader-rs-gis-2026 hi ['s-jharkhand' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job ndvsu-teaching-associate-2027 e"
+      "push-notify: nothing new to send (quiet hours)."
     ]
   },
   "gsc": {
