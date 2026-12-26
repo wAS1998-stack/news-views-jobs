@@ -1,51 +1,117 @@
 {
- "at": "2026-12-25T17:53:17.368Z",
- "grep": "\\d ?kb\\b|\\d ?pixel",
+ "at": "2026-12-26T04:46:19.085Z",
+ "grep": "pay level|level ?-? ?[0-9]+ ?\\(|pay matrix|initial pay|basic pay|emoluments",
  "rows": [
   {
-   "url": "https://recruitment.rajasthan.gov.in/downloadservlet?docId=2665&rectId=2284",
-   "error": "direct: HTTP 503 | relay: HTTP 503"
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsl_2026.pdf",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
   },
   {
-   "url": "https://cbseitms.nic.in/2026/nvsxi_11/assets/pdf/FINAL_CLASS_XI_PROSPECTUS_2027.pdf",
-   "via": "relay",
-   "bytes": 11047802,
-   "chars": 45635,
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
+  },
+  {
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_capf_2026.pdf",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
+  },
+  {
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2026.pdf",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
+  },
+  {
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_je_2026.pdf",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
+  },
+  {
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
+  },
+  {
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_ctgd_2026.pdf",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
+  },
+  {
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_gd_2026.pdf",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
+  },
+  {
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cedp_2025.pdf",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
+  },
+  {
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_ctgd_2027.pdf",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
+  },
+  {
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cedp_2026.pdf",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
+  },
+  {
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_steno_2026.pdf",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
+  },
+  {
+   "url": "https://www.rrbapply.gov.in/assets/forms/CEN_06_2026_NTPC_G.pdf",
+   "error": "direct: HTTP 404 | relay: HTTP 404"
+  },
+  {
+   "url": "https://www.rrbapply.gov.in/assets/forms/CEN_07_2026_NTPC_UG.pdf",
+   "error": "direct: HTTP 404 | relay: HTTP 404"
+  },
+  {
+   "url": "https://cdnbbsr.s3waas.gov.in/s3kv02c42cf0250e08664c1ef7249361ef/uploads/2025/11/2025111824.pdf",
+   "via": "direct",
+   "bytes": 640620,
+   "chars": 126974,
    "hits": [
-    " have to go through the notification cum prospectus and ensure the fulfillment of eligibility criteria. Please note that selection test is against the anticipated vacant seats only, subject to availability of accommodation in the JNV concerned.  The following documents in soft form (JPG format of size between 10 to 100 kb) may be kept ready for registration:  Photograph  Signature of parent  Signature of candidate  Basic details of candidate like State (residence and study), District (residence and study), Aadhaar number, etc. are to be filled in the application portal.  In the online portal, while submitting application form,"
+    "the pay scale, selected candidates in NVS will be entitled to draw admissible allowances besides 10% special allowance for performing residential duties. However, 10% Special allowance is not admissible to the post of Assistant Commissioner (Academics) NVS. A1. FOR ASSISTANT COMMISSIONER (ACADEMICS) in NVS: PAY SCALE: Level -12 (Rs.78800-209200) in the Pay Matrix UPPER AGE LIMIT: Not exceeding 45 years ESSENTIAL QUALIFICATIONS: i) Master’s Degree from a recognized university with at least 50% marks ii) B.Ed. from NCTE Recognized Institute/University 8 iii) Working as Principal in the Pay Level 12 (Rs.78800 to Rs.209200) for at least",
+    " Central/State/Autonomous Organizations of Central Govt./State Govt. Desirable Experience for NVS: I. Working knowledge of English and Hindi / other Regional Language. II. Experience of working in a residential school. III. Research work done in the field of education. A2. FOR ASSISTANT COMMISSIONER in KVS: PAY SCALE: Level -12 (Rs.78800-209200) in the Pay Matrix UPPER AGE LIMIT: Not exceeding 50 years ESSENTIAL QUALIFICATIONS: i. Master’s Degree from a recognized university with at least 50% marks ii. B.Ed. from NCTE Recognized Institute/University with atleast 50% marks OR Three-year integrated B.Ed.-M.Ed. from NCTE Recognized Ins",
+    "ng 50 years ESSENTIAL QUALIFICATIONS: i. Master’s Degree from a recognized university with at least 50% marks ii. B.Ed. from NCTE Recognized Institute/University with atleast 50% marks OR Three-year integrated B.Ed.-M.Ed. from NCTE Recognized Institute/University with atleast 50% marks iii. Working as Principal in the Pay Level 12 (Rs.78800 to Rs.209200) for at least 03 years in Central/State/Autonomous Organizations of Central Govt./State Govt. iv. Knowledge of computer applications. v. Working knowledge of Hindi and English. B. FOR PRINCIPAL PAY SCALE: Level -12 (Rs.78800-209200) in the Pay Matrix UPPER AGE LIMIT: Minimum 35 years",
+    "ks from NCTE recognized Institution/University. OR Three year integrated B.Ed.-M.Ed. from NCTE recognized institution/University with at least 50% marks OR Four years Integrated Degree with at least 50% marks including B.Ed. component from NCTE recognized Institution/University (50% marks) iii) Working as Principal in Pay Level-12 (Rs.78800-209200) in the Pay Matrix in Central/State Govt./Autonomous organizations of Central/State Govt. OR For KVS: Working as Vice-Principal for 3 years in Pay Level-10 (Rs.56100-177500) in Central/State Govt. /Autonomous organizations of Central/State Govt. For NVS: Vice-Principal/Asstt. Education Off",
+    "ous organizations of Central/State Govt. OR For KVS: Working as Vice-Principal for 3 years in Pay Level-10 (Rs.56100-177500) in Central/State Govt. /Autonomous organizations of Central/State Govt. For NVS: Vice-Principal/Asstt. Education Officer in Central/State Govt./Autonomous organizations of Central/State Govt. in Level-10 (Rs.56100-177500) in the Pay Matrix, having 09 years of combined service as PGT and Vice-Principal, in which minimum 03 years as Vice- Principal. OR 12 years regular service as PGT/Lecturer in Pay Level-8 (Rs.47600-151100) in Central/ State Govt./Autonomous organizations of Central/State Govt. iv) Knowledge of",
+    "orking knowledge of Hindi and English Desirable Experience for NVS: i) At least three years’ experience as House Master of a fully residential school. ii) Experience of working in a fully residential/CBSE affiliated/Govt. recognized school. 9 C. FOR VICE PRINCIPAL IN KVS PAY SCALE : LEVEL – 10 (Rs.56100-177500) in the Pay Matrix AGE LIMIT: Minimum – 35 years and Maximum - 45 years ESSENTIAL QUALIFICATIONS: i) Master Degree from a recognized university with at least 50% marks in aggregate. ii) Bachelor Degree in Education (B.Ed.) with atleast 50% marks from NCTE Recognized Institute/University OR Three-year integrated B.Ed.-M.Ed. wit",
+    "with atleast 50% marks from any NCTE recognized Institute/University OR Four years Integrated degree with at least 50% marks from NCTE recognized Institution/ University including B.Ed. component (50% marks). iii) Working as Vice Principal in Central/ State Govt./Autonomous organizations of Central/ State Govt. in the Pay Level 10 (Rs.56100 to Rs.177500) OR Working as PGT or Lecturer in Central/ State Govt./ Autonomous organizations of Central/ State Govt. in the Pay Level 8 ( Rs.47600 to Rs.151100) for at least 06 years iv. Knowledge of Computer Applications. v. Working knowledge of Hindi and English. D. FOR POST GRADUATE TEACHERS ",
+    "0 (Rs.56100 to Rs.177500) OR Working as PGT or Lecturer in Central/ State Govt./ Autonomous organizations of Central/ State Govt. in the Pay Level 8 ( Rs.47600 to Rs.151100) for at least 06 years iv. Knowledge of Computer Applications. v. Working knowledge of Hindi and English. D. FOR POST GRADUATE TEACHERS PAY SCALE: Level-8 (Rs.47600-151100) in the Pay Matrix UPPER AGE LIMIT: Not exceeding 40 years ESSENTIAL QUALIFICATION: (a) Integrated Post Graduate Course from NCTE recognized institution/University, in the concerned subject with at least 50% marks in aggregate including B.Ed. component. OR Master Degree from a recognized instit",
+    "S (a) Experience as TGT in the recognized institution in concerned subject. (b) Experience of working in a school for KVS and in a residential school for NVS. (c) Knowledge of Computer application. E. FOR POST GRADUATE TEACHERS (Computer Science, Physical Education – Male/ Female and Modern Indian Language) PAY SCALE: Level-8 (Rs.47600-151100) in the Pay Matrix UPPER AGE LIMIT: Not exceeding 40 years (i) PGT (Computer ESSENTIAL QUALIFICATIONS Science) 1. M.Sc. (Computer Science/IT) / MCA from a recognized institution/University with at least 50% marks. OR M.E. or M. Tech. (Computer Science/IT) from recognized institution/University ",
+    "(a) Proficiency to teach in Hindi and English (b) Experience as TGT (Regional Language) in the recognized institutions in concerned subject. (c) Experience of working in a residential school. (d) Knowledge of Computer application. F. FOR TRAINED GRADUATE TEACHERS – Hindi, English, Sanskrit and 3 rd Language PAY SCALE: Level-7 (Rs.44900-142400) in the Pay Matrix UPPER AGE LIMIT: Not exceeding 35 years ESSENTIAL QUALIFICATION - A For KVS For NVS 1. Four years integrated degree course Four years integrated degree course from from NCTE recognized Institution/ NCTE recognized Institution/University with University with at least 50% marks",
+    "as a (3rd Language) subject/elective subject in at least three years/06 Semesters in graduation/Four years integrated degree course. 4 TGT Studied Sanskrit as an Elective/Main subject in atleast 03 years/ 06 (Sanskrit) semester of the course. G. FOR TRAINED GRADUATE TEACHERS – Maths, Science, Social Studies PAY SCALE: Level-7 (Rs.44900-142400) in the Pay Matrix UPPER AGE LIMIT: Not exceeding 35 years ESSENTIAL QUALIFICATION - (A) For KVS For NVS Four years integrated degree course Four years integrated degree course from from NCTE recognized university with at NCTE recognized university with at least 50% 13 least 50% marks in the co",
+    "ed under Choice Based Credit System (CBCS) with the above subject combination are also eligible to apply. Desirable Qualification: 1. Experience of working in a school. 2. Knowledge of Computer applications. G. FOR TRAINED GRADUATE TEACHERS (Computer Science, Music, Art, Physical Education, Work Experience) PAY SCALE: Level-7 (Rs.44900-142400) in the Pay Matrix UPPER AGE LIMIT: Not exceeding 35 years S. No. Post Qualification 1 TGT 1- Bachelor’s Degree in Computer Application (BCA) with at least 50% (Computer marks from a recognized institution/University. Science) OR Graduation in Computer Science/IT from a recognized institution/ ",
+    "marks (Library) in OR NVS Bachelor Degree in Library and Information Science from recognized Institution with at least 50% marks. ii. Knowledge of Computer Applications. iii. Working knowledge of Hindi and English Desirable: Experience of working in a residential school for NVS H. FOR Special Educator (TGT) PAY SCALE: Level-7 (Rs.44900-142400) in the Pay Matrix UPPER AGE LIMIT: Not exceeding 35 years Essential Qualification: 1.Graduation Degree from a recognized institution/University with minimum 50% Marks 2. Any of the following from recognized institution/University: B. Ed. (Special Education) with atleast 50% marks; OR B. Ed. (G",
+    "ach in Hindi and English. Note: B.A. B.Ed. in Visual Impairment being integrated course of graduation and B.Ed. Special Education, separate graduation is not required in the case of candidate possessing this degree. 17 Desirable: Knowledge of Computer Applications I. FOR PRIMARY TEACHERS – MUSIC (PRT-MUSIC) PAY SCALE: Level-6 (Rs.35400-112400) in the Pay Matrix UPPER AGE LIMIT: Not exceeding 30 years ESSENTIAL QUALIFICATION: i) Senior Secondary/Higher Secondary/Intermediate (CLASS XII) with 50% marks from recognized board. ii) Bachelor Degree in Music/Performing Arts from a recognized Institution/University, provided that music subj",
+    "ersity, provided that music subject is studied in all the years of degree as main subject. ii) Working knowledge of Hindi & English Note: Candidates having Diploma in Music are not eligible for the post. Desirable: Knowledge of Computer Applications. J. FOR PRIMARY TEACHER PAY SCALE: LEVEL – 6 (Rs.35400-112400) in the Pay Matrix UPPER AGE LIMIT: Not exceeding 30 YEARS ESSENTIAL QUALIFICATION: 1. Senior Secondary/Higher Secondary/Intermediate (10+2) with at least 50% marks and 2- year Diploma in Elementary Education (by whatever name known) from recognized Institute/Board. OR Senior Secondary/Higher Secondary/Intermediate (10+2) with",
+    "esirable: Knowledge of working on Computer. ** Training to be undergone- A Person with D.Ed. (Special Education) qualifications shall undergo, after appointment an NCTE recognition 6-month Special Programme in Elementary Education. K. FOR SPECIAL EDUCATOR (PRIMARY TEACHER) PAY SCALE: LEVEL – 6 (Rs.35400-112400) in the Pay Matrix UPPER AGE LIMIT: Not exceeding 30 YEARS ESSENTIAL QUALIFICATION: 1. XII Passed with minimum 50% marks in aggregate 2. Any of the following from recognized university/Institute: Two-year D.Ed. Special Education in any of the category of disability. OR One year Diploma in Special Education (DSE) in any of the ",
+    "onging to reserved categories such as SC/ST/OBC/PwBD in CTET. 4. Registration with Rehabilitation Council of India (RCI) and having valid CRR number. 5. Proficiency to teach in Hindi and English Desirable: Knowledge of Computer Applications L. FOR ADMINISTRATIVE OFFICER PAY SCALE: LEVEL – 10 (Rs.56100 – 177500) in the Pay Matrix UPPER AGE LIMIT: Not exceeding 45 YEARS ESSENTIAL QUALIFICATION: i. Graduate from recognized university/Institute ii.Three years’ regular service as Section Officer atleast in pay level 7 (Rs.44900 to 142400) in the Central Govt./Autonomous Bodies of Central Govt. iii.Knowledge of Computer application M. FOR",
+    "Not exceeding 45 YEARS ESSENTIAL QUALIFICATION: i. Graduate from recognized university/Institute ii.Three years’ regular service as Section Officer atleast in pay level 7 (Rs.44900 to 142400) in the Central Govt./Autonomous Bodies of Central Govt. iii.Knowledge of Computer application M. FOR FINANCE OFFICER PAY SCALE: LEVEL - 7 (Rs.44900-142400) in the Pay Matrix UPPER AGE LIMIT: Not exceeding 35 YEARS ESSENTIAL QUALIFICATION: (i) Bachelor’s Degree in Commerce with 50% marks in the aggregate from recognized university/Institutand at least 04 years post-qualification experience in Audit and Accounts works in Central/State Govt./ Auto",
+    "x UPPER AGE LIMIT: Not exceeding 35 YEARS ESSENTIAL QUALIFICATION: (i) Bachelor’s Degree in Commerce with 50% marks in the aggregate from recognized university/Institutand at least 04 years post-qualification experience in Audit and Accounts works in Central/State Govt./ Autonomous bodies of Central/State Govt. in the Pay Level -6 or its equivalent. OR Master’s Degree in Commerce with 50% marks from recognized university/Institute and at least 04 years post-qualification experience in the Audit and Accounts works in Central/State Govt./Autonomous bodies of Central/State Govt. in the Pay Level - 6 or its equivalent. OR Bachelor’s Deg",
+    " Level - 6 or its equivalent. OR Bachelor’s Degree with CA (Inter) or ICWA (Inter) or MBA (Finance) or PGDM (Finance) (02 years full time) from recognized university/Institute with 04 years’ post-qualification experience in Audit and Accounts works in Central/State Govt./Autonomous bodies of Central/State Govt. in the Pay Level - 6 or its equivalent. (ii) Knowledge of Computer Applications. (iii) Working knowledge of Hindi and English 19 N. FOR ASSISTANT ENGINEER PAY SCALE: LEVEL - 7 (Rs.44900-142400) in the Pay Matrix UPPER AGE LIMIT: Not exceeding 35 YEARS ESSENTIAL QUALIFICATION: i. Graduate in Civil/Electrical Engineering from r",
+    "n the Pay Matrix UPPER AGE LIMIT: Not exceeding 35 YEARS ESSENTIAL QUALIFICATION: i. Graduate in Civil/Electrical Engineering from recognized university/Institute. ii. 2 year experience in design and engineering in concerned branch from Govt. Deptt./ Organization /Institute. O. FOR ASSISTANT SECTION OFFICER PAY SCALE: LEVEL - 6 (Rs.35400-112400) in the Pay Matrix UPPER AGE LIMIT: Not exceeding 35 YEARS ESSENTIAL QUALIFICATION: i. Bachelor degree from recognized university/Institute ii. Working as UDC/SSA or equivalent on regular basis for minimum 3 years in Level 4 (Rs.25500- Rs.81100/) in Central Govt./Autonomous Bodies of Central ",
+    "ee from recognized university/Institute ii. Working as UDC/SSA or equivalent on regular basis for minimum 3 years in Level 4 (Rs.25500- Rs.81100/) in Central Govt./Autonomous Bodies of Central Govt. iii. Knowledge of Computer Applications. iv. Working knowledge of Hindi and English. P. FOR JUNIOR TRANSLATOR PAY SCALE: LEVEL - 6 (Rs.35400-112400) in the Pay Matrix UPPER AGE LIMIT: Not exceeding 30 YEARS ESSENTIAL QUALIFICATION: Master’s degree from recognized university/Institute in Hindi with English as a compulsory or elective subject or as the medium of examination at the degree level. OR Master’s degree from recognized university",
+    "oma or Certificate course in translation from Hindi to English & vice-versa OR Two years’ experience of translation work from Hindi to English and vice versa in Central or State Government office, including Government of India Undertaking. Q. FOR SENIOR SECRETRIAT ASSISTANT PAY SCALE: LEVEL – 4 (Rs.25500-81100) in the Pay Matrix UPPER AGE LIMIT: Not exceeding 30 YEARS ESSENTIAL QUALIFICATION: i. Bachelor’s degree from recognized university/Institute or equivalent. ii. Working as JSA/LDC or equivalent on regular basis for minimum 3 years in Level 2 (Rs.19900-63200/-) in Central Govt./Autonomous bodies of Central Govt. 20 iii. Knowled",
+    ". ii. Working as JSA/LDC or equivalent on regular basis for minimum 3 years in Level 2 (Rs.19900-63200/-) in Central Govt./Autonomous bodies of Central Govt. 20 iii. Knowledge of Computer Applications iv. Working knowledge of Hindi and English R. FOR STENOGRAPHER GRADE - I PAY SCALE: LEVEL – 6 Rs.35400-112400/- in the Pay Matrix UPPER AGE LIMIT: Not exceeding 30 YEARS ESSENTIAL QUALIFICATION: i. Graduate from recognized university/Institute ii. Shorthand Speed of 100 w.p.m. in English/ Hindi Shorthand and Typing Speed of 45 w.p.m. in English/ Hindi Typing. iii. Working as Stenographer Gr II on regular basis for 05 years in the Centr",
+    " QUALIFICATION: i. Graduate from recognized university/Institute ii. Shorthand Speed of 100 w.p.m. in English/ Hindi Shorthand and Typing Speed of 45 w.p.m. in English/ Hindi Typing. iii. Working as Stenographer Gr II on regular basis for 05 years in the Central/State Govt./Autonomous bodies of Central /State Govt. in Pay Level 4. iv. Knowledge of Computer Applications v. Working knowledge of Hindi and English S. FOR STENOGRAPHER GRADE - II PAY SCALE: LEVEL - 4 (Rs.25500-81100) in the Pay Matrix UPPER AGE LIMIT: Not exceeding 27 YEARS ESSENTIAL QUALIFICATION: i. Graduate from recognized university/Institute ii. Skill test Norms Dict",
+    "SSENTIAL QUALIFICATION: i. Graduate from recognized university/Institute ii. Skill test Norms Dictation: 10 minutes @ 80 w.p.m Transcription: 50 minutes (English) / 65 minutes (Hindi) (On computer) iii. Knowledge of working on Computer iv. Proficiency in Hindi and English T. FOR JUNIOR SECRETARIAT ASSISTANT PAY SCALE: LEVEL - 2 (Rs.19900-63200) in the Pay Matrix UPPER AGE LIMIT: Not exceeding 27 YEARS FOR KVS FOR NVS ESSENTIAL QUALIFICATION: ESSENTIAL QUALIFICATION: i) Class XII pass or equivalent Class XII pass from recognized board or university & qualification from possessing minimum typing speed of 30 w.p.m. in English or recogn",
+    ") and pass such test in this regard as the NVS may require. 21 Note: The qualification of typing will not apply in the case of persons with disability who are certified as being unable to type by the Competent Authority as prescribed in the Rights of Persons with Disabilities Act, 2016. U. FOR LAB ATTENDANT PAY SCALE: Level-1 (Rs.18000-56900) in the Pay Matrix UPPER AGE LIMIT: Not exceeding 30 YEARS ESSENTIAL QUALIFICATION: 10th Class pass with a certificate / Diploma in Laboratory Technique OR 12th Class with Science stream from a recognized Board / University V. FOR MULTI TASKING STAFF (HQ/RO Cadre) PAY SCALE: Level-1 (Rs.18000-56",
+    "18000-56900) in the Pay Matrix UPPER AGE LIMIT: Not exceeding 30 YEARS ESSENTIAL QUALIFICATION: 10th Class pass with a certificate / Diploma in Laboratory Technique OR 12th Class with Science stream from a recognized Board / University V. FOR MULTI TASKING STAFF (HQ/RO Cadre) PAY SCALE: Level-1 (Rs.18000-56900) in the Pay Matrix UPPER AGE LIMIT: Not exceeding 30 YEARS ESSENTIAL QUALIFICATION: Class X from a recognized board 3: AGE RELAXATION The candidate should have attained minimum 18 years of age. Maximum relaxation in upper age limit will be as under: S. Category of Persons Extent of age No. relaxation/concession (a) Scheduled C"
    ]
   },
   {
-   "url": "https://jkssb.nic.in/Pdf/Advt_05OF2026_06072026.pdf",
-   "via": "relay",
-   "bytes": 1140249,
-   "chars": 31220,
-   "hits": [
-    "CATIONS MUCH BEFORE THE CLOSING DATE AND NOT TO WAIT TILL THE LAST DATE TO AVOID THE POSSIBILITY OF DISCONNECTION/ INABILITY OR FAILURE TO LOGIN TO THE ONLINE APPLICATION PORTAL ON ACCOUNT OF HEAVY LOAD ON THE WEBSITE DURING THE CLOSING DAYS. f. CANDIDATES ARE ADVISED TO UPLOAD THEIR LIVE PHOTOGRAPH, SIGNATURE (Size- 10 KB to 20 KB) , CATEGORY CERTIFICATE (Max size- 100 KB in pdf format), QUALIFICATIONS/EXPERIENCE (IF ANY) CERTIFICATES (SELF ATTESTED) (Max size- 100 KB in pdf format) AS REQUIRED FOR THE RESPECTIVE POST(S). g. SUBMISSION OF APPLICATION FORMS IMPLIES THAT CANDIDATE IS WILLING AND IS IN AGREEMENT TO UNDERGO SCREENING F"
-   ]
-  },
-  {
-   "url": "https://ojas.gujarat.gov.in/OJAS3/jobupload.aspx",
-   "error": "direct: ETIMEDOUT | relay: HTTP 502"
-  },
-  {
-   "url": "https://rpsc.rajasthan.gov.in/Static/InformationForCandidates/OTR_Manual_English.pdf",
-   "error": "direct: ETIMEDOUT | relay: HTTP 502"
-  },
-  {
-   "url": "https://www.tnpsc.gov.in/Document/Department/English/1.%20Notification_ENGLISH_Dec26.pdf",
+   "url": "https://rrb.indianrailways.gov.in/-/image/1786627574998CEN_04_2026_JE_DMS_English.pdf/examsDocuments",
    "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
   },
   {
-   "url": "https://rssb.rajasthan.gov.in/storage/guideline_item/1634728462.pdf",
+   "url": "https://www.rrbcdg.gov.in/uploads/2026/01-ALP/012026ALP-CEN.pdf",
    "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
   },
   {
-   "url": "https://www.tnpsc.gov.in/Document/english/Group%20I%20Notification%202026_E.pdf",
+   "url": "https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf",
    "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
   },
   {
-   "url": "http://upsssc.gov.in/GuidLineUploadPhoto.htm",
+   "url": "https://www.rrbcdg.gov.in/",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
+  },
+  {
+   "url": "https://ssc.gov.in/",
    "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
   }
  ]
