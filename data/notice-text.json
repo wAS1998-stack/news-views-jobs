@@ -1,29 +1,183 @@
 {
- "at": "2026-12-26T06:16:22.768Z",
+ "at": "2026-12-26T07:35:17.280Z",
  "grep": "\\b\\d{1,4} ?(?:kb|k\\.b\\.|kilo ?bytes?)\\b|\\b\\d{2,4} ?(?:[x×*]|by) ?\\d{2,4} ?(?:pixels?|px)|\\b\\d(?:\\.\\d)? ?cm ?[x×*]|live photo",
  "rows": [
   {
-   "url": "https://rrbranchi.gov.in/upload/files/pdf/03_04_51pm8da0793f1e5d5a782468721df3738234.pdf",
-   "error": "direct: CERT_HAS_EXPIRED | relay: HTTP 526"
+   "url": "https://upmsp.edu.in/Downloads/TimeTable_2027_Vigyapti.pdf",
+   "error": "direct: HTTP 403 | relay: HTTP 403"
   },
   {
-   "url": "https://cgssb.cgstate.gov.in/uploads/pdfs/1794480745122-780735684.pdf",
+   "url": "https://static.pseb.ac.in/uploads/1795413681_examinationschedule2026-27.pdf",
+   "error": "direct: HTTP 403 | relay: HTTP 403"
+  },
+  {
+   "url": "https://site.sebaonline.org/photo/upload/2026/1795077625_9272.pdf",
+   "error": "direct: UNABLE_TO_VERIFY_LEAF_SIGNATURE | relay: HTTP 403"
+  },
+  {
+   "url": "https://cisce.org/wp-content/uploads/2026/11/ICSE-Year-2027-Examination-Timetable-and-Instructions-to-Candidates.pdf",
+   "error": "direct: HTTP 403 | relay: HTTP 403"
+  },
+  {
+   "url": "https://dge.tn.gov.in/docs/hsesslc/2027/2026-27_public_exam_time_table.pdf",
    "via": "relay",
-   "bytes": 580865,
-   "chars": 1074,
-   "text": "      cGSSB\n                      Phone No.- 0771-2972780, Website- https://vyapamcg.cgstate.gov.in, https:/legssb.cgstate.gov.in\npHjs/H.yH.dt./yleT y5-20/2026/7\n\n      BfG YIHT HTHN              AHT fdTT           a 6. RULE-505/6/2026-GAD-1-Part (2), TT VTYYR, fİE 09.09.2026\n 2.           TG INT H4A YTHT fIT                 TA #. RULE-505/6/2026-GAD-1-Part (2), T4T IYYR, fIF 02.09.2026\n\n                 1                                                   10-01-2027 (Sunday)\n                 2    HIE 01                                         14-03-2027 (Sunday)\n                 3    HE 04                                           04-04-2027 (Sunday)\n                 4    HHE 3      T 34 HE 03                          18-04-2027 (Sunday)\n                 5       n.i.                                                          06-05-2027 (Thursday)\n                 6    . tys.                                                           06-05-2027 (Thursday)\n                 7                                                                      13-05-2027(Thursday)\n                 8                                                                     13-05-2027 (Thursday)\n                                                                                       27-05-2027 (Thursday)\n                 10                                                                    27-05-2027 (Thursday)\n                 11                                                                    03-06-2027 (Thursday)\n                 12                                                                    10-06-2027 (Thursday)\n                 13                                                                  10-06-2027 (Thursday)\n                 14   f.q.d./ÌÌ.Ì.à.                                 20-06-2027 (Sunday)\n                 15   HE 2 T 3Y HT8 03                               11-07-2027 (Sunday)\n                 16   HE 05                                          25-07-2027 (Sunday)\n                 17   HE 6 T 34 HE 01                                29-08-2027 (Sunday)\n                 18   HE 3 T 3Y H8 02                                19-09-2027 (Sunday)\n                 19   BrTE fRTAE YIAI YAT (TET27)                    26-09-2027 (Sunday)\n                20                                                   03-10-2027 (Sunday)\n                21    HE 2 T 3Y HHE 01                               17-10-2027 (Sunday)\n                22    HE 07                                          21-11-2027 (Sunday)\n                23                                                   28-11-2027 (Sunday)\n                24    HE 6       T G4 HHE 02                        12-12-2027 (Sunday)\n                25                                                   19-12-2027 (Sunday)\n\n                                                                                                                12.11.26\n\f",
-   "pages": [
-    "n0-1.png"
+   "bytes": 930027,
+   "md5": "10ca48f0548ee87e93a5ca6f4acaa623",
+   "chars": 3959,
+   "text": " அர த்ேதர்       கள் இயக்ககம்\n\nெபா     த்ேதர்    கள் – 2026-27\n\n ேதர்   க் கால அட்டவைண\n\n        பத்தாம் வ         ப்\n\nேமல் நிைல இரண்டாமாண்                       (+2)\n\n            மற்      ம்\n\n  தலாமாண்்        (+1) (தனித்ேதர்வர்கள் மட் ம் )\n\n        நாள் : 14.10.2026\n\f                           2026-2027\n                  Public Examinations Schedule\n                                                HSE–1st Year\n                                   nd\nSl.                          HSE–2     Year      (Class 11)           SSLC\n    Description\nNo.                            (Class 12)       (Only for Arrear   (Class 10)\n                                                  Candidates)\n\n                               03.03.2027        05.03.2027        17.03.2027\n     Examination Time\n 1                                 TO                TO                TO\n     Table\n                               29.03.2027        01.04.2027        12.04.2027\n\n                               08.02.2027                          19.02.2027\n     Practical Examination\n 2                                 TO                 ---              TO\n     Schedule\n                               18.02.2027                          26.02.2027\n\n     Tentative Date for\n 3                                      07.05.2027                 20.05.2027\n     Result\n\f        DIRECTORATE OF GOVERNMENT EXAMINATIONS, CHENNAI – 600 006\n\n                            HIGHER SECONDARY SECOND YEAR (+2)\n                                PUBLIC EXAMINATION - MARCH -2027\n                                            TIME TABLE\n               Examinations Commence at 10.00 a.m. Ends at 01.15 p.m\n10.00 a.m. To 10.10 a.m                  Reading the question paper\n10.10 a.m to 10.15 a.m                   Verification of Particulars by the Candidate\n10.15 a.m to 1.15 p.m                    Duration of the Examination\nDATE                      DAY                                        SUBJECT\n                                                                       த ழ்\n03.03.2027                WEDNESDAY      Part -I                      மற் ம்\n                                                                இதர ெமா ப் பாடங் கள்\n\n08.03.2027                MONDAY         Part -II      ENGLISH\n\n                                                       CHEMISTRY\n12.03.2027                FRIDAY         Part -III     ACCOUNTANCY\n                                                       GEOGRAPHY\n                                                       COMMUNICATIVE ENGLISH\n                                                       ETHICS AND INDIAN CULTURE\n                                                       COMPUTER SCIENCE\n                                                       COMPUTER APPLICATIONS\n                                                       BIO-CHEMISTRY\n15.03.2027                MONDAY         Part -III     ADVANCED LANGUAGE(TAMIL)\n                                                       HOME SCIENCE\n                                                       POLITICAL SCIENCE\n                                                       STATISTICS\n                                                       NURSING (VOCATIONAL)\n                                                       BASIC ELECTRICAL ENGINEERING\n                                                       BIOLOGY\n                                                       BOTANY\n                                                       HISTORY\n                                                       BUSINESS MATHEMATICS AND STATISTICS\n                                                       BASIC ELECTRONICS ENGINEERING\n19.03.2027                FRIDAY         Part -III\n                                                       BASIC CIVIL ENGINEERING\n                                                       BASIC AUTOMOBILE ENGINEERING\n                                                       BASIC MECHANICAL ENGINEERING\n                                                       TEXTILE TECHNOLOGY\n                                                       OFFICE MANAGEMENT AND SECRETARYSHIP\n                                                       PHYSICS\n23.03.2027                TUESDAY        Part -III     ECONOMICS\n                                                       EMPLOYABILITY SKILLS\n                                                       MATHEMATICS\n                                                       ZOOLOGY\n                                                       COMMERCE\n                                                       MICRO BIOLOGY\n29.03.2027                MONDAY         Part -III     NUTRITION AND DIETETICS\n                                                       TEXTILE & DRESS DESIGNING\n                                                       FOOD SERVICE MANAGEMENT\n                                                       AGRICULTURAL SCIENCE\n                                                       NURSING (General)\n\nPlace: Chennai -6                                                              Sd/-\nDate: 14.10.2026                                                            DIRECTOR\n\f        DIRECTORATE OF GOVERNMENT EXAMINATIONS, CHENNAI – 600 006\n\n                                HIGHER SECONDARY FIRST YEAR (+1)\n    PUBLIC EXAMINATION (For 2018 to 2025 Arrear Candidates only) - MARCH - 2027\n                                            TIME TABLE\n               Examinations Commence at 10.00 a.m. Ends at 01.15 p.m\n10.00 a.m. To 10.10 a.m                  Reading the question paper\n10.10 a.m to 10.15 a.m                   Verification of Particulars by the Candidate\n10.15 a.m to 1.15 p.m                    Duration of the Examination\nDATE                      DAY                                        SUBJECT\n                                                                        த ழ்\n05.03.2027                FRIDAY         Part -I                       மற் ம்\n                                                                 இதர ெமா ப் பாடங் கள்\n16.03.2027                TUESDAY        Part -II      ENGLISH\n                                                       CHEMISTRY\n18.03.2027                THURSDAY       Part -III     ACCOUNTANCY\n                                                       GEOGRAPHY\n                                                       MATHEMATICS\n                                                       ZOOLOGY\n                                                       COMMERCE\n                                                       MICRO BIOLOGY\n22.03.2027                MONDAY         Part -III     NUTRITION AND DIETETICS\n                                                       TEXTILE & DRESS DESIGNING\n                                                       FOOD SERVICE MANAGEMENT\n                                                       AGRICULTURAL SCIENCE\n                                                       NURSING (General)\n                                                       PHYSICS\n24.03.2027                WEDNESDAY      Part -III     ECONOMICS\n                                                       EMPLOYABILITY SKILLS\n                                                       COMMUNICATIVE ENGLISH\n                                                       ETHICS AND INDIAN CULTURE\n                                                       COMPUTER SCIENCE\n                                                       COMPUTER APPLICATIONS\n                                                       BIO-CHEMISTRY\n30.03.2027                TUESDAY        Part -III     ADVANCED LANGUAGE(TAMIL)\n                                                       HOME SCIENCE\n                                                       POLITICAL SCIENCE\n                                                       STATISTICS\n                                                       NURSING (VOCATIONAL)\n                                                       BASIC ELECTRICAL ENGINEERING\n                                                       BIOLOGY\n                                                       BOTANY\n                                                       HISTORY\n                                                       BUSINESS MATHEMATICS AND STATISTICS\n                                                       BASIC ELECTRONICS ENGINEERING\n01.04.2027                THURSDAY       Part -III     BASIC CIVIL ENGINEERING\n                                                       BASIC AUTOMOBILE ENGINEERING\n                                                       BASIC MECHANICAL ENGINEERING\n                                                       TEXTILE TECHNOLOGY\n                                                       OFFICE MANAGEMENT AND SECRETARYSHIP\nPlace: Chennai -6                                                              Sd/-\nDate: 14.10.2026                                                            DIRECTOR\n\f       DIRECTORATE OF GOVERNMENT EXAMINATIONS, CHENNAI – 600 006\n                         SSLC EXAMINATION - MARCH / APRIL - 2027\n                              PUBLIC EXAMINATION TIME TABLE\n              Examinations Commence at 10.00 a.m. Ends at 01.15 p.m\n10.00 a.m. To 10.10 a.m                   Reading the question paper\n\n10.10 a.m to 10.15 a.m                    Verification of Particulars by the Candidate\n\n10.15 a.m to 1.15 p.m                     Duration of the Examination\n\n       DATE                        DAY                           SUBJECT\n\n                                                                    த ழ்\n17.03.2027                WEDNESDAY         Part -I                மற் ம்\n                                                             இதர ெமா ப் பாடங் கள்\n\n25.03.2027                THURSDAY          Part -II                    ENGLISH\n\n31.03.2027                WEDNESDAY         Part -III              MATHEMATICS\n\n05.04.2027                MONDAY            Part -III                   SCIENCE\n\n09.04.2027                FRIDAY            Part -III              SOCIAL SCIENCE\n\n12.04.2027                MONDAY           Part -IV            OPTIONAL LANGUAGE\n\nPlace: Chennai -6                                                           Sd/-\nDate: 14.10.2026                                                         DIRECTOR\n\f",
+   "hits": []
+  },
+  {
+   "url": "https://mpbse.mp.gov.in/uploads/files/Bse_4723_4724-Time-Table_20271.pdf",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
+  },
+  {
+   "url": "https://cgbse.nic.in/Documents/2026/TIME_TABLE_2027.PDF",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
+  },
+  {
+   "url": "https://secondary.biharboardonline.com/",
+   "error": "direct: ERR_TLS_CERT_ALTNAME_INVALID | relay: HTTP 403"
+  },
+  {
+   "url": "https://wbbse.wb.gov.in/ReadWriteData/Notification/134411866796147999.pdf",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
+  },
+  {
+   "url": "https://upmsp.edu.in/",
+   "error": "direct: HTTP 403 | relay: HTTP 403"
+  },
+  {
+   "url": "https://seniorsecondary.biharboardonline.com/",
+   "via": "direct",
+   "chars": 2583,
+   "text": "Domain Default page Welcome to Parallels! If you are seeing this message, the website for is not available at this time. If you are the owner of this website, one of the following things may be occurring: You have not put any content on your website. Your provider has suspended this page. Please login to to receive instructions on setting up your website New to Parallels ? Parallels is a worldwide leader in virtualization and automation software that optimizes computing for consumers, businesses, and Cloud services providers across all major hardware, operating systems, and virtualization platforms. For the Cloud, Parallels automation and virtualization software enables cloud services providers to rapidly and profitably deliver the widest range of cloud services that small businesses want and need. Our software includes key building blocks of cloud service delivery - self service control panels, billing, cloud service provisioning and virtualization. We enable the delivery of all types of services that small businesses need - shared web hosting and web applications, messaging and collaboration services, virtualized infrastructure services and thousands of other applications. Our Automation products allow businesses to optimize their systems to maximize profit. Our Virtualization products allow personal computers to run several operating systems on one computer (like OSX and Windows) and for individual servers to function like many servers at once for creating cloud computing environments. This website was created using our Parallels Panel product. We offer a full line of Billing, Sitebuilder and cloud computing tools. Please visit www.parallels.com to find out more information. Test pages Parallels Plesk Panel provides several test pages that you can use for checking the scripting features, testing database connections and mail sending. Click an icon to see test pages for different scripts: ASP.NET Python PHP Perl Consumer Products Parallels® Desktop for Mac The best solution for running Windows, Linux, or any of many other operating systems alongside OS X. Parallels® Desktop for Windows and Linux Simultaneously run multiple operating systems on your PC Business Products Parallels® Server Hypervisor Virtualization technology for using many OSs on one server Parallels® Container Our Container solution creates the highest density of virtualized servers Service Provider Products Parallels® Automation Hosting, SaaS, and cloud computing automation solution. Parallels® Panel The Best Control Panel Ever For Easy, Complete and Profitable Hosting",
+   "links": [],
+   "hits": []
+  },
+  {
+   "url": "https://tbse.tripura.gov.in/sites/default/files/2026-11/Madhyamik%20Exam-2027_20261118_0001.pdf",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
+  },
+  {
+   "url": "https://kseab.karnataka.gov.in/uploads/2027%20SSLC%20Exam%201%20Final%20time%20table_1793267188.pdf",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
+  },
+  {
+   "url": "https://www.gseb.org/",
+   "via": "direct",
+   "chars": 3112,
+   "text": "Gujarat Secondary and Higher Secondary Education Board, Gandhinagar Gujarat Secondary and Higher Secondary Education Board, Gandhinagar GSHSEB HSC GENERAL MARCH-2019 EXAM RESULT --> Home --> Feedback --> Contact Us --> Sitemap --> --> --> --> --> Board Website --> ૧. તા.૦૭.૦૫.૨૦૨૪ ને મંગળવારના રોજ મતદાન અવશ્ય કરીએ. ૨. સહકુટુંબ મતદાન એજ લોકશાહીનું સન્માન. ૩. અમે ગુજરાતની નારી કરીશું મતદાનમાં મોટી ભાગીદારી. --> Board Website School Registration Teacher Registration GUJCET Exam Registration 2027 SSC Exam Registration February - March 2027 HSC General Exam Registration February - March 2027 HSC Science Exam Registration February - March 2027 Talent Search Test 2027 Registration GSOS SSC School Level Marks Entry For Nov-Dec 2026 GSOS HSC GENERAL EXAM HALL TICKET AND ASSESSMENT ORDER NOV-DEC-2026 GSOS SSC EXAM HALL TICKET AND ASSESSMENT ORDER NOV-DEC-2026 New School Application 2026 New Class Registration 2026 ધોરણ ૯ થી ૧૨ ની વિષયવાર પ્રશ્નબેંક ડાઉનલોડ કરવા અહીં કલીક કરો વાર્ષિક નિરીક્ષણ અહેવાલ શૈક્ષણિક વર્ષ ૨૦૨૬-૨૭ School Result Record (SR) 2026 Result 2026 GSOS Registration SSC(Standard-10th) November-December-2026 GSOS Registration HSC General Stream(Standard-12th) November-December-2026 Fast-Track Your Future: Quick Registration for UG, PG & More Now OPEN! ધોરણ-૧૦ પૂરક પરીક્ષા-૨૦૨૬ ગુણચકાસણીની અરજીના જવાબો ધોરણ-૧૨ સામાન્ય પ્રવાહ પૂરક પરીક્ષા -૨૦૨૬ ગુણચકાસણીની અરજીના જવાબો ધોરણ-૧૨ વિજ્ઞાન પ્રવાહ પૂરક પરીક્ષા -૨૦૨૬ ગુણચકાસણીની અરજીના જવાબો ધોરણ-૧૦ પૂરક પરીક્ષા-૨૦૨૬ ગુણચકાસણી ધોરણ-૧૨ સામાન્ય પ્રવાહ પૂરક પરીક્ષા -૨૦૨૬ ગુણચકાસણી ધોરણ-૧૨ વિજ્ઞાન પ્રવાહ પૂરક પરીક્ષા -૨૦૨૬ ગુણચકાસણી HSC Science Purak Hall Ticket And Assessment Order 2026 ધોરણ-૧૨ (વિજ્ઞાન પ્રવાહ) ફેબ્રુઆરી - માર્ચ ૨૦૨૬ ગુણ ચકાસણી / અવલોકન / OMR COPY ની અરજીના જવાબો HSC General ફેબ્રુઆરી - માર્ચ ૨૦૨૬ ગુણચકાસણી અરજીના જવાબો SSC ફેબ્રુઆરી - માર્ચ ૨૦૨૬ ગુણચકાસણી અરજીના જવાબો SSC Purak Pariksha Registration 2026 HSC Science Purak Pariksha Registration 2026 HSC General Purak Pariksha Registration 2026 Talent Search Test Hall Ticket January-2026 HSC SCIENCE FEBRUARY 2026 SCHOOL PRACTICAL EXAM MARKS ENTRY --> HSC SCIENCE EXAM HALL TICKET FEBRUARY 2026 HSC GENERAL EXAM HALL TICKET FEBRUARY 2026 SSC EXAM HALL TICKET FEBRUARY 2026 Talent Search Test 2026 Registration GUJCET Exam Registration 2026 GUJCET 2026 Hall Ticket HSC GENERAL FEBRUARY 2026 PRACTICAL EXAM MARKS ENTRY HSC SCIENCE FEBRUARY 2026 PRACTICAL EXAM MARKS ENTRY (FOR CENTERS ONLY) HSC SCIENCE FEBRUARY 2026 PRACTICAL EXAM HALL TICKET ધોરણ-૧૨ (વિજ્ઞાન પ્રવાહ) ફેબ્રુઆરી-માર્ચ ૨૦૨૬ ગુણ ચકાસણી / અવલોકન / OMR COPY SSC ફેબ્રુઆરી - માર્ચ ૨૦૨૬ ગુણચકાસણી GUJCET-2026 Exam OMR Copy Application HSC General ફેબ્રુઆરી - માર્ચ ૨૦૨૬ ગુણચકાસણી SSC Purak Pariksha Registration 2025 HSC General Purak Pariksha Registration 2025 --> HSC SCIENCE FEBRUARY 2026 PRACTICAL EXAM HALL TICKET --> SSC HALL TICKET MARCH 2024 GUJCET-2024 Exam OMR Copy HSC Science Feb/March 2024 Practical Exam Marks Entry (For Centers Only) GUJCET Exam Registration 2024 Board's Voter List for Correction / View Talent Search Test 2024 --> Copyright ©2025 All rights reserved by GSHSEB Powered By : GIPL",
+   "links": [
+    "GUJCET Exam Registration 2027 | https://gujcet.gseb.org/",
+    "SSC Exam Registration February - March 2027 | https://sscexamreg.gseb.org/",
+    "HSC General Exam Registration February - March 2027 | https://hscexamreg.gseb.org/",
+    "HSC Science Exam Registration February - March 2027 | https://hscsciexamreg.gseb.org/",
+    "Talent Search Test 2027 Registration | https://prakharata.gseb.org/",
+    "GSOS SSC School Level Marks Entry For Nov-Dec 2026 | https://sscmarks.gseb.org/",
+    "GSOS HSC GENERAL EXAM HALL TICKET AND ASSESSMENT ORDER NOV-DEC-2026 | https://gen.gsebht.in/",
+    "GSOS SSC EXAM HALL TICKET AND ASSESSMENT ORDER NOV-DEC-2026 | https://ssc.gsebht.in/",
+    "New School Application 2026 | https://nsa.gseb.org/",
+    "New Class Registration 2026 | https://nca.gseb.org/",
+    "School Result Record (SR) 2026 | https://sr.gseb.org/",
+    "Result 2026 | https://result.gseb.org/",
+    "GSOS Registration SSC(Standard-10th) November-December-2026 | https://gsosssc.gseb.org/",
+    "GSOS Registration HSC General Stream(Standard-12th) November-December-2026 | https://gsoshsc.gseb.org/",
+    "HSC Science Purak Hall Ticket And Assessment Order 2026 | https://sci.gsebht.in/",
+    "SSC Purak Pariksha Registration 2026 | https://sscpurakreg.gseb.org/",
+    "HSC Science Purak Pariksha Registration 2026 | https://hscscipurakreg.gseb.org/",
+    "HSC General Purak Pariksha Registration 2026 | https://hscgenpurakreg.gseb.org/",
+    "Talent Search Test Hall Ticket January-2026 | https://tst.gsebht.in/",
+    "HSC SCIENCE FEBRUARY 2026 SCHOOL PRACTICAL EXAM MARKS ENTRY | https://scischool.gsebpractical.in/",
+    "HSC SCIENCE EXAM HALL TICKET FEBRUARY 2026 | https://sci.gsebht.in/",
+    "HSC GENERAL EXAM HALL TICKET FEBRUARY 2026 | https://gen.gsebht.in/",
+    "SSC EXAM HALL TICKET FEBRUARY 2026 | https://ssc.gsebht.in/",
+    "Talent Search Test 2026 Registration | https://prakharata.gseb.org/",
+    "GUJCET Exam Registration 2026 | https://gujcet.gseb.org/",
+    "GUJCET 2026 Hall Ticket | https://gujcet.gsebht.in/",
+    "HSC GENERAL FEBRUARY 2026 PRACTICAL EXAM MARKS ENTRY | https://gen.gsebpractical.in/",
+    "HSC SCIENCE FEBRUARY 2026 PRACTICAL EXAM MARKS ENTRY (FOR CENTERS ONLY) | https://scicenter.gsebpractical.in/",
+    "HSC SCIENCE FEBRUARY 2026 PRACTICAL EXAM HALL TICKET | https://sciprac.gsebht.in/",
+    "GUJCET-2026 Exam OMR Copy Application | https://gujcet.gseb.org/"
    ],
    "hits": []
   },
   {
-   "url": "https://rrb.indianrailways.gov.in/",
+   "url": "https://mahahsscboard.in/",
+   "via": "direct",
+   "chars": 0,
+   "text": "",
+   "links": [],
+   "hits": []
+  },
+  {
+   "url": "https://biharboardonline.bihar.gov.in/",
    "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 502"
   },
   {
-   "url": "https://rrb.indianrailways.gov.in/-/image/1797926741988Schedule_of_CBT-II_CEN-04-2026_JE_21.12.2026.pdf/examsDocuments",
-   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 502"
+   "url": "https://tgbie.cgg.gov.in/",
+   "error": "direct: HTTP 403 | relay: HTTP 403"
+  },
+  {
+   "url": "https://bie.ap.gov.in/",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 403"
+  },
+  {
+   "url": "https://mpbse.mp.gov.in/",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
+  },
+  {
+   "url": "https://mpbse.nic.in/",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
+  },
+  {
+   "url": "https://rajeduboard.rajasthan.gov.in/",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
+  },
+  {
+   "url": "https://bse.telangana.gov.in/",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
+  },
+  {
+   "url": "https://bse.ap.gov.in/",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
+  },
+  {
+   "url": "https://bseh.org.in/",
+   "via": "direct",
+   "chars": 534,
+   "text": "Board of School Education Haryana, Bhiwani Main Website Digilocker: Secondary Exam Feb/March 2026 Secondary Exam Feb/March 2026 Sr.Sec.Result 2026 Sr. Secondary(Hos) Exam Feb./March 2026 Secondary Result Live (HOS) March 2025 Class 10th Results Not Declared yet. Please wait... Click Here for Results of Senior Secondary (Academic) Exam March 2025 Click Here for Results of Sr Secondary exam (HOS) March 2025 Results Not Declared yet. Please wait... &times; Not Declared Yet &times; Sorry Website is Under Maintenance. Come Back Soon.",
+   "links": [
+    "Digilocker: Secondary Exam Feb/March 2026 | https://results.digilocker.gov.in/",
+    "Secondary Exam Feb/March 2026 | https://result.bsehexam2017.in/delta-xmarch/MainResult.aspx",
+    "Sr.Sec.Result 2026 | https://result.bsehexam2017.in/26BSEH_XII9K7P2/MainResult.aspx",
+    "Sr. Secondary(Hos) Exam Feb./March 2026 | https://result.bsehexam2017.in/H26_Q9Lk7Xp2/HosResult.aspx"
+   ],
+   "hits": []
+  },
+  {
+   "url": "https://www.hpbose.org/",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 403"
+  },
+  {
+   "url": "https://wbchse.wb.gov.in/",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
+  },
+  {
+   "url": "https://ahsec.assam.gov.in/",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
+  },
+  {
+   "url": "https://kseab.karnataka.gov.in/",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
+  },
+  {
+   "url": "https://chseodisha.nic.in/",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
+  },
+  {
+   "url": "https://cgbse.nic.in/",
+   "error": "direct: UND_ERR_CONNECT_TIMEOUT | relay: HTTP 522"
   }
  ]
 }
