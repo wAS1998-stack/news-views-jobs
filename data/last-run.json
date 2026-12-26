@@ -220,7 +220,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-26T05:14:13.385Z",
+    "at": "2026-12-26T08:11:41.881Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -231,23 +231,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-26T05:14:14.085Z",
+    "at": "2026-12-26T08:12:00.693Z",
     "ok": true,
-    "submitted": 0,
-    "budgetLeft": 0,
-    "usedToday": 200,
-    "kept": 7,
-    "quotaDay": "2026-12-25",
+    "submitted": 84,
+    "failed": 0,
+    "limited": false,
+    "kept": 4,
+    "usedToday": 84,
     "log": [
-      "Indexing API: 0 to send (0 updated, 0 deleted); 200/200 used in Google's day 2026-12-25 (Pacific)."
+      "Indexing API: 84 to send (19 updated, 65 deleted); 0/200 used in Google's day 2026-12-26 (Pacific).",
+      "Indexing API: sent 84."
     ]
   },
   "push": {
-    "at": "2026-12-26T05:14:43.258Z",
+    "at": "2026-12-26T08:13:11.615Z",
     "ok": true,
-    "sent": 36,
+    "sent": 78,
     "log": [
-      "push-notify: 36 sent\n  job ossc-ctsre-out-junior-engineer-architectural-2027 en [('s-odisha' in topics || 's-any' in topics) && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job ossc-ctsre-out-junior-engineer-architectural-2027 hi [('s-odisha' in topics || 's-any' in topics) && 'q-eng"
+      "push-notify: 78 sent\n  job income-tax-department-stenographer-2026 en ['s-delhi' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job income-tax-department-stenographer-2026 hi ['s-delhi' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job dge-ncs-young-professional-2026"
     ]
   },
   "gsc": {
