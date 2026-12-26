@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-26",
   "tz": "PT",
-  "used": 130,
+  "used": 142,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -28244,8 +28244,8 @@
   "hash": "b02ae8fcd44d"
  },
  "https://news-views.in/jobs/iust-assistant-professor-tutor-more-2026/": {
-  "sentAt": "2026-12-26T11:32:47.644Z",
-  "hash": "fa7202351467"
+  "sentAt": "2026-12-26T15:53:03.846Z",
+  "hash": "4b6ecc496125"
  },
  "https://news-views.in/jobs/lic-hfl-junior-assistant-2026/": {
   "sentAt": "2026-12-26T11:32:47.885Z",
@@ -28318,5 +28318,49 @@
  "https://news-views.in/jobs/tmc-senior-resident-anaesthesiology-critical-care-2026/": {
   "sentAt": "2026-12-26T13:33:16.606Z",
   "hash": "d3dbf6d9c9f5"
+ },
+ "https://news-views.in/jobs/cuj-assistant-professor-education-walkin-2026/": {
+  "sentAt": "2026-12-26T15:53:01.270Z",
+  "hash": "746c8309ffe7"
+ },
+ "https://news-views.in/jobs/dfo-latehar-team-leader-rs-gis-2026/": {
+  "sentAt": "2026-12-26T15:53:01.530Z",
+  "hash": "7132d494c2a5"
+ },
+ "https://news-views.in/jobs/icsil-private-secretary-walkin-2026/": {
+  "sentAt": "2026-12-26T15:53:01.798Z",
+  "hash": "f9ea2c10571e"
+ },
+ "https://news-views.in/jobs/kpesrb-assistant-manager-finance-2026/": {
+  "sentAt": "2026-12-26T15:53:02.055Z",
+  "hash": "4e674e65536d"
+ },
+ "https://news-views.in/jobs/kpesrb-deputy-general-manager-2026/": {
+  "sentAt": "2026-12-26T15:53:02.294Z",
+  "hash": "6c97138afe97"
+ },
+ "https://news-views.in/jobs/kpesrb-skilled-worker-draughtsman-2026/": {
+  "sentAt": "2026-12-26T15:53:02.526Z",
+  "hash": "81e4705ae5a7"
+ },
+ "https://news-views.in/jobs/kpesrb-skilled-worker-fitter-2027/": {
+  "sentAt": "2026-12-26T15:53:02.758Z",
+  "hash": "a3a56c9eb0f9"
+ },
+ "https://news-views.in/jobs/mdsu-coach-athletics-2026/": {
+  "sentAt": "2026-12-26T15:53:02.976Z",
+  "hash": "df9724a28c5a"
+ },
+ "https://news-views.in/jobs/ndvsu-teaching-associate-2027/": {
+  "sentAt": "2026-12-26T15:53:03.185Z",
+  "hash": "deb1a82e7bef"
+ },
+ "https://news-views.in/jobs/srtmun-dean-2026/": {
+  "sentAt": "2026-12-26T15:53:03.418Z",
+  "hash": "6702c9623747"
+ },
+ "https://news-views.in/jobs/srtmun-dean-assistant-professor-more-2026/": {
+  "sentAt": "2026-12-26T15:53:03.628Z",
+  "hash": "de35334c6d34"
  }
 }
