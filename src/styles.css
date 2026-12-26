@@ -1058,6 +1058,7 @@ h1, h2 { text-wrap: balance; }
 .hol.now td small::first-letter, .bank-now .result p::first-letter { text-transform: uppercase; }
 .hol.now.st td:first-child { white-space: normal; }
 .bank-now .result small { color: var(--muted); }
+.bank-now .result:first-child { margin-top: 0; }
 .hol.now .ok { color: var(--green); }
 .hol.now .no { color: var(--red); }
 .bank-now > label { display: flex; flex-direction: column; gap: 6px; max-width: 340px; font-size: .86rem; font-weight: 600; color: var(--muted); }
