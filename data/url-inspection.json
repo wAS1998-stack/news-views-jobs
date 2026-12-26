@@ -1,292 +1,150 @@
 {
- "at": "2026-12-26T01:54:27.315Z",
+ "at": "2026-12-26T07:20:22.533Z",
  "property": "https://news-views.in/",
- "inspected": 30,
+ "inspected": 46,
  "jobsNotifiedViaIndexingApi": 0,
  "summary": {
-  "job n/a": {
-   "Submitted and indexed": 18
-  },
-  "update": {
-   "Submitted and indexed": 6,
-   "Discovered – currently not indexed": 6
+  "hub": {
+   "Discovered – currently not indexed": 20,
+   "URL is unknown to Google": 20,
+   "Submitted and indexed": 6
   }
  },
  "rows": [
   {
-   "kind": "job",
+   "kind": "hub",
    "age": null,
-   "url": "https://news-views.in/jobs/lhmc-junior-senior-resident-2026/",
-   "verdict": "PASS",
-   "coverage": "Submitted and indexed",
-   "indexing": "INDEXING_ALLOWED",
-   "fetch": "SUCCESSFUL",
-   "lastCrawl": "2026-12-22T07:54:12Z",
-   "robots": "ALLOWED",
-   "googleCanonical": "https://news-views.in/jobs/lhmc-junior-senior-resident-2026/",
-   "userCanonical": "https://news-views.in/jobs/lhmc-junior-senior-resident-2026/",
+   "url": "https://news-views.in/holidays/2027/",
+   "verdict": "NEUTRAL",
+   "coverage": "Discovered – currently not indexed",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "sitemaps": 2,
+   "referring": 0,
+   "rich": null
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/holidays/2027/bank/",
+   "verdict": "NEUTRAL",
+   "coverage": "Discovered – currently not indexed",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "sitemaps": 2,
+   "referring": 0,
+   "rich": null
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/holidays/2027/central/",
+   "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "sitemaps": 0,
    "referring": 0,
-   "rich": {
-    "verdict": "PASS",
-    "types": [
-     "Breadcrumbs",
-     "Job Postings"
-    ]
-   },
-   "indexingApi": "HTTP 404"
+   "rich": null
   },
   {
-   "kind": "job",
+   "kind": "hub",
    "age": null,
-   "url": "https://news-views.in/jobs/chengalpattu-dhs-deo-lab-technician-more-2026/",
-   "verdict": "PASS",
-   "coverage": "Submitted and indexed",
-   "indexing": "INDEXING_ALLOWED",
-   "fetch": "SUCCESSFUL",
-   "lastCrawl": "2026-12-25T17:01:39Z",
-   "robots": "ALLOWED",
-   "googleCanonical": "https://news-views.in/jobs/chengalpattu-dhs-deo-lab-technician-more-2026/",
-   "userCanonical": "https://news-views.in/jobs/chengalpattu-dhs-deo-lab-technician-more-2026/",
+   "url": "https://news-views.in/holidays/2027/uttar-pradesh/",
+   "verdict": "NEUTRAL",
+   "coverage": "Discovered – currently not indexed",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "sitemaps": 2,
+   "referring": 0,
+   "rich": null
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/holidays/2027/bihar/",
+   "verdict": "NEUTRAL",
+   "coverage": "Discovered – currently not indexed",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "sitemaps": 2,
+   "referring": 0,
+   "rich": null
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/hi/holidays/2027/bihar/",
+   "verdict": "NEUTRAL",
+   "coverage": "Discovered – currently not indexed",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "sitemaps": 2,
+   "referring": 0,
+   "rich": null
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/holidays/2027/january/",
+   "verdict": "NEUTRAL",
+   "coverage": "Discovered – currently not indexed",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "sitemaps": 2,
+   "referring": 0,
+   "rich": null
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/holidays/2027/long-weekends/",
+   "verdict": "NEUTRAL",
+   "coverage": "Discovered – currently not indexed",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "sitemaps": 2,
+   "referring": 0,
+   "rich": null
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/holidays/2027/makar-sankranti/",
+   "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "sitemaps": 0,
    "referring": 0,
-   "rich": {
-    "verdict": "PASS",
-    "types": [
-     "Breadcrumbs",
-     "Job Postings"
-    ]
-   },
-   "indexingApi": "HTTP 404"
+   "rich": null
   },
   {
-   "kind": "update",
+   "kind": "hub",
    "age": null,
-   "url": "https://news-views.in/updates/kvs-nvs-teaching-non-teaching-final-result-2026/",
-   "verdict": "PASS",
-   "coverage": "Submitted and indexed",
-   "indexing": "INDEXING_ALLOWED",
-   "fetch": "SUCCESSFUL",
-   "lastCrawl": "2026-12-24T14:59:04Z",
-   "robots": "ALLOWED",
-   "googleCanonical": "https://news-views.in/updates/kvs-nvs-teaching-non-teaching-final-result-2026/",
-   "userCanonical": "https://news-views.in/updates/kvs-nvs-teaching-non-teaching-final-result-2026/",
-   "sitemaps": 1,
-   "referring": 0,
-   "rich": {
-    "verdict": "PASS",
-    "types": [
-     "Breadcrumbs"
-    ]
-   }
-  },
-  {
-   "kind": "job",
-   "age": null,
-   "url": "https://news-views.in/jobs/nit-andhra-pradesh-faculty-professor-associate-2026/",
-   "verdict": "PASS",
-   "coverage": "Submitted and indexed",
-   "indexing": "INDEXING_ALLOWED",
-   "fetch": "SUCCESSFUL",
-   "lastCrawl": "2026-12-25T23:28:02Z",
-   "robots": "ALLOWED",
-   "googleCanonical": "https://news-views.in/jobs/nit-andhra-pradesh-faculty-professor-associate-2026/",
-   "userCanonical": "https://news-views.in/jobs/nit-andhra-pradesh-faculty-professor-associate-2026/",
+   "url": "https://news-views.in/holidays/2027/festivals/",
+   "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "sitemaps": 0,
    "referring": 0,
-   "rich": {
-    "verdict": "PASS",
-    "types": [
-     "Breadcrumbs",
-     "Job Postings"
-    ]
-   },
-   "indexingApi": "HTTP 404"
+   "rich": null
   },
   {
-   "kind": "job",
+   "kind": "hub",
    "age": null,
-   "url": "https://news-views.in/jobs/railway-rrb-group-d-2027/",
-   "verdict": "PASS",
-   "coverage": "Submitted and indexed",
-   "indexing": "INDEXING_ALLOWED",
-   "fetch": "SUCCESSFUL",
-   "lastCrawl": "2026-12-25T10:55:11Z",
-   "robots": "ALLOWED",
-   "googleCanonical": "https://news-views.in/jobs/railway-rrb-group-d-2027/",
-   "userCanonical": "https://news-views.in/jobs/railway-rrb-group-d-2027/",
-   "sitemaps": 0,
-   "referring": 0,
-   "rich": {
-    "verdict": "PASS",
-    "types": [
-     "Breadcrumbs",
-     "Job Postings"
-    ]
-   },
-   "indexingApi": "HTTP 404"
-  },
-  {
-   "kind": "job",
-   "age": null,
-   "url": "https://news-views.in/jobs/kea-ao-aao-agriculture-officer-assistant-2026/",
-   "verdict": "PASS",
-   "coverage": "Submitted and indexed",
-   "indexing": "INDEXING_ALLOWED",
-   "fetch": "SUCCESSFUL",
-   "lastCrawl": "2026-12-24T03:45:29Z",
-   "robots": "ALLOWED",
-   "googleCanonical": "https://news-views.in/jobs/kea-ao-aao-agriculture-officer-assistant-2026/",
-   "userCanonical": "https://news-views.in/jobs/kea-ao-aao-agriculture-officer-assistant-2026/",
-   "sitemaps": 0,
-   "referring": 0,
-   "rich": {
-    "verdict": "PASS",
-    "types": [
-     "Breadcrumbs",
-     "Job Postings"
-    ]
-   },
-   "indexingApi": "HTTP 404"
-  },
-  {
-   "kind": "update",
-   "age": null,
-   "url": "https://news-views.in/updates/ibps-clerk-csa-16th-mains-admit-card-2026-out/",
-   "verdict": "PASS",
-   "coverage": "Submitted and indexed",
-   "indexing": "INDEXING_ALLOWED",
-   "fetch": "SUCCESSFUL",
-   "lastCrawl": "2026-12-20T14:11:12Z",
-   "robots": "ALLOWED",
-   "googleCanonical": "https://news-views.in/updates/ibps-clerk-csa-16th-mains-admit-card-2026-out/",
-   "userCanonical": "https://news-views.in/updates/ibps-clerk-csa-16th-mains-admit-card-2026-out/",
-   "sitemaps": 1,
-   "referring": 0,
-   "rich": {
-    "verdict": "PASS",
-    "types": [
-     "Breadcrumbs"
-    ]
-   }
-  },
-  {
-   "kind": "job",
-   "age": null,
-   "url": "https://news-views.in/jobs/hprca-assistant-forest-guards-2027/",
-   "verdict": "PASS",
-   "coverage": "Submitted and indexed",
-   "indexing": "INDEXING_ALLOWED",
-   "fetch": "SUCCESSFUL",
-   "lastCrawl": "2026-12-24T05:54:55Z",
-   "robots": "ALLOWED",
-   "googleCanonical": "https://news-views.in/jobs/hprca-assistant-forest-guards-2027/",
-   "userCanonical": "https://news-views.in/jobs/hprca-assistant-forest-guards-2027/",
-   "sitemaps": 1,
-   "referring": 0,
-   "rich": {
-    "verdict": "PASS",
-    "types": [
-     "Breadcrumbs",
-     "Job Postings"
-    ]
-   },
-   "indexingApi": "HTTP 404"
-  },
-  {
-   "kind": "job",
-   "age": null,
-   "url": "https://news-views.in/jobs/nmdc-announced-jr-engineer-jr-associate-2027/",
-   "verdict": "PASS",
-   "coverage": "Submitted and indexed",
-   "indexing": "INDEXING_ALLOWED",
-   "fetch": "SUCCESSFUL",
-   "lastCrawl": "2026-12-26T00:00:31Z",
-   "robots": "ALLOWED",
-   "googleCanonical": "https://news-views.in/jobs/nmdc-announced-jr-engineer-jr-associate-2027/",
-   "userCanonical": "https://news-views.in/jobs/nmdc-announced-jr-engineer-jr-associate-2027/",
-   "sitemaps": 0,
-   "referring": 0,
-   "rich": {
-    "verdict": "PASS",
-    "types": [
-     "Breadcrumbs",
-     "Job Postings"
-    ]
-   },
-   "indexingApi": "HTTP 404"
-  },
-  {
-   "kind": "job",
-   "age": null,
-   "url": "https://news-views.in/jobs/rrc-chennai-provisional-part-panel-out-2026/",
-   "verdict": "PASS",
-   "coverage": "Submitted and indexed",
-   "indexing": "INDEXING_ALLOWED",
-   "fetch": "SUCCESSFUL",
-   "lastCrawl": "2026-12-25T14:59:07Z",
-   "robots": "ALLOWED",
-   "googleCanonical": "https://news-views.in/jobs/rrc-chennai-provisional-part-panel-out-2026/",
-   "userCanonical": "https://news-views.in/jobs/rrc-chennai-provisional-part-panel-out-2026/",
-   "sitemaps": 0,
-   "referring": 0,
-   "rich": {
-    "verdict": "PASS",
-    "types": [
-     "Breadcrumbs",
-     "Job Postings"
-    ]
-   },
-   "indexingApi": "HTTP 404"
-  },
-  {
-   "kind": "update",
-   "age": null,
-   "url": "https://news-views.in/updates/rpsc-lecturer-special-education-model-answer-key-objection-notice-2026/",
-   "verdict": "PASS",
-   "coverage": "Submitted and indexed",
-   "indexing": "INDEXING_ALLOWED",
-   "fetch": "SUCCESSFUL",
-   "lastCrawl": "2026-12-21T17:06:50Z",
-   "robots": "ALLOWED",
-   "googleCanonical": "https://news-views.in/updates/rpsc-lecturer-special-education-model-answer-key-objection-notice-2026/",
-   "userCanonical": "https://news-views.in/updates/rpsc-lecturer-special-education-model-answer-key-objection-notice-2026/",
-   "sitemaps": 1,
-   "referring": 0,
-   "rich": {
-    "verdict": "PASS",
-    "types": [
-     "Breadcrumbs"
-    ]
-   }
-  },
-  {
-   "kind": "job",
-   "age": null,
-   "url": "https://news-views.in/jobs/nlc-apprentice-graduate-technician-apprentice-2027/",
-   "verdict": "PASS",
-   "coverage": "Submitted and indexed",
-   "indexing": "INDEXING_ALLOWED",
-   "fetch": "SUCCESSFUL",
-   "lastCrawl": "2026-12-25T23:09:39Z",
-   "robots": "ALLOWED",
-   "googleCanonical": "https://news-views.in/jobs/nlc-apprentice-graduate-technician-apprentice-2027/",
-   "userCanonical": "https://news-views.in/jobs/nlc-apprentice-graduate-technician-apprentice-2027/",
-   "sitemaps": 1,
-   "referring": 0,
-   "rich": {
-    "verdict": "PASS",
-    "types": [
-     "Breadcrumbs",
-     "Job Postings"
-    ]
-   },
-   "indexingApi": "HTTP 404"
-  },
-  {
-   "kind": "update",
-   "age": null,
-   "url": "https://news-views.in/updates/hp-high-court-final-answer-key-2026-out-download-process-server-clerk-/",
+   "url": "https://news-views.in/bank-holiday-today/",
    "verdict": "NEUTRAL",
    "coverage": "Discovered – currently not indexed",
    "indexing": "INDEXING_STATE_UNSPECIFIED",
@@ -297,32 +155,282 @@
    "rich": null
   },
   {
-   "kind": "job",
+   "kind": "hub",
    "age": null,
-   "url": "https://news-views.in/jobs/upsc-nda-na-i-army-navy-2027/",
-   "verdict": "PASS",
-   "coverage": "Submitted and indexed",
-   "indexing": "INDEXING_ALLOWED",
-   "fetch": "SUCCESSFUL",
-   "lastCrawl": "2026-12-24T15:26:57Z",
-   "robots": "ALLOWED",
-   "googleCanonical": "https://news-views.in/jobs/upsc-nda-na-i-army-navy-2027/",
-   "userCanonical": "https://news-views.in/jobs/upsc-nda-na-i-army-navy-2027/",
+   "url": "https://news-views.in/hi/bank-holiday-today/",
+   "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "sitemaps": 0,
    "referring": 0,
-   "rich": {
-    "verdict": "PASS",
-    "types": [
-     "Breadcrumbs",
-     "Job Postings"
-    ]
-   },
-   "indexingApi": "HTTP 404"
+   "rich": null
   },
   {
-   "kind": "update",
+   "kind": "hub",
    "age": null,
-   "url": "https://news-views.in/updates/tnpsc-group-1-result-2026-out-download-prelims-merit-list-pdf-1025-can/",
+   "url": "https://news-views.in/da/",
+   "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "sitemaps": 0,
+   "referring": 0,
+   "rich": null
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/hi/da/",
+   "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "sitemaps": 0,
+   "referring": 0,
+   "rich": null
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/da/bank/",
+   "verdict": "NEUTRAL",
+   "coverage": "Discovered – currently not indexed",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "sitemaps": 2,
+   "referring": 0,
+   "rich": null
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/da/rates/",
+   "verdict": "NEUTRAL",
+   "coverage": "Discovered – currently not indexed",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "sitemaps": 2,
+   "referring": 0,
+   "rich": null
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/da/cpi-iw-index/",
+   "verdict": "NEUTRAL",
+   "coverage": "Discovered – currently not indexed",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "sitemaps": 2,
+   "referring": 0,
+   "rich": null
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/salary/",
+   "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "sitemaps": 0,
+   "referring": 0,
+   "rich": null
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/salary/ssc-cgl/",
+   "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "sitemaps": 0,
+   "referring": 0,
+   "rich": null
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/salary/hra-city-list/",
+   "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "sitemaps": 0,
+   "referring": 0,
+   "rich": null
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/salary/gramin-dak-sevak/",
+   "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "sitemaps": 0,
+   "referring": 0,
+   "rich": null
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/hi/salary/ssc-gd/",
+   "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "sitemaps": 0,
+   "referring": 0,
+   "rich": null
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/ramzan-time-table/",
+   "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "sitemaps": 0,
+   "referring": 0,
+   "rich": null
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/ramzan-time-table/hyderabad/",
+   "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "sitemaps": 0,
+   "referring": 0,
+   "rich": null
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/hi/ramzan-time-table/",
+   "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "sitemaps": 0,
+   "referring": 0,
+   "rich": null
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/exam-calendar/",
+   "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "sitemaps": 0,
+   "referring": 0,
+   "rich": null
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/exam-calendar/upsc/",
+   "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "sitemaps": 0,
+   "referring": 0,
+   "rich": null
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/exam-calendar/ssc/",
+   "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "sitemaps": 0,
+   "referring": 0,
+   "rich": null
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/exam-calendar/bank/",
+   "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "sitemaps": 0,
+   "referring": 0,
+   "rich": null
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/hi/exam-calendar/mppsc/",
+   "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "sitemaps": 0,
+   "referring": 0,
+   "rich": null
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/tools/pension-calculator/",
+   "verdict": "NEUTRAL",
+   "coverage": "Discovered – currently not indexed",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "sitemaps": 2,
+   "referring": 0,
+   "rich": null
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/tools/ups-vs-nps-calculator/",
+   "verdict": "NEUTRAL",
+   "coverage": "Discovered – currently not indexed",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "sitemaps": 2,
+   "referring": 0,
+   "rich": null
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/tools/exam-photo-signature-size/",
    "verdict": "NEUTRAL",
    "coverage": "Discovered – currently not indexed",
    "indexing": "INDEXING_STATE_UNSPECIFIED",
@@ -333,55 +441,9 @@
    "rich": null
   },
   {
-   "kind": "job",
+   "kind": "hub",
    "age": null,
-   "url": "https://news-views.in/jobs/rrc-bhubaneswar-level-1-provisional-panel-out-2024/",
-   "verdict": "PASS",
-   "coverage": "Submitted and indexed",
-   "indexing": "INDEXING_ALLOWED",
-   "fetch": "SUCCESSFUL",
-   "lastCrawl": "2026-12-25T11:42:14Z",
-   "robots": "ALLOWED",
-   "googleCanonical": "https://news-views.in/jobs/rrc-bhubaneswar-level-1-provisional-panel-out-2024/",
-   "userCanonical": "https://news-views.in/jobs/rrc-bhubaneswar-level-1-provisional-panel-out-2024/",
-   "sitemaps": 0,
-   "referring": 0,
-   "rich": {
-    "verdict": "PASS",
-    "types": [
-     "Breadcrumbs",
-     "Job Postings"
-    ]
-   },
-   "indexingApi": "HTTP 404"
-  },
-  {
-   "kind": "job",
-   "age": null,
-   "url": "https://news-views.in/jobs/naval-dockyard-visakhapatnam-apprentice-fitter-2027/",
-   "verdict": "PASS",
-   "coverage": "Submitted and indexed",
-   "indexing": "INDEXING_ALLOWED",
-   "fetch": "SUCCESSFUL",
-   "lastCrawl": "2026-12-25T17:57:32Z",
-   "robots": "ALLOWED",
-   "googleCanonical": "https://news-views.in/jobs/naval-dockyard-visakhapatnam-apprentice-fitter-2027/",
-   "userCanonical": "https://news-views.in/jobs/naval-dockyard-visakhapatnam-apprentice-fitter-2027/",
-   "sitemaps": 1,
-   "referring": 0,
-   "rich": {
-    "verdict": "PASS",
-    "types": [
-     "Breadcrumbs",
-     "Job Postings"
-    ]
-   },
-   "indexingApi": "HTTP 404"
-  },
-  {
-   "kind": "update",
-   "age": null,
-   "url": "https://news-views.in/updates/ssc-delhi-police-constable-executive-final-result-2026-out-download-se/",
+   "url": "https://news-views.in/tools/ssc-photo-signature-size/",
    "verdict": "NEUTRAL",
    "coverage": "Discovered – currently not indexed",
    "indexing": "INDEXING_STATE_UNSPECIFIED",
@@ -392,40 +454,82 @@
    "rich": null
   },
   {
-   "kind": "job",
+   "kind": "hub",
    "age": null,
-   "url": "https://news-views.in/jobs/kea-agriculture-officer-assistant-agriculture-officer-2026/",
-   "verdict": "PASS",
-   "coverage": "Submitted and indexed",
-   "indexing": "INDEXING_ALLOWED",
-   "fetch": "SUCCESSFUL",
-   "lastCrawl": "2026-12-25T18:36:22Z",
-   "robots": "ALLOWED",
-   "googleCanonical": "https://news-views.in/jobs/kea-agriculture-officer-assistant-agriculture-officer-2026/",
-   "userCanonical": "https://news-views.in/jobs/kea-agriculture-officer-assistant-agriculture-officer-2026/",
+   "url": "https://news-views.in/tools/neet-photo-signature-size/",
+   "verdict": "NEUTRAL",
+   "coverage": "Discovered – currently not indexed",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "sitemaps": 1,
    "referring": 0,
-   "rich": {
-    "verdict": "PASS",
-    "types": [
-     "Breadcrumbs",
-     "Job Postings"
-    ]
-   },
-   "indexingApi": "HTTP 404"
+   "rich": null
   },
   {
-   "kind": "update",
+   "kind": "hub",
    "age": null,
-   "url": "https://news-views.in/updates/ibps-server-administrator-assistant-programming-assistant-exam-call-letter-2026/",
+   "url": "https://news-views.in/tools/hindi-numbers-1-to-100/",
+   "verdict": "NEUTRAL",
+   "coverage": "Discovered – currently not indexed",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "sitemaps": 1,
+   "referring": 0,
+   "rich": null
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/tools/amount-in-words/",
+   "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "sitemaps": 0,
+   "referring": 0,
+   "rich": null
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/tools/date-of-birth-in-words/",
+   "verdict": "NEUTRAL",
+   "coverage": "Discovered – currently not indexed",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "sitemaps": 1,
+   "referring": 0,
+   "rich": null
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/hi/tools/hindi-numbers-1-to-100/",
+   "verdict": "NEUTRAL",
+   "coverage": "Discovered – currently not indexed",
+   "indexing": "INDEXING_STATE_UNSPECIFIED",
+   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "sitemaps": 1,
+   "referring": 0,
+   "rich": null
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/tools/hindi-typing-test/",
    "verdict": "PASS",
    "coverage": "Submitted and indexed",
    "indexing": "INDEXING_ALLOWED",
    "fetch": "SUCCESSFUL",
-   "lastCrawl": "2026-12-21T16:37:31Z",
+   "lastCrawl": "2026-12-23T01:26:35Z",
    "robots": "ALLOWED",
-   "googleCanonical": "https://news-views.in/updates/ibps-server-administrator-assistant-programming-assistant-exam-call-letter-2026/",
-   "userCanonical": "https://news-views.in/updates/ibps-server-administrator-assistant-programming-assistant-exam-call-letter-2026/",
+   "googleCanonical": "https://news-views.in/tools/hindi-typing-test/",
+   "userCanonical": "https://news-views.in/tools/hindi-typing-test/",
    "sitemaps": 0,
    "referring": 0,
    "rich": {
@@ -436,17 +540,17 @@
    }
   },
   {
-   "kind": "update",
+   "kind": "hub",
    "age": null,
-   "url": "https://news-views.in/updates/upsssc-pharmacist-result-2026/",
+   "url": "https://news-views.in/tools/english-typing-test/",
    "verdict": "PASS",
    "coverage": "Submitted and indexed",
    "indexing": "INDEXING_ALLOWED",
    "fetch": "SUCCESSFUL",
-   "lastCrawl": "2026-12-22T18:49:48Z",
+   "lastCrawl": "2026-11-14T19:10:16Z",
    "robots": "ALLOWED",
-   "googleCanonical": "https://news-views.in/updates/upsssc-pharmacist-result-2026/",
-   "userCanonical": "https://news-views.in/updates/upsssc-pharmacist-result-2026/",
+   "googleCanonical": "https://news-views.in/tools/english-typing-test/",
+   "userCanonical": "https://news-views.in/tools/english-typing-test/",
    "sitemaps": 1,
    "referring": 0,
    "rich": {
@@ -457,40 +561,38 @@
    }
   },
   {
-   "kind": "job",
+   "kind": "hub",
    "age": null,
-   "url": "https://news-views.in/jobs/crpf-paramedical-staff-out-2027/",
+   "url": "https://news-views.in/hi/tools/hindi-typing-test/",
    "verdict": "PASS",
    "coverage": "Submitted and indexed",
    "indexing": "INDEXING_ALLOWED",
    "fetch": "SUCCESSFUL",
-   "lastCrawl": "2026-12-25T19:53:41Z",
+   "lastCrawl": "2026-12-23T01:34:50Z",
    "robots": "ALLOWED",
-   "googleCanonical": "https://news-views.in/jobs/crpf-paramedical-staff-out-2027/",
-   "userCanonical": "https://news-views.in/jobs/crpf-paramedical-staff-out-2027/",
-   "sitemaps": 0,
-   "referring": 0,
+   "googleCanonical": "https://news-views.in/hi/tools/hindi-typing-test/",
+   "userCanonical": "https://news-views.in/hi/tools/hindi-typing-test/",
+   "sitemaps": 1,
+   "referring": 1,
    "rich": {
     "verdict": "PASS",
     "types": [
-     "Breadcrumbs",
-     "Job Postings"
+     "Breadcrumbs"
     ]
-   },
-   "indexingApi": "HTTP 404"
+   }
   },
   {
-   "kind": "update",
+   "kind": "hub",
    "age": null,
-   "url": "https://news-views.in/updates/bpsc-72nd-cce-prelims-new-exam-date-2026-out-check-revised-schedule/",
+   "url": "https://news-views.in/tools/kruti-dev-to-unicode/",
    "verdict": "PASS",
    "coverage": "Submitted and indexed",
    "indexing": "INDEXING_ALLOWED",
    "fetch": "SUCCESSFUL",
-   "lastCrawl": "2026-12-22T19:02:45Z",
+   "lastCrawl": "2026-10-30T08:31:41Z",
    "robots": "ALLOWED",
-   "googleCanonical": "https://news-views.in/updates/bpsc-72nd-cce-prelims-new-exam-date-2026-out-check-revised-schedule/",
-   "userCanonical": "https://news-views.in/updates/bpsc-72nd-cce-prelims-new-exam-date-2026-out-check-revised-schedule/",
+   "googleCanonical": "https://news-views.in/tools/kruti-dev-to-unicode/",
+   "userCanonical": "https://news-views.in/tools/kruti-dev-to-unicode/",
    "sitemaps": 1,
    "referring": 0,
    "rich": {
@@ -501,9 +603,9 @@
    }
   },
   {
-   "kind": "update",
+   "kind": "hub",
    "age": null,
-   "url": "https://news-views.in/updates/uksssc-high-court-junior-assistant-answer-key-2026-out-download-pdf-an/",
+   "url": "https://news-views.in/hi/tools/kruti-dev-to-unicode/",
    "verdict": "NEUTRAL",
    "coverage": "Discovered – currently not indexed",
    "indexing": "INDEXING_STATE_UNSPECIFIED",
@@ -514,122 +616,46 @@
    "rich": null
   },
   {
-   "kind": "job",
+   "kind": "hub",
    "age": null,
-   "url": "https://news-views.in/jobs/msetcl-assistant-engineer-2026/",
+   "url": "https://news-views.in/state/bihar/",
    "verdict": "PASS",
    "coverage": "Submitted and indexed",
    "indexing": "INDEXING_ALLOWED",
    "fetch": "SUCCESSFUL",
-   "lastCrawl": "2026-12-25T17:25:14Z",
+   "lastCrawl": "2026-10-20T18:59:25Z",
    "robots": "ALLOWED",
-   "googleCanonical": "https://news-views.in/jobs/msetcl-assistant-engineer-2026/",
-   "userCanonical": "https://news-views.in/jobs/msetcl-assistant-engineer-2026/",
-   "sitemaps": 0,
-   "referring": 0,
-   "rich": {
-    "verdict": "PASS",
-    "types": [
-     "Breadcrumbs",
-     "Job Postings"
-    ]
-   },
-   "indexingApi": "HTTP 404"
-  },
-  {
-   "kind": "update",
-   "age": null,
-   "url": "https://news-views.in/updates/rpsc-result-2026-out-download-vice-principal-iti-deputy-commandant-ass/",
-   "verdict": "NEUTRAL",
-   "coverage": "Discovered – currently not indexed",
-   "indexing": "INDEXING_STATE_UNSPECIFIED",
-   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "sitemaps": 1,
-   "referring": 0,
-   "rich": null
-  },
-  {
-   "kind": "job",
-   "age": null,
-   "url": "https://news-views.in/jobs/ippb-assistant-manager-junior-associate-2026/",
-   "verdict": "PASS",
-   "coverage": "Submitted and indexed",
-   "indexing": "INDEXING_ALLOWED",
-   "fetch": "SUCCESSFUL",
-   "lastCrawl": "2026-12-25T13:47:43Z",
-   "robots": "ALLOWED",
-   "googleCanonical": "https://news-views.in/jobs/ippb-assistant-manager-junior-associate-2026/",
-   "userCanonical": "https://news-views.in/jobs/ippb-assistant-manager-junior-associate-2026/",
-   "sitemaps": 0,
-   "referring": 0,
-   "rich": {
-    "verdict": "PASS",
-    "types": [
-     "Breadcrumbs",
-     "Job Postings"
-    ]
-   },
-   "indexingApi": "HTTP 404"
-  },
-  {
-   "kind": "job",
-   "age": null,
-   "url": "https://news-views.in/jobs/tgpsc-technical-2026/",
-   "verdict": "PASS",
-   "coverage": "Submitted and indexed",
-   "indexing": "INDEXING_ALLOWED",
-   "fetch": "SUCCESSFUL",
-   "lastCrawl": "2026-12-25T15:24:02Z",
-   "robots": "ALLOWED",
-   "googleCanonical": "https://news-views.in/jobs/tgpsc-technical-2026/",
-   "userCanonical": "https://news-views.in/jobs/tgpsc-technical-2026/",
-   "sitemaps": 0,
-   "referring": 0,
-   "rich": {
-    "verdict": "PASS",
-    "types": [
-     "Breadcrumbs",
-     "Job Postings"
-    ]
-   },
-   "indexingApi": "HTTP 404"
-  },
-  {
-   "kind": "update",
-   "age": null,
-   "url": "https://news-views.in/updates/dsssb-ae-patwari-final-answer-key-2026-out-download-answer-keys-for-va/",
-   "verdict": "NEUTRAL",
-   "coverage": "Discovered – currently not indexed",
-   "indexing": "INDEXING_STATE_UNSPECIFIED",
-   "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "sitemaps": 1,
-   "referring": 0,
-   "rich": null
-  },
-  {
-   "kind": "job",
-   "age": null,
-   "url": "https://news-views.in/jobs/lhmc-senior-resident-2026/",
-   "verdict": "PASS",
-   "coverage": "Submitted and indexed",
-   "indexing": "INDEXING_ALLOWED",
-   "fetch": "SUCCESSFUL",
-   "lastCrawl": "2026-12-26T00:45:06Z",
-   "robots": "ALLOWED",
-   "googleCanonical": "https://news-views.in/jobs/lhmc-senior-resident-2026/",
-   "userCanonical": "https://news-views.in/jobs/lhmc-senior-resident-2026/",
+   "googleCanonical": "https://news-views.in/state/bihar/",
+   "userCanonical": "https://news-views.in/state/bihar/",
    "sitemaps": 1,
    "referring": 0,
    "rich": {
     "verdict": "PASS",
     "types": [
-     "Breadcrumbs",
-     "Job Postings"
+     "Breadcrumbs"
     ]
-   },
-   "indexingApi": "HTTP 404"
+   }
+  },
+  {
+   "kind": "hub",
+   "age": null,
+   "url": "https://news-views.in/",
+   "verdict": "PASS",
+   "coverage": "Submitted and indexed",
+   "indexing": "INDEXING_ALLOWED",
+   "fetch": "SUCCESSFUL",
+   "lastCrawl": "2026-12-23T00:59:47Z",
+   "robots": "ALLOWED",
+   "googleCanonical": "https://news-views.in/",
+   "userCanonical": "https://news-views.in/",
+   "sitemaps": 3,
+   "referring": 4,
+   "rich": {
+    "verdict": "PASS",
+    "types": [
+     "Breadcrumbs"
+    ]
+   }
   }
  ]
 }
