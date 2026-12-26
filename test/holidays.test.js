@@ -13,7 +13,8 @@ test("holiday lists: every date is real, inside its year, and the counts match t
   assert.deepStrictEqual(n["uttar-pradesh"], [29, 27, 27]);
   assert.deepStrictEqual(n.bihar, [36, 22, 24]);
   assert.deepStrictEqual(n["west-bengal"], [49, 4, 28]);
-  assert.strictEqual(y27.lists.length, 16);
+  assert.deepStrictEqual([n.assam, n.delhi, n["jammu-kashmir"], n.nagaland, n.sikkim], [[38, 39, 20], [15, 0, 15], [47, 4, 23], [24, 66, 17], [44, 7, 22]]);
+  assert.strictEqual(y27.lists.length, 31);
   for (const o of years) for (const l of o.lists) for (const k of ["order", "issued", "source", "by", "off"]) assert.ok(l[k], `${l.slug} has no ${k}`);
 });
 test("bank days: each has a name, and the national holidays are in every state", () => {
@@ -48,7 +49,7 @@ test("Hindi pages show no English holiday name", () => {
 });
 test("every page has its own title and description, no broken values, and links only to pages that exist", () => {
   const have = new Set([...out.pages.map((p) => "/" + p.rel), ...out.files.map(([f]) => "/" + f)]), titles = new Set();
-  assert.ok(out.pages.length >= 49 && heads.length === out.pages.length);
+  assert.ok(out.pages.length >= 69 && heads.length === out.pages.length);
   for (const h of heads) { assert.ok(!titles.has(h.title), "twice: " + h.title); titles.add(h.title); assert.ok(h.title.length <= 72 && h.desc.length >= 70 && h.desc.length <= 170, `${h.title.length}/${h.desc.length} ${h.title}`); }
   for (const p of [...out.pages, { rel: "home", html: out.home() + out.home("hi") + out.foot() + out.stateLink("assam") + out.stateLink("bihar", "hi") + out.stateLink("all-india") }]) {
     assert.ok(!/undefined|NaN|\[object|null/.test(p.html.replace(/<script[\s\S]*?<\/script>/g, "")), p.rel);

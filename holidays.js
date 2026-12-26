@@ -159,7 +159,7 @@ const fmt = (iso, lang = "en") => `${dayOf(iso)} ${MONTHS[lang][monOf(iso)]} ${i
 let HI = {}; try { HI = JSON.parse(fs.readFileSync(path.join(__dirname, "data", "holidays", "names-hi.json"), "utf8")); } catch { /* English names */ }
 const nm = (n, lang) => lang !== "hi" ? n : HI[n] || String(n).split(" / ").map((p) => HI[p] || p).join(" / ");
 /* Moon-dependent festivals: the order gives a date, the sighting decides. */
-const MOON = /\b(id|eid|ramzan|bakrid|muharram|milad|barawafat|chehl?um|chehallum|shab|jamat|fateha|prophet|ali'?s birthday)\b/i;
+const MOON = /\b(id|eid|ramzan|bakrid|muharram|ashoora|milad|barawafat|chehl?um|chehallum|shab|jamat|jumat|lailath?ul|lailatur|fateha|prophet|urs|nauroz|ali'?s birthday|martyrdom day of hazrat)\b/i;
 
 /* The two tables of the planner. Runs at build time and again in the reader's browser when the weekly off changes, so it
    uses only its arguments. W: words { mon, dow, none, h0, h1, off, leave, hol, day, days }. */
