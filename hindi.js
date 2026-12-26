@@ -231,6 +231,7 @@ function buildHindi(ctx) {
   <p class="tagrow">${Object.entries(HI_QUALS).map(([k, q]) => `<a class="chip" href="/hi/qualification/${k}/">${esc(q.name)} नौकरी</a>`).join("")}</p></section>
   <section class="related"><h2 class="section-h">परीक्षा के अनुसार देखें</h2><p class="tagrow">${["ssc-cgl", "ssc-gd", "ssc-chsl", "ssc-mts", "rrb-ntpc", "rrb-group-d", "rrb-alp", "ibps-po", "sbi-po", "upsc-cse", "police-constable", "ctet", "india-post-gds", "agniveer"].map((s) => { const e = require("./exams.js").EXAMS.find((x) => x.slug === s); return e ? `<a class="chip" href="/hi/exam/${s}/">${esc(e.name)}</a>` : ""; }).join("")}<a class="chip" href="/hi/exam/">सभी परीक्षाएँ &rarr;</a></p></section>
   ${ctx.DA ? ctx.DA.home("hi") : ""}
+  ${ctx.SAL ? ctx.SAL.home("hi") : ""}
   ${ctx.HOL ? ctx.HOL.home("hi") : ""}
   <section class="home-tools"><h2 class="section-h">🧰 मुफ़्त टूल्स</h2><ul class="tool-list">
     <li><a class="tool-card" href="/hi/tools/photo-resizer/"><b>फोटो और सिग्नेचर रिसाइज़र</b><span>अपना फॉर्म चुनें और फोटो, हस्ताक्षर सही पिक्सल और KB में बनाएँ, बिना अपलोड।</span></a></li>

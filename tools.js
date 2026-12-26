@@ -28,25 +28,28 @@ function cells(start, cap) {
 const RETIRE = require("./retire.js"), FORMS = require("./formtools.js"), WORDS = require("./wordtools.js");
 const MATRIX = LEVELS.map(([lv, start, cap]) => ({ level: lv, cells: cells(start, cap) }));
 
-/* Posts commonly placed at each level — only well-established examples. */
+/* Posts at each level, as the latest recruitment notices (sources in salary-posts.js) and the pay rules place them. */
 const LEVEL_POSTS = {
-  "1": ["Multi Tasking Staff (SSC MTS)", "Railway Group D / Level-1 posts (Track Maintainer, Helper)", "Peon, Daftary"],
-  "2": ["Lower Division Clerk / Junior Secretariat Assistant (SSC CHSL)", "Railway Junior Clerk cum Typist (RRB NTPC 12th level)"],
-  "3": ["Constable GD in CAPFs, SSF & Assam Rifles (SSC GD)", "Railway Trains Clerk"],
-  "4": ["Postal / Sorting Assistant (SSC CHSL)", "Data Entry Operator", "Railway Accounts Clerk cum Typist"],
-  "5": ["Railway Senior Clerk cum Typist & Junior Account Assistant (RRB NTPC graduate)", "Upper Division Clerk"],
-  "6": ["Junior Engineer (SSC JE)", "Sub-Inspector in Delhi Police & CAPFs (SSC CPO)", "Railway Station Master (RRB NTPC)"],
-  "7": ["Assistant Section Officer (SSC CGL)", "Inspector — Income Tax / Central Excise / Preventive Officer (SSC CGL)"],
-  "8": ["Assistant Audit Officer / Assistant Accounts Officer (SSC CGL)"],
-  "10": ["Group A entry — IAS, IPS, IFS and other Central Services (UPSC CSE)", "Assistant Commandant (UPSC CAPF)"],
-  "11": ["Senior Time Scale in Group A services"],
+  "1": ["Multi Tasking Staff and Havaldar (SSC MTS)", "Railway Level 1 posts, formerly Group D: Track Maintainer, Pointsman, Assistant"],
+  "2": ["Lower Division Clerk and Junior Secretariat Assistant (SSC CHSL)", "Assistant Loco Pilot and Technician Grade III (RRB)", "Junior Clerk cum Typist, Accounts Clerk cum Typist and Trains Clerk (RRB NTPC, 12th level)"],
+  "3": ["Constable (GD) in BSF, CRPF, CISF, ITBP, SSB and SSF, Rifleman in Assam Rifles (SSC GD)", "Constable (Executive) in Delhi Police", "Commercial cum Ticket Clerk (RRB NTPC, 12th level)"],
+  "4": ["Upper Division Clerk, Senior Secretariat Assistant and Tax Assistant (SSC CGL)", "Postal Assistant and Sorting Assistant (SSC CGL)", "Data Entry Operator (SSC CHSL)"],
+  "5": ["Auditor and Accountant (SSC CGL)", "Goods Train Manager, Senior Clerk cum Typist and Junior Accounts Assistant (RRB NTPC, graduate)", "Technician Grade I, Signal (RRB)"],
+  "6": ["Junior Engineer (SSC JE, RRB JE)", "Sub-Inspector in Delhi Police and the central armed police forces (SSC CPO)", "Station Master and Chief Commercial cum Ticket Supervisor (RRB NTPC, graduate)", "Primary Teacher in Kendriya Vidyalayas (PRT)"],
+  "7": ["Assistant Section Officer (SSC CGL)", "Inspector of Income Tax, Central Excise Inspector, Preventive Officer (SSC CGL)", "Trained Graduate Teacher in Kendriya and Navodaya Vidyalayas (TGT)"],
+  "8": ["Assistant Audit Officer and Assistant Accounts Officer (SSC CGL)", "Post Graduate Teacher in Kendriya and Navodaya Vidyalayas (PGT)"],
+  "10": ["Entry to Group A: IAS, IPS, IFS and the other civil services (UPSC)", "Assistant Commandant (UPSC CAPF)", "Lieutenant in the Army, plus Military Service Pay"],
+  "11": ["Senior Time Scale of the Group A services"],
+  "12": ["Junior Administrative Grade of the Group A services", "Principal of a Kendriya Vidyalaya"],
+  "13": ["Selection Grade of the Group A services"],
   "14": ["Joint Secretary to the Government of India"],
   "15": ["Additional Secretary to the Government of India"],
   "17": ["Secretary to the Government of India"],
   "18": ["Cabinet Secretary"],
 };
 
-/* ---- shared salary maths (also shipped to the browser as a string) ---- */
+/* ---- shared salary maths (also shipped to the browser as a string). Transport allowance: DoE orders of 7 July and
+   2 August 2017; the second gives Levels 1 and 2 the higher slab from a basic pay of ₹24,200. ---- */
 const SALARY_JS = `
 function nvSalary(basic, level, cityClass, tpta, daPct, nps) {
   var lv = parseInt(level, 10) || 13;
@@ -54,7 +57,8 @@ function nvSalary(basic, level, cityClass, tpta, daPct, nps) {
   var hraPct = cityClass === "X" ? 30 : cityClass === "Y" ? 20 : 10;
   var hraMin = cityClass === "X" ? 5400 : cityClass === "Y" ? 3600 : 1800;
   var hra = Math.max(Math.round(basic * hraPct / 100), hraMin);
-  var taBase = tpta ? (lv <= 2 ? 1350 : lv <= 8 ? 3600 : 7200) : (lv <= 2 ? 900 : lv <= 8 ? 1800 : 3600);
+  var low = lv <= 2 && basic < 24200;
+  var taBase = tpta ? (low ? 1350 : lv <= 8 ? 3600 : 7200) : (low ? 900 : lv <= 8 ? 1800 : 3600);
   var ta = Math.round(taBase * (1 + daPct / 100));
   var gross = basic + da + hra + ta;
   var npsAmt = nps ? Math.round((basic + da) * 0.10) : 0;
@@ -743,8 +747,8 @@ function buildToolPages(ctx) {
 </main>` + foot() });
   }
 
-  // Pay level pages + hub
-  const LV = levelPages(rates);
+  // Pay level pages (their hub, /salary/, is in salary-posts.js)
+  const LV = levelPages(rates), { forLevel } = require("./salary-posts.js");
   for (const L of LV) {
     const slug = `pay-level-${L.level.toLowerCase()}`;
     const canonical = `${SITE.url}/salary/${slug}/`;
@@ -769,7 +773,8 @@ function buildToolPages(ctx) {
     <div class="table-wrap"><table class="slip wide"><thead><tr><th>City</th><th>Basic</th><th>DA ${L.DA}%</th><th>HRA</th><th>TA + DA</th><th>Gross</th><th>NPS</th><th>In-hand*</th></tr></thead>
     <tbody>${tbl("X")}${tbl("Y")}${tbl("Z")}</tbody></table></div>
     <p class="tool-note">*Before income tax and professional tax; CGEGIS also deducted. X city figures assume a higher-TA city. Try your exact cell in the <a href="/tools/7th-pay-commission-salary-calculator/?level=${L.level}">salary calculator</a>.</p>
-    ${L.posts.length ? `<h2 class="section-h">Posts commonly at Level ${L.level}</h2><ul>${L.posts.map((p) => `<li>${esc(p)}</li>`).join("")}</ul>` : ""}
+    ${L.posts.length ? `<h2 class="section-h">Posts at Level ${L.level}</h2><ul>${L.posts.map((p) => `<li>${esc(p)}</li>`).join("")}</ul>` : ""}
+    <p class="tagrow">${forLevel(L.level).map((x) => `<a class="chip" href="/salary/${x.slug}/">${esc(x.label[0])} salary</a>`).join("")}<a class="chip" href="/salary/hra-city-list/">X, Y or Z: find your city</a></p>
     ${L.cells.length > 1 ? `<h2 class="section-h">Level ${L.level} pay matrix (all cells)</h2>
     <div class="cells">${L.cells.map((c, i) => `<span><small>Cell ${i + 1}</small>${inr(c)}</span>`).join("")}</div>` : ""}
     <div class="prose"><h2 class="section-h">How pay grows at Level ${L.level}</h2>
@@ -779,25 +784,10 @@ function buildToolPages(ctx) {
   </article>
 </main>` + foot() });
   }
-  {
-    const canonical = `${SITE.url}/salary/`;
-    const ld = [breadcrumbLd([{ name: "Home", url: SITE.url + "/" }, { name: "Salary", url: canonical }])];
-    pages.push({ path: "salary/index.html", url: canonical, html: head({ title: `7th Pay Matrix ${new Date().getFullYear()} – Salary for Level 1 to 18 | ${SITE.name}`,
-      desc: `Central government pay matrix with in-hand salary for every level at ${LV[0].DA}% DA: basic pay, HRA, TA and NPS for Level 1 to Level 18.`, canonical, ld }) + `
-<main class="wrap" id="main">
-  <p class="crumb"><a href="/">Home</a> &nbsp;&rsaquo;&nbsp; Salary</p>
-  <section class="cat-head"><p class="eyebrow">7th CPC &middot; DA ${LV[0].DA}%</p><h1>Central government salary by pay level</h1>
-  <p class="lede">Starting basic pay and approximate in-hand salary for every level of the 7th Pay Commission matrix. Open a level for the full breakdown, the posts at that level and every pay cell.</p></section>
-  <div class="table-wrap"><table class="slip wide"><thead><tr><th>Level</th><th>Basic pay range</th><th>Gross (Y city)</th><th>In-hand (Y city)</th></tr></thead><tbody>
-  ${LV.map((L) => `<tr><td><a href="/salary/pay-level-${L.level.toLowerCase()}/">Level ${L.level}</a></td><td>${inr(L.start)}${L.cells.length > 1 ? " – " + inr(L.last) : ""}</td><td>${inr(L.s.Y.gross)}</td><td><b>${inr(L.s.Y.net)}</b></td></tr>`).join("")}
-  </tbody></table></div>
-  <p class="cta-row"><a class="btn btn-primary" href="/tools/7th-pay-commission-salary-calculator/">Salary calculator</a> <a class="btn btn-ghost" href="/tools/8th-pay-commission-salary-calculator/">8th Pay Commission estimate</a> <a class="btn btn-ghost" href="/tools/income-tax-calculator/">Income tax calculator</a></p>
-</main>` + foot() });
-  }
   return { pages, defs, levels: LV };
 }
 
-module.exports = { buildToolPages, buildDefs, LEVELS, MATRIX, nvSalary };
+module.exports = { buildToolPages, buildDefs, LEVELS, MATRIX, LEVEL_POSTS, nvSalary, SALARY_JS };
 
 /* ==================================================================
    Hindi versions of the most-searched tools. Same tested widget, Hindi

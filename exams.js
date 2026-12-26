@@ -13,11 +13,11 @@ const EXAMS = [
   { slug: "ssc-cgl", name: "SSC CGL", full: "SSC Combined Graduate Level Examination", cat: "SSC", body: "Staff Selection Commission (SSC)", site: "https://ssc.gov.in/",
     re: /\bssc\b.*\bcgl\b|\bcgl\b|combined graduate level/i, qual: "Graduation from a recognised university (some posts need specific subjects)", level: ["4", "5", "6", "7", "8"],
     stages: ["Tier 1 — computer-based test (qualifying/screening)", "Tier 2 — computer-based test (merit)", "Skill or computer proficiency test where the post requires it", "Document verification"],
-    about: "SSC CGL fills Group B and Group C posts in central ministries, departments and organisations — Assistant Section Officer, Inspector (Income Tax, Central Excise, Preventive Officer), Assistant Audit Officer, Auditor, Tax Assistant and more. It is one of the most applied-for graduate exams in India." },
+    about: "SSC CGL fills Group B and Group C posts in central ministries, departments and organisations — Assistant Section Officer, Inspector (Income Tax, Central Excise, Preventive Officer), Assistant Audit Officer, Auditor, Tax Assistant, Postal and Sorting Assistant and more. It is one of the most applied-for graduate exams in India." },
   { slug: "ssc-chsl", name: "SSC CHSL", full: "SSC Combined Higher Secondary Level Examination", cat: "SSC", body: "Staff Selection Commission (SSC)", site: "https://ssc.gov.in/",
-    re: /\bssc\b.*\bchsl\b|ssc chsl|ssc combined higher secondary/i, qual: "12th pass from a recognised board", level: ["2", "4"],
+    re: /\bssc\b.*\bchsl\b|ssc chsl|ssc combined higher secondary/i, qual: "12th pass from a recognised board", level: ["2", "4", "5"],
     stages: ["Tier 1 — computer-based test", "Tier 2 — computer-based test with skill / typing test", "Document verification"],
-    about: "SSC CHSL recruits Lower Division Clerks / Junior Secretariat Assistants, Postal and Sorting Assistants and Data Entry Operators for central government offices — the main entry route to a central clerical job after 12th." },
+    about: "SSC CHSL recruits Lower Division Clerks / Junior Secretariat Assistants and Data Entry Operators for central government offices — the main entry route to a central clerical job after 12th. Postal and Sorting Assistants are recruited through SSC CGL since 2026." },
   { slug: "ssc-mts", name: "SSC MTS", full: "SSC Multi Tasking Staff & Havaldar Examination", cat: "SSC", body: "Staff Selection Commission (SSC)", site: "https://ssc.gov.in/",
     re: /\bssc\b.*\bmts\b|ssc multi[- ]tasking|\bmts\b.*havaldar/i, qual: "10th pass", level: ["1"],
     stages: ["Computer-based test", "Physical efficiency / standard test (Havaldar only)", "Document verification"],
@@ -148,18 +148,20 @@ const EXAMS = [
     stages: ["Merit list based on 10th marks (no written exam)", "Document verification"],
     about: "India Post recruits Gramin Dak Sevaks — Branch Postmaster, Assistant Branch Postmaster and Dak Sevak — on the basis of 10th-class marks, with no exam." },
   { slug: "gate", name: "GATE", full: "Graduate Aptitude Test in Engineering", cat: "Central", body: "IISc / IITs (organising institute rotates every year)", site: "",
-    re: /\bgate\b/i, qual: "Engineering / science degree (final-year students may apply)", level: [],
+    re: /\bgate\b(?![\s-]*(keeper|man|pass|operator))/i, qual: "Engineering / science degree (final-year students may apply)", level: [],
     stages: ["Computer-based test"],
     about: "GATE scores are used for M.Tech admissions and by PSUs such as NTPC, BHEL, IOCL, NIC and PGCIL to recruit engineers without a separate written test." },
 ];
 
 const TYPE_LABEL = { job: "Notification", result: "Result", "admit-card": "Admit Card", "answer-key": "Answer Key", "exam-date": "Exam Date" };
 
-function examOf(title) {
+/** Does a headline belong to this exam? The SSC pages take SSC's own exams only: "OSSC CGL", "UPSSSC Junior Engineer" and
+    "District Court Stenographer Grade III" fit the patterns too and were listed there until 26 Dec 2026. */
+const isOf = (e, title) => {
   const t = String(title || "");
-  for (const e of EXAMS) if (e.re.test(t)) return e;
-  return null;
-}
+  return e.re.test(t) && (!e.slug.startsWith("ssc-") || /(^|[^a-z])ssc([^a-z]|$)/i.test(t) || /(?<!(odisha|haryana|bihar|jharkhand|himachal pradesh|hp|state|subordinate|sub-ordinate) )staff selection commission/i.test(t));
+};
+const examOf = (title) => EXAMS.find((e) => isOf(e, title)) || null;
 
 function buildExamPages(ctx) {
   const { head, foot, esc, SITE, BUILT, breadcrumbLd, faqLd, faqSection, fmtDate, statusOf, adSlot, jobs, updates } = ctx;
@@ -167,8 +169,8 @@ function buildExamPages(ctx) {
   const pages = [];
   const hiAlt = (en) => [{ hreflang: "en", href: SITE.url + en }, { hreflang: "hi", href: SITE.url + "/hi" + en }, { hreflang: "x-default", href: SITE.url + en }];
   const items = (e) => [
-    ...jobs.filter((j) => e.re.test(j.title)).map((j) => ({ type: "job", title: j.title, hiTitle: (!ctx.hiPageOk || ctx.hiPageOk(j)) && j.hi && j.hi.title, date: j.published, url: `/jobs/${j.id}/`, end: j.application_end, open: statusOf(j).cls !== "closed" })),
-    ...updates.filter((u) => e.re.test(u.title)).map((u) => ({ type: u.type, title: u.title, hiTitle: u.hi && u.hi.title, date: u.date, url: `/updates/${u.id}/` })),
+    ...jobs.filter((j) => isOf(e, j.title)).map((j) => ({ type: "job", title: j.title, hiTitle: (!ctx.hiPageOk || ctx.hiPageOk(j)) && j.hi && j.hi.title, date: j.published, url: `/jobs/${j.id}/`, end: j.application_end, open: statusOf(j).cls !== "closed" })),
+    ...updates.filter((u) => isOf(e, u.title)).map((u) => ({ type: u.type, title: u.title, hiTitle: u.hi && u.hi.title, date: u.date, url: `/updates/${u.id}/` })),
   ].sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
 
   const index = [];
@@ -191,7 +193,7 @@ function buildExamPages(ctx) {
       `<a class="chip" href="/tools/age-calculator/">Age calculator</a>`,
       ((fm) => fm ? `<a class="chip" href="/tools/${fm.slug}/">${esc(fm.short[0])} photo &amp; signature size</a>` : `<a class="chip" href="/tools/photo-resizer/">Photo &amp; signature resizer</a>`)(require("./formspecs.js").forExam(e.slug)),
       `<a class="chip" href="/tools/exam-score-calculator/">Score calculator</a>`,
-      ...e.level.map((l) => `<a class="chip" href="/salary/pay-level-${l.toLowerCase()}/">Level ${l} salary</a>`),
+      ((s) => s ? `<a class="chip" href="/salary/${s.slug}/">${esc(s.label[0])}: salary in hand</a>` : e.level.map((l) => `<a class="chip" href="/salary/pay-level-${l.toLowerCase()}/">Level ${l} salary</a>`).join(""))(require("./salary-posts.js").forExam(e.slug)),
     ].join("");
     index.push({ e, n: list.length, open: open.length, latest: list[0] });
     pages.push({ path: `exam/${e.slug}/index.html`, url: canonical, html: head({

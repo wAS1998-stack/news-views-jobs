@@ -1043,6 +1043,16 @@ h1, h2 { text-wrap: balance; }
 .plot .tip.l { transform: translateX(-100%); margin-left: -10px; }
 .plot .tip[hidden], .plot .cross[hidden] { display: none; }
 .hol-jobs { font-weight: 600; }
+/* Salary pages (salary-posts.js): amounts on the right, the posts of one pay level under each other */
+.hol.num th:not(:first-child), .hol.num td:not(:first-child) { text-align: right; white-space: nowrap; }
+.hol.posts td:first-child { white-space: normal; line-height: 1.35; }
+.hol.posts td div + div { margin-top: 5px; padding-top: 5px; border-top: 1px dotted var(--line); }
+.hol.posts td:first-child small { margin-top: 4px; }
+.hol.posts td:first-child a { font-weight: 700; }
+.hol.wrap td:first-child { white-space: normal; min-width: 96px; }
+.hol.num td small, .hol.wrap td small { display: block; margin-top: 2px; }
+.slip.fit td:first-child, .slip.fit th { white-space: normal; }
+.slip.lvls td:first-child { white-space: nowrap; } .slip.lvls td:nth-child(2) { white-space: normal; }
 /* Is the bank open today? (bank-today.js) */
 .hol.now td small, .bank-now .result small { display: block; margin-top: 2px; line-height: 1.4; }
 .hol.now td small::first-letter, .bank-now .result p::first-letter { text-transform: uppercase; }
@@ -1059,6 +1069,15 @@ h1, h2 { text-wrap: balance; }
   .hol th, .hol td { padding: 8px 9px; } .hol { font-size: .92rem; } .hol-facts { grid-template-columns: 1fr 1fr; }
   /* date | holiday, then "Banks closed: …" and "Offices closed: …" below it */
   .hol.tight th, .hol.tight td { padding: 8px 6px; }
+  .hol.num { font-size: .86rem; } .hol.num th, .hol.num td { padding: 8px 5px; } .hol.num th:not(:first-child) { white-space: normal; }
+  .slip.wide.fit td, .slip.wide.fit th { padding: 8px 5px; font-size: .83rem; }
+  /* a pay level: its posts over the full width, below them the amount for each kind of town */
+  .hol.town thead { display: none; } .hol.town { font-size: .94rem; }
+  .hol.town tr { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 11px 6px; border-bottom: 1px solid var(--line); }
+  .hol.town tr:last-child { border-bottom: 0; }
+  .hol.num.town td { border: 0; padding: 2px 6px; text-align: left; }
+  .hol.town td:first-child { grid-column: 1 / -1; padding-bottom: 7px; }
+  .hol.town td[data-l]::before { content: attr(data-l); display: block; font-size: .74rem; color: var(--muted); }
   .hol.stack thead { display: none; }
   .hol.stack tr { display: grid; grid-template-columns: 66px 1fr; padding: 8px 0; border-bottom: 1px solid var(--line); }
   .hol.stack tr:last-child { border-bottom: 0; }

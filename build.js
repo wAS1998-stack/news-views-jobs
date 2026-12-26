@@ -583,6 +583,7 @@ function makeShareImages(jobs, updates) {
   ];
   try { items.unshift(...require("./holiday-pages.js").images(SITE.url)); } catch (e) { console.log("Holiday pictures skipped: " + e.message); }
   try { items.unshift(...require("./da-pages.js").images()); } catch (e) { console.log("DA pictures skipped: " + e.message); }
+  try { items.unshift(...require("./salary-posts.js").images()); } catch (e) { console.log("Salary pictures skipped: " + e.message); }
   const manifest = path.join(require("os").tmpdir(), `nv-og-${process.pid}.json`);
   try {
     fs.writeFileSync(manifest, JSON.stringify(items));
@@ -635,7 +636,8 @@ function foot() {
     <a href="/tools/photo-resizer/">Photo resizer</a>
     <a href="/tools/exam-photo-signature-size/">Photo size by exam</a>
     <a href="/tools/income-tax-calculator/">Income tax calculator</a>
-    <a href="/salary/">7th pay matrix</a>
+    <a href="/salary/">Salary by post</a>
+    <a href="/salary/hra-city-list/">HRA city list</a>
     <a href="/tools/pension-calculator/">Pension calculator</a>
     <a href="/tools/gratuity-calculator/">Gratuity calculator</a>
     <a href="/tools/ups-vs-nps-calculator/">UPS vs NPS</a>
@@ -1008,7 +1010,7 @@ function buildUpdatePage(u, all) {
     ${adSlot("update-mid")}
     ${details.length ? `<div class="prose"><h2 class="section-h">What candidates should know</h2>${details.map((d) => `<p>${esc(d)}</p>`).join("")}</div>` : ""}
     ${shareRow({ url: canonical, title: u.title, text: u.title + (u.event_date ? `\n${u.type === "exam-date" ? "Exam date" : "Date"}: ${fmtDate(u.event_date)}` : "") })}
-    ${(() => { const ex = require("./exams.js").examOf(u.title); return ex ? `<p class="cta-row"><a class="btn btn-ghost" href="/exam/${ex.slug}/">All ${esc(ex.name)} updates &rarr;</a></p>` : ""; })()}
+    ${examLinks(u.title, "updates")}
     ${tgCta("results and admit cards")}
     ${faqSection(faqs)}
     <p class="smallprint">Always verify on the official website — ${esc(SITE.brand)} summarises publicly announced updates and is not a government body.</p>
@@ -1609,6 +1611,7 @@ function buildHome(jobs, levels, orgs, guides, qualCounts, updates, stateCounts,
 
   <div id="results" hidden></div>
   ${DA.home()}
+  ${SAL.home()}
   ${HOL.home()}
   ${homeTools()}
 
@@ -1877,6 +1880,13 @@ function prepTips(job) {
 /* Share buttons (job, update and quiz pages): WhatsApp with the key facts and a tagged link, plus the phone's own share
    sheet (navigator.share, wired in site.js; shown only where the browser supports it). Placed after the details,
    never beside an Apply / Download button. */
+/** Buttons under a job or an update: the exam's own page, and what its posts pay. Not on walk-ins and single-school KVS
+    contracts, which pay a fixed amount. */
+function examLinks(title, what, job) {
+  const ex = require("./exams.js").examOf(title); if (!ex) return "";
+  const own = SAL.pages.length && !(job && (isWalkin(job) || (ex.slug === "kvs" && !(Number(job.total_vacancies) >= 100)))) && !/apprentice/i.test(title), s = own && require("./salary-posts.js").forExam(ex.slug);
+  return `<p class="cta-row"><a class="btn btn-ghost" href="/exam/${ex.slug}/">All ${esc(ex.name)} ${what} &rarr;</a>${s ? ` <a class="btn btn-ghost" href="/salary/${s.slug}/">Salary in hand</a>` : ""}</p>`;
+}
 function shareRow({ url, title, text, lang = "en" }) {
   const hi = lang === "hi";
   const tagged = `${url}${url.includes("?") ? "&" : "?"}utm_source=whatsapp&utm_medium=share`;
@@ -2126,7 +2136,7 @@ function buildJob(job, all) {
   <p class="note">Check dates and eligibility in the official notice before you apply. ${esc(SITE.brand)} is not a government website.</p>
   ${tgCta("new government jobs")}
 
-  ${(() => { const ex = require("./exams.js").examOf(job.title); return ex ? `<p class="cta-row"><a class="btn btn-ghost" href="/exam/${ex.slug}/">All ${esc(ex.name)} updates — admit card, answer key, result &rarr;</a></p>` : ""; })()}
+  ${examLinks(job.title, "updates — admit card, answer key, result", job)}
   ${prepTips(job)}
 
   ${adSlot("job-end")}
@@ -2216,7 +2226,7 @@ function buildLatestSitemap({ jobs, updates, news }) {
   for (const j of jobs) if (fresh(j.published) && !LIB.factless(j) && sitemapWorthy(j)) add(`jobs/${j.id}/`, day(j.published));
   for (const u of updates) if (fresh(u.date)) add(`updates/${u.id}/`, day(u.date));
   for (const a of news) if (fresh(a.date) && !isAnalysis(a)) add(`news/${a.id}/`, day(a.date));
-  for (const p of [...DA.pages, ...HOL.pages, ...TOOL_NEW]) if ((daysLeft(p.date) ?? -99) >= -10) add(p.rel, p.date);
+  for (const p of [...DA.pages, ...HOL.pages, ...SAL.pages, ...TOOL_NEW]) if ((daysLeft(p.date) ?? -99) >= -10) add(p.rel, p.date);
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.join("")}</urlset>\n`;
 }
 /* Google News sitemap: results, admit cards, answer keys, exam dates and current-affairs articles from today and
@@ -2528,7 +2538,8 @@ function buildIndexQueue({ jobs, updates }) {
     .slice(0, 12).map((u) => `${SITE.url}/updates/${u.id}/`);
   // New evergreen pages go first for their first ten days, so the daily requests reach them once (the task skips
   // anything it requested in the last 14 days).
-  const NEW_PAGES = [["bank-holiday-today/", "2027-01-03"], ["hi/bank-holiday-today/", "2027-01-03"],
+  const NEW_PAGES = [["salary/hra-city-list/", "2027-01-05"], ["salary/ssc-cgl/", "2027-01-05"], ["salary/rrb-ntpc/", "2027-01-05"], ["salary/bank-po/", "2027-01-05"], ["salary/ssc-gd/", "2027-01-05"], ["salary/gramin-dak-sevak/", "2027-01-05"], ["salary/", "2027-01-05"], ["hi/salary/ssc-gd/", "2027-01-05"], ["hi/salary/railway-group-d/", "2027-01-05"], ["hi/salary/gramin-dak-sevak/", "2027-01-05"], ["hi/salary/hra-city-list/", "2027-01-05"], ["salary/kvs-teacher/", "2027-01-05"], ["salary/ias/", "2027-01-05"], ["salary/agniveer/", "2027-01-05"], ["salary/ssc-chsl/", "2027-01-05"], ["salary/bank-clerk/", "2027-01-05"],
+    ["bank-holiday-today/", "2027-01-03"], ["hi/bank-holiday-today/", "2027-01-03"],
     ["holidays/2027/uttarakhand/", "2027-01-02"], ["holidays/2027/jharkhand/", "2027-01-02"], ["holidays/2027/delhi/", "2027-01-02"], ["holidays/2027/himachal-pradesh/", "2027-01-02"], ["holidays/2027/chhattisgarh/", "2027-01-02"], ["holidays/2027/jammu-kashmir/", "2027-01-02"], ["holidays/2027/assam/", "2027-01-02"], ["hi/holidays/2027/jharkhand/", "2027-01-02"], ["hi/holidays/2027/uttarakhand/", "2027-01-02"], ["hi/holidays/2027/chhattisgarh/", "2027-01-02"], ["hi/holidays/2027/delhi/", "2027-01-02"], ["hi/holidays/2027/himachal-pradesh/", "2027-01-02"], ["holidays/2027/goa/", "2027-01-02"], ["holidays/2027/puducherry/", "2027-01-02"],
     ["tools/exam-photo-signature-size/", "2026-12-30"], ["tools/cuet-pg-photo-signature-size/", "2026-12-30"], ["tools/neet-photo-signature-size/", "2026-12-30"], ["tools/cuet-photo-signature-size/", "2026-12-30"], ["tools/jee-main-photo-signature-size/", "2026-12-30"], ["tools/ssc-photo-signature-size/", "2026-12-30"], ["tools/upsc-photo-signature-size/", "2026-12-30"], ["hi/tools/exam-photo-signature-size/", "2026-12-30"],
     ["tools/hindi-numbers-1-to-100/", "2026-12-31"], ["hi/tools/hindi-numbers-1-to-100/", "2026-12-31"], ["tools/amount-in-words/", "2026-12-31"], ["tools/date-of-birth-in-words/", "2026-12-31"], ["hi/tools/date-of-birth-in-words/", "2026-12-31"], ["hi/tools/amount-in-words/", "2026-12-31"],
@@ -3035,6 +3046,7 @@ let TOOL_DEFS = [], TOOL_NEW = [];   // TOOL_NEW: tool pages with a date of thei
 const NO_HOL = () => ({ pages: [], files: [], years: [], home: () => "", stateLink: () => "", foot: () => "" });
 let HOL = NO_HOL();   // holiday-pages.js
 let DA = NO_HOL();    // da-pages.js
+let SAL = NO_HOL();   // salary-posts.js
 let ALL_QUIZ = [];
 let ALL_JOBS = [];
 let ALL_UPDATES = [];   // recent + archived updates (set in main before any page is rendered)
@@ -3256,6 +3268,13 @@ function main() {
     console.log(`DA: ${DA.pages.length} pages, index to ${DA.facts.last}, next rate ${DA.facts.w.da}% from ${DA.facts.nx}.`);
   } catch (e) { DA = NO_HOL(); console.log("DA SECTION SKIPPED: " + (e.stack || e.message)); }
 
+  // In-hand salary by post, HRA city list and the /salary/ hub, computed from the pay matrix and data/da.json.
+  try {
+    SAL = require("./salary-posts.js").build({ head, foot, esc, SITE, IST_DATE, breadcrumbLd, faqLd, adSlot, ogImage });
+    for (const p of SAL.pages) write(p.path, p.html);
+    console.log(`Salary: ${SAL.pages.length} pages at ${SAL.rates.da}% DA, banks ${SAL.rates.bda}%.`);
+  } catch (e) { SAL = NO_HOL(); console.log("SALARY SECTION SKIPPED: " + (e.stack || e.message)); }
+
   // Tools, salary pages (calculators that work in the browser)
   const TOOLS = require("./tools.js").buildToolPages({ head, foot, esc, SITE, BUILT, breadcrumbLd, faqLd, faqSection, adSlot,
     rates: SITE.payRates || {} });
@@ -3288,7 +3307,7 @@ function main() {
   write("updates/index.html", buildUpdatesIndex(updates));
   for (const u of allUpdates) write(`updates/${u.id}/index.html`, buildUpdatePage(u, updates));
   for (const k of Object.keys(UPDATE_TYPES)) write(`updates/${k}/index.html`, buildUpdateTypeIndex(k, updates.filter((u) => u.type === k)));
-  const HINDI = require("./hindi.js").buildHindi({ hiPageOk: hasHiPage, isWalkin, head, foot, esc, SITE, BUILT, breadcrumbLd, faqLd, statusOf, daysLeft, isStale, adSlot, jobs, updates: allUpdates, archivedUpdateIds: ARCHIVED_UPD, STATES, QUALS, statesOf, qualsOf, keyFacts, ctaHtml, HOL, DA,
+  const HINDI = require("./hindi.js").buildHindi({ hiPageOk: hasHiPage, isWalkin, head, foot, esc, SITE, BUILT, breadcrumbLd, faqLd, statusOf, daysLeft, isStale, adSlot, jobs, updates: allUpdates, archivedUpdateIds: ARCHIVED_UPD, STATES, QUALS, statesOf, qualsOf, keyFacts, ctaHtml, HOL, DA, SAL,
     shareRow, jobShareText, oneStateOf, statusBanner, srcHostOf, updatedOf });
   HI_BROWSE = HINDI.hiBrowse;
   for (const hp of HINDI.pages) write(hp.path, hp.html);
@@ -3376,7 +3395,7 @@ function main() {
     ...EXAMP.pages.map((p) => p.path.replace(/index\.html$/, "")),
     ...ALL_QUIZ.slice(0, 14).map((z) => `quiz/${z.id}/`),
     ...TOOLS.pages.map((p) => p.path.replace(/index\.html$/, "")),
-    ...[...DA.pages, ...HOL.pages].map((p) => p.rel),
+    ...[...DA.pages, ...HOL.pages, ...SAL.pages].map((p) => p.rel),
     "closing-soon/",
     ...TOPIC_HUBS.map((t) => `${t.slug}/`),
     "vacancy-tracker/",
@@ -3396,18 +3415,18 @@ function main() {
   for (const z of ALL_QUIZ) if (d(z.date)) mods.set(`quiz/${z.id}/`, d(z.date));
   for (const g of guides) if (d(g.meta && g.meta.date)) mods.set(`guides/${g.slug}/`, d(g.meta.date));
   for (const p of TOOLS.pages) mods.set(p.path.replace(/index\.html$/, ""), p.date || TOOLS_DATE);
-  for (const p of [...DA.pages, ...HOL.pages]) mods.set(p.rel, p.date);
+  for (const p of [...DA.pages, ...HOL.pages, ...SAL.pages]) mods.set(p.rel, p.date);
   const cutoff60 = new Date(BUILT.getTime() - 60 * 86400000).toISOString().slice(0, 10);
   const oldClosed = new Set(jobs.filter((j) => j.application_end && j.application_end < cutoff60).map((j) => `hi/jobs/${j.id}/`));
   for (const u of archivedUpdates) if (String(u.date || "") < SITEMAP_CUTOFF) oldClosed.add(`hi/updates/${u.id}/`);
   // Hindi twins stay out of the sitemap while Google's crawl budget for the site is small (they were 45% of it
   // and earn almost no impressions yet); they stay live and Google still finds them via hreflang links.
   // Set config.json "sitemapHindi": true to list them again. Hindi tools are pages of their own (Hindi searches such as
-  // "कृतिदेव से यूनिकोड"), not twins, and stay listed; so do the Hindi holiday and DA pages.
+  // "कृतिदेव से यूनिकोड"), not twins, and stay listed; so do the Hindi holiday, DA, bank-day and salary pages.
   // Gulf pages are noindex while they list no live job, so they stay out of the sitemap until they do
   const anyGulf = [...gulfCounts.values()].some((n) => n > 0);
   const mapCats = cats.filter((c) => c.kind !== "gulf" || (c.slug ? gulfCounts.get(c.slug) > 0 : anyGulf));
-  write("sitemap.xml", buildSitemap(jobs, mapCats, extra.filter((u) => !oldClosed.has(u) && (SITE.sitemapHindi || !u.startsWith("hi/") || /^hi\/(tools|holidays|da)\//.test(u))), mods));
+  write("sitemap.xml", buildSitemap(jobs, mapCats, extra.filter((u) => !oldClosed.has(u) && (SITE.sitemapHindi || !u.startsWith("hi/") || /^hi\/(tools|holidays|da|salary|bank-holiday-today)\//.test(u))), mods));
 
   // Human-readable master list of every URL — handy for checking/indexing.
   const allUrls = [
@@ -3422,7 +3441,7 @@ function main() {
     ...EXAMP.pages.map((p) => p.url),
     ...ALL_QUIZ.map((z) => `${SITE.url}/quiz/${z.id}/`),
     ...TOOLS.pages.map((p) => p.url),
-    ...[...DA.pages, ...HOL.pages].map((p) => p.url),
+    ...[...DA.pages, ...HOL.pages, ...SAL.pages].map((p) => p.url),
     ...news.filter((a) => !isAnalysis(a)).map((a) => `${SITE.url}/news/${a.id}/`),
     SITE.url + "/news/",
     // Gulf pages are noindex while they have no live job — keep them out of the sitemap too
