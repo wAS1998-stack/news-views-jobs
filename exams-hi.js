@@ -176,6 +176,7 @@ function buildHindiExamPages(ctx, EXAMS, items) {
     let title = `${e.name} ${year} (${h.hn}): ${kw.join(", ")}${kw.length < 3 ? ", योग्यता" : ""}`;
     if (title.length > 70) title = `${e.name} ${year}: ${kw.join(", ")}`;
     const tools = [
+      ((c) => c ? `<a class="chip" href="${c.url}">${esc(c.label)}</a>` : "")(ctx.forCal && ctx.forCal(e.slug, "hi")),
       `<a class="chip" href="/hi/tools/age-calculator/">आयु कैलकुलेटर</a>`,
       ((fm) => fm ? `<a class="chip" href="/hi/tools/${fm.slug}/">${esc(fm.short[1])} फोटो-सिग्नेचर साइज़</a>` : `<a class="chip" href="/hi/tools/photo-resizer/">फोटो-सिग्नेचर रिसाइज़र</a>`)(require("./formspecs.js").forExam(e.slug)),
       ((s) => s ? `<a class="chip" href="/hi/salary/${s.slug}/">${esc(s.label[1])}: हाथ में सैलरी</a>` : e.level.length ? `<a class="chip" href="/hi/tools/7th-pay-commission-salary-calculator/">सैलरी कैलकुलेटर</a>` : "")(require("./salary-posts.js").forExam(e.slug)),
@@ -202,6 +203,7 @@ function buildHindiExamPages(ctx, EXAMS, items) {
       <dt>आयोजक</dt><dd>${esc(h.body)}</dd>
       ${site ? `<dt>ऑफिशियल वेबसाइट</dt><dd><a href="${esc(e.site)}" rel="nofollow noopener" target="_blank">${esc(site)}</a></dd>` : ""}
       <dt>योग्यता</dt><dd>${esc(h.qual)}</dd>
+      ${((c) => c && c.name ? `<dt>अगली परीक्षा</dt><dd>${esc(c.date)} (${esc(c.name)}) &middot; <a href="${c.url}">${esc(c.label)}</a></dd>` : "")(ctx.forCal && ctx.forCal(e.slug, "hi"))}
       ${e.level.length ? `<dt>पे लेवल</dt><dd>${e.level.map((l) => `लेवल ${esc(l)}`).join(", ")} (7वां वेतन आयोग)</dd>` : ""}
     </dl></div>
     <h2 class="section-h">चयन प्रक्रिया</h2>

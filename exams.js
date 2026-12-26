@@ -190,6 +190,7 @@ function buildExamPages(ctx) {
     const kw = ["Notification", has("admit-card") && "Admit Card", has("answer-key") && "Answer Key", has("result") && "Result"].filter(Boolean);
     const title = `${e.name} ${year}: ${kw.join(", ")}${kw.length < 3 ? (e.level.length ? ", Eligibility & Salary" : ", Eligibility & Selection") : ""}`;
     const tools = [
+      ((c) => c ? `<a class="chip" href="${c.url}">${esc(c.label)}</a>` : "")(ctx.forCal && ctx.forCal(e.slug)),
       `<a class="chip" href="/tools/age-calculator/">Age calculator</a>`,
       ((fm) => fm ? `<a class="chip" href="/tools/${fm.slug}/">${esc(fm.short[0])} photo &amp; signature size</a>` : `<a class="chip" href="/tools/photo-resizer/">Photo &amp; signature resizer</a>`)(require("./formspecs.js").forExam(e.slug)),
       `<a class="chip" href="/tools/exam-score-calculator/">Score calculator</a>`,
@@ -217,6 +218,7 @@ function buildExamPages(ctx) {
       <dt>Conducted by</dt><dd>${esc(e.body)}</dd>
       ${e.site ? `<dt>Official website</dt><dd><a href="${esc(e.site)}" rel="nofollow noopener" target="_blank">${esc(e.site.replace(/^https?:\/\//, "").replace(/\/$/, ""))}</a></dd>` : ""}
       <dt>Qualification</dt><dd>${esc(e.qual)}</dd>
+      ${((c) => c && c.name ? `<dt>Next exam date</dt><dd>${esc(c.date)} (${esc(c.name)}) &middot; <a href="${c.url}">${esc(c.label)}</a></dd>` : "")(ctx.forCal && ctx.forCal(e.slug))}
       ${e.level.length ? `<dt>Pay level</dt><dd>${e.level.map((l) => `<a href="/salary/pay-level-${l.toLowerCase()}/">Level ${l}</a>`).join(", ")} (7th CPC)</dd>` : ""}
     </dl></div>
     <h2 class="section-h">Selection process</h2>

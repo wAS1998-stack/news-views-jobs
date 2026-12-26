@@ -78,7 +78,7 @@ function ics(name, url, list, stamp) {
   const fold = (s) => { const out = []; let cur = ""; for (const ch of s) { if (Buffer.byteLength(cur + ch) > (out.length ? 74 : 75)) { out.push(cur); cur = ""; } cur += ch; } out.push(cur); return out.join("\r\n "); };
   const L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//News-Views.in//Holiday calendar//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH", `X-WR-CALNAME:${esc(name)}`];
   for (const h of list) L.push("BEGIN:VEVENT", `UID:${h.d}-${(h.id || h.n).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}@news-views.in`, `DTSTAMP:${stamp.replace(/-/g, "")}T000000Z`,
-    `DTSTART;VALUE=DATE:${h.d.replace(/-/g, "")}`, `DTEND;VALUE=DATE:${new Date(+at(h.d) + DAY).toISOString().slice(0, 10).replace(/-/g, "")}`, `SUMMARY:${esc(h.n)}`, `DESCRIPTION:${esc(`${name} – ${url}`)}`, "TRANSP:TRANSPARENT", "END:VEVENT");
+    `DTSTART;VALUE=DATE:${h.d.replace(/-/g, "")}`, `DTEND;VALUE=DATE:${new Date(+at(h.z || h.d) + DAY).toISOString().slice(0, 10).replace(/-/g, "")}`, `SUMMARY:${esc(h.n)}`, `DESCRIPTION:${esc(`${name} – ${url}`)}`, "TRANSP:TRANSPARENT", "END:VEVENT");
   L.push("END:VCALENDAR");
   return L.map(fold).join("\r\n") + "\r\n";
 }
