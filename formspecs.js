@@ -4,7 +4,9 @@
 
    Every limit was typed from the official document named in `src`, read on the day in `on` (CHECKED unless given).
    Nothing here is an estimate: where a document gives no pixels, `out` is only the size our tool makes, and the page says so.
-   When a new bulletin comes out: change the numbers, `src` and `on`, then run test/formtools.test.js.
+   When a new bulletin comes out: change the numbers, `src` and `on`, then run test/formtools.test.js. For the exams with a
+   `site` this happens by itself: watch-forms.js reads that website every day and `applyWatch` below puts what it found on
+   the page until the new document is typed in here.
 
    A file: { k: photo|sign|thumb|decl|doc, t: [en, hi], min, max (KB), px: [w,h] (named by the form), lo, hi (range the form
    accepts), cm: [w,h], dpi, out: [w,h] (what we make when the form names no pixels), file (name of the download), pdf: 1,
@@ -39,10 +41,10 @@ const S = {
   sameSign: ["Sign the way you will sign in the exam hall: the two are compared.", "वैसे ही हस्ताक्षर करें जैसे परीक्षा केंद्र पर करेंगे: दोनों का मिलान होता है।"],
 };
 
-const EXAMS = [
+const SPECS = [
   /* ---------------- National Testing Agency ---------------- */
   {
-    id: "neet", slug: "neet-photo-signature-size", g: "entrance", name: ["NEET UG", "NEET UG"], org: "National Testing Agency",
+    id: "neet", site: "https://neet.nta.nic.in/", slug: "neet-photo-signature-size", g: "entrance", name: ["NEET UG", "NEET UG"], org: "National Testing Agency",
     title: ["NEET 2027 Photo and Signature Size in KB (Official)", "NEET 2027 फोटो और सिग्नेचर साइज़ (KB में)"],
     h1: ["NEET UG photo, signature and thumb impression size", "NEET UG फोटो, हस्ताक्षर और अँगूठे के निशान का साइज़"],
     src: { u: "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/02/202602231394640855.pdf", n: ["NEET (UG) 2026 Information Bulletin, pages 15–16", "NEET (UG) 2026 सूचना बुलेटिन, पेज 15–16"], d: "2026-02-23" },
@@ -67,7 +69,7 @@ const EXAMS = [
     ],
   },
   {
-    id: "jee-main", slug: "jee-main-photo-signature-size", g: "entrance", name: ["JEE Main", "JEE Main"], org: "National Testing Agency",
+    id: "jee-main", site: "https://jeemain.nta.nic.in/", slug: "jee-main-photo-signature-size", g: "entrance", name: ["JEE Main", "JEE Main"], org: "National Testing Agency",
     title: ["JEE Main 2027 Photo and Signature Size in KB (Official)", "JEE Main 2027 फोटो और सिग्नेचर साइज़ (KB में)"],
     h1: ["JEE Main 2027 photo, signature and certificate size", "JEE Main 2027 फोटो, हस्ताक्षर और प्रमाणपत्र का साइज़"],
     src: { u: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf", n: ["JEE (Main) 2027 Information Bulletin, page 8", "JEE (Main) 2027 सूचना बुलेटिन, पेज 8"], d: "2026-10-24" },
@@ -78,7 +80,7 @@ const EXAMS = [
     ],
   },
   {
-    id: "cuet-ug", slug: "cuet-photo-signature-size", g: "entrance", name: ["CUET UG", "CUET UG"], org: "National Testing Agency",
+    id: "cuet-ug", site: "https://cuet.nta.nic.in/", slug: "cuet-photo-signature-size", g: "entrance", name: ["CUET UG", "CUET UG"], org: "National Testing Agency",
     title: ["CUET 2027 Photo and Signature Size in KB (Official)", "CUET 2027 फोटो और सिग्नेचर साइज़ (KB में)"],
     h1: ["CUET UG photo and signature size", "CUET UG फोटो और हस्ताक्षर का साइज़"],
     src: { u: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2026/01/202601031633478370.pdf", n: ["CUET (UG) 2026 Information Bulletin, pages 8–9", "CUET (UG) 2026 सूचना बुलेटिन, पेज 8–9"], d: "2026-01-03" },
@@ -101,7 +103,7 @@ const EXAMS = [
     ],
   },
   {
-    id: "ugc-net", slug: "ugc-net-photo-signature-size", g: "entrance", name: ["UGC NET", "UGC NET"], org: "National Testing Agency",
+    id: "ugc-net", site: "https://ugcnet.nta.nic.in/information-bulletin/", siteRe: /bulletin/i, slug: "ugc-net-photo-signature-size", g: "entrance", name: ["UGC NET", "UGC NET"], org: "National Testing Agency",
     title: ["UGC NET Photo and Signature Size in KB (Official Limits)", "UGC NET फोटो और सिग्नेचर साइज़ (KB में)"],
     h1: ["UGC NET photo and signature size", "UGC NET फोटो और हस्ताक्षर का साइज़"],
     src: { u: "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/20261016860019603.pdf", n: ["UGC NET December 2026 Information Bulletin", "UGC NET दिसंबर 2026 सूचना बुलेटिन"], d: "2026-10-16" },
@@ -110,7 +112,7 @@ const EXAMS = [
     faq: [["Can I use the same photo for UGC NET and CSIR NET?", "Yes, if it is recent: both bulletins ask for a JPG of 10 to 200 KB on a white background with 80% face, and a signature of 10 to 50 KB.", "क्या UGC NET और CSIR NET में एक ही फोटो चल सकती है?", "हाँ, अगर फोटो हाल की है: दोनों बुलेटिन में 80% चेहरे वाली, सफ़ेद बैकग्राउंड की 10 से 200 KB की JPG और 10 से 50 KB का हस्ताक्षर माँगा गया है।"]],
   },
   {
-    id: "csir-net", slug: "csir-net-photo-signature-size", g: "entrance", name: ["CSIR NET", "CSIR NET"], org: "National Testing Agency",
+    id: "csir-net", site: "https://csirnet.nta.nic.in/", slug: "csir-net-photo-signature-size", g: "entrance", name: ["CSIR NET", "CSIR NET"], org: "National Testing Agency",
     title: ["CSIR NET Photo and Signature Size in KB (Official Limits)", "CSIR NET फोटो और सिग्नेचर साइज़ (KB में)"],
     h1: ["CSIR NET photo, signature and ID proof size", "CSIR NET फोटो, हस्ताक्षर और पहचान पत्र का साइज़"],
     src: { u: "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/10/202610071407707951.pdf", n: ["Joint CSIR-UGC NET December 2026 Information Bulletin", "संयुक्त CSIR-UGC NET दिसंबर 2026 सूचना बुलेटिन"], d: "2026-10-07" },
@@ -119,7 +121,7 @@ const EXAMS = [
     faq: [],
   },
   {
-    id: "cmat", slug: "cmat-photo-signature-size", g: "entrance", name: ["CMAT", "CMAT"], org: "National Testing Agency",
+    id: "cmat", site: "https://cmat.nta.nic.in/", slug: "cmat-photo-signature-size", g: "entrance", name: ["CMAT", "CMAT"], org: "National Testing Agency",
     title: ["CMAT 2027 Photo and Signature Size in KB (Official)", "CMAT 2027 फोटो और सिग्नेचर साइज़ (KB में)"],
     h1: ["CMAT 2027 photo and signature size", "CMAT 2027 फोटो और हस्ताक्षर का साइज़"],
     src: { u: "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf", n: ["CMAT 2027 Information Bulletin", "CMAT 2027 सूचना बुलेटिन"], d: "2026-11-25" },
@@ -167,7 +169,7 @@ const EXAMS = [
     faq: [["What is the pixel size of the GATE signature?", "Between 250×80 and 580×180 pixels, with a height-to-width ratio between 1:2.75 and 1:3.75. The tool above makes 560×170 pixels, which fits both.", "GATE के हस्ताक्षर का पिक्सल साइज़ क्या है?", "250×80 से 580×180 पिक्सल के बीच, और ऊँचाई-चौड़ाई का अनुपात 1:2.75 से 1:3.75। ऊपर का टूल 560×170 पिक्सल बनाता है, जो दोनों शर्तें पूरी करता है।"]],
   },
   {
-    id: "wbjee", slug: "wbjee-photo-signature-size", g: "entrance", name: ["WBJEE", "WBJEE"], org: "West Bengal Joint Entrance Examinations Board",
+    id: "wbjee", site: "https://wbjeeb.nic.in/wbjee/", siteRe: /information bulletin of wbjee/i, slug: "wbjee-photo-signature-size", g: "entrance", name: ["WBJEE", "WBJEE"], org: "West Bengal Joint Entrance Examinations Board",
     title: ["WBJEE 2027 Photo and Signature Size in KB (Official)", "WBJEE 2027 फोटो और सिग्नेचर साइज़ (KB में)"],
     h1: ["WBJEE photo and signature size", "WBJEE फोटो और हस्ताक्षर का साइज़"],
     src: { u: "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2026/03/202603101506582412.pdf", n: ["WBJEE 2026 Information Bulletin, section 8.3", "WBJEE 2026 सूचना बुलेटिन, सेक्शन 8.3"], d: "2026-03-10" },
@@ -333,7 +335,7 @@ const EXAMS = [
     ],
   },
   {
-    id: "ctet", slug: "ctet-photo-signature-size", g: "central", name: ["CTET", "CTET"], org: "Central Board of Secondary Education", orgs: /^ctet\b|teacher eligibility/i,
+    id: "ctet", site: "https://ctet.nic.in/", slug: "ctet-photo-signature-size", g: "central", name: ["CTET", "CTET"], org: "Central Board of Secondary Education", orgs: /^ctet\b|teacher eligibility/i,
     title: ["CTET Photo and Signature Size in KB and cm (Official)", "CTET फोटो और सिग्नेचर साइज़ (KB और सेमी)"],
     h1: ["CTET photo and signature size", "CTET फोटो और हस्ताक्षर का साइज़"],
     src: { u: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf", n: ["CTET September 2026 Information Bulletin", "CTET सितंबर 2026 सूचना बुलेटिन"], d: "2026-05-11" },
@@ -506,7 +508,29 @@ const EXAMS = [
   },
 ];
 
-for (const e of EXAMS) { e.on = e.on || CHECKED; e.short = e.short || e.name; e.files = e.files.filter((f) => !f.skip); }
+for (const e of SPECS) { e.on = e.on || CHECKED; e.short = e.short || e.name; e.files = e.files.filter((f) => !f.skip); }
+const keyOf = (f) => (f.k === "doc" ? (f.pdf ? "cert" : "id") : f.k);
+/** The specs with the findings of watch-forms.js (data/form-watch.json) on top: a newer document whose limits are the same or
+    clearly changed becomes the source (`news`); an unclear one is only announced (`alert`); a dead link is marked (`srcGone`). */
+function applyWatch(specs, W) {
+  const src = (W && W.src) || {}, found = (W && W.new) || {}, E = specs.map((e) => ({ ...e, files: e.files.map((f) => ({ ...f })) }));
+  let changed = false;
+  for (const e of E) {
+    const r = src[e.id], n = found[e.id];
+    if (r && r.u === e.src.u) { if (r.gone >= 3) e.srcGone = true; else if (r.ok > e.on && !n) e.on = r.ok; }
+    if (!n || (n.changed ? n.d <= e.on : n.u === e.src.u || n.d <= (e.src.d || ""))) continue;
+    if (n.unsure) { e.alert = n; continue; }
+    const diff = [];
+    for (const f of e.files) { const s = n.set && n.set[keyOf(f)]; if (s && (s[0] !== (f.min || 0) || s[1] !== f.max)) { diff.push([f.t, `${f.min ? f.min + "–" : ""}${f.max}`, `${s[0]}–${s[1]}`]); [f.min, f.max] = s; delete f.lims; changed = true; } }
+    e.news = { ...n, diff };
+    e.src = { u: n.u, n: [`${e.short[0]} Information Bulletin`, `${e.short[1]} सूचना बुलेटिन`], d: n.d }; e.on = n.seen; delete e.srcGone;
+    for (const k of ["next", "nextTill", "later"]) delete e[k];
+  }
+  // answers typed by hand that name KB figures may now be wrong, also where they compare two exams
+  if (changed) for (const e of E) if (e.site) e.faq = e.faq.filter((q) => !/\d ?KB/.test(q[1]));
+  return E;
+}
+const EXAMS = applyWatch(SPECS, (() => { try { return JSON.parse(require("fs").readFileSync(process.env.FORM_WATCH || require("path").join(__dirname, "data", "form-watch.json"), "utf8")); } catch { return null; } })());
 const GROUPS = { entrance: ["Entrance exams", "प्रवेश परीक्षाएँ"], central: ["Central government jobs", "केंद्र सरकार की भर्तियाँ"], bank: ["Bank jobs", "बैंक भर्तियाँ"], state: ["State exams", "राज्यों की परीक्षाएँ"], school: ["Schools", "स्कूल"], id: ["Identity papers", "पहचान के दस्तावेज़"] };
 /** The page of the form behind an employer's name (job pages link to it), or null. */
 const forOrg = (org, title) => { const e = EXAMS.find((x) => x.orgs && x.orgs.test(String(org || ""))) || null;
@@ -514,4 +538,4 @@ const forOrg = (org, title) => { const e = EXAMS.find((x) => x.orgs && x.orgs.te
 /** The same for the pages of /exam/ (exams.js slugs). RPF and AFCAT are left out: no official limits read for them. */
 const BY_EXAM = [[/^ssc-/, "ssc"], [/^rrb-/, "rrb"], [/^ibps-/, "ibps"], [/^sbi-/, "sbi"], [/^rbi$/, "rbi"], [/^upsc-/, "upsc"], [/^ctet$/, "ctet"], [/^india-post-gds$/, "gds"], [/^gate$/, "gate"]];
 const forExam = (slug) => { const m = BY_EXAM.find(([re]) => re.test(slug)); return m ? EXAMS.find((e) => e.id === m[1]) : null; };
-module.exports = { EXAMS, GROUPS, CHECKED, forOrg, forExam };
+module.exports = { EXAMS, SPECS, GROUPS, CHECKED, forOrg, forExam, applyWatch, keyOf };

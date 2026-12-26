@@ -117,6 +117,11 @@ jobs:
       - name: Price index and DA rates (Labour Bureau, no AI; asks often only while something is due)
         run: node fetch-da.js
 
+      - name: Exam forms (new information bulletins once a day, the official documents behind the photo size pages once a week; no AI)
+        timeout-minutes: 6
+        continue-on-error: true
+        run: node watch-forms.js
+
       - name: Daily freshness heartbeat (keeps the published date current)
         run: node heartbeat.js
 

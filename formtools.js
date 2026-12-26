@@ -114,6 +114,14 @@ const LEDE = {
 };
 
 /* ---- one form ---- */
+/** What watch-forms.js found: a newer bulletin that the page already follows (`news`), or one that is not compared yet (`alert`). */
+function newer(e, c) {
+  const n = e.news || e.alert; if (!n) return { top: "", low: "" };
+  const d = day(n.d, c), en = n.changed ? `The official document was changed (seen on ${d}).` : `A new bulletin came out on ${d}.`, hi = n.changed ? `आधिकारिक दस्तावेज़ बदला गया है (${d} को देखा गया)।` : `${d} को नया बुलेटिन आया है।`;
+  if (e.alert) return { low: "", top: `<p class="kit-alert"><b>${c.t(en, hi)}</b> ${c.t("We have not compared every limit in it yet, and the limits below are from the one before. Open it before you upload:", "इसकी हर सीमा अभी मिलाई नहीं गई है और नीचे की सीमाएँ पिछले वाले की हैं। अपलोड करने से पहले इसे खोलें:")} ${out(n.u, c.t("official document", "आधिकारिक दस्तावेज़"))}</p>` };
+  if (!n.diff.length) return { top: "", low: `<p>${c.t(`${en} We compared it with the one before: the size limits are the same.`, `${hi} हमने इसे पिछले वाले से मिलाया: साइज़ की सीमाएँ वही हैं।`)}</p>` };
+  return { low: "", top: `<p class="kit-alert"><b>${c.t(en, hi)}</b> ${c.t("New limits:", "नई सीमाएँ:")} ${esc(n.diff.map(([t, was, now]) => c.t(`${t[0].toLowerCase()} ${now} KB (before: ${was} KB)`, `${t[1]} ${now} KB (पहले ${was} KB)`)).join("; "))}. ${c.t("The table and the tool on this page already use them.", "इस पेज की तालिका और टूल में यही सीमाएँ हैं।")}</p>` };
+}
 /** Other forms whose photo (or signature) can be the very same file, and the KB range that suits them all. */
 function shared(e, k) {
   const f = e.files.find((q) => q.k === k && !q.pdf); if (!f || e.join) return null;
@@ -142,10 +150,10 @@ function examDef(e, c) {
     const m = made(f), d = dims(f, c);
     return `<b>${esc(c.t(...f.t))}:</b> ${type(f)}, ${kb(f, c)}${d.length ? `, ${d.join(", ")}` : ""}${c.t(".", "।")}${m && (!f.px || f.lo) ? ` ${c.t(`Saved here as ${x(m)} pixels.`, `यहाँ ${x(m)} पिक्सल में सेव होगी।`)}` : ""}${f.n ? ` <span>${esc(c.t(...f.n))}</span>` : ""}`;
   });
-  const j = e.join, body = j ? joiner(c, { ...j, preset: 0 }, true) : kit(c, items, { lines });
-  const src = `<p class="kit-source">${c.t("Source", "स्रोत")}: ${out(e.src.u, c.t(...e.src.n))}${e.src.d ? ` (${day(e.src.d, c)})` : ""}${e.also ? `; ${out(e.also.u, c.t(...e.also.n))}` : ""}. ${c.t(`Checked on ${day(e.on, c)}.`, `${day(e.on, c)} को जाँचा गया।`)}</p>`;
+  const nw = newer(e, c), j = e.join, body = nw.top + (j ? joiner(c, { ...j, preset: 0 }, true) : kit(c, items, { lines }));
+  const src = `<p class="kit-source">${c.t("Source", "स्रोत")}: ${e.srcGone ? `${esc(c.t(...e.src.n))}, ${c.t("no longer online", "अब ऑनलाइन नहीं है")}${e.site ? `; ${out(e.site, c.t("official website", "आधिकारिक वेबसाइट"))}` : ""}` : out(e.src.u, c.t(...e.src.n))}${e.src.d ? ` (${day(e.src.d, c)})` : ""}${e.also ? `; ${out(e.also.u, c.t(...e.also.n))}` : ""}. ${c.t(`Checked on ${day(e.on, c)}.`, `${day(e.on, c)} को जाँचा गया।`)}</p>`;
   const open = e.open && e.open.till >= today() ? `<p><b>${esc(c.t(...e.open.t))}</b> ${out(e.open.u, c.t("Notice", "नोटिस"))}</p>` : "";
-  const art = [[c.t(`Official limits for ${e.id === "passport" ? "the passport photo" : `the ${n} form`}`, `${n}: आधिकारिक सीमाएँ`), `${open}${limitsTable(e, c)}${src}${e.next ? `<p>${esc(c.t(...(e.nextTill && today() > e.nextTill && e.later || e.next)))}</p>` : ""}${e.notes ? `<p>${esc(c.t(...e.notes))}</p>` : ""}`]];
+  const art = [[c.t(`Official limits for ${e.id === "passport" ? "the passport photo" : `the ${n} form`}`, `${n}: आधिकारिक सीमाएँ`), `${open}${limitsTable(e, c)}${src}${nw.low}${e.next ? `<p>${esc(c.t(...(e.nextTill && today() > e.nextTill && e.later || e.next)))}</p>` : ""}${e.notes ? `<p>${esc(c.t(...e.notes))}</p>` : ""}`]];
   if (e.decl) art.push([c.t("What to write in the declaration", "डिक्लेरेशन में क्या लिखना है"), `<p>${c.t("Write this in English, in your own handwriting, with a black pen on white paper:", "सफ़ेद कागज़ पर काले पेन से, अंग्रेज़ी में और अपनी लिखावट में यह लिखें:")}</p><blockquote class="kit-quote" lang="en">${esc(e.decl)}</blockquote>`]);
   art.push([c.t("Rules for the pictures", "फोटो और हस्ताक्षर के नियम"), ul(e.rules.map((r) => esc(c.t(...r))))]);
   const ph = shared(e, "photo"), sg = shared(e, "sign"), names = (q) => and(q.names.slice(0, 9).map((o) => link(c, o.slug, esc(c.t(...o.short)))), c);
@@ -161,7 +169,7 @@ function examDef(e, c) {
   const near = EXAMS.filter((q) => q !== e && q.g === e.g), far = EXAMS.filter((q) => q !== e && q.g !== e.g && ["neet", "upsc", "ssc", "ibps", "rrb"].includes(q.id));
   const files = and(e.files.filter((f, i, L) => !f.pdf && L.findIndex((q) => q.k === f.k) === i && f.k !== "doc").map((f) => `${c.t(...f.t).toLowerCase()} ${kbShort(f)}`.trim()), c);
   return {
-    slug: e.slug, short: c.t(`${n} photo size`, `${n} फोटो साइज़`), cat: CAT_EXAM, date: DATE, h1: c.t(...e.h1), title: c.t(...e.title),
+    slug: e.slug, short: c.t(`${n} photo size`, `${n} फोटो साइज़`), cat: CAT_EXAM, date: e.news && e.news.seen > DATE ? e.news.seen : DATE, h1: c.t(...e.h1), title: c.t(...e.title),
     desc: e.id === "passport" ? c.t("Indian passport photo: 630×810 pixels, white background, face 80–85%. The official Passport Seva rules in plain words and a free tool that crops your photo to that size.", "भारतीय पासपोर्ट फोटो: 630×810 पिक्सल, सफ़ेद बैकग्राउंड, चेहरा 80–85%। पासपोर्ट सेवा के आधिकारिक नियम और फोटो को सही साइज़ में क्रॉप करने वाला मुफ़्त टूल।")
       : c.t(`${n} form: ${e.livePhoto ? "photo taken live, " : ""}${files}${pdf ? `, PDF ${kbShort(pdf)}` : ""}. Limits from the official document, and a free tool that saves your file at that size.`, `${n} फॉर्म: ${e.livePhoto ? "फोटो लाइव, " : ""}${files}${pdf ? `, PDF ${kbShort(pdf)}` : ""}। आधिकारिक दस्तावेज़ की सीमाएँ और उसी साइज़ में फाइल बनाने वाला मुफ़्त टूल।`),
     intro: answer(e, c), body, article: art, faq: [...faq, ...own].slice(0, 6), related: [...[...near, ...far].slice(0, 7).map((q) => q.slug), HUB], relatedTitle: c.t("Other forms", "दूसरे फॉर्म"),

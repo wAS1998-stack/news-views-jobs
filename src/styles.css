@@ -1119,6 +1119,7 @@ h1, h2 { text-wrap: balance; }
 .kit-table small { display: block; color: var(--muted); font-size: .84rem; line-height: 1.4; }
 .kit-table small + .nw { display: inline-block; margin-top: 6px; }
 .kit-source { font-size: .92rem; color: var(--muted); }
+.kit-alert { margin: 0 0 18px; padding: 12px 16px; border: 1px solid #E9C98B; border-left-width: 5px; border-radius: 10px; background: #FFF7E6; }
 .prose .kit-quote { font-style: normal; }
 @media (max-width: 640px) { .kit-pair { grid-template-columns: 1fr; } .kit-table { font-size: .92rem; } .kit-table td, .kit-table th { padding: 8px; } }
 
