@@ -882,79 +882,153 @@
     "id": "ssc-combined-hindi-translators-paper-2-marks-2026-out-check-scorecard-",
     "type": "result",
     "title": "SSC Combined Hindi Translators Paper 2 Marks 2026 Out - Check Scorecard & Allocation Details",
-    "organization": "SSC Combined Hindi Translators Paper 2 Marks",
-    "org_short": "SSC Combined",
+    "organization": "Staff Selection Commission",
+    "org_short": "SSC",
     "date": "2026-12-24",
-    "link": "https://ssc.gov.in/",
-    "summary": "The Staff Selection Commission (SSC) has uploaded the Paper-II marks of the Combined Hindi Translators Examination, 2025, with allocation details, on its website. Candidates can see their own marks by logging in with their Registered ID and Password at ssc.gov.in from 23.12.2026 (23:00 Hours) to 22. Check the official website for the direct link and full details.",
-    "official_link": "https://ssc.gov.in/",
+    "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_CHTE_2025_23122026.pdf",
+    "summary": "SSC has published the individual Paper-II marks of the Combined Hindi Translators Examination, 2025, along with allocation details. Candidates can check their scores on the official SSC website between 23.12.2026 and 22.01.2027.",
+    "official_link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_CHTE_2025_23122026.pdf",
     "official_website": "https://ssc.gov.in/",
-    "source": "https://www.freejobalert.com/articles/ssc-combined-hindi-translators-paper-2-marks-2026-3093802"
+    "source": "https://www.freejobalert.com/articles/ssc-combined-hindi-translators-paper-2-marks-2026-3093802",
+    "exam_name": "Combined Hindi Translators Examination, 2025",
+    "steps": [
+      "Visit the official website at ssc.gov.in.",
+      "Log in with your Registered ID and Password.",
+      "Open your marks for the Combined Hindi Translators Examination, 2025.",
+      "Check your Paper-II marks and allocation details.",
+      "Take a printout of your scorecard / marks."
+    ],
+    "enriched": "2026-12-26"
   },
   {
     "id": "rrb-ntpc-undergraduate-admit-card-2026-download-cbt-1-hall-ticket-from",
     "type": "admit-card",
     "title": "RRB NTPC Undergraduate Admit Card 2026 - Download CBT 1 Hall Ticket from 29 December",
-    "organization": "RRB NTPC Undergraduate",
-    "org_short": "RRB NTPC",
+    "organization": "Railway Recruitment Boards (RRBs)",
+    "org_short": "RRB",
     "date": "2026-12-24",
-    "link": "https://www.rrbapply.gov.in/",
-    "summary": "RRB NTPC Undergraduate Admit Card 2026 is expected from 29 December for CBT 1 scheduled from 2 to 11 January 2027. Check exam-wise hall ticket release dates and download steps. Check the official website for the direct link and full details.",
-    "official_link": "https://www.rrbapply.gov.in/",
+    "link": "https://rrb.indianrailways.gov.in/",
+    "summary": "The RRB NTPC Undergraduate Admit Card 2026 is expected to be released from 29 December 2026 onwards for the CBT 1 exam. Candidates can download their hall tickets on the official website rrb.indianrailways.gov.in once the link is activated.",
+    "official_link": "https://rrb.indianrailways.gov.in/",
     "official_website": "https://rrbapply.gov.in/",
-    "source": "https://www.freejobalert.com/articles/rrb-ntpc-undergraduate-admit-card-2026-3093803"
+    "source": "https://www.freejobalert.com/articles/rrb-ntpc-undergraduate-admit-card-2026-3093803",
+    "exam_name": "RRB NTPC Undergraduate CBT 1 Examination 2026-27",
+    "event_date": "2026-12-29",
+    "steps": [
+      "Visit the official website rrb.indianrailways.gov.in.",
+      "Find the 'NTPC Undergraduate Admit Card 2026' link.",
+      "Enter your registration number and date of birth or password in the login section.",
+      "Submit the details to access the admit card.",
+      "Download and print the admit card for the examination."
+    ],
+    "details": [
+      "The CBT 1 exam for the RRB NTPC Undergraduate recruitment will be conducted for various 12th-pass level posts across Indian Railways. The examination is tentatively scheduled for several dates between 2 and 11 January 2027.",
+      "Candidates are advised to download their admit cards which will be available four days prior to their respective exam dates. It is crucial to have the registration number and other credentials ready for smooth access."
+    ],
+    "enriched": "2026-12-26"
   },
   {
     "id": "rrb-ntpc-ug-selection-list-2026-out-download-prayagraj-selection-list-",
     "type": "result",
     "title": "RRB NTPC UG Selection List 2026 Out - Download Prayagraj Selection List PDF (CEN 06/2024)",
-    "organization": "RRB NTPC UG Selection List",
-    "org_short": "RRB NTPC",
+    "organization": "Railway Recruitment Board (RRB) Prayagraj",
+    "org_short": "RRB",
     "date": "2026-12-24",
     "link": "https://rrb.indianrailways.gov.in/-/image/1798084720342Notice_PP_1_NTPC_UG_under_CEN_06_2024.pdf/examsDocuments",
-    "summary": "Railway Recruitment Board (RRB) Prayagraj has released the RRB NTPC UG Selection List 2026 for CEN 06/2024 and posted it on its official website. Candidates who took part in the NTPC UG recruitment under CEN 06/2024 can now download the Selection List PDF from the RRB Prayagraj page and search it fo Check the official website for the direct link and full details.",
+    "summary": "RRB Prayagraj has published the NTPC UG Selection List under CEN 06/2024. Candidates can check the selection list on the RRB Prayagraj page via the official website.",
     "official_link": "https://rrb.indianrailways.gov.in/-/image/1798084720342Notice_PP_1_NTPC_UG_under_CEN_06_2024.pdf/examsDocuments",
     "official_website": "https://rrb.indianrailways.gov.in/",
-    "source": "https://www.freejobalert.com/articles/rrb-ntpc-ug-selection-list-2026-3093810"
+    "source": "https://www.freejobalert.com/articles/rrb-ntpc-ug-selection-list-2026-3093810",
+    "exam_name": "NTPC UG",
+    "steps": [
+      "Visit the official website rrb.indianrailways.gov.in.",
+      "Open the RRB Prayagraj page.",
+      "Click on the link titled 'Selection List' for NTPC UG under CEN 06/2024.",
+      "Download the PDF and save it.",
+      "Search the PDF (Ctrl+F) for your roll number or name."
+    ],
+    "details": [
+      "The NTPC UG Selection List under CEN 06/2024 has been released, allowing candidates to verify their status. Those who find their roll number in the list should prepare for further instructions regarding the next steps in the recruitment process."
+    ],
+    "enriched": "2026-12-26"
   },
   {
     "id": "mp-esb-exam-calendar-2027-out-download-exam-schedule-pdf",
     "type": "exam-date",
     "title": "MP ESB Exam Calendar 2027 Out - Download Exam Schedule PDF",
-    "organization": "MP ESB Exam Calendar",
+    "organization": "Madhya Pradesh Employees Selection Board",
     "org_short": "MP ESB",
     "date": "2026-12-24",
-    "link": "https://esb.mp.gov.in/",
-    "summary": "MP ESB Exam Calendar 2027 is out for 16 recruitment examinations and 3 entrance examinations scheduled between March and October 2027. Check the upcoming examination dates, expected vacancies and official exam calendar PDF here. Check the official website for the direct link and full details.",
-    "official_link": "https://esb.mp.gov.in/",
+    "link": "https://esb.mp.gov.in/Exams_Schedule/Exam_schedule_2027.pdf",
+    "summary": "The Madhya Pradesh Employees Selection Board has released the MP ESB Exam Calendar 2027 on its official website. Candidates can now check the examination schedule for various government posts including MP Police Constable and Teachers.",
+    "official_link": "https://esb.mp.gov.in/Exams_Schedule/Exam_schedule_2027.pdf",
     "official_website": "https://esb.mp.gov.in/",
-    "source": "https://www.freejobalert.com/articles/mp-esb-exam-calendar-2027-3093812"
+    "source": "https://www.freejobalert.com/articles/mp-esb-exam-calendar-2027-3093812",
+    "exam_name": "MP ESB Exam Calendar 2027",
+    "steps": [
+      "Visit the official website: esb.mp.gov.in",
+      "Navigate to the 'Exams Schedule' section.",
+      "Click on the link for 'MP ESB Exam Calendar 2027 PDF'.",
+      "Download the PDF file directly without any credentials.",
+      "Review the schedule for upcoming examinations."
+    ],
+    "details": [
+      "The MP ESB Exam Calendar outlines the proposed examination months and estimated vacancies for upcoming recruitment. A total of 19 examinations are tentatively scheduled from March to October 2027.",
+      "Candidates can check the complete examination-wise schedule and prepare accordingly for the various posts listed in the calendar. This will help them align their preparations with the examination dates."
+    ],
+    "enriched": "2026-12-26"
   },
   {
     "id": "supreme-court-sci-court-assistant-answer-key-2026",
     "type": "answer-key",
     "title": "Supreme Court SCI Court Assistant Answer Key 2026",
-    "organization": "Supreme Court SCI Court Assistant",
-    "org_short": "Supreme Court",
+    "organization": "Supreme Court of India",
+    "org_short": "SCI",
     "date": "2026-12-24",
-    "link": "https://cdn.digialm.com/EForms/configuredHtml/32912/103177/qFQ6pc28SKg3N2aijS/login.html",
-    "summary": "Supreme Court SCI Court Assistant Answer Key 2026 Author: Sarkari Exam Team Tag: B.E. / B.Tech, MCA / M.Sc., B.Sc., BCA Job Short Information : Supreme Court of India (SCI New Delhi) has released the Answer Key for the post of Court Assistant (Technical Assistant cum Programmer). This recruitment ha Check the official website for the direct link and full details.",
-    "official_link": "https://cdn.digialm.com/EForms/configuredHtml/32912/103177/qFQ6pc28SKg3N2aijS/login.html",
-    "official_website": "https://cdn.digialm.com/",
-    "source": "https://www.sarkariexam.com/supreme-court-sci-court-assistant-2026/"
+    "link": "https://www.sci.gov.in/",
+    "summary": "The Supreme Court of India has released the Answer Key for the post of Court Assistant (Technical Assistant cum Programmer). Candidates can check the official website for the direct link and full details.",
+    "official_link": "https://www.sci.gov.in/",
+    "official_website": "https://sci.gov.in/",
+    "source": "https://www.sarkariexam.com/supreme-court-sci-court-assistant-2026/",
+    "exam_name": "Court Assistant (Technical Assistant cum Programmer)",
+    "steps": [
+      "Visit the official website of the Supreme Court of India.",
+      "Navigate to the 'Recruitment' section.",
+      "Find the link for the Court Assistant Answer Key.",
+      "Enter required credentials to access the document.",
+      "Download or print the Answer Key for future reference."
+    ],
+    "details": [
+      "After the release of the Answer Key, candidates can review their performance based on the provided answers. Any discrepancies can usually be addressed through an objection or feedback mechanism.",
+      "Further updates regarding the exam process, including the declaration of results and next steps, will be communicated via the official website. Candidates are advised to stay updated."
+    ],
+    "enriched": "2026-12-26"
   },
   {
     "id": "jharkhand-teacher-eligibility-test-jhtet-answer-key-2026",
     "type": "answer-key",
     "title": "Jharkhand Teacher Eligibility Test JHTET Answer Key 2026",
-    "organization": "Jharkhand Teacher Eligibility Test JHTET",
-    "org_short": "Jharkhand Teacher",
+    "organization": "Jharkhand Academic Council",
+    "org_short": "JAC",
     "date": "2026-12-24",
-    "link": "https://jactetonline.com/",
-    "summary": "JHTET Jharkhand Answer Key 2026 Author: Sarkari Exam Team Tag: 12th & Graduate Form Short Details : Jharkhand Academic Council (JAC) has released the Answer Key for the Jharkhand Teacher Eligibility Test (JHTET) 2026. Applications for the Jharkhand Teacher Eligibility Test JHTET Online Form 2026 wer Check the official website for the direct link and full details.",
+    "link": "https://www.sarkariexam.com/jharkhand-jhtet-2026/",
+    "summary": "Jharkhand Academic Council (JAC) has released the Answer Key for the Jharkhand Teacher Eligibility Test (JHTET) 2026. Candidates can check the official website for the direct link and full details.",
     "official_link": "https://jactetonline.com/",
     "official_website": "https://jactetonline.com/",
-    "source": "https://www.sarkariexam.com/jharkhand-jhtet-2026/"
+    "source": "https://www.sarkariexam.com/jharkhand-jhtet-2026/",
+    "exam_name": "Jharkhand Teacher Eligibility Test",
+    "steps": [
+      "Visit the official website of Jharkhand Academic Council (JAC).",
+      "Navigate to the JHTET section on the homepage.",
+      "Click on the link for the JHTET Answer Key 2026.",
+      "Enter your credentials as required, such as registration number and date of birth.",
+      "Download and print the Answer Key for your reference."
+    ],
+    "details": [
+      "The release of the Answer Key allows candidates to verify their answers and estimate their scores. This is an essential step before the announcement of the final results.",
+      "Further updates regarding result declarations and any subsequent processes will be provided through the official channels of the Jharkhand Academic Council."
+    ],
+    "enriched": "2026-12-26"
   },
   {
     "id": "ssc-junior-secretariat-assistant-result-2025-out",
@@ -1041,118 +1115,243 @@
     "id": "upsssc-vidhan-bhawan-guard-fire-guard-answer-key-2026-out-download-pdf",
     "type": "answer-key",
     "title": "UPSSSC Vidhan Bhawan Guard / Fire Guard Answer Key 2026 Out - Download PDF",
-    "organization": "UPSSSC Vidhan Bhawan Guard / Fire Guard",
-    "org_short": "UPSSSC Vidhan",
+    "organization": "Uttar Pradesh Subordinate Services Selection Commission",
+    "org_short": "UPSSSC",
     "date": "2026-12-24",
     "link": "https://upsssc.gov.in/",
-    "summary": "UPSSSC Vidhan Bhawan Guard and Fire Guard Answer Key 2026 has been released for 170 vacancies under Advertisement No. 09-Exam/2026. Check the provisional answer key PDF, marking scheme, objection updates and expected score calculation. Check the official website for the direct link and full details.",
+    "summary": "The UPSSSC has released the answer key for the Vidhan Bhawan Guard and Fire Guard exam. Candidates can download the provisional answer key PDF from the official website, upsssc.gov.in.",
     "official_link": "https://upsssc.gov.in/",
     "official_website": "https://upsssc.gov.in/",
-    "source": "https://www.freejobalert.com/articles/upsssc-vidhan-bhawan-guard-fire-guard-answer-key-2026-3093769"
+    "source": "https://www.freejobalert.com/articles/upsssc-vidhan-bhawan-guard-fire-guard-answer-key-2026-3093769",
+    "exam_name": "Vidhan Bhawan Guard and Fire Guard",
+    "event_date": "2026-12-23",
+    "steps": [
+      "Visit the official website upsssc.gov.in",
+      "Navigate to the answer key section",
+      "Locate the UPSSSC Vidhan Bhawan Guard Fire Guard Answer Key 2026 link",
+      "Click to download the PDF",
+      "No credentials are required for downloading"
+    ],
+    "details": [
+      "The provisional answer key will be available until 29 December 2026, allowing candidates to verify their responses. Candidates should ensure to download and save the answer key during this period for score verification.",
+      "Following the answer key release, candidates will be able to calculate their probable scores based on the published answers. Further instructions regarding the next steps in the recruitment process will be provided by the commission."
+    ],
+    "enriched": "2026-12-26"
   },
   {
     "id": "hp-tet-answer-key-2026-out-download-tgt-jbt-special-educator-other-sub",
     "type": "answer-key",
     "title": "HP TET Answer Key 2026 Out - Download TGT, JBT, Special Educator & Other Subjects Provisional Key PDF",
-    "organization": "HP TET",
-    "org_short": "HP TET",
+    "organization": "Himachal Pradesh Board of School Education (HPBOSE)",
+    "org_short": "HPBOSE",
     "date": "2026-12-24",
-    "link": "https://hpbose.org/Notification.aspx",
-    "summary": "The Himachal Pradesh Board of School Education (HPBOSE), Dharamshala has released the HP TET Answer Key 2026 for the TET Nov-2026 examination. The provisional answer keys came out on 23-12-2026 for TGT Non-Medical, TGT Medical, TGT (Arts), TGT (Hindi), TGT Sanskrit, D.El.Ed/JBT, Punjabi, Urdu and bo Check the official website for the direct link and full details.",
-    "official_link": "https://hpbose.org/Notification.aspx",
+    "link": "https://hpbose.org/Admin/Upload/Notification_nov_2026.pdf",
+    "summary": "HPBOSE has released the provisional answer keys for the Teacher Eligibility Test (TET) conducted in November 2026. Candidates can check the answer keys for various subjects on the official HPBOSE website.",
+    "official_link": "https://hpbose.org/Admin/Upload/Notification_nov_2026.pdf",
     "official_website": "https://hpbose.org/",
-    "source": "https://www.freejobalert.com/articles/hp-tet-answer-key-2026-3093770"
+    "source": "https://www.freejobalert.com/articles/hp-tet-answer-key-2026-3093770",
+    "exam_name": "Teacher Eligibility Test (TET) Nov-2026",
+    "event_date": "2026-12-23",
+    "steps": [
+      "Visit the official HPBOSE website, hpbose.org.",
+      "Open the Notifications page.",
+      "Click the link for 'Notification Regarding Provisional Answer Key of TET' for your subject.",
+      "The answer key PDF will open, find your series.",
+      "Compare the answers and save the PDF."
+    ],
+    "details": [
+      "The provisional answer keys for all subjects of the TET Nov-2026 examination were released on 23-12-2026. These keys are subject to objections, and candidates can compare their answers with the official keys provided.",
+      "Each subject has a separate provisional key released. Candidates should check the series printed on their question booklet to ensure they are using the correct answer key for evaluation."
+    ],
+    "enriched": "2026-12-26"
   },
   {
     "id": "mysuru-city-corporation-pourakarmika-provisional-selection-list-2026-o",
     "type": "result",
     "title": "Mysuru City Corporation Pourakarmika Provisional Selection List 2026 Out - Download PDF",
-    "organization": "Mysuru City Corporation Pourakarmika Provisional Selection List",
-    "org_short": "Mysuru City",
+    "organization": "Mysuru Mahanagara Palike - Mysuru City Corporation",
+    "org_short": "MCC",
     "date": "2026-12-24",
-    "link": "http://mysurucity.mrc.gov.in/en/recuritment",
-    "summary": "Mysuru Mahanagara Palike - Mysuru City Corporation (MCC) has released the Pourakarmika Provisional Selection List 2026 for direct recruitment to 50 Pourakarmika posts under the Karnataka Municipal Corporations Pourakarmika recruitment (Special) Rules 2022. The notice is dated 21-12-2026. Candidates  Check the official website for the direct link and full details.",
-    "official_link": "http://mysurucity.mrc.gov.in/en/recuritment",
+    "link": "http://mysurucity.mrc.gov.in/sites/mysurucity.mrc.gov.in/files/50%20PKs%20recuirment%20%20dated%2021-12-2026.pdf",
+    "summary": "The provisional selection list for 50 Pourakarmika posts has been released by Mysuru City Corporation. Candidates can download the PDF from the official website.",
+    "official_link": "http://mysurucity.mrc.gov.in/sites/mysurucity.mrc.gov.in/files/50%20PKs%20recuirment%20%20dated%2021-12-2026.pdf",
     "official_website": "https://mysurucity.mrc.gov.in/",
-    "source": "https://www.freejobalert.com/articles/mysuru-city-corporation-pourakarmika-provisional-selection-list-2026-3093771"
+    "source": "https://www.freejobalert.com/articles/mysuru-city-corporation-pourakarmika-provisional-selection-list-2026-3093771",
+    "exam_name": "Pourakarmika",
+    "event_date": "2026-12-21",
+    "steps": [
+      "Go to the official website, mysurucity.mrc.gov.in.",
+      "Open the Recruitment page.",
+      "Click on the notice 'Publication of Provisional Selection List for Pourakarmika Direct Recruitment'.",
+      "Download the PDF and search for your application number or name.",
+      "Save a copy for reference during the objection period."
+    ],
+    "details": [
+      "The provisional selection list includes details about the selected candidates, such as their application numbers and reservation categories. Candidates can raise objections until January 4, 2027, if necessary.",
+      "The recruitment process was initiated due to a high number of applications received, totaling 980 for these posts. The list is intended to finalize selections for the Pourakarmika positions."
+    ],
+    "enriched": "2026-12-26"
   },
   {
     "id": "upsssc-various-post-result-2026-out-check-mains-shortlist-cut-off-for-",
     "type": "result",
     "title": "UPSSSC Various Post Result 2026 Out - Check Mains Shortlist & Cut Off for Exercise Instructor & Other Posts",
-    "organization": "UPSSSC Various Post",
-    "org_short": "UPSSSC Various",
+    "organization": "Uttar Pradesh Subordinate Services Selection Commission",
+    "org_short": "UPSSSC",
     "date": "2026-12-24",
     "link": "https://upsssc.gov.in/ViewPdf.aspx?xXXoPj+9YZyocdG0O8S2I56z/TwgfBquhltQ9wEdUEY=",
-    "summary": "The Uttar Pradesh Subordinate Services Selection Commission (UPSSSC) has declared the result of candidates shortlisted for the Main Examination under Advertisement No. 23-परीक्षा/2026 and Advertisement No. 22-परीक्षा/2026, based on the normalized score of the Preliminary Eligibility Test-2025 (PET-2 Check the official website for the direct link and full details.",
+    "summary": "UPSSSC has released the result notices for various posts, listing candidates shortlisted for the Main Examination based on their PET-2025 normalized score. Candidates can check the results online on the UPSSSC official website.",
     "official_link": "https://upsssc.gov.in/ViewPdf.aspx?xXXoPj+9YZyocdG0O8S2I56z/TwgfBquhltQ9wEdUEY=",
     "official_website": "https://upsssc.gov.in/",
-    "source": "https://www.freejobalert.com/articles/upsssc-officer-lifeguard-and-more-result-2026-3093781"
+    "source": "https://www.freejobalert.com/articles/upsssc-officer-lifeguard-and-more-result-2026-3093781",
+    "exam_name": "Various Post Examination 2026",
+    "event_date": "2026-12-23",
+    "steps": [
+      "Visit the official UPSSSC website at upsssc.gov.in.",
+      "Locate the result link on the home page.",
+      "Enter the required details as prompted.",
+      "Submit the information to view the result.",
+      "Download or print the result for future reference."
+    ],
+    "details": [
+      "The result notices include candidates shortlisted for the Main Examination for Advertisement No. 22 and 23. The examination dates have not yet been provided.",
+      "A total of 10717 candidates have been shortlisted for the position of Regional Youth Welfare and Pradeshik Vikas Dal Officer, while 1192 candidates have been shortlisted for various positions in the Sports Directorate."
+    ],
+    "enriched": "2026-12-26"
   },
   {
     "id": "kea-pu-principal-document-verification-schedule-2026-out-download-rpc-",
     "type": "exam-date",
     "title": "KEA PU Principal Document Verification Schedule 2026 Out - Download RPC (Non-HK) 1:2 List PDF",
-    "organization": "KEA PU Principal Document Verification Schedule",
-    "org_short": "KEA PU",
+    "organization": "Karnataka Examinations Authority",
+    "org_short": "KEA",
     "date": "2026-12-24",
-    "link": "https://cetonline.karnataka.gov.in/kea/indexnew",
-    "summary": "Karnataka Examinations Authority (KEA) has released the PU Principal Document Verification Schedule 2026 for the School Education Department (Pre-University) Principal - RPC (NON-HK) post. Candidates found eligible in the 1:2 ratio must attend document verification from 28-12-2026 to 30-12-2026, in  Check the official website for the direct link and full details.",
-    "official_link": "https://cetonline.karnataka.gov.in/kea/indexnew",
+    "link": "https://cetonline.karnataka.gov.in/keawebentry456/purecnhk2026/princirpc23122026kannada.pdf",
+    "summary": "KEA has released the document verification schedule for the Principal - RPC (Non-HK) post. The schedule lists candidates in a 1:2 ratio who are called for verification from December 28 to 30, 2026. Candidates can check the detailed list on the official website.",
+    "official_link": "https://cetonline.karnataka.gov.in/keawebentry456/purecnhk2026/princirpc23122026kannada.pdf",
     "official_website": "https://cetonline.karnataka.gov.in/",
-    "source": "https://www.freejobalert.com/articles/kea-pu-principal-rpc-document-verification-schedule-2026-3093782"
+    "source": "https://www.freejobalert.com/articles/kea-pu-principal-rpc-document-verification-schedule-2026-3093782",
+    "exam_name": "Principal - RPC (Non-HK)",
+    "event_date": "2026-12-22",
+    "steps": [
+      "Visit the official website: cetonline.karnataka.gov.in",
+      "Go to the KEA home page.",
+      "Open the notice for the School Education Department (Pre-University) Principal post.",
+      "Look for the document verification schedule PDF.",
+      "Search the PDF using your application number or name."
+    ],
+    "details": [
+      "Candidates eligible for the document verification will need to report on the specified dates with their documents. The verification is categorized into batches, with reporting times at 10:00 AM and 1:00 PM.",
+      "Post verification, the next steps in the selection process will be communicated to the candidates approved after this stage."
+    ],
+    "enriched": "2026-12-26"
   },
   {
     "id": "upsssc-sports-directorate-eligibility-result-2026",
     "type": "result",
     "title": "UPSSSC Sports Directorate Eligibility Result 2026",
-    "organization": "UPSSSC Sports Directorate Eligibility",
-    "org_short": "UPSSSC Sports",
+    "organization": "Uttar Pradesh Subordinate Services Selection Commission",
+    "org_short": "UPSSSC",
     "date": "2026-12-24",
-    "link": "https://upsssc.gov.in//Online_App/Results.aspx?ID=179&Result_Type=P&Exam_Code=7&Advt_Code=737&Dept_Code=670&Post_Code=1&OnlyIntview=No",
-    "summary": "UPSSSC Sports Directorate Eligibility Result 2026 Author: Sarkari Exam Team Tag: 10 & Graduation Pass Job Short Information : Uttar Pradesh Subordinate Services Selection Commission (UPSSSC) has released a Eligibility Result for the recruitment of Sports Directorate on its official website. This rec Check the official website for the direct link and full details.",
-    "official_link": "https://upsssc.gov.in//Online_App/Results.aspx?ID=179&Result_Type=P&Exam_Code=7&Advt_Code=737&Dept_Code=670&Post_Code=1&OnlyIntview=No",
+    "link": "https://upsssc.gov.in/",
+    "summary": "UPSSSC has released the Eligibility Result for the recruitment of Sports Directorate. Candidates can check the official website for the direct link and full details.",
+    "official_link": "https://upsssc.gov.in/",
     "official_website": "https://upsssc.gov.in/",
-    "source": "https://www.sarkariexam.com/upsssc-sports-directorate-2026/"
+    "source": "https://www.sarkariexam.com/upsssc-sports-directorate-2026/",
+    "exam_name": "Sports Directorate",
+    "steps": [
+      "Visit the official UPSSSC website.",
+      "Look for the 'Eligibility Result' section.",
+      "Click on the link for the Sports Directorate eligibility result.",
+      "Enter your required credentials.",
+      "Download or print the result for future reference."
+    ],
+    "details": [
+      "After the release of the eligibility result, candidates will be informed about the next steps in the recruitment process through the official website. This may include the schedule for interviews or further assessments.",
+      "It is essential for candidates to regularly check the UPSSSC website for updates and announcements related to their application status and upcoming events."
+    ],
+    "enriched": "2026-12-26"
   },
   {
     "id": "kvs-senior-secretariat-assistant-dv-list-2026-out-download-second-roun",
     "type": "result",
     "title": "KVS Senior Secretariat Assistant DV List 2026 Out - Download Second Round Shortlist PDF",
-    "organization": "KVS Senior Secretariat Assistant DV List",
-    "org_short": "KVS Senior",
+    "organization": "Kendriya Vidyalaya Sangathan",
+    "org_short": "KVS",
     "date": "2026-12-24",
-    "link": "https://kvs.gov.in",
-    "summary": "Kendriya Vidyalaya Sangathan (KVS) has released the KVS Senior Secretariat Assistant (SSA) DV List 2026. It names the candidates shortlisted for the second round of document verification under Recruitment Notification No. 01/2025. Candidates on the list must email scanned copies of their documents o Check the official website for the direct link and full details.",
-    "official_link": "https://kvs.gov.in",
+    "link": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122393.pdf",
+    "summary": "The KVS has released the second round document verification list for the Senior Secretariat Assistant post under Recruitment Notification No. 01/2025. Candidates can check the list and download the PDF from the official KVS website.",
+    "official_link": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122393.pdf",
     "official_website": "https://kvs.gov.in/",
-    "source": "https://www.freejobalert.com/articles/kvs-senior-secretariat-assistant-dv-list-2026-3093783"
+    "source": "https://www.freejobalert.com/articles/kvs-senior-secretariat-assistant-dv-list-2026-3093783",
+    "exam_name": "Senior Secretariat Assistant",
+    "event_date": "2026-12-23",
+    "steps": [
+      "Visit the KVS official website.",
+      "Navigate to the 'Notices' section.",
+      "Find the second round DV list announcement.",
+      "Click on the provided link to download the PDF.",
+      "Search for your roll number or registration number in the PDF."
+    ],
+    "details": [
+      "Shortlisted candidates must email scanned copies of their documents to KVS by 26.12.2026. This document submission is done via email, so there is no need to attend in person.",
+      "Candidates whose names appear in the DV list are required to submit eight specified documents, while Ex-Servicemen candidates are exempt from document submission as their vacancies are filled."
+    ],
+    "enriched": "2026-12-26"
   },
   {
     "id": "csir-ccmb-driver-skill-test-date-2026-out-check-schedule-venue-and-adm",
     "type": "admit-card",
     "title": "CSIR CCMB Driver Skill Test Date 2026 Out - Check Schedule, Venue and Admit Card Date",
-    "organization": "CSIR CCMB Driver Skill Test Date",
-    "org_short": "CSIR CCMB",
+    "organization": "CSIR-Centre for Cellular & Molecular Biology",
+    "org_short": "CSIR-CCMB",
     "date": "2026-12-24",
     "link": "https://recruitment-staff.ccmb.res.in/Advt_03_2026_Gr2/",
-    "summary": "CSIR-Centre for Cellular & Molecular Biology (CSIR-CCMB), Hyderabad, has released the CSIR CCMB Driver Skill Test Date 2026 for Advt. No. 03/2026 (Post Code D-01). The skill test will be held on 11.01.2027 and 12.01.2027 at the CCMB campus for shortlisted candidates. The notice is dated 21.12.2026.  Check the official website for the direct link and full details.",
+    "summary": "The admit card for the Driver Skill Test under CSIR-CCMB Advt. No. 03/2026 will be available from 30.12.2026 after 04:00 PM. Shortlisted candidates can download the admit card from the official website.",
     "official_link": "https://recruitment-staff.ccmb.res.in/Advt_03_2026_Gr2/",
-    "official_website": "https://recruitment-staff.ccmb.res.in/",
-    "source": "https://www.freejobalert.com/articles/csir-ccmb-driver-skill-test-date-2026-3093784"
+    "official_website": "https://ccmb.res.in/",
+    "source": "https://www.freejobalert.com/articles/csir-ccmb-driver-skill-test-date-2026-3093784",
+    "exam_name": "Driver Skill Test",
+    "event_date": "2026-12-30",
+    "steps": [
+      "Visit the official website www.ccmb.res.in.",
+      "Open the Announcements page.",
+      "Click on the notice for the Driver Skill Test admit card.",
+      "Download the admit card using the link provided.",
+      "Ensure to check all details and instructions on the admit card."
+    ],
+    "details": [
+      "The skill test will be conducted on 11.01.2027 and 12.01.2027. Candidates must report by 08:30 AM and will not be allowed entry after 09:15 AM.",
+      "Specific instructions for candidates will be included on the admit card, which plays a vital role in the skill test process."
+    ],
+    "enriched": "2026-12-26"
   },
   {
     "id": "bpsc-interview-schedule-2026-out-download-district-sports-officer-assi",
     "type": "exam-date",
     "title": "BPSC Interview Schedule 2026 Out - Download District Sports Officer, Assistant Director & Lecturer PDF",
-    "organization": "BPSC Interview Schedule",
-    "org_short": "BPSC Interview",
+    "organization": "Bihar Public Service Commission",
+    "org_short": "BPSC",
     "date": "2026-12-24",
-    "link": "https://bpsconline.bihar.gov.in/candidate/login",
-    "summary": "The Bihar Public Service Commission (BPSC) has released the interview programme for the District Sports Officer / Assistant Director (Sports), Assistant Director (Youth) and Lecturer posts under the Sports Department, Bihar (Advertisement No. 90/2025). Candidates who passed the written (objective an Check the official website for the direct link and full details.",
-    "official_link": "https://bpsconline.bihar.gov.in/candidate/login",
-    "official_website": "https://bpsconline.bihar.gov.in/",
-    "source": "https://www.freejobalert.com/articles/bpsc-district-sports-officer-assistant-director-sports-interview-schedule-2026-3093786"
+    "link": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Interview-Program-District-Sports-Officer-902025_BPSC-20261223-tswqag.pdf",
+    "summary": "The BPSC has released the interview schedule for the District Sports Officer and other posts under Advertisement No. 90/2025. Candidates can check their interview date and roll number in the official PDF available on the website.",
+    "official_link": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Interview-Program-District-Sports-Officer-902025_BPSC-20261223-tswqag.pdf",
+    "official_website": "https://bpsc.bihar.gov.in/",
+    "source": "https://www.freejobalert.com/articles/bpsc-district-sports-officer-assistant-director-sports-interview-schedule-2026-3093786",
+    "exam_name": "District Sports Officer / Assistant Director (Sports), Assistant Director (Youth), Lecturer",
+    "event_date": "2026-12-23",
+    "steps": [
+      "Visit the official website: bpsc.bihar.gov.in",
+      "Navigate to the 'Notices' section.",
+      "Find and click on the link for the interview schedule PDF.",
+      "Open the PDF and search for your roll number.",
+      "Review your assigned interview date and other details."
+    ],
+    "details": [
+      "Interviews are set to take place on 6, 7, and 8 January 2027 at the Commission Office in Patna. Candidates must report one hour before their scheduled time.",
+      "Candidates should note that attending the interview does not guarantee eligibility or confirmation of candidature, as the commission reserves the right to make final determinations at the time of the interview."
+    ],
+    "enriched": "2026-12-26"
   },
   {
     "id": "upsssc-regional-youth-welfare-officer-eligibility-result-2026",
