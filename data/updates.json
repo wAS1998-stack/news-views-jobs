@@ -1,5 +1,18 @@
 [
   {
+    "id": "afcat-01-2027-correction-window-check-application-edit-link",
+    "type": "exam-date",
+    "title": "AFCAT 01/2027 Correction Window - Check Application Edit Link",
+    "organization": "AFCAT 01/",
+    "org_short": "AFCAT 01/2027",
+    "date": "2026-12-26",
+    "link": "https://cdn.digialm.com/EForms/configuredHtml/33192/103253/NGfDzQxPB76GkSLNkx/login.html",
+    "summary": "AFCAT 01/2027 applicants can use the supplied login portal to check whether application corrections are available. The reported correction deadline is 27 December 2026 at 11:55 PM. The AFCAT online exam is scheduled for 31 January 2027. Check the official website for the direct link and full details.",
+    "official_link": "https://cdn.digialm.com/EForms/configuredHtml/33192/103253/NGfDzQxPB76GkSLNkx/login.html",
+    "official_website": "https://cdn.digialm.com/",
+    "source": "https://www.freejobalert.com/articles/afcat-01-2027-correction-window-10485"
+  },
+  {
     "id": "csjmu-interview-schedule-2026-out-download-assistant-professor-associa",
     "type": "exam-date",
     "title": "CSJMU Interview Schedule 2026 Out - Download Assistant Professor, Associate Professor & Professor PDF",
@@ -22182,30 +22195,5 @@
     "official_link": "https://cdn.s3waas.gov.in/s32a084e55c87b1ebcdaad1f62fdbbac8e/uploads/2026/12/17962806815142.pdf",
     "official_website": "https://northgarohills.gov.in/",
     "source": "https://www.freejobalert.com/articles/sres-north-garo-hills-district-programme-manager-exam-date-2026-3087267"
-  },
-  {
-    "id": "iit-kanpur-junior-assistant-final-result-2026-out-download-final-selec",
-    "type": "result",
-    "title": "IIT Kanpur Junior Assistant Final Result 2026 Out - Download Final Selection Result PDF (Advt 01/2026)",
-    "organization": "Indian Institute of Technology Kanpur",
-    "org_short": "IIT Kanpur",
-    "date": "2026-12-03",
-    "link": "https://www.iitk.ac.in/data/recruitment/Advt_No_1_2026/Final-Result-for-the-post-of-JA-03-12-26.pdf",
-    "summary": "IIT Kanpur has published the Final Selection Result for the Junior Assistant post against Advt. No. 01/2026. The result is available as a PDF file on the official recruitment page. Candidates can download the PDF to check their Online Ref. No.",
-    "exam_name": "Junior Assistant",
-    "steps": [
-      "Visit the official IIT Kanpur website at www.iitk.ac.in.",
-      "Open the recruitment page at www.iitk.ac.in/new/recruitment.",
-      "Click the link 'Final Result for the post of Junior Assistant'.",
-      "Download the Final Selection Result PDF for Advt. No. 01/2026.",
-      "Search the PDF for your Online Ref. No."
-    ],
-    "details": [
-      "The Final Selection Result PDF lists selected candidates by Online Ref. No., so candidates should check their status using this number. The document does not include names, marks, or cut-off details.",
-      "Candidates are advised to save a copy of the PDF for their records. The official communication does not provide further instructions on joining."
-    ],
-    "official_link": "https://www.iitk.ac.in/data/recruitment/Advt_No_1_2026/Final-Result-for-the-post-of-JA-03-12-26.pdf",
-    "official_website": "https://iitk.ac.in/",
-    "source": "https://www.freejobalert.com/articles/iit-kanpur-junior-assistant-final-result-2026-3087268"
   }
 ]
