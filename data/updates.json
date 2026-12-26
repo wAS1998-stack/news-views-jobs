@@ -3,14 +3,24 @@
     "id": "afcat-01-2027-correction-window-check-application-edit-link",
     "type": "exam-date",
     "title": "AFCAT 01/2027 Correction Window - Check Application Edit Link",
-    "organization": "AFCAT 01/",
-    "org_short": "AFCAT 01/2027",
+    "organization": "Indian Air Force",
+    "org_short": "IAF",
     "date": "2026-12-26",
-    "link": "https://cdn.digialm.com/EForms/configuredHtml/33192/103253/NGfDzQxPB76GkSLNkx/login.html",
-    "summary": "AFCAT 01/2027 applicants can use the supplied login portal to check whether application corrections are available. The reported correction deadline is 27 December 2026 at 11:55 PM. The AFCAT online exam is scheduled for 31 January 2027. Check the official website for the direct link and full details.",
-    "official_link": "https://cdn.digialm.com/EForms/configuredHtml/33192/103253/NGfDzQxPB76GkSLNkx/login.html",
-    "official_website": "https://cdn.digialm.com/",
-    "source": "https://www.freejobalert.com/articles/afcat-01-2027-correction-window-10485"
+    "link": "https://afcat.edcil.co.in/",
+    "summary": "The AFCAT 01/2027 application correction facility will be available from 24 December 2026 to 27 December 2026. Applicants can check the edit option for their submitted form on the official portal.",
+    "official_link": "https://afcat.edcil.co.in/",
+    "official_website": "https://careerairforce.gov.in/",
+    "source": "https://www.freejobalert.com/articles/afcat-01-2027-correction-window-10485",
+    "exam_name": "Air Force Common Admission Test (AFCAT) 01/2027",
+    "event_date": "2026-12-24",
+    "steps": [
+      "Open the AFCAT application correction login link.",
+      "Enter the login details requested on the page.",
+      "Check if the application edit option is displayed.",
+      "Make corrections in the permitted fields.",
+      "Save or submit the changes as instructed."
+    ],
+    "enriched": "2026-12-26"
   },
   {
     "id": "csjmu-interview-schedule-2026-out-download-assistant-professor-associa",
@@ -68,14 +78,28 @@
     "id": "hal-degree-diploma-apprentice-dv-schedule-2026-out-check-dv-schedule-d",
     "type": "exam-date",
     "title": "HAL Degree Diploma Apprentice DV Schedule 2026 Out - Check DV Schedule & Documents",
-    "organization": "HAL Degree Diploma Apprentice DV Schedule",
-    "org_short": "HAL Degree",
+    "organization": "Hindustan Aeronautics Limited",
+    "org_short": "HAL",
     "date": "2026-12-26",
-    "link": "https://hal-india.co.in/career",
-    "summary": "Hindustan Aeronautics Limited (HAL), through its Technical Training Center (TTC), Lucknow, has released the HAL Degree Diploma Apprentice Provisional Selection List 2026 for the Degree-Diploma Apprenticeship 2026-27. Provisionally selected candidates must report for verification of original document Check the official website for the direct link and full details.",
-    "official_link": "https://hal-india.co.in/career",
+    "link": "https://hal-india.co.in/backend//wp-content/uploads/career/notice%20for%20results_2026-27_1798271802.pdf",
+    "summary": "HAL has released the document verification schedule for the provisionally selected Degree and Diploma apprentices for 2026-27. Candidates can check the DV schedule and required documents through the official webpage.",
+    "official_link": "https://hal-india.co.in/backend//wp-content/uploads/career/notice%20for%20results_2026-27_1798271802.pdf",
     "official_website": "https://hal-india.co.in/",
-    "source": "https://www.freejobalert.com/articles/hal-degree-diploma-apprentice-dv-schedule-2026-out-3094325"
+    "source": "https://www.freejobalert.com/articles/hal-degree-diploma-apprentice-dv-schedule-2026-out-3094325",
+    "exam_name": "Degree Diploma Apprentice",
+    "event_date": "2026-12-26",
+    "steps": [
+      "Visit the official HAL website.",
+      "Go to the career page.",
+      "Find the link for the DV schedule.",
+      "Click on the download link.",
+      "Check the required documents listed."
+    ],
+    "details": [
+      "The document verification for Degree candidates and Mechanical Engineering Diploma candidates will occur on 28/12/2026, while Diploma candidates from other branches will verify documents on 29/12/2026.",
+      "Candidates must ensure they bring the required original documents for verification. The commencement of apprenticeship training details will be provided through a provisional offer."
+    ],
+    "enriched": "2026-12-26"
   },
   {
     "id": "bengaluru-rural-district-court-stenographer-skill-test-result-2026-out",
