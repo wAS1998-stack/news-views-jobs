@@ -230,7 +230,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-26T08:11:41.881Z",
+    "at": "2026-12-26T11:32:43.461Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -241,24 +241,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-26T08:12:00.693Z",
+    "at": "2026-12-26T11:32:51.878Z",
     "ok": true,
-    "submitted": 84,
+    "submitted": 33,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 84,
+    "usedToday": 117,
     "log": [
-      "Indexing API: 84 to send (19 updated, 65 deleted); 0/200 used in Google's day 2026-12-26 (Pacific).",
-      "Indexing API: sent 84."
+      "Indexing API: 33 to send (20 updated, 13 deleted); 84/200 used in Google's day 2026-12-26 (Pacific).",
+      "Indexing API: sent 33."
     ]
   },
   "push": {
-    "at": "2026-12-26T08:13:11.615Z",
+    "at": "2026-12-26T11:34:14.587Z",
     "ok": true,
-    "sent": 78,
+    "sent": 98,
     "log": [
-      "push-notify: 78 sent\n  job income-tax-department-stenographer-2026 en ['s-delhi' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job income-tax-department-stenographer-2026 hi ['s-delhi' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job dge-ncs-young-professional-2026"
+      "push-notify: 98 sent\n  job dlsa-shivamogga-para-legal-volunteer-2026 en ['s-karnataka' in topics && 'q-10th-pass' in topics && 'l-en' in topics]: ok\n  job dlsa-shivamogga-para-legal-volunteer-2026 hi ['s-karnataka' in topics && 'q-10th-pass' in topics && 'l-hi' in topics]: ok\n  job aiims-bathinda-wa"
     ]
   },
   "gsc": {

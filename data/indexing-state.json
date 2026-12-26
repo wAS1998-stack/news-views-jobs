@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-26",
   "tz": "PT",
-  "used": 84,
+  "used": 117,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -5205,7 +5205,9 @@
  },
  "https://news-views.in/jobs/manit-group-b-c-non-teaching-2026/": {
   "sentAt": "2026-11-13T10:11:47.560Z",
-  "hash": "5613515f4061"
+  "hash": "5613515f4061",
+  "deleted": true,
+  "deletedAt": "2026-12-26T11:32:50.041Z"
  },
  "https://news-views.in/jobs/meghalaya-mssds-program-associate-2026/": {
   "sentAt": "2026-11-13T10:11:47.773Z",
@@ -11115,7 +11117,9 @@
  },
  "https://news-views.in/jobs/nta-cmat-2026/": {
   "sentAt": "2026-11-24T08:46:02.916Z",
-  "hash": "c33a9401a729"
+  "hash": "c33a9401a729",
+  "deleted": true,
+  "deletedAt": "2026-12-26T11:32:51.123Z"
  },
  "https://news-views.in/jobs/nujs-programme-manager-2026/": {
   "sentAt": "2026-11-24T08:46:03.088Z",
@@ -11343,7 +11347,9 @@
  },
  "https://news-views.in/jobs/sbi-specialist-cadre-officers-2026/": {
   "sentAt": "2026-11-25T06:01:51.537Z",
-  "hash": "796adf860a8b"
+  "hash": "796adf860a8b",
+  "deleted": true,
+  "deletedAt": "2026-12-26T11:32:50.252Z"
  },
  "https://news-views.in/jobs/tiruppur-district-sanitation-worker-2026/": {
   "sentAt": "2026-11-25T06:01:51.739Z",
@@ -12871,7 +12877,9 @@
  },
  "https://news-views.in/jobs/bmc-promotion-senior-inspector-licence-qualified-2026/": {
   "sentAt": "2026-11-27T10:35:42.371Z",
-  "hash": "f59aedb984ba"
+  "hash": "f59aedb984ba",
+  "deleted": true,
+  "deletedAt": "2026-12-26T11:32:50.462Z"
  },
  "https://news-views.in/jobs/diat-senior-research-fellow-walkin-2026/": {
   "sentAt": "2026-11-27T10:35:42.576Z",
@@ -18775,7 +18783,9 @@
  },
  "https://news-views.in/jobs/dpa-aee-atm-from-dec-2026/": {
   "sentAt": "2026-12-08T17:47:43.643Z",
-  "hash": "ae8a99ddd76d"
+  "hash": "ae8a99ddd76d",
+  "deleted": true,
+  "deletedAt": "2026-12-26T11:32:49.414Z"
  },
  "https://news-views.in/jobs/igm-hyderabad-medical-officer-2026/": {
   "sentAt": "2026-12-08T17:47:43.866Z",
@@ -21357,7 +21367,9 @@
  },
  "https://news-views.in/jobs/gujcet-short-out-from-december-check-2027/": {
   "sentAt": "2026-12-15T05:44:35.449Z",
-  "hash": "572bcb771e89"
+  "hash": "572bcb771e89",
+  "deleted": true,
+  "deletedAt": "2026-12-26T11:32:50.700Z"
  },
  "https://news-views.in/jobs/hbch-rc-muzaffarpur-scientific-officer-microbiology-2026/": {
   "sentAt": "2026-12-15T05:44:35.627Z",
@@ -21501,7 +21513,9 @@
  },
  "https://news-views.in/jobs/up-cm-kamal-yojana-2026/": {
   "sentAt": "2026-12-15T05:44:41.757Z",
-  "hash": "9a6b1d96a629"
+  "hash": "9a6b1d96a629",
+  "deleted": true,
+  "deletedAt": "2026-12-26T11:32:51.753Z"
  },
  "https://news-views.in/jobs/upreat-law-clerk-cum-research-assistant-2026/": {
   "sentAt": "2026-12-15T05:44:41.903Z",
@@ -23411,7 +23425,9 @@
  },
  "https://news-views.in/jobs/nsel-direct-various-from-dec-2026/": {
   "sentAt": "2026-12-18T05:48:34.481Z",
-  "hash": "b422205d2643"
+  "hash": "b422205d2643",
+  "deleted": true,
+  "deletedAt": "2026-12-26T11:32:49.205Z"
  },
  "https://news-views.in/jobs/udupi-zilla-panchayat-clerk-cum-data-2026/": {
   "sentAt": "2026-12-18T05:48:34.673Z",
@@ -24441,7 +24457,9 @@
  },
  "https://news-views.in/jobs/rrb-group-d-apprentice-new-rule-ncvt-2026/": {
   "sentAt": "2026-12-19T09:25:57.164Z",
-  "hash": "74803443cd36"
+  "hash": "74803443cd36",
+  "deleted": true,
+  "deletedAt": "2026-12-26T11:32:50.909Z"
  },
  "https://news-views.in/jobs/sainik-school-amethi-tgt-pem-pti-2026/": {
   "sentAt": "2026-12-19T09:25:57.372Z",
@@ -25030,8 +25048,8 @@
   "hash": "349710b1bd5f"
  },
  "https://news-views.in/jobs/nabard-grade-a-assistant-manager-2026/": {
-  "sentAt": "2026-12-21T06:13:54.006Z",
-  "hash": "7255b6536e03"
+  "sentAt": "2026-12-26T11:32:48.999Z",
+  "hash": "1f392b138400"
  },
  "https://news-views.in/jobs/nlc-apprentice-graduate-technician-apprentice-2027/": {
   "sentAt": "2026-12-21T06:13:54.262Z",
@@ -26445,7 +26463,9 @@
  },
  "https://news-views.in/jobs/nabard-assistant-manager-2026/": {
   "sentAt": "2026-12-23T13:15:52.797Z",
-  "hash": "94de22c3e707"
+  "hash": "94de22c3e707",
+  "deleted": true,
+  "deletedAt": "2026-12-26T11:32:49.815Z"
  },
  "https://news-views.in/jobs/ntpc-limited-assistant-officer-2027/": {
   "sentAt": "2026-12-23T06:19:22.830Z",
@@ -26469,7 +26489,9 @@
  },
  "https://news-views.in/jobs/bom-generalist-officers-scale-ii-from/": {
   "sentAt": "2026-12-23T13:15:52.619Z",
-  "hash": "78820f243546"
+  "hash": "78820f243546",
+  "deleted": true,
+  "deletedAt": "2026-12-26T11:32:49.620Z"
  },
  "https://news-views.in/jobs/dia-rcoe-it-technician-2026/": {
   "sentAt": "2026-12-23T09:09:56.128Z",
@@ -26663,7 +26685,9 @@
  },
  "https://news-views.in/jobs/upsc-test-2026/": {
   "sentAt": "2026-12-23T13:15:52.265Z",
-  "hash": "2af7a298477d"
+  "hash": "2af7a298477d",
+  "deleted": true,
+  "deletedAt": "2026-12-26T11:32:51.547Z"
  },
  "https://news-views.in/jobs/upsc-vice-principal-2026/": {
   "sentAt": "2026-12-23T13:15:52.440Z",
@@ -28019,7 +28043,9 @@
  },
  "https://news-views.in/jobs/ssc-jht-paper-2-marks-2025/": {
   "sentAt": "2026-12-25T14:40:53.510Z",
-  "hash": "a35dc13b16fc"
+  "hash": "a35dc13b16fc",
+  "deleted": true,
+  "deletedAt": "2026-12-26T11:32:51.335Z"
  },
  "https://news-views.in/jobs/tnjfu-assistant-professor-fishing-technology-fisheries-2026/": {
   "sentAt": "2026-12-25T14:40:53.690Z",
@@ -28164,5 +28190,81 @@
  "https://news-views.in/jobs/trfdcl-clerk-peon-assistant-engineer-other-2026/": {
   "sentAt": "2026-12-26T08:11:46.948Z",
   "hash": "a1bb64085540"
+ },
+ "https://news-views.in/jobs/aiims-bathinda-walkin-senior-resident-junior-2026/": {
+  "sentAt": "2026-12-26T11:32:44.607Z",
+  "hash": "9147b5d80503"
+ },
+ "https://news-views.in/jobs/aiims-kalyani-project-technical-support-iii-2026/": {
+  "sentAt": "2026-12-26T11:32:44.859Z",
+  "hash": "c80658bbf0e5"
+ },
+ "https://news-views.in/jobs/aiims-rishikesh-project-research-scientist-project-nonmedical-2026/": {
+  "sentAt": "2026-12-26T11:32:45.110Z",
+  "hash": "b19057e0f57b"
+ },
+ "https://news-views.in/jobs/andhra-university-walkin-medical-officer-radiographer-2026/": {
+  "sentAt": "2026-12-26T11:32:45.371Z",
+  "hash": "4f136a0cb440"
+ },
+ "https://news-views.in/jobs/aps-gopalpur-tgt-prt-more-2026/": {
+  "sentAt": "2026-12-26T11:32:45.610Z",
+  "hash": "45f3bde879a4"
+ },
+ "https://news-views.in/jobs/deputy-commissioner-self-employment-maharajganj-2026/": {
+  "sentAt": "2026-12-26T11:32:45.847Z",
+  "hash": "051ba68129e8"
+ },
+ "https://news-views.in/jobs/dlsa-shivamogga-para-legal-volunteer-2026/": {
+  "sentAt": "2026-12-26T11:32:46.085Z",
+  "hash": "5b45a3b5000d"
+ },
+ "https://news-views.in/jobs/gbpuat-project-assistant-agronomy-2026/": {
+  "sentAt": "2026-12-26T11:32:46.329Z",
+  "hash": "ff4349739b34"
+ },
+ "https://news-views.in/jobs/gmc-nalgonda-associate-professor-other-2026/": {
+  "sentAt": "2026-12-26T11:32:46.531Z",
+  "hash": "7641bd733c9c"
+ },
+ "https://news-views.in/jobs/grse-cost-trainee-2026/": {
+  "sentAt": "2026-12-26T11:32:46.773Z",
+  "hash": "700f0c27543f"
+ },
+ "https://news-views.in/jobs/iit-kharagpur-doctoral-fellowship-development-2026/": {
+  "sentAt": "2026-12-26T11:32:46.979Z",
+  "hash": "38b31192d713"
+ },
+ "https://news-views.in/jobs/iit-roorkee-jrf-computer-science-engineering-2026/": {
+  "sentAt": "2026-12-26T11:32:47.189Z",
+  "hash": "e44c3e1366bf"
+ },
+ "https://news-views.in/jobs/ipgme-r-sskm-house-staff-advt-12417-1-2026/": {
+  "sentAt": "2026-12-26T11:32:47.398Z",
+  "hash": "b02ae8fcd44d"
+ },
+ "https://news-views.in/jobs/iust-assistant-professor-tutor-more-2026/": {
+  "sentAt": "2026-12-26T11:32:47.644Z",
+  "hash": "fa7202351467"
+ },
+ "https://news-views.in/jobs/lic-hfl-junior-assistant-2026/": {
+  "sentAt": "2026-12-26T11:32:47.885Z",
+  "hash": "d22c4c36c318"
+ },
+ "https://news-views.in/jobs/nit-goa-estate-engineer-2026/": {
+  "sentAt": "2026-12-26T11:32:48.095Z",
+  "hash": "ca2f21956ca0"
+ },
+ "https://news-views.in/jobs/nit-goa-faculty-computer-science-engineering-2026/": {
+  "sentAt": "2026-12-26T11:32:48.334Z",
+  "hash": "1f97b55686bd"
+ },
+ "https://news-views.in/jobs/nit-goa-faculty-walkin-2026/": {
+  "sentAt": "2026-12-26T11:32:48.544Z",
+  "hash": "8ee99dd13fcd"
+ },
+ "https://news-views.in/jobs/nit-goa-medical-officer-2026/": {
+  "sentAt": "2026-12-26T11:32:48.748Z",
+  "hash": "fabee73cb0cd"
  }
 }
