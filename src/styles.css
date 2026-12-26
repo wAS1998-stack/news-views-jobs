@@ -1065,6 +1065,13 @@ h1, h2 { text-wrap: balance; }
 .bank-now .result p { margin: 0; font-size: .92rem; line-height: 1.45; }
 .bank-now .result .big { font-size: 1.9rem; margin: 2px 0; line-height: 1.15; }
 .bank-now .result .full { grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 12px; }
+.fest-now .result .big { font-size: 1.16rem; line-height: 1.35; margin-top: 4px; }
+.fest-now .result .big small, .hol.fest td small { display: inline; font: 500 .82rem/1.4 "Public Sans", system-ui, sans-serif; color: var(--muted); }
+.fest-now .result .big div + div, .hol.fest td div + div { margin-top: 4px; }
+.fest-now .result .full[hidden] { display: none; }
+.hol.fest td { white-space: normal; } .hol.fest td .tag, .fest-now .result .tag { display: inline; padding: 0; border: 0; background: none; font: 500 .82rem/1.4 "Public Sans", system-ui, sans-serif; color: var(--muted); } .hol.fest .tag::before, .fest-now .tag::before { content: " \00b7\00a0"; }
+.hol.fest td:nth-child(2) { min-width: 150px; } .hol.fest td:nth-child(3) { min-width: 124px; }
+.hol-cols.towns { columns: 168px 4; } .hol-cols.towns b { min-width: 72px; }
 @media (max-width: 560px) {
   .hol th, .hol td { padding: 8px 9px; } .hol { font-size: .92rem; } .hol-facts { grid-template-columns: 1fr 1fr; }
   /* date | holiday, then "Banks closed: …" and "Offices closed: …" below it */
@@ -1080,11 +1087,16 @@ h1, h2 { text-wrap: balance; }
   .hol.town td[data-l]::before { content: attr(data-l); display: block; font-size: .74rem; color: var(--muted); }
   .hol.stack thead { display: none; }
   .hol.stack tr { display: grid; grid-template-columns: 66px 1fr; padding: 8px 0; border-bottom: 1px solid var(--line); }
-  .hol.stack tr:last-child { border-bottom: 0; }
+  .hol.stack tr:last-child { border-bottom: 0; } .hol.stack.two tr { grid-template-columns: 92px 1fr; }
   .hol.stack td { border: 0; padding: 1px 9px; }
   .hol.stack td:nth-child(n+3) { grid-column: 2; font-size: .88rem; }
   .hol.stack td:first-child { grid-row: 1 / span 3; }
   .hol.stack td[data-l]::before { content: attr(data-l) ": "; color: var(--muted); }
+  .hol.fest thead { display: none; } .hol.fest { font-size: .94rem; }
+  .hol.fest tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 11px 6px; border-bottom: 1px solid var(--line); }
+  .hol.fest tr:last-child { border-bottom: 0; } .hol.fest td { border: 0; padding: 2px 6px; } .hol.fest td.nil { display: none; }
+  .hol.fest td:nth-child(n) { min-width: 0; } .hol.fest td:first-child { grid-column: 1 / -1; padding-bottom: 5px; } .hol.fest td:nth-child(4) { grid-column: 1 / -1; padding-top: 6px; }
+  .hol.fest td[data-l]::before { content: attr(data-l); display: block; font-size: .74rem; color: var(--muted); }
 }
 
 /* ===== Photo, signature and document tools (src/imgkit.js, formtools.js) ===== */
