@@ -585,6 +585,7 @@ function makeShareImages(jobs, updates) {
   try { items.unshift(...require("./da-pages.js").images()); } catch (e) { console.log("DA pictures skipped: " + e.message); }
   try { items.unshift(...require("./salary-posts.js").images()); } catch (e) { console.log("Salary pictures skipped: " + e.message); }
   try { items.unshift(...require("./exam-calendar.js").images()); } catch (e) { console.log("Exam calendar pictures skipped: " + e.message); }
+  try { items.unshift(...require("./date-sheet.js").images()); } catch (e) { console.log("Date sheet pictures skipped: " + e.message); }
   const manifest = path.join(require("os").tmpdir(), `nv-og-${process.pid}.json`);
   try {
     fs.writeFileSync(manifest, JSON.stringify(items));
@@ -648,7 +649,7 @@ function foot() {
     <a href="/tools/date-of-birth-in-words/">Date of birth in words</a>
     <a href="/tools/hindi-numbers-1-to-100/">Hindi numbers 1 to 100</a>
     <a href="/tools/kruti-dev-to-unicode/">Kruti Dev to Unicode</a>
-    <a href="/tools/hindi-typing-test/">Hindi typing test</a>${CAL.foot()}${DA.foot()}${HOL.foot()}
+    <a href="/tools/hindi-typing-test/">Hindi typing test</a>${CAL.foot()}${DSH.foot()}${DA.foot()}${HOL.foot()}
     <a href="/quiz/">Daily quiz</a>
     <a href="/latest/">Latest jobs</a>
     <a href="/closing-soon/">Closing soon</a>
@@ -1411,6 +1412,7 @@ function buildStatePage(st, list) {
     <p class="lede">${esc(intro)}</p>
     ${HOL.stateLink(st.slug)}
     ${CAL.stateLink(st.slug)}
+    ${DSH.stateLink(st.slug)}
   </section>
   ${(() => {
     const min = Number(SITE.minComboJobs || 3);
@@ -1612,6 +1614,7 @@ function buildHome(jobs, levels, orgs, guides, qualCounts, updates, stateCounts,
   <nav class="tagrow" aria-label="Popular exams"><b>Popular exams:</b> ${require("./exams.js").EXAMS.slice(0, 22).map((e) => `<a class="chip" href="/exam/${e.slug}/">${esc(e.name)}</a>`).join("")} <a class="chip" href="/exam/">All exams &rarr;</a></nav>
 
   <div id="results" hidden></div>
+  ${DSH.home()}
   ${CAL.home()}
   ${DA.home()}
   ${SAL.home()}
@@ -2230,7 +2233,7 @@ function buildLatestSitemap({ jobs, updates, news }) {
   for (const j of jobs) if (fresh(j.published) && !LIB.factless(j) && sitemapWorthy(j)) add(`jobs/${j.id}/`, day(j.published));
   for (const u of updates) if (fresh(u.date)) add(`updates/${u.id}/`, day(u.date));
   for (const a of news) if (fresh(a.date) && !isAnalysis(a)) add(`news/${a.id}/`, day(a.date));
-  for (const p of [...DA.pages, ...HOL.pages, ...SAL.pages, ...CAL.pages, ...TOOL_NEW]) if ((daysLeft(p.date) ?? -99) >= -10) add(p.rel, p.date);
+  for (const p of [...DSH.pages, ...DA.pages, ...HOL.pages, ...SAL.pages, ...CAL.pages, ...TOOL_NEW]) if ((daysLeft(p.date) ?? -99) >= -10) add(p.rel, p.date);
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.join("")}</urlset>\n`;
 }
 /* Google News sitemap: results, admit cards, answer keys, exam dates and current-affairs articles from today and
@@ -2552,7 +2555,8 @@ function buildIndexQueue({ jobs, updates }) {
   const SEASONS = [
     ["2027-01-08", "2027-03-01", "ramzan-time-table/ hi/ramzan-time-table/ ramzan-time-table/hyderabad/ ramzan-time-table/lucknow/ ramzan-time-table/delhi/ hi/ramzan-time-table/patna/ ramzan-time-table/mumbai/ ramzan-time-table/kolkata/ ramzan-time-table/bengaluru/ ramzan-time-table/srinagar/ hi/ramzan-time-table/lucknow/ hi/ramzan-time-table/delhi/"],
     ["2027-01-22", "2027-03-20", "holidays/2027/basant-panchami/ hi/holidays/2027/basant-panchami/ holidays/2027/maha-shivratri/ hi/holidays/2027/maha-shivratri/ holidays/2027/eid-ul-fitr/ holidays/2027/holi/ hi/holidays/2027/holi/ hi/holidays/2027/eid-ul-fitr/"],
-    ["2026-12-26", "2027-01-14", "holidays/2027/bank/ holiday-today/ exam-calendar/ holidays/2027/ hi/holiday-today/ bank-holiday-today/ holidays/2027/makar-sankranti/ hi/holidays/2027/bihar/ exam-calendar/ssc/ hi/exam-calendar/ holidays/2027/uttar-pradesh/ exam-calendar/hssc/ hi/holidays/2027/makar-sankranti/ da/ hi/bank-holiday-today/ exam-calendar/railway/ exam-calendar/upsc/ hi/holidays/2027/bank/ da/cpi-iw-index/ exam-calendar/bank/ holidays/2027/festivals/ hi/da/ hi/exam-calendar/hssc/ holidays/2027/long-weekends/ hi/exam-calendar/bpsc/ hi/exam-calendar/upsssc/ hi/exam-calendar/mppsc/ hi/holidays/2027/jharkhand/ holidays/2027/uttarakhand/ holidays/2027/delhi/ hi/holidays/2027/chhattisgarh/ hi/exam-calendar/rajasthan/ exam-calendar/tnpsc/ exam-calendar/jkssb/ holidays/2027/jammu-kashmir/ holidays/2027/assam/ holidays/2027/guru-gobind-singh-jayanti/"],
+    ["2026-12-26", "2027-01-14", "holidays/2027/bank/ holiday-today/ date-sheet/cbse-class-10/ date-sheet/cbse-class-12/ exam-calendar/ holidays/2027/ hi/date-sheet/bihar-board-class-12/ hi/date-sheet/up-board-class-10/ hi/holiday-today/ bank-holiday-today/ hi/date-sheet/up-board-class-12/ date-sheet/ holidays/2027/makar-sankranti/ hi/holidays/2027/bihar/ hi/date-sheet/bihar-board-class-10/ exam-calendar/ssc/ hi/exam-calendar/ holidays/2027/uttar-pradesh/ exam-calendar/hssc/ hi/holidays/2027/makar-sankranti/ da/ hi/bank-holiday-today/ exam-calendar/railway/ exam-calendar/upsc/ hi/holidays/2027/bank/ da/cpi-iw-index/ exam-calendar/bank/ holidays/2027/festivals/ hi/da/ hi/exam-calendar/hssc/ holidays/2027/long-weekends/ hi/exam-calendar/bpsc/ hi/exam-calendar/upsssc/ hi/exam-calendar/mppsc/ hi/holidays/2027/jharkhand/ holidays/2027/uttarakhand/ holidays/2027/delhi/ hi/holidays/2027/chhattisgarh/ hi/exam-calendar/rajasthan/ exam-calendar/tnpsc/ exam-calendar/jkssb/ holidays/2027/jammu-kashmir/ holidays/2027/assam/ holidays/2027/guru-gobind-singh-jayanti/"],
+    ["2026-12-26", "2027-03-31", "date-sheet/cbse-class-12/ date-sheet/cbse-class-10/ hi/date-sheet/bihar-board-class-12/ hi/date-sheet/up-board-class-10/ hi/date-sheet/up-board-class-12/ hi/date-sheet/bihar-board-class-10/ date-sheet/ date-sheet/maharashtra-hsc/ hi/date-sheet/cbse-class-10/ date-sheet/icse-class-10/ hi/date-sheet/mp-board-class-10/ hi/date-sheet/cg-board-class-12/ date-sheet/maharashtra-ssc/ date-sheet/west-bengal-madhyamik/ hi/date-sheet/mp-board-class-12/ date-sheet/isc-class-12/ date-sheet/karnataka-sslc/ date-sheet/gujarat-ssc/ date-sheet/ts-inter-1st-year/ date-sheet/ap-inter-1st-year/ date-sheet/tamil-nadu-plus-two/ date-sheet/west-bengal-hs/ hi/date-sheet/cbse-class-12/ hi/date-sheet/cg-board-class-10/ date-sheet/karnataka-2nd-puc/ hi/date-sheet/ date-sheet/gujarat-hsc-science/ date-sheet/ts-inter-2nd-year/ date-sheet/ap-inter-2nd-year/ date-sheet/tamil-nadu-sslc/ date-sheet/gujarat-hsc-general/"],
     ["2026-12-26", "2027-02-15", "tools/exam-photo-signature-size/ salary/gramin-dak-sevak/ tools/pension-calculator/ salary/ssc-gd/ tools/hindi-numbers-1-to-100/ tools/neet-photo-signature-size/ salary/ tools/ups-vs-nps-calculator/ hi/salary/gramin-dak-sevak/ salary/ssc-cgl/ tools/date-of-birth-in-words/ hi/tools/hindi-numbers-1-to-100/ salary/hra-city-list/ tools/8th-pay-commission-pension-calculator/ hi/salary/ssc-gd/ salary/bank-po/ tools/cuet-photo-signature-size/ tools/ssc-photo-signature-size/ tools/gratuity-calculator/ salary/rrb-ntpc/ tools/amount-in-words/ da/bank/ da/rates/ hi/salary/railway-group-d/ tools/commutation-of-pension-calculator/ hi/tools/pension-calculator/ hi/tools/kruti-dev-to-unicode/ tools/leave-encashment-calculator/ hi/tools/date-of-birth-in-words/ hi/tools/exam-photo-signature-size/ hi/exam-calendar/ssc/ hi/exam-calendar/railway/ hi/exam-calendar/mpesb/ hi/exam-calendar/cg-vyapam/ hi/exam-calendar/ukpsc/ exam-calendar/kerala-psc/ exam-calendar/opsc/ exam-calendar/gpsc/ exam-calendar/nta/ hi/exam-calendar/upsc/ salary/ssc-chsl/ salary/bank-clerk/ salary/kvs-teacher/ salary/ias/ salary/agniveer/ tools/cuet-pg-photo-signature-size/ tools/jee-main-photo-signature-size/ tools/upsc-photo-signature-size/ da/ida/ hi/salary/hra-city-list/ hi/tools/amount-in-words/ hi/tools/"],
     ["2027-08-01", "2027-11-05", "holidays/2027/raksha-bandhan/ holidays/2027/karwa-chauth/ holidays/2027/diwali/ hi/holidays/2027/diwali/ holidays/2027/chhath-puja/ hi/holidays/2027/chhath-puja/"]];
   const E = [...new Set([...(fs.existsSync(path.join(DIST, my, "index.html")) ? [my, `hi/${my}`] : []), ...SEASONS.filter(([a, b]) => IST_DATE >= a && IST_DATE <= b).flatMap(([, , p]) => p.split(" "))])].filter((p) => fs.existsSync(path.join(DIST, p, "index.html"))).map((p) => `${SITE.url}/${p}`);
@@ -3056,6 +3060,7 @@ let HOL = NO_HOL();   // holiday-pages.js
 let DA = NO_HOL();    // da-pages.js
 let SAL = NO_HOL();   // salary-posts.js
 let CAL = NO_HOL();   // exam-calendar.js
+let DSH = NO_HOL();   // date-sheet.js
 let ALL_QUIZ = [];
 let ALL_JOBS = [];
 let ALL_UPDATES = [];   // recent + archived updates (set in main before any page is rendered)
@@ -3293,6 +3298,14 @@ function main() {
     console.log(`Exam calendar: ${CAL.pages.length} pages, ${CAL.G.rows.length} exams (${CAL.G.rows.filter((x) => x.own).length} from our own notices)${CAL.G.moved.length ? "; moved: " + CAL.G.moved.join("; ") : ""}.`);
   } catch (e) { CAL = NO_HOL(); console.log("EXAM CALENDAR SKIPPED: " + (e.stack || e.message)); }
 
+  // Board exam date sheets: dates typed from the boards' papers, with the visitor's own date sheet.
+  try {
+    const link = `\n    <a href="/date-sheet/">Board date sheets ${require("./date-sheet.js").load().year}</a>`; DSH.foot = () => link;
+    DSH = require("./date-sheet.js").build({ head, foot, esc, SITE, IST_DATE, breadcrumbLd, faqLd, adSlot, ogImage }, { festivals: HOL.pages.map((p) => p.rel) }); DSH.foot = DSH.live ? () => link : () => "";
+    for (const p of DSH.pages) write(p.path, p.html);
+    console.log(`Date sheets: ${DSH.pages.length} pages, ${DSH.all.en.length} sheets${DSH.D.notes.length ? "; " + DSH.D.notes.join("; ") : ""}.`);
+  } catch (e) { DSH = NO_HOL(); console.log("DATE SHEETS SKIPPED: " + (e.stack || e.message)); }
+
   // Tools, salary pages (calculators that work in the browser)
   const TOOLS = require("./tools.js").buildToolPages({ head, foot, esc, SITE, BUILT, breadcrumbLd, faqLd, faqSection, adSlot,
     rates: SITE.payRates || {} });
@@ -3325,7 +3338,7 @@ function main() {
   write("updates/index.html", buildUpdatesIndex(updates));
   for (const u of allUpdates) write(`updates/${u.id}/index.html`, buildUpdatePage(u, updates));
   for (const k of Object.keys(UPDATE_TYPES)) write(`updates/${k}/index.html`, buildUpdateTypeIndex(k, updates.filter((u) => u.type === k)));
-  const HINDI = require("./hindi.js").buildHindi({ hiPageOk: hasHiPage, isWalkin, head, foot, esc, SITE, BUILT, breadcrumbLd, faqLd, statusOf, daysLeft, isStale, adSlot, jobs, updates: allUpdates, archivedUpdateIds: ARCHIVED_UPD, STATES, QUALS, statesOf, qualsOf, keyFacts, ctaHtml, HOL, DA, SAL, CAL,
+  const HINDI = require("./hindi.js").buildHindi({ hiPageOk: hasHiPage, isWalkin, head, foot, esc, SITE, BUILT, breadcrumbLd, faqLd, statusOf, daysLeft, isStale, adSlot, jobs, updates: allUpdates, archivedUpdateIds: ARCHIVED_UPD, STATES, QUALS, statesOf, qualsOf, keyFacts, ctaHtml, HOL, DA, SAL, CAL, DSH,
     shareRow, jobShareText, oneStateOf, statusBanner, srcHostOf, updatedOf });
   HI_BROWSE = HINDI.hiBrowse;
   for (const hp of HINDI.pages) write(hp.path, hp.html);
@@ -3413,7 +3426,7 @@ function main() {
     ...EXAMP.pages.map((p) => p.path.replace(/index\.html$/, "")),
     ...ALL_QUIZ.slice(0, 14).map((z) => `quiz/${z.id}/`),
     ...TOOLS.pages.map((p) => p.path.replace(/index\.html$/, "")),
-    ...[...DA.pages, ...HOL.pages, ...SAL.pages, ...CAL.pages].map((p) => p.rel),
+    ...[...DSH.pages, ...DA.pages, ...HOL.pages, ...SAL.pages, ...CAL.pages].map((p) => p.rel),
     "closing-soon/",
     ...TOPIC_HUBS.map((t) => `${t.slug}/`),
     "vacancy-tracker/",
@@ -3433,7 +3446,7 @@ function main() {
   for (const z of ALL_QUIZ) if (d(z.date)) mods.set(`quiz/${z.id}/`, d(z.date));
   for (const g of guides) if (d(g.meta && g.meta.date)) mods.set(`guides/${g.slug}/`, d(g.meta.date));
   for (const p of TOOLS.pages) mods.set(p.path.replace(/index\.html$/, ""), p.date || TOOLS_DATE);
-  for (const p of [...DA.pages, ...HOL.pages, ...SAL.pages, ...CAL.pages]) mods.set(p.rel, p.date);
+  for (const p of [...DSH.pages, ...DA.pages, ...HOL.pages, ...SAL.pages, ...CAL.pages]) mods.set(p.rel, p.date);
   const cutoff60 = new Date(BUILT.getTime() - 60 * 86400000).toISOString().slice(0, 10);
   const oldClosed = new Set(jobs.filter((j) => j.application_end && j.application_end < cutoff60).map((j) => `hi/jobs/${j.id}/`));
   for (const u of archivedUpdates) if (String(u.date || "") < SITEMAP_CUTOFF) oldClosed.add(`hi/updates/${u.id}/`);
@@ -3444,7 +3457,7 @@ function main() {
   // Gulf pages are noindex while they list no live job, so they stay out of the sitemap until they do
   const anyGulf = [...gulfCounts.values()].some((n) => n > 0);
   const mapCats = cats.filter((c) => c.kind !== "gulf" || (c.slug ? gulfCounts.get(c.slug) > 0 : anyGulf));
-  write("sitemap.xml", buildSitemap(jobs, mapCats, extra.filter((u) => !oldClosed.has(u) && (SITE.sitemapHindi || !u.startsWith("hi/") || /^hi\/(tools|holidays|da|salary|bank-holiday-today|holiday-today|exam-calendar|ramzan-time-table)\//.test(u))), mods));
+  write("sitemap.xml", buildSitemap(jobs, mapCats, extra.filter((u) => !oldClosed.has(u) && (SITE.sitemapHindi || !u.startsWith("hi/") || /^hi\/(tools|holidays|da|salary|bank-holiday-today|holiday-today|exam-calendar|date-sheet|ramzan-time-table)\//.test(u))), mods));
 
   // Human-readable master list of every URL — handy for checking/indexing.
   const allUrls = [
@@ -3459,7 +3472,7 @@ function main() {
     ...EXAMP.pages.map((p) => p.url),
     ...ALL_QUIZ.map((z) => `${SITE.url}/quiz/${z.id}/`),
     ...TOOLS.pages.map((p) => p.url),
-    ...[...DA.pages, ...HOL.pages, ...SAL.pages, ...CAL.pages].map((p) => p.url),
+    ...[...DSH.pages, ...DA.pages, ...HOL.pages, ...SAL.pages, ...CAL.pages].map((p) => p.url),
     ...news.filter((a) => !isAnalysis(a)).map((a) => `${SITE.url}/news/${a.id}/`),
     SITE.url + "/news/",
     // Gulf pages are noindex while they have no live job — keep them out of the sitemap too

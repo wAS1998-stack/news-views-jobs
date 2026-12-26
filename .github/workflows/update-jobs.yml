@@ -137,6 +137,11 @@ jobs:
         continue-on-error: true
         run: node watch-calendars.js
 
+      - name: Board exam date sheets (has a board changed its dates, are the missing ones out; twice a day until the last paper; no AI)
+        timeout-minutes: 4
+        continue-on-error: true
+        run: node watch-datesheets.js
+
       - name: Daily freshness heartbeat (keeps the published date current)
         run: node heartbeat.js
 

@@ -1233,3 +1233,22 @@ h1, h2 { text-wrap: balance; }
   .hol.ec-f td:nth-child(3) { grid-column: 2; padding-top: 0 !important; font-size: .86rem; } .hol.ec-f td[data-l]::before { content: attr(data-l); font-weight: 600; } .hol.ec-f td:nth-child(3) small { display: inline; margin-left: 6px; }
 }
 @media (max-width: 480px) { .hol.ec td:first-child { min-width: 92px; } .hol.ec th, .hol.ec td { padding: 8px 7px; } }
+
+/* ---- board exam date sheets (date-sheet.js) ---- */
+.ds .ds-sets { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
+.ds .ds-sets .chip { cursor: pointer; font: inherit; font-size: .9rem; } .ds .ds-sets .chip[aria-pressed=true] { background: var(--ink); color: #fff; border-color: var(--ink); }
+.ds-pick { border: 0; padding: 0; margin: 0 0 14px; min-width: 0; } .ds-pick legend { padding: 0; margin: 0 0 8px; font-size: .86rem; font-weight: 600; color: var(--muted); }
+#dc { display: flex; flex-wrap: wrap; gap: 8px; }
+.ds-c { display: inline-flex; align-items: center; cursor: pointer; position: relative; }
+.ds-c input { position: absolute; opacity: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.ds-c span { padding: 7px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); font-size: .92rem; line-height: 1.35; }
+.ds-c input:checked + span { background: #E8F1FB; border-color: var(--azure); color: #123E70; font-weight: 600; } .ds-c input:checked + span::before { content: "\2713\00a0"; }
+.ds-c input:focus-visible + span { outline: 2px solid var(--azure); outline-offset: 2px; }
+.ds input[type=text] { width: 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; font: inherit; color: var(--ink); background: var(--card); }
+.ds-say { margin: 16px 0 8px; font-weight: 600; } .ds .table-wrap { margin-bottom: 14px; }
+.hol.dsh td b, .hol.dsb td b { display: block; } .hol.dsh td small, .hol.dsb td small, .hol.dsa td:first-child small, .hol.dsa .tm { display: block; font-size: .84rem; }
+.hol.dsh td i, .hol.dsa td i { font-style: normal; font-weight: 500; font-size: .84rem; color: var(--muted); } .hol.dsb td:first-child { white-space: normal; width: 50%; }
+.hol.dsh td:last-child { white-space: nowrap; text-align: right; } .hol.dsh th:last-child { text-align: right; } .hol.dsh .no { color: var(--red); }
+.hol tr.old td, .hol tr.old td a, .hol tr.old b { color: var(--muted); font-weight: 500; } .hol tr.next td { background: #FFF6EC; } .hol.dsh tr.next td:first-child, .hol.dsa tr.next td:first-child { box-shadow: inset 3px 0 0 var(--marigold); }
+.ds-jump { border-bottom: 0; }
+@media (max-width: 560px) { .hol.dsh th, .hol.dsh td, .hol.dsa th, .hol.dsa td, .hol.dsb th, .hol.dsb td { padding: 8px 9px; } .hol.dsh, .hol.dsb { font-size: .93rem; } .hol.dsh td small, .hol.dsh td i { font-size: .8rem; } .ds .table-wrap { margin-left: -9px; margin-right: -9px; } }
