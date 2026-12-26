@@ -290,3 +290,23 @@ test("addRedirects: a rule whose target is retired later goes straight to the fi
   assert.deepStrictEqual(JSON.parse(require("fs").readFileSync(f, "utf8")), [["/jobs/a/", "/updates/"], ["/jobs/b/", "/updates/"], ["/jobs/c/", "/updates/"]]);
   require("fs").unlinkSync(f);
 });
+
+test("sanitizeJob: 'null' and 'Not specified' are no facts; a fee of Nil is one; the forgot-password page is no application page", () => {
+  const o = L.sanitizeJob({ id: "x", title: "X Recruitment 2026", organization: "null", salary: "Not specified in the notification", qualification: "N/A", fee: "Nil", location: "Nagpur", apply_link: "https://portal.x.gov.in/apply/forgot-password.aspx", hi: { salary: "निर्दिष्ट नहीं", location: "नागपुर" } });
+  assert.strictEqual(o.organization, undefined); assert.strictEqual(o.salary, undefined); assert.strictEqual(o.qualification, undefined); assert.strictEqual(o.fee, "Nil"); assert.strictEqual(o.location, "Nagpur");
+  assert.strictEqual(o.hi.salary, undefined); assert.strictEqual(o.hi.location, "नागपुर"); assert.strictEqual(o.apply_link, "https://portal.x.gov.in/apply/");
+  assert.strictEqual(L.sanitizeJob({ id: "x", title: "T", organization: "National Institute" }).organization, "National Institute");
+  assert.strictEqual(L.loadJobs().map(L.sanitizeJob).filter((j) => /^(null|n\/a|not (specified|mentioned))$/i.test(j.organization || "")).length, 0);
+});
+
+test("ibpsHosted: a registration page IBPS runs for another employer belongs to that employer's listing", () => {
+  const u = "https://ibpsreg.ibps.in/dpadec26/", list = [{ id: "a", organization: "Deendayal Port Authority", org_short: "DPA", application_end: "2027-01-04", apply_link: "https://www.deendayalport.gov.in/", source: "https://www.deendayalport.gov.in/x.pdf" }, { id: "b", organization: "National Seeds Corporation Limited", application_end: "2027-01-09" }];
+  assert.strictEqual(L.ibpsHosted(u, "DPA Recruitment of AEE and ATM Registration From 05-Dec-2026", "", "2027-01-04", list).twin.id, "a"); assert.strictEqual(L.ibpsHosted("https://ibpsreg.ibps.in/nscdec26/", "NSCL Direct Recruitment of Various Posts", "Advertisement No. RECTT/1/NSC/2026", "2027-01-09", list).twin.id, "b");
+  assert.strictEqual(L.ibpsHosted(u, "DPA Recruitment of AEE", "", "2027-02-01", list).twin, null, "another last date"); assert.strictEqual(L.ibpsHosted(u, "XYZ Recruitment of Officers", "", "2027-01-04", list).twin, null);
+  assert.strictEqual(L.ibpsHosted("https://ibpsreg.ibps.in/crpcsa16/", "CRP CSA-XVI Registration", "", "2027-01-04", list), null, "IBPS's own recruitment"); assert.strictEqual(L.ibpsHosted("https://www.ibps.in/x", "DPA", "", "", list), null);
+});
+
+test("filters: entrance tests for courses, welfare schemes and articles on rules are no jobs", () => {
+  for (const t of ["GUJCET 2027 Short Notification Out", "MHT CET 2027 Registration Begins", "NTA CMAT 2027 Notification", "UP CM Kamal Yojana 2026 – Apply Online", "RRB Group D Apprentice New Rule 2026: What Changes"]) assert.ok(L.OFF_TOPIC.test(t), t);
+  for (const t of ["WBJEE Board Recruitment 2027 – 5 Posts", "Mukhyamantri Yojana Coordinator Recruitment 2026 – Apply for 40 Posts", "RRB Group D Recruitment 2027 – Apply Online"]) assert.ok(!L.OFF_TOPIC.test(t), t);
+});

@@ -66,13 +66,15 @@ const FORMS = [...new Set([...FIND.keys(), ...Object.keys(SHARED)])].sort((a, b)
 // "Raebareli Road, Lucknow" is in Lucknow, "Bank of Baroda" is anywhere
 const RE = new RegExp(`(?<![a-z]|bank of |university of )(${FORMS.map(reEsc).join("|")})(?![a-z]| (?:road|rd|marg|highway|bypass|chowk|gate|street|bagh)\\b)`, "g");
 
+const TERRITORY = /\bjammu\b(?: division)?[\s,/&]*(?:\([a-z ]*\)[\s,/&]*)?(?:and |&amp; |& )?\s*kashmir\b(?: division)?|\b(?:dadra (?:and|&) nagar haveli (?:and|&) )?daman (?:and|&) diu\b/g;
 /** The towns a text names → [{ name, region, slug }], in the order written, at most `max`. `slugs`: the states the job is
     known to be in (none = unknown); a town of another state is then ignored ("Ambedkar Nagar Hospital, New Delhi"). */
 function placesIn(text, slugs = [], max = 5) {
   const low = String(text || "").toLowerCase().replace(/\s+/g, " ");
   const known = slugs.filter((s) => s && s !== "all-india");
   let hits = [];
-  for (const m of low.matchAll(RE)) {
+  // the name of a territory is not the town in it: "Jammu and Kashmir" is not Jammu (26 Dec 2026: 20 open jobs told Google so), "Daman and Diu" is neither
+  for (const m of low.replace(TERRITORY, (x) => "#".repeat(x.length)).matchAll(RE)) {
     const form = m[1], sh = SHARED[form];
     if (sh) {                                                      // the state the text names, else the only one of the job's states that has the town
       const named = Object.keys(sh).filter((k) => low.includes(REGION[k].toLowerCase())), mine = known.filter((k) => sh[k]), s = named.length === 1 ? named[0] : mine.length === 1 ? mine[0] : "";
@@ -113,4 +115,6 @@ function abroad(text) {
 const COUNTRY = new Set(["south africa", "kazakhstan", "tanzania", "nepal", "bhutan", "sri lanka", "bangladesh", "maldives", "mauritius", "united kingdom", "united states", "germany", "france", "japan", "russia", "united arab emirates", "oman",
   "kuwait", "qatar", "saudi arabia", "iran", "vietnam", "indonesia", "thailand", "malaysia", "myanmar", "kenya", "uzbekistan", "tajikistan", "mongolia", "egypt", "israel", "brazil", "mexico", "canada", "australia", "uganda", "trinidad", "guyana", "suriname", "fiji"]);
 
-module.exports = { placesIn, abroad, REGION, _count: FIND.size };
+/** Every written form of a town or district → [form, name, state], for the "jobs near me" finder ("bangalore" → Bengaluru). */
+const forms = () => [...[...FIND].map(([f, x]) => [f, x.name, x.slug]), ...Object.entries(SHARED).flatMap(([f, x]) => Object.entries(x).map(([s, n]) => [f, n, s]))];
+module.exports = { placesIn, abroad, forms, REGION, _count: FIND.size };

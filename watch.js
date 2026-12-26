@@ -280,6 +280,11 @@ async function main() {
       if (fps.has(fp)) { skipped.push("duplicate: " + title); continue; }
       // only the fields an extraction may set, in the right shapes (never via / careers_link / ids from the model)
       const job = L.aiJobFields(o);
+      { const h = L.ibpsHosted(link.url, link.text, doc.text, job.application_end, jobs);   // a page IBPS hosts for another employer, whom it shows only as a logo
+        if (h) {
+          if (h.twin && /^(home|none)$/.test(L.linkKind(h.twin.apply_link, h.twin))) { h.twin.apply_link = link.url; h.twin.updated = today(); marked++; }   // its application form at last
+          skipped.push(h.twin ? `registration page of ${h.twin.id}: ${title}` : `registration page whose employer is not named: ${title}`); continue;
+        } }
       if (L.isNonGovt({ ...job, title })) { skipped.push("not a government employer: " + title); continue; }
       // Ids: the same rules as fetch-jobs.js — a retired id stays retired, the same recruitment again is skipped, a
       // DIFFERENT recruitment whose headline gives a taken id gets a distinguisher ("…-advt-11-2026").

@@ -11,15 +11,15 @@ module.exports = (ctx) => {
   const faqHtml = (lang, faq) => sect(T(lang)("Questions people ask", "अक्सर पूछे जाने वाले सवाल"), `<div class="faq">${faq.map((x) => `<details class="faq-item"><summary>${esc(x.q)}</summary><div class="faq-a">${esc(x.a)}</div></details>`).join("")}</div>`);
   const chips = (label, L) => `<nav class="chips hol-chips" aria-label="${esc(label)}"><span class="chips-label">${esc(label)}</span>${L.map(([u, s, on]) => on ? `<span class="chip on">${esc(s)}</span>` : `<a class="chip" href="${u}">${esc(s)}</a>`).join("")}</nav>`;
   /** A whole page. p: { lang, rel, twin (rel of the other language), trail [[name, url]…] with this page last, title, desc,
-      h1, lede, body [html], faq, nav, source, basedOn, image, published, modified }. */
+      h1, lede, body [html], faq, nav, source, basedOn, image, published, modified, ld (more structured data), noindex }. */
   const page = (p) => {
     const hiPage = p.lang === "hi", t = T(p.lang), url = `${SITE.url}/${p.rel}`, twin = p.twin ? `${SITE.url}/${p.twin}` : "", en = hiPage ? twin : url, hi = hiPage ? url : twin;
     const title = `${p.title} | ${SITE.name}`.length <= 68 ? `${p.title} | ${SITE.name}` : p.title, published = p.published || p.modified;
-    return { path: `${p.rel}index.html`, url, rel: p.rel, date: p.modified, hi: hiPage, html: head({ title, desc: p.desc, canonical: url, lang: hiPage ? "hi" : undefined, image: p.image, published, modified: p.modified,
+    return { path: `${p.rel}index.html`, url, rel: p.rel, date: p.modified, hi: hiPage, noindex: !!p.noindex, html: head({ title, desc: p.desc, canonical: url, ...(p.noindex ? { noindex: true } : {}), lang: hiPage ? "hi" : undefined, image: p.image, published, modified: p.modified,
       alternates: twin ? [{ hreflang: "en", href: en }, { hreflang: "hi", href: hi }, { hreflang: "x-default", href: en }] : [], langSwitch: twin ? twin.replace(SITE.url, "") : undefined,
       ld: [breadcrumbLd(p.trail.map(([name, u]) => ({ name, url: SITE.url + u }))),
         { "@context": "https://schema.org", "@type": "WebPage", name: p.h1, description: p.desc, url, inLanguage: t("en-IN", "hi-IN"), datePublished: published, dateModified: p.modified, ...(p.basedOn ? { isBasedOn: p.basedOn } : {}), publisher: { "@type": "Organization", name: SITE.brand, url: SITE.url + "/" } },
-        faqLd(p.faq)] }) + `
+        ...(p.ld || []), faqLd(p.faq)] }) + `
 <main class="wrap article hol-page" id="main">
   <p class="crumb">${p.trail.slice(0, -1).map(([n, u]) => `<a href="${u}">${esc(n)}</a>`).join(" &nbsp;&rsaquo;&nbsp; ")}</p>
   <article>

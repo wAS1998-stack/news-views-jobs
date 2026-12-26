@@ -38,7 +38,8 @@ function classify(title) {
   if (/\bomr\b/i.test(s)) return "answer-key";
   if (/admit card|call letter|interview letter|hall ticket|city intimation|exam city|application status|mock test/i.test(s)) return "admit-card";
   if (/date (change|extended|postponed)|postpone|reschedul|revised (exam )?(date|schedule)|exam.{0,20}date/i.test(s) && !/recruit|advt|advertisement|vacanc/i.test(s)) return "exam-date";
-  if (/result|merit list|rank list|cut[- ]?off|short ?list|marks (obtained|of)|score ?card|marks? list|provisional marks|\bfinal marks\b|\bmarks\b.{0,12}\b(out|released|list|pdf)\b|reserve list|select(ion)? list|final selection|waiting list|selection panel|eligib(le|ility) (candidates? )?list|(eligible|ineligible) (and|&) (not eligible|ineligible)|scrutiny list/i.test(s)) return "result";
+  if (/result|merit list|rank list|cut[- ]?off|short ?list|marks (obtained|of)|score ?card|marks? list|provisional marks|\bfinal marks\b|\bmarks\b.{0,12}\b(out|released|list|pdf)\b|\bpaper[- ]?(i{1,3}|[1-3]) marks\b|\bmarks\s*$|reserve list|select(ion)? list|final selection|waiting list|selection panel|eligib(le|ility) (candidates? )?list|(eligible|ineligible) (and|&) (not eligible|ineligible)|scrutiny list/i.test(s)) return "result";
+  if (/\brecruitment test 20\d\d\b/i.test(s) && !/\bapply\b/i.test(s)) return "exam-date";   // UPSC's own test for a recruitment advertised before
   if (/exam date|exam schedule|exam from|interview schedule|interview date|dv schedule|document verification|certificate verification|\bdv date|walk-?in date|exam city/i.test(s)) return "exam-date";
   // lists and panels of a recruitment that is over ("GPSC Opt-Out Provisional List 2026 Out", "RRC Level-1 Part Panel"):
   // 46 such notices stood among the jobs on 25 Dec 2026, 31 of them "open" with job markup

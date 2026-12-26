@@ -595,6 +595,9 @@ const OFF_TOPIC_EXAMS = new RegExp(RECRUIT_ANY + "(?:" + [
   `\\b(6th|9th|10th|11th|12th|matric|intermediate|inter|hsc|sslc|hslc|hse|puc|ii puc|plus two|\\+2) (board )?(annual |supplementary |compartment(al)? )?(exam(ination)? )?(results?|admit card|hall ticket|date ?sheet|time ?table|registration|exam form)\\b`,
   // student scholarships are not jobs ("ONGC Scholarship 2026-27: Students Can Get Rs. 48,000 Per Year")
   `\\bscholarships?\\b${NOT_RECRUIT}`,
+  // state entrance tests for courses, welfare schemes and articles on rules ("GUJCET 2027 Short Notification Out", "UP CM Kamal
+  // Yojana 2026", "RRB Group D Apprentice New Rule 2026: …") stood among the open jobs on 26 Dec
+  `\\b(gujcet|mht[- ]?cet|wbjee|keam|kcet|comedk|(ap|ts|tg) ?eapcet|eamcet|cmat|bihar cet b\\.?ed)\\b`, `\\byojana\\b`,
   // course admissions: "KNRUHS BHMS Allotment List - Management Quota", "Ayurveda and Allied Courses Phase 3 Provisional
   // Allotment List", "AIIMS Fellowship Programme January 2027 - Apply Online for 93 Seats" (an allotment list of a
   // recruitment - "IBPS Clerk Provisional Allotment List" - names no course, quota or seats and stays)
@@ -603,7 +606,7 @@ const OFF_TOPIC_EXAMS = new RegExp(RECRUIT_ANY + "(?:" + [
   `\\bjnvst\\b|\\bnavodaya\\b[^–—:]*\\b(class (6|9|vi|ix)|selection test|admission)\\b`,
   `\\b(mdu|kuk|crsu|cdlu|lnmu|brabu|bnmu|tmbu|vksu|csjmu|dbrau|mgkvp|vbspu|rmlau|mjpru|davv|rdvv|apsu|sppu|du sol|osmania university|kakatiya university|anna university)\\b[^–—:]*\\b(results?|admit card|hall ticket|exam form)\\b`,
 ].join("|") + ")", "i");
-const OFF_TOPIC = new RegExp(OFF_TOPIC_BASE.source + "|" + OFF_TOPIC_EXAMS.source, "i");
+const OFF_TOPIC = new RegExp(OFF_TOPIC_BASE.source + "|" + OFF_TOPIC_EXAMS.source + "|\\bnew rules? 20\\d\\d\\s*:", "i");
 /** Guesswork headlines ("SSC GD 2027 Notification Expected Soon", "Result Release Date", "When will … come") are not
     announcements: kept only when the record carries an official deep link or PDF (lib.js noticeKey). */
 const SPECULATIVE = /\b(expected|likely|release date|when will|kab (aayega|aaega|aaenge|jari hoga|hoga)|kab tak)\b|\b(coming|out|releas(e|ing)|declared?|announced?|available|notification|result|admit card|answer key|hall ticket|notice|dates?)\s*[-–—:]?\s*soon\b|(?<!(closing|ending|last date|apply) )\bsoon\s*$/i;
@@ -794,6 +797,18 @@ function strongTwin(a, b) {
   const e1 = a.application_end, e2 = b.application_end;
   const dates = e1 && e2 ? e1 === e2 : (!!a.application_start && a.application_start === b.application_start) || (v >= 100 && apart <= 10 * DAY);
   return dates && orgsRelated(a, b) && postsOverlap(a.post_name, b.post_name) && !otherPlace(a, b);
+}
+/** Registration pages that IBPS hosts for other employers ("DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
+    ibpsreg.ibps.in): the employer is the short name at the start of the headline or in the advertisement number, never IBPS.
+    All three open ones of 26 Dec were twins of listings we had, one under an employer the AI had made up ("National
+    Securities Exchange" for the National Seeds Corporation). → null for any other page, else { names, twin } */
+function ibpsHosted(url, title, text, end, list) {
+  const m = /^https?:\/\/ibpsreg\.ibps\.in\/([^/]+)/i.exec(String(url || "")); if (!m || /^(ibps|crp)\b|\bcrp[- ]/i.test(title)) return null;
+  const names = [...new Set([(String(title).match(/^[A-Z]{3,10}\b/) || [])[0], ...[...String(text || "").matchAll(/advertisement no[^)]{0,40}/gi)].flatMap((x) => x[0].match(/\b[A-Z]{3,10}\b/g) || [])].filter((x) => x && !/^(RECTT|ADVT|HRD|NO)$/.test(x)))];
+  const short = (o) => { const w = String(o || "").replace(/\(.*?\)/g, " ").split(/[^A-Za-z]+/).filter(Boolean), up = (l) => l.map((x) => x[0]).join("").toUpperCase(); return [up(w), up(w.filter((x) => !/^(of|and|the|for|in)$/i.test(x))), up(w.filter((x) => !/^(of|and|the|for|in|limited|ltd)$/i.test(x)))]; };
+  const twin = (list || []).find((j) => (String(j.apply_link || "").toLowerCase().includes(`ibpsreg.ibps.in/${m[1].toLowerCase()}`) && !String(j.source || "").includes("ibpsreg."))
+    || (end && j.application_end === end && !String(j.source || "").includes("ibpsreg.") && names.some((n) => String(j.org_short || "").toUpperCase() === n || short(j.organization).includes(n))));
+  return { names, twin: twin || null };
 }
 /** The notice's file name with its site, when the name is long enough to be its own ("Advt_State_Service_Exam_2027.pdf"). */
 function noticeFile(u) {
@@ -1100,10 +1115,15 @@ const isGenericSteps = (list) => Array.isArray(list) && (list.includes(OLD_GENER
 
 /** Cleans a job record in place-safe fashion and returns it: text fields are strings, numbers are numbers, dates are
     YYYY-MM-DD, links are http(s), list fields are arrays of strings, FAQ entries have q and a. Unknown shapes are dropped. */
+const NOTHING = /^(null|undefined|none|n\/?a|nil|unknown|-{1,2}|not (mentioned|specified|available|given|applicable|provided|disclosed|stated|known)( in (the )?(official )?(notice|notification|advertisement|text))?)\.?$/i;
+const NOTHING_HI = /^(null|(कोई )?जानकारी नहीं|(निर्धारित|निर्दिष्ट|निश्चित|नियत|उल्लेखित|उपलब्ध)( किया गया)? नहीं( किया गया)?|नहीं बताया गया|नियत नहीं किया गया|लागू नहीं)( है)?।?$/;
 function sanitizeJob(j) {
   const o = deepFixEmail({ ...j });
   for (const k of JOB_TEXT) if (o[k] != null && typeof o[k] !== "string") o[k] = toText(o[k], k);
   for (const k of JOB_ARR) if (o[k] != null) o[k] = (Array.isArray(o[k]) ? o[k] : [o[k]]).map((x) => toText(x)).filter(Boolean);
+  // "null", "Not specified": the reader found nothing, so the page says nothing (26 Dec: 90 fields, 18 of them employer names); a fee of "Nil" or "None" is an answer
+  for (const k of JOB_TEXT) if (typeof o[k] === "string" && NOTHING.test(o[k].trim()) && !(k === "fee" && /^(nil|none)\.?$/i.test(o[k].trim()))) delete o[k];
+  if (o.hi && typeof o.hi === "object") for (const k of ["qualification", "salary", "location"]) if (typeof o.hi[k] === "string" && NOTHING_HI.test(o.hi[k].trim())) { o.hi = { ...o.hi }; delete o.hi[k]; }
   // the stand-in "how to apply" text: the old one named online registration on every job (see GENERIC_STEPS)
   if (isGenericSteps(o.how_to_apply) && o.how_to_apply.includes(OLD_GENERIC_STEP)) {
     o.how_to_apply = GENERIC_STEPS.slice();
@@ -1111,6 +1131,7 @@ function sanitizeJob(j) {
   }
   for (const k of JOB_DATE) if (o[k] != null) { const d = isoDate(o[k]); if (d) o[k] = d; else delete o[k]; }
   for (const k of JOB_LINK) if (o[k] != null && !/^https?:\/\/[^\s]+$/i.test(String(o[k]))) delete o[k];
+  if (o.apply_link) o.apply_link = o.apply_link.replace(/\/(forgot|reset|change)[-_]?(pwd|pass(word)?)\b[^/]*$/i, "/");   // the "forgot password" page of a portal is not where one applies
   if (o.total_vacancies != null) { const n = toNum(o.total_vacancies); if (n) o.total_vacancies = Math.round(n); else delete o.total_vacancies; }
   // "… – 0 Posts" (a headline written from a notice that states no count) never reaches a page
   if (typeof o.title === "string") o.title = o.title.replace(/\s*[–—-]\s*0+\s+(posts?|vacanc(y|ies))\b/i, "").replace(/\b(for\s+)?0+\s+(posts?|vacanc(y|ies))\b\s*/i, "").replace(/\s{2,}/g, " ").trim();
@@ -1327,6 +1348,6 @@ function dropRetired() {
 /** Today's date in India (the automation runs on UTC machines; between 00:00 and 05:30 IST UTC is still yesterday). */
 function todayIST() { return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date()); }
 
-module.exports = { walkinDay, closesOn, datesIn, sanitizeJob, aiJobFields, toText, unhideEmails, fixHiddenEmail, todayIST, linkKind, applyMode, applyInfo, isGenericList, GENERIC_LIST, fetchWithAIA, CHAIN_ERR, CONFIG, ROOT, UA, HDRS, decodeEntities, stripTags, cleanTitle, orgFromTitle, fetchText, parseFeed, fetchFeed, hostOf, isAggregator,
+module.exports = { ibpsHosted, walkinDay, closesOn, datesIn, sanitizeJob, aiJobFields, toText, unhideEmails, fixHiddenEmail, todayIST, linkKind, applyMode, applyInfo, isGenericList, GENERIC_LIST, fetchWithAIA, CHAIN_ERR, CONFIG, ROOT, UA, HDRS, decodeEntities, stripTags, cleanTitle, orgFromTitle, fetchText, parseFeed, fetchFeed, hostOf, isAggregator,
   extractOfficialLinks, pickLinksHeuristic, validateLinks, hostFromTitle, isBadOfficial, hostMatches, articleRegion, AI, AI_LABEL, askAI, aiDown, aiStatus, aiHealth, aiBudget, addRedirects, mergeTwin, dropRetired, relayKeyFor, factless, factsPending, GENERIC_STEPS, GENERIC_STEPS_HI, isGenericSteps, parseJson, strArr, faqArr, logRun, logTail, OFF_TOPIC, NON_GOVT, isNonGovt, JUNK_TITLE, STRONG_OFFICIAL, updateKey, isDupUpdate, officialHomeFor, OFF_TOPIC_EXAMS, SPECULATIVE, isSpeculative, noticeStatusOf, matchNoticeStatus, applyNoticeStatus, saveUpdates, readUpdatesArchive, retiredUpdateIds, UPDATES_KEEP, loadJobs, saveJobs, retiredJobIds, jobShard,
   isDuplicate, strongTwin, noticeFile, orgsRelated, otherAdvt, sameOrg, normPost, postsOverlap, advtKey, noticeKey, joinStageNumbers, stageNum, romanWord, ROMAN, STAGE_WORD };

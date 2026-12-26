@@ -536,4 +536,4 @@ function images(D = A.load(), iso = new Date(Date.now() + 5.5 * 3600000).toISOSt
   return [card("all", "Government Salary in Hand, by Post", [`DA ${R.da}%`, "SSC, railway, bank, police"]), card("hra-city-list", "HRA City List: X, Y and Z", ["30%, 20%, 10%", "Find your city"]),
     ...PAGES.map((p) => card(p.slug, `${p.name[0]} Salary in Hand`, p.main ? [`${v(p.main, "Z", { quarter: !!p.camp })} to ${v(p.main, "X")}`, `DA ${R.da}%`] : p.kind === "agni" ? ["₹21,000 in the first year", "Seva Nidhi"] : p.kind === "gds" ? [`BPM ${inr(12000 * (1 + R.da / 100))}`, `DA ${R.da}%`] : p.kind === "army" ? [`Lieutenant ${inr(71600 * (1 + R.da / 100))}`, "before HRA"] : [`Bank DA ${R.bda}%`, "Pay slip and calculator"]))];
 }
-module.exports = { build, images, urls, forExam, forLevel, rates, payOf, nvBank, BANK, trca, PAGES, TOWNS, ALL, SRC };
+module.exports = { build, images, urls, forExam, forLevel, rates, payOf, nvBank, BANK, trca, PAGES, TOWNS, ALL, PART, SRC };

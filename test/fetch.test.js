@@ -12,6 +12,13 @@ test("classify: a cancellation or postponement notice is never a new job", () =>
   assert.strictEqual(F.classify("UPSSSC PET Answer Key 2026"), "answer-key");
 });
 
+test("classify: marks of a paper and a commission's test for an old recruitment are no new jobs", () => {
+  assert.strictEqual(F.classify("SSC JHT 2025 Paper-II Marks"), "result");
+  assert.strictEqual(F.classify("UPSC Recruitment Test 2026 – 124 Posts"), "exam-date");
+  assert.strictEqual(F.classify("NTA Recruitment Test 2026 – Apply Online for 80 Posts"), "job");
+  assert.strictEqual(F.classify("AIIMS Nursing Officer Recruitment 2026 – 55% Marks in B.Sc Required"), "job");
+});
+
 test("cleanSlug keeps the numbers that tell recruitments apart", () => {
   const pairs = [["TNPSC Group 2 Recruitment 2026", "TNPSC Group 4 Recruitment 2026"], ["RRB NTPC CBT 1 Result 2026", "RRB NTPC CBT 2 Result 2026"]];
   for (const [a, b] of pairs) {

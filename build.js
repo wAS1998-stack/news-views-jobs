@@ -585,6 +585,7 @@ function makeShareImages(jobs, updates) {
   try { items.unshift(...require("./da-pages.js").images()); } catch (e) { console.log("DA pictures skipped: " + e.message); }
   try { items.unshift(...require("./salary-posts.js").images()); } catch (e) { console.log("Salary pictures skipped: " + e.message); }
   try { items.unshift(...require("./exam-calendar.js").images()); } catch (e) { console.log("Exam calendar pictures skipped: " + e.message); }
+  try { items.unshift(...require("./near.js").images()); } catch (e) { console.log("City pictures skipped: " + e.message); }
   try { items.unshift(...require("./date-sheet.js").images()); } catch (e) { console.log("Date sheet pictures skipped: " + e.message); }
   const manifest = path.join(require("os").tmpdir(), `nv-og-${process.pid}.json`);
   try {
@@ -653,7 +654,7 @@ function foot() {
     <a href="/quiz/">Daily quiz</a>
     <a href="/latest/">Latest jobs</a>
     <a href="/closing-soon/">Closing soon</a>
-    <a href="/walk-in-interview/">Walk-in interviews</a>
+    <a href="/walk-in-interview/">Walk-in interviews</a>${NEAR.foot()}
     <a href="/jobs-without-exam/">Jobs without exam</a>
     <a href="/apprentice/">Apprentice jobs</a>
     <a href="/vacancy-tracker/">Vacancy tracker</a>
@@ -1173,7 +1174,7 @@ function buildTopicHub(t, jobs) {
     <p class="eyebrow">Updated ${fmtDate(IST_DATE)} &middot; ${list.length} open</p>
     <h1>${esc(t.h1)} ${y}</h1>
     <p class="lede">${esc(t.lede)}</p>
-    <p class="tagrow">Also see: ${others} <a class="chip" href="/closing-soon/">Closing soon</a> <a class="chip" href="/latest/">This week's new jobs</a></p>
+    <p class="tagrow">Also see: ${others} <a class="chip" href="/closing-soon/">Closing soon</a> <a class="chip" href="/latest/">This week's new jobs</a>${NEAR.count ? ` <a class="chip" href="/jobs-near-me/">Jobs near me</a>` : ""}</p>
   </section>
   ${list.length ? jobList(list, { moreTitle: "More openings" }) : `<p class="empty">No openings right now — new notifications are added automatically every hour. See <a href="/latest/">this week's new jobs</a>.</p>`}
   ${faqSection(faqs)}
@@ -1413,6 +1414,7 @@ function buildStatePage(st, list) {
     ${HOL.stateLink(st.slug)}
     ${CAL.stateLink(st.slug)}
     ${DSH.stateLink(st.slug)}
+    ${NEAR.stateLink(st.slug)}
   </section>
   ${(() => {
     const min = Number(SITE.minComboJobs || 3);
@@ -1523,6 +1525,7 @@ function buildStatesIndex(stateCounts) {
     <p class="lede">Find the latest Sarkari Naukri notifications for your state, plus all-India central government jobs open to everyone.</p>
   </section>
   <ul class="edu-grid states-grid">${STATES.map(card).join("\n")}</ul>
+  ${NEAR.home(60)}
 </main>` + foot();
 }
 function stateSection(stateCounts) {
@@ -1638,6 +1641,8 @@ function buildHome(jobs, levels, orgs, guides, qualCounts, updates, stateCounts,
 
   ${stateSection(stateCounts)}
 
+  ${NEAR.home()}
+
   ${chips(levels, orgs)}
 
   ${(updates && updates.length) ? `<section class="home-updates">
@@ -1734,11 +1739,16 @@ function localityOf(job) {
    Jamshedpur", "Zilla Parishad, Akola") says it — never a recruiting commission, whose office is not where people work. */
 const WORKPLACE = /\b(institute|university|vidyapeeth|vishwavidyalaya|college|hospital|school|vidyalaya|laborator\w+|AIIMS|IITs?|NITs?|IIITs?|IIMs?|IISERs?|NIPERs?|zil+a|zila|district|municipal\w*|nagar (nigam|parishad|palika|panchayat)|collector\w*|cantonment|port|refinery|steel plant|railway|division)\b/i;
 const RECRUITER = /\b(commission|aayog|ayog|board|authority|recruit\w+|selection|corporation|bank|directorate|department|ministry|mission|secretariat)\b/i;
-function jobPlaces(job) {
+/* Offices that serve one district and works named after their town are the place of work whatever their name says besides:
+   "District Selection Committee, Akola", "Civil Surgeon, Dharashiv", "New Mangalore Port Authority". */
+const LOCAL_OFFICE = /\b(ta[hs]+il(dar)?|tehsil(dar)?|taluka|district|zill?a|zila|sub-?divisional|civil surgeon|chief medical (and health )?officer|chief district|cmho|cmoh|collector(ate)?|magistrate|krishi vigyan kendra|gram panchayat|nagar (nigam|parishad|palika|panchayat)|refinery|steel plant|port (authority|trust)|locomotive works|(coach|wheel|ordnance) factory|(thermal|atomic) power (station|plant|project))\b/i;
+function jobPlaces(job, max = 5) {
   const slugs = statesOf(job).map((s) => s.slug);
-  let p = PLACES.placesIn(job.location, slugs);
-  const org = String(job.organization || "");
-  if (!p.length && WORKPLACE.test(org) && !RECRUITER.test(org) && !/\b(any|various|different|across|multiple|all)\b/i.test(String(job.location || ""))) p = PLACES.placesIn(org, slugs, 1);
+  let p = PLACES.placesIn(job.location, slugs, max);
+  if (p.length || /\b(any|various|different|across|multiple|all)\b/i.test(String(job.location || ""))) return p;
+  const org = String(job.organization || ""), own = org.replace(/\(.*?\)/g, " ").replace(/,\s*(department|dept\.?|school|centre) of\b.*$/i, "");      // "IIT Kanpur, Department of …", "PRL, Ahmedabad (Department of Space)"
+  if (WORKPLACE.test(own) && !RECRUITER.test(own)) p = PLACES.placesIn(org, slugs, 1);
+  if (!p.length && LOCAL_OFFICE.test(org) && !/\b(state|commission|aayog|recruitment board|services? selection|high court)\b/i.test(own)) p = PLACES.placesIn(org, slugs, 1);
   return p;
 }
 function jobLocationLd(job) {
@@ -1822,13 +1832,15 @@ function relatedList(job, all) {
   const inState = (st && P.state.get(st.slug)) || [];
   const fits = (j) => !lvls.length || lvls.some((l) => P.levels.get(j).has(l));
   const pick = (list, ok2) => { const out = []; for (const j of list) { if (j.id !== job.id && !sameOrg.includes(j) && ok2(j)) out.push(j); if (out.length === 6) break; } return out; };
-  let picks = pick(inState, fits);
+  // a job in one town with its own page: that town's other jobs first
+  const towns = NEAR.townsOf ? NEAR.townsOf(job) : [], near = towns.length === 1 && jobPlaces(job).length === 1 ? pick([...towns[0].open].sort((a, b) => (Number(b.total_vacancies) || 0) - (Number(a.total_vacancies) || 0)), fits) : [];
+  let picks = near.length >= 3 ? near : pick(inState, fits);
   if (picks.length < 3) picks = pick(inState, () => true);
-  const where = picks.length ? st.name : "";
+  const where = !picks.length ? "" : near.length >= 3 ? towns[0].name : st.name;
   if (!picks.length) picks = pick(P.open, fits);
   const q = qualsOf(job)[0];
   return (picks.length ? `<section class="related"><h2 class="section-h">${esc(where ? `More open jobs in ${where}` : "More open government jobs")}</h2><ul class="joblines">${picks.map(jobLine).join("")}</ul>
-    <p class="more-links">${where ? `<a href="/state/${st.slug}/">All ${inState.length > 6 ? inr(inState.length) + " " : ""}open jobs in ${esc(where)}</a> &middot; ` : ""}${q ? `<a href="/qualification/${q.slug}/">Jobs for ${esc(q.name)}</a> &middot; ` : ""}<a href="/closing-soon/">Closing this week</a></p></section>` : "") +
+    <p class="more-links">${towns.slice(0, 3).map((t) => `<a href="${t.url}">Government jobs in ${esc(t.name)} (${t.open.length})</a> &middot; `).join("")}${st && inState.length > 1 ? `<a href="/state/${st.slug}/">All ${inState.length > 6 ? inr(inState.length) + " " : ""}open jobs in ${esc(st.name)}</a> &middot; ` : ""}${q ? `<a href="/qualification/${q.slug}/">Jobs for ${esc(q.name)}</a> &middot; ` : ""}<a href="/closing-soon/">Closing this week</a></p></section>` : "") +
     (sameOrg.length ? `<section class="related"><h2 class="section-h">Other open jobs at ${esc(orgKey(job) || job.organization)}</h2><ul class="joblines">${sameOrg.map(jobLine).join("")}</ul></section>` : "") +
     (ORG_PAGES.has(ok) && orgJobs.length > 3 ? `<p class="more-links"><a href="/organization/${ok}/">All ${inr(orgJobs.length)} notices from ${esc(orgKey(job) || job.organization)}</a></p>` : "");
 }
@@ -2233,7 +2245,7 @@ function buildLatestSitemap({ jobs, updates, news }) {
   for (const j of jobs) if (fresh(j.published) && !LIB.factless(j) && sitemapWorthy(j)) add(`jobs/${j.id}/`, day(j.published));
   for (const u of updates) if (fresh(u.date)) add(`updates/${u.id}/`, day(u.date));
   for (const a of news) if (fresh(a.date) && !isAnalysis(a)) add(`news/${a.id}/`, day(a.date));
-  for (const p of [...DSH.pages, ...DA.pages, ...HOL.pages, ...SAL.pages, ...CAL.pages, ...TOOL_NEW]) if ((daysLeft(p.date) ?? -99) >= -10) add(p.rel, p.date);
+  for (const p of [...NEAR.pages.filter((p) => !p.noindex), ...DSH.pages, ...DA.pages, ...HOL.pages, ...SAL.pages, ...CAL.pages, ...TOOL_NEW]) if ((daysLeft(p.date) ?? -99) >= -10) add(p.rel, p.date);
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.join("")}</urlset>\n`;
 }
 /* Google News sitemap: results, admit cards, answer keys, exam dates and current-affairs articles from today and
@@ -2560,6 +2572,8 @@ function buildIndexQueue({ jobs, updates }) {
     ["2026-12-26", "2027-02-15", "tools/exam-photo-signature-size/ salary/gramin-dak-sevak/ tools/pension-calculator/ salary/ssc-gd/ tools/hindi-numbers-1-to-100/ tools/neet-photo-signature-size/ salary/ tools/ups-vs-nps-calculator/ hi/salary/gramin-dak-sevak/ salary/ssc-cgl/ tools/date-of-birth-in-words/ hi/tools/hindi-numbers-1-to-100/ salary/hra-city-list/ tools/8th-pay-commission-pension-calculator/ hi/salary/ssc-gd/ salary/bank-po/ tools/cuet-photo-signature-size/ tools/ssc-photo-signature-size/ tools/gratuity-calculator/ salary/rrb-ntpc/ tools/amount-in-words/ da/bank/ da/rates/ hi/salary/railway-group-d/ tools/commutation-of-pension-calculator/ hi/tools/pension-calculator/ hi/tools/kruti-dev-to-unicode/ tools/leave-encashment-calculator/ hi/tools/date-of-birth-in-words/ hi/tools/exam-photo-signature-size/ hi/exam-calendar/ssc/ hi/exam-calendar/railway/ hi/exam-calendar/mpesb/ hi/exam-calendar/cg-vyapam/ hi/exam-calendar/ukpsc/ exam-calendar/kerala-psc/ exam-calendar/opsc/ exam-calendar/gpsc/ exam-calendar/nta/ hi/exam-calendar/upsc/ salary/ssc-chsl/ salary/bank-clerk/ salary/kvs-teacher/ salary/ias/ salary/agniveer/ tools/cuet-pg-photo-signature-size/ tools/jee-main-photo-signature-size/ tools/upsc-photo-signature-size/ da/ida/ hi/salary/hra-city-list/ hi/tools/amount-in-words/ hi/tools/"],
     ["2027-08-01", "2027-11-05", "holidays/2027/raksha-bandhan/ holidays/2027/karwa-chauth/ holidays/2027/diwali/ hi/holidays/2027/diwali/ holidays/2027/chhath-puja/ hi/holidays/2027/chhath-puja/"]];
   const E = [...new Set([...(fs.existsSync(path.join(DIST, my, "index.html")) ? [my, `hi/${my}`] : []), ...SEASONS.filter(([a, b]) => IST_DATE >= a && IST_DATE <= b).flatMap(([, , p]) => p.split(" "))])].filter((p) => fs.existsSync(path.join(DIST, p, "index.html"))).map((p) => `${SITE.url}/${p}`);
+  // the finder "jobs near me" and the city pages, one after every four of those: a new kind of page for searches that name a place
+  NEAR.pages.filter((p) => !p.noindex).forEach((p, n) => E.splice(Math.min(2 + 5 * n, E.length), 0, p.url));
   const out = [], jobsFirst = []; while (J.length || L.length) jobsFirst.push(...L.splice(0, 1), ...J.splice(0, 1));
   for (let n = 1; E.length || jobsFirst.length || U.length; n++) { out.push(...E.splice(0, 2), ...jobsFirst.splice(0, E.length ? 1 : 2)); if (n % 3 === 0 || !jobsFirst.length) out.push(...U.splice(0, 1)); }
   out.push(...["latest/", "closing-soon/", ...TOPIC_HUBS.map((t) => `${t.slug}/`), "updates/result/", "updates/admit-card/", "updates/answer-key/", "jobs/", "news/"].map((p) => `${SITE.url}/${p}`));
@@ -3055,12 +3069,16 @@ function buildGuide(g) {
 }
 let ALL_GUIDES = [];
 let TOOL_DEFS = [], TOOL_NEW = [];   // TOOL_NEW: tool pages with a date of their own (the recently added ones)
+/* The addresses that Cloudflare hands to functions/ instead of looking for a file. Each file under functions/ needs its line
+   here (test/near.test.js checks): without it the app's /app/v1/j/<id> answered 404 although the function was there. */
+const ROUTES = ["/api/*", "/app/v1/j/*", "/app/v1/u/*"];
 const NO_HOL = () => ({ pages: [], files: [], years: [], home: () => "", stateLink: () => "", foot: () => "" });
 let HOL = NO_HOL();   // holiday-pages.js
 let DA = NO_HOL();    // da-pages.js
 let SAL = NO_HOL();   // salary-posts.js
 let CAL = NO_HOL();   // exam-calendar.js
 let DSH = NO_HOL();   // date-sheet.js
+let NEAR = NO_HOL();  // near.js
 let ALL_QUIZ = [];
 let ALL_JOBS = [];
 let ALL_UPDATES = [];   // recent + archived updates (set in main before any page is rendered)
@@ -3176,6 +3194,7 @@ function main() {
   { const seen = new Set(); for (let i = jobs.length - 1; i >= 0; i--) {
       if (seen.has(jobs[i].id)) jobs.splice(i, 1); else seen.add(jobs[i].id);
   } }
+  const everyJob = jobs.slice();   // also those whose page the file budget leaves out (near.js counts a town's notices)
   // The file budget (fitToBudget): what does not fit Cloudflare's limit leaves this build, oldest closed first.
   { const upd0 = readUpdates(); const updAll = [...upd0, ...readUpdatesArchive(upd0)];
     const fit = fitToBudget(jobs, updAll);
@@ -3306,6 +3325,17 @@ function main() {
     console.log(`Date sheets: ${DSH.pages.length} pages, ${DSH.all.en.length} sheets${DSH.D.notes.length ? "; " + DSH.D.notes.join("; ") : ""}.`);
   } catch (e) { DSH = NO_HOL(); console.log("DATE SHEETS SKIPPED: " + (e.stack || e.message)); }
 
+  // Government jobs by town, with the finder "jobs near me": our own listings by the place their notice names.
+  try {
+    const link = `\n    <a href="/jobs-near-me/">Government jobs near me</a>`; NEAR.foot = () => link;
+    const made = new Set([...HOL.pages, ...DSH.pages].map((p) => p.rel));
+    NEAR = require("./near.js").build({ head, foot, esc, SITE, IST_DATE, breadcrumbLd, faqLd, adSlot, ogImage, QUALS, STATES, orgPages: ORG_PAGES, have: (rel) => made.has(rel),
+      fn: { jobPlaces, orgKey, statesOf, qualsOf, isWalkin, shortTitle, strength, isOpen: (j) => statusOf(j).live && !LIB.factless(j) && !isGulf(j) && !j.notice_status } }, { jobs, every: everyJob });
+    for (const p of NEAR.pages) write(p.path, p.html);
+    for (const [f, data] of NEAR.files) write(f, data);
+    console.log(`Jobs by place: ${NEAR.pages.length - 1} town pages, ${NEAR.count} open jobs in the finder.`);
+  } catch (e) { NEAR = NO_HOL(); console.log("JOBS BY PLACE SKIPPED: " + (e.stack || e.message)); }
+
   // Tools, salary pages (calculators that work in the browser)
   const TOOLS = require("./tools.js").buildToolPages({ head, foot, esc, SITE, BUILT, breadcrumbLd, faqLd, faqSection, adSlot,
     rates: SITE.payRates || {} });
@@ -3426,7 +3456,7 @@ function main() {
     ...EXAMP.pages.map((p) => p.path.replace(/index\.html$/, "")),
     ...ALL_QUIZ.slice(0, 14).map((z) => `quiz/${z.id}/`),
     ...TOOLS.pages.map((p) => p.path.replace(/index\.html$/, "")),
-    ...[...DSH.pages, ...DA.pages, ...HOL.pages, ...SAL.pages, ...CAL.pages].map((p) => p.rel),
+    ...[...NEAR.pages.filter((p) => !p.noindex), ...DSH.pages, ...DA.pages, ...HOL.pages, ...SAL.pages, ...CAL.pages].map((p) => p.rel),
     "closing-soon/",
     ...TOPIC_HUBS.map((t) => `${t.slug}/`),
     "vacancy-tracker/",
@@ -3446,7 +3476,7 @@ function main() {
   for (const z of ALL_QUIZ) if (d(z.date)) mods.set(`quiz/${z.id}/`, d(z.date));
   for (const g of guides) if (d(g.meta && g.meta.date)) mods.set(`guides/${g.slug}/`, d(g.meta.date));
   for (const p of TOOLS.pages) mods.set(p.path.replace(/index\.html$/, ""), p.date || TOOLS_DATE);
-  for (const p of [...DSH.pages, ...DA.pages, ...HOL.pages, ...SAL.pages, ...CAL.pages]) mods.set(p.rel, p.date);
+  for (const p of [...NEAR.pages, ...DSH.pages, ...DA.pages, ...HOL.pages, ...SAL.pages, ...CAL.pages]) mods.set(p.rel, p.date);
   const cutoff60 = new Date(BUILT.getTime() - 60 * 86400000).toISOString().slice(0, 10);
   const oldClosed = new Set(jobs.filter((j) => j.application_end && j.application_end < cutoff60).map((j) => `hi/jobs/${j.id}/`));
   for (const u of archivedUpdates) if (String(u.date || "") < SITEMAP_CUTOFF) oldClosed.add(`hi/updates/${u.id}/`);
@@ -3472,7 +3502,7 @@ function main() {
     ...EXAMP.pages.map((p) => p.url),
     ...ALL_QUIZ.map((z) => `${SITE.url}/quiz/${z.id}/`),
     ...TOOLS.pages.map((p) => p.url),
-    ...[...DSH.pages, ...DA.pages, ...HOL.pages, ...SAL.pages, ...CAL.pages].map((p) => p.url),
+    ...[...NEAR.pages.filter((p) => !p.noindex), ...DSH.pages, ...DA.pages, ...HOL.pages, ...SAL.pages, ...CAL.pages].map((p) => p.url),
     ...news.filter((a) => !isAnalysis(a)).map((a) => `${SITE.url}/news/${a.id}/`),
     SITE.url + "/news/",
     // Gulf pages are noindex while they have no live job — keep them out of the sitemap too
@@ -3564,7 +3594,7 @@ function main() {
   const hiBlock = SITE.crawlHindiDetail ? "" : "Disallow: /hi/jobs/\nDisallow: /hi/updates/\n";
   write("robots.txt", `User-agent: Mediapartners-Google\nAllow: /\n\nUser-agent: *\nAllow: /\nDisallow: /api/\n${hiBlock}Sitemap: ${SITE.url}/sitemap.xml\nSitemap: ${SITE.url}/sitemap-latest.xml\nSitemap: ${SITE.url}/news-sitemap.xml\n`);
   // Only /api/* runs as a Cloudflare Pages Function (functions/); every page and file stays a free static asset.
-  write("_routes.json", JSON.stringify({ version: 1, include: ["/api/*"], exclude: [] }) + "\n");
+  write("_routes.json", JSON.stringify({ version: 1, include: ROUTES, exclude: [] }) + "\n");
   if (SITE.adsenseId) {
     const pub = SITE.adsenseId.replace(/^ca-/, "");
     write("ads.txt", `google.com, ${pub}, DIRECT, f08c47fec0942fa0\n`);
@@ -3600,4 +3630,4 @@ function main() {
 
 // `node build.js` builds the site; tests require() the pure helpers without building anything.
 if (require.main === module) main();
-module.exports = {parseSalary, qualsOf, shortTitle, jobLd, localityOf, ctaOf, statusOf, statesOf, orderRedirects, isDynamicRedirect, fitToBudget, hasHiPage, seoTitle, placeOf, faqsBase, prepTipList, faqsFor, eligibilityProse, salaryProse, payLevelOf, ageCutoff, employmentTypeOf, jobLocationLd, isWalkin, buildJob, jobFeeds };
+module.exports = {ROUTES, QUALS, STATES, orgKey, strength, isGulf, parseSalary, qualsOf, shortTitle, jobLd, localityOf, ctaOf, statusOf, statesOf, orderRedirects, isDynamicRedirect, fitToBudget, hasHiPage, seoTitle, placeOf, faqsBase, prepTipList, faqsFor, eligibilityProse, salaryProse, payLevelOf, ageCutoff, employmentTypeOf, jobLocationLd, jobPlaces, isWalkin, buildJob, jobFeeds };

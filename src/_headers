@@ -29,6 +29,12 @@
   X-Robots-Tag: noindex
 /version.json
   Cache-Control: no-store
+/near.json
+  Cache-Control: public, max-age=300
+  X-Robots-Tag: noindex
+/towns.json
+  Cache-Control: public, max-age=86400
+  X-Robots-Tag: noindex
 /archived.json
   Cache-Control: no-store
   X-Robots-Tag: noindex

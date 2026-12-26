@@ -13,7 +13,7 @@ self.addEventListener("activate", (e) => {
 self.addEventListener("fetch", (e) => {
   const req = e.request;
   if (req.method !== "GET" || new URL(req.url).origin !== location.origin) return;
-  if (/^\/(version|search|eligibility)\.json$/.test(new URL(req.url).pathname)) return;   // freshness check, search index and eligibility data always come from the network
+  if (/^\/(version|search|eligibility|near)\.json$/.test(new URL(req.url).pathname)) return;   // freshness check, search index, eligibility data and jobs by place always come from the network
   if (req.mode === "navigate") {
     // pages: always try network (fresh jobs), fall back to cache, then offline page
     e.respondWith(
