@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-26",
   "tz": "PT",
-  "used": 148,
+  "used": 151,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -28378,5 +28378,17 @@
  "https://news-views.in/jobs/jkssb-sub-inspector-sub-inspector-2026/": {
   "sentAt": "2026-12-26T17:53:56.190Z",
   "hash": "0aa5d208b0a4"
+ },
+ "https://news-views.in/jobs/deshbandhu-college-assistant-professor-walkin-2026/": {
+  "sentAt": "2026-12-26T21:52:57.441Z",
+  "hash": "bc527675bbf9"
+ },
+ "https://news-views.in/jobs/mhc-photocopier-operator-junior-transcriptor-more-2026/": {
+  "sentAt": "2026-12-26T21:52:57.694Z",
+  "hash": "f66340c7601e"
+ },
+ "https://news-views.in/jobs/svims-faculty-professor-associate-assistant-professor-2026/": {
+  "sentAt": "2026-12-26T21:52:57.906Z",
+  "hash": "6f1e4ed07889"
  }
 }
