@@ -118,6 +118,10 @@ async function main() {
     ["/news-sitemap.xml", /xml/, 100], ["/feed.xml", /xml/, 1000], ["/search.json", /json/, 5000], ["/styles.css", /css/, 2000],
     ["/site.js", /javascript/, 500], ["/sw.js", /javascript/, 200], ["/site.webmanifest", /json|manifest/, 100], ["/favicon.svg", /svg/, 100],
     ["/icon-192.png", /png/, 500], ["/og.png", /png/, 2000], ["/app/v1/index.json", /json/, 5000], ["/.well-known/assetlinks.json", /json/, 2],
+    ["/imgkit.js", /javascript/, 5000], ["/feeds/jobs.xml", /xml/, 5000], ["/feeds/jooble.xml", /xml/, 5000],
+    ["/tools/", /text\/html/, 5000], ["/hi/tools/", /text\/html/, 5000], ["/tools/exam-photo-signature-size/", /text\/html/, 5000], ["/tools/pension-calculator/", /text\/html/, 5000],
+    ["/tools/amount-in-words/", /text\/html/, 5000], ["/hi/tools/hindi-numbers-1-to-100/", /text\/html/, 5000], ["/tools/hindi-numbers-1-to-100/hindi-counting-1-to-100.pdf", /pdf/, 50000],
+    ["/da/", /text\/html/, 5000], ["/holidays/", /text\/html/, 1000], ["/holidays/2027/", /text\/html/, 5000], ["/holidays/2027/central-government-holidays-2027.pdf", /pdf/, 3000],
   ];
   const coreRes = await pool(core, 6, async ([p, type, min]) => {
     const r = await get(SITE + p);

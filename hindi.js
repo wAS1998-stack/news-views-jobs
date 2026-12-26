@@ -243,6 +243,8 @@ function buildHindi(ctx) {
   </ul>
   <h2 class="section-h">परीक्षा के अनुसार फोटो और हस्ताक्षर का साइज़</h2>
   <ul class="link-grid">${require("./formtools.js").EXAMS.filter((e) => ["neet", "jee-main", "cuet-ug", "cuet-pg", "upsc", "ssc", "rrb", "ibps", "sbi", "ctet", "ugc-net", "gds", "uppsc", "upsssc", "bpsc", "rajasthan", "mp-esb", "pan", "driving-licence", "passport"].includes(e.id)).map((e) => `<li><a href="/hi/tools/${e.slug}/">${esc(e.short[1])} फोटो साइज़</a></li>`).join("")}</ul>
+  <h2 class="section-h">गिनती, राशि और जन्म तिथि शब्दों में</h2>
+  <ul class="link-grid">${require("./wordtools.js").tools("hi").map((d) => `<li><a href="/hi/tools/${d.slug}/">${esc(d.short)}</a></li>`).join("")}</ul>
   <h2 class="section-h">पेंशन और रिटायरमेंट के कैलकुलेटर</h2>
   <ul class="link-grid">${require("./retire.js").tools("hi", SITE.payRates || {}, require("./tools.js").MATRIX).map((d) => `<li><a href="/hi/tools/${d.slug}/">${esc(d.short)}</a></li>`).join("")}</ul>
   <p class="cta-row"><a class="btn btn-ghost" href="/hi/tools/">सभी टूल्स &rarr;</a></p></section>

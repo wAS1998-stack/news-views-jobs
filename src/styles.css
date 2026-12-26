@@ -894,6 +894,7 @@ a.stat-box { text-decoration: none; color: inherit; }
 
 /* long single words in headings (Thiruvananthapuram, Visakhapatnam) wrap instead of widening the page on phones */
 h1, h2, h3, .lede { overflow-wrap: break-word; }
+h1, h2 { text-wrap: balance; }
 @media (max-width: 420px) { h1 { hyphens: auto; hyphenate-limit-chars: 13 5 5; } }
 /* one-column grids never grow past the page: a long URL or word inside an item wraps instead */
 .steps, .faq, .guides, .updates, .quiz .opts, .bars { grid-template-columns: minmax(0, 1fr); }
@@ -1057,7 +1058,7 @@ h1, h2, h3, .lede { overflow-wrap: break-word; }
 
 /* ===== Photo, signature and document tools (src/imgkit.js, formtools.js) ===== */
 .kit [hidden] { display: none !important; }
-.kit input[type=text] { font: inherit; font-size: 1rem; color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; width: 100%; min-width: 0; box-sizing: border-box; }
+.tool input[type=text] { font: inherit; font-size: 1rem; color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; width: 100%; min-width: 0; box-sizing: border-box; }
 .kit-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
 .kit-tabs button { font: inherit; font-size: .95rem; font-weight: 600; line-height: 1.2; padding: 10px 15px; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); color: var(--ink); cursor: pointer; }
 .kit-tabs button:hover { border-color: var(--azure); }
@@ -1120,3 +1121,27 @@ h1, h2, h3, .lede { overflow-wrap: break-word; }
 .kit-source { font-size: .92rem; color: var(--muted); }
 .prose .kit-quote { font-style: normal; }
 @media (max-width: 640px) { .kit-pair { grid-template-columns: 1fr; } .kit-table { font-size: .92rem; } .kit-table td, .kit-table th { padding: 8px; } }
+
+/* ===== Numbers in words (wordtools.js) ===== */
+.say { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.say span { grid-column: 1 / -1; font-size: .84rem; font-weight: 600; color: var(--muted); }
+.say b { font-size: 1.12rem; line-height: 1.45; overflow-wrap: anywhere; }
+.say .btn { padding: 7px 14px; font-size: .9rem; }
+.words > .tool-grid:not(:first-child) { margin-top: 14px; }
+.words .tool-grid.nums { grid-template-columns: 1fr 1.3fr 1fr; }
+.btn[hidden] { display: none; }
+.cheque { position: relative; margin-top: 18px; padding: 40px 16px 14px; border: 1px solid #BFD3E3; border-radius: 8px; background: linear-gradient(115deg, #EAF4FA, #F6F2E6); font-size: .9rem; color: #14213D; }
+.cheque i { position: absolute; top: 12px; right: 12px; font-style: normal; letter-spacing: .42em; font-family: "Spline Sans Mono", monospace; }
+.cheque p { display: flex; gap: 8px; align-items: baseline; margin: 0 0 10px; }
+.cheque u { flex: 1; min-height: 1.5em; text-decoration: none; border-bottom: 1px solid #7D93A8; line-height: 1.6; }
+.cheque b { display: block; width: max-content; max-width: 100%; margin-left: auto; padding: 6px 14px; border: 1px solid #54697E; border-radius: 4px; background: #fff; }
+.ask { margin-top: 14px; padding: 14px 16px; border-radius: 12px; background: var(--paper); border: 1px solid var(--line); }
+.ask p { margin: 0 0 6px; min-height: 1.5em; }
+.ask .kit-tabs { margin: 10px 0 8px; }
+.kit-tabs button.yes { background: #EAF6F0; border-color: var(--green); color: #14603F; }
+.kit-tabs button.nope { background: #FBEDED; border-color: var(--red); color: #8E2B2B; }
+.ginti td b { font-size: 1.12rem; }
+.ginti small { display: inline; margin-left: 4px; }
+.ginti.snd tbody tr { cursor: pointer; }
+.ginti.snd tbody tr:hover, .ginti tr.now { background: #F1F6FD; }
+@media (max-width: 480px) { .ginti td, .ginti th { padding: 8px 6px; } }

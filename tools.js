@@ -25,7 +25,7 @@ function cells(start, cap) {
   }
   return out;
 }
-const RETIRE = require("./retire.js"), FORMS = require("./formtools.js");
+const RETIRE = require("./retire.js"), FORMS = require("./formtools.js"), WORDS = require("./wordtools.js");
 const MATRIX = LEVELS.map(([lv, start, cap]) => ({ level: lv, cells: cells(start, cap) }));
 
 /* Posts commonly placed at each level — only well-established examples. */
@@ -73,7 +73,7 @@ function buildDefs(rates) {
   const DA = Number(rates.daPercent || 60);
   const defs = [];
 
-  defs.push(...FORMS.tools("en"));   // photo, signature and document tools, one page per exam form (formtools.js)
+  defs.push(...FORMS.tools("en"), ...WORDS.tools("en"));   // photo, signature and document tools, one page per exam form (formtools.js)
 
   defs.push({
     slug: "age-calculator", cat: "Eligibility",
@@ -797,7 +797,7 @@ function buildToolPages(ctx) {
   return { pages, defs, levels: LV };
 }
 
-module.exports = { buildToolPages, LEVELS, MATRIX, nvSalary };
+module.exports = { buildToolPages, buildDefs, LEVELS, MATRIX, nvSalary };
 
 /* ==================================================================
    Hindi versions of the most-searched tools. Same tested widget, Hindi
@@ -938,8 +938,8 @@ const HI_LABELS = [
   ["Pay level<", "पे लेवल<"], ["Basic pay (cell)", "बेसिक पे (सेल)"], ["City class (HRA)", "शहर श्रेणी (HRA)"], ["NPS / UPS deduction (10%)", "NPS / UPS कटौती (10%)"],
 ];
 
-const HI_TOOL_SLUGS = [...FORMS.SLUGS, ...Object.keys(HI_TOOLS), ...RETIRE.SLUGS];
-const CAT_HI = { "Documents": "फोटो और दस्तावेज़", "Photo size by exam": "परीक्षा के अनुसार फोटो साइज़", "Resize to a KB limit": "फोटो को KB में छोटा करें", "Eligibility": "पात्रता", "Salary & Tax": "वेतन और टैक्स", "Pension & retirement": "पेंशन और रिटायरमेंट", "Exams": "परीक्षा", "Typing & Hindi fonts": "टाइपिंग और हिंदी फ़ॉन्ट" };
+const HI_TOOL_SLUGS = [...FORMS.SLUGS, ...WORDS.SLUGS, ...Object.keys(HI_TOOLS), ...RETIRE.SLUGS];
+const CAT_HI = { "Documents": "फोटो और दस्तावेज़", "Photo size by exam": "परीक्षा के अनुसार फोटो साइज़", "Resize to a KB limit": "फोटो को KB में छोटा करें", "Numbers in words": "गिनती और राशि शब्दों में", "Eligibility": "पात्रता", "Salary & Tax": "वेतन और टैक्स", "Pension & retirement": "पेंशन और रिटायरमेंट", "Exams": "परीक्षा", "Typing & Hindi fonts": "टाइपिंग और हिंदी फ़ॉन्ट" };
 /** Every tool that has a Hindi page, in one shape: the translated ones above and the retirement calculators (retire.js). */
 function hindiDefs(rates) {
   const defs = buildDefs(rates), esc = (x) => String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -948,7 +948,7 @@ function hindiDefs(rates) {
     let body = d.body; for (const [en, hi] of [...(H.labels || []), ...HI_LABELS]) body = body.split(en).join(hi);
     return { ...H, slug, cat: d.cat, body, article: H.article.map(([h, p]) => [h, esc(p)]) };
   }).filter(Boolean);
-  return [...FORMS.tools("hi"), ...L, ...RETIRE.tools("hi", rates, MATRIX)];
+  return [...FORMS.tools("hi"), ...WORDS.tools("hi"), ...L, ...RETIRE.tools("hi", rates, MATRIX)];
 }
 function buildHindiTools(ctx) {
   const { head, foot, esc, SITE, breadcrumbLd, faqLd, rates, adSlot } = ctx, L = hindiDefs(rates), hub = `${SITE.url}/hi/tools/`;

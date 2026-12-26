@@ -641,6 +641,9 @@ function foot() {
     <a href="/tools/ups-vs-nps-calculator/">UPS vs NPS</a>
     <a href="/tools/job-eligibility-finder/">Job eligibility finder</a>
     <a href="/tools/age-calculator/">Age calculator</a>
+    <a href="/tools/amount-in-words/">Amount in words</a>
+    <a href="/tools/date-of-birth-in-words/">Date of birth in words</a>
+    <a href="/tools/hindi-numbers-1-to-100/">Hindi numbers 1 to 100</a>
     <a href="/tools/kruti-dev-to-unicode/">Kruti Dev to Unicode</a>
     <a href="/tools/hindi-typing-test/">Hindi typing test</a>${DA.foot()}${HOL.foot()}
     <a href="/quiz/">Daily quiz</a>
@@ -1533,7 +1536,7 @@ function stateSection(stateCounts) {
 /* The evergreen pages, straight from the home page: Google had never opened the /tools/ hub two months after launch. */
 const HOME_TOOLS = [
   ["Photo and signature size for your form", ["neet-photo-signature-size", "jee-main-photo-signature-size", "cuet-photo-signature-size", "cuet-pg-photo-signature-size", "upsc-photo-signature-size", "ssc-photo-signature-size", "rrb-photo-signature-size", "ibps-photo-signature-size", "sbi-photo-signature-size", "gate-photo-signature-size", "ctet-photo-signature-size", "ugc-net-photo-signature-size", "gds-photo-signature-size", "pan-card-photo-signature-size", "passport-photo-size"], [["/tools/exam-photo-signature-size/", "All forms side by side"]]],
-  ["Free tools for your form and exam", ["photo-resizer", "signature-resizer", "passport-size-photo-maker", "resize-image-to-50kb", "resize-image-to-20kb", "jpg-to-pdf", "photo-signature-joiner", "add-name-date-on-photo", "increase-image-size-in-kb", "signature-background-cleaner", "hindi-typing-test", "english-typing-test", "kruti-dev-to-unicode", "unicode-to-kruti-dev", "age-calculator", "job-eligibility-finder", "percentage-calculator", "cgpa-to-percentage-calculator"], [["/quiz/", "Daily quiz"]]],
+  ["Free tools for your form and exam", ["photo-resizer", "signature-resizer", "passport-size-photo-maker", "resize-image-to-50kb", "resize-image-to-20kb", "jpg-to-pdf", "photo-signature-joiner", "add-name-date-on-photo", "increase-image-size-in-kb", "signature-background-cleaner", "amount-in-words", "date-of-birth-in-words", "hindi-numbers-1-to-100", "hindi-typing-test", "english-typing-test", "kruti-dev-to-unicode", "unicode-to-kruti-dev", "age-calculator", "job-eligibility-finder", "percentage-calculator", "cgpa-to-percentage-calculator"], [["/quiz/", "Daily quiz"]]],
   ["Salary, tax and pension calculators", ["7th-pay-commission-salary-calculator", "8th-pay-commission-salary-calculator", "da-arrears-calculator", "income-tax-calculator", "pension-calculator", "commutation-of-pension-calculator", "gratuity-calculator", "leave-encashment-calculator", "ups-vs-nps-calculator", "8th-pay-commission-pension-calculator"], [["/salary/", "Salary by pay level"]]],
 ];
 function homeTools() {
@@ -2526,6 +2529,7 @@ function buildIndexQueue({ jobs, updates }) {
   // New evergreen pages go first for their first ten days, so the daily requests reach them once (the task skips
   // anything it requested in the last 14 days).
   const NEW_PAGES = [["tools/exam-photo-signature-size/", "2026-12-30"], ["tools/cuet-pg-photo-signature-size/", "2026-12-30"], ["tools/neet-photo-signature-size/", "2026-12-30"], ["tools/cuet-photo-signature-size/", "2026-12-30"], ["tools/jee-main-photo-signature-size/", "2026-12-30"], ["tools/ssc-photo-signature-size/", "2026-12-30"], ["tools/upsc-photo-signature-size/", "2026-12-30"], ["hi/tools/exam-photo-signature-size/", "2026-12-30"],
+    ["tools/hindi-numbers-1-to-100/", "2026-12-31"], ["hi/tools/hindi-numbers-1-to-100/", "2026-12-31"], ["tools/amount-in-words/", "2026-12-31"], ["tools/date-of-birth-in-words/", "2026-12-31"], ["hi/tools/date-of-birth-in-words/", "2026-12-31"], ["hi/tools/amount-in-words/", "2026-12-31"],
     ["tools/pension-calculator/", "2026-12-28"], ["tools/ups-vs-nps-calculator/", "2026-12-28"], ["tools/8th-pay-commission-pension-calculator/", "2026-12-28"], ["tools/commutation-of-pension-calculator/", "2026-12-28"], ["tools/gratuity-calculator/", "2026-12-28"], ["tools/leave-encashment-calculator/", "2026-12-28"], ["hi/tools/pension-calculator/", "2026-12-28"], ["hi/tools/", "2026-12-28"],
     ["da/", "2026-12-27"], ["hi/da/", "2026-12-27"], ["da/cpi-iw-index/", "2026-12-27"], ["da/bank/", "2026-12-27"], ["da/rates/", "2026-12-27"], ["da/ida/", "2026-12-27"], ["holidays/2027/bank/", "2026-12-26"], ["holidays/2027/", "2026-12-26"], ["holidays/2027/january/", "2026-12-26"], ["hi/holidays/2027/january/", "2026-12-26"], ["hi/holidays/2027/bihar/", "2026-12-26"], ["holidays/2027/uttar-pradesh/", "2026-12-26"], ["holidays/2027/long-weekends/", "2026-12-26"], ["hi/holidays/2027/bank/", "2026-12-26"],
     ["hi/tools/kruti-dev-to-unicode/", "2026-11-30"], ["hi/tools/hindi-typing-test/", "2026-11-30"], ["hi/tools/unicode-to-kruti-dev/", "2026-11-30"], ["tools/job-eligibility-finder/", "2026-11-09"], ["tools/da-arrears-calculator/", "2026-11-02"], ["", "2026-10-31"], ["about/", "2026-10-31"],   // homepage + About: brand-first title and Organization data
@@ -3254,6 +3258,7 @@ function main() {
   const TOOLS = require("./tools.js").buildToolPages({ head, foot, esc, SITE, BUILT, breadcrumbLd, faqLd, faqSection, adSlot,
     rates: SITE.payRates || {} });
   for (const tp of TOOLS.pages) write(tp.path, tp.html);
+  { const W = require("./wordtools.js"); fs.copyFileSync(path.join(ROOT, "src", W.PDF), path.join(DIST, "tools/hindi-numbers-1-to-100", W.PDF)); }
   const HI_TOOL_PAGES = require("./tools.js").buildHindiTools({ head, foot, esc, SITE, breadcrumbLd, faqLd, adSlot,
     rates: SITE.payRates || {} });
   for (const tp of HI_TOOL_PAGES) write(tp.path, tp.html);
