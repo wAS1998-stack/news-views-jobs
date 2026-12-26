@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T07:28:08.147Z",
+ "at": "2026-12-26T10:10:54.460Z",
  "asked": {
   "SSC 2027-28": "2026-12-26",
   "RRB 2027": "2026-12-26",
@@ -189,6 +189,8 @@
    "https://download.oliveboard.in/pdf/IBPS-Calendar-2026.pdf": "2026-27"
   }
  },
- "log": [],
+ "log": [
+  "2026-12-26 MPSC (Maharashtra) 2027: headlines not read (HTTP 429)"
+ ],
  "looked": "2026-12-26"
 }
