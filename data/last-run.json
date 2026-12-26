@@ -221,7 +221,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-26T02:44:28.112Z",
+    "at": "2026-12-26T05:14:13.385Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -232,23 +232,23 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-26T02:44:28.939Z",
+    "at": "2026-12-26T05:14:14.085Z",
     "ok": true,
     "submitted": 0,
     "budgetLeft": 0,
     "usedToday": 200,
-    "kept": 5,
+    "kept": 7,
     "quotaDay": "2026-12-25",
     "log": [
       "Indexing API: 0 to send (0 updated, 0 deleted); 200/200 used in Google's day 2026-12-25 (Pacific)."
     ]
   },
   "push": {
-    "at": "2026-12-26T02:44:50.516Z",
+    "at": "2026-12-26T05:14:43.258Z",
     "ok": true,
-    "sent": 62,
+    "sent": 36,
     "log": [
-      "push-notify: 62 sent\n  job delhi-university-senior-technical-assistant-technical-2027 en [('s-delhi' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job delhi-university-senior-technical-assistant-technical-2027 hi [('s-delhi' in topics || 's-any' in topics) && '"
+      "push-notify: 36 sent\n  job ossc-ctsre-out-junior-engineer-architectural-2027 en [('s-odisha' in topics || 's-any' in topics) && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job ossc-ctsre-out-junior-engineer-architectural-2027 hi [('s-odisha' in topics || 's-any' in topics) && 'q-eng"
     ]
   },
   "gsc": {
