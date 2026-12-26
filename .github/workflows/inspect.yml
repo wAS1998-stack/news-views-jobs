@@ -10,7 +10,7 @@ on:
         description: "inspect mode: comma-separated page URLs (feeds mode: candidate feed URLs; notice mode: documents) to check instead of the automatic sample"
         default: ""
       grep:
-        description: "notice mode: regular expression to look for (default: photograph and signature sizes)"
+        description: "notice mode: regular expression to look for (default: photograph and signature sizes); FULL = the whole text"
         default: ""
 permissions:
   contents: write
@@ -37,4 +37,4 @@ jobs:
       - name: Save result (no site build)
         run: |
           git config user.name "jobs-bot"; git config user.email "actions@users.noreply.github.com"
-          for f in data/url-inspection.json data/indexing-test.json data/last-run.json data/telegram.json data/old-urls.json data/relay-test.json data/gsc.json data/gsc-deep.json data/crawl-report.json data/feed-test.json data/notice-text.json; do [ -f "$f" ] && git add "$f"; done; git diff --cached --quiet || { git commit -q -m "Index inspection [CF-Pages-Skip]" && git pull -q --rebase origin main && git push -q origin HEAD:main; } || true
+          for f in data/url-inspection.json data/indexing-test.json data/last-run.json data/telegram.json data/old-urls.json data/relay-test.json data/gsc.json data/gsc-deep.json data/crawl-report.json data/feed-test.json data/notice-text.json data/notice-pages; do [ -e "$f" ] && git add "$f"; done; git diff --cached --quiet || { git commit -q -m "Index inspection [CF-Pages-Skip]" && git pull -q --rebase origin main && git push -q origin HEAD:main; } || true

@@ -4,6 +4,9 @@
  * and save the lines that match a pattern. Runs in GitHub Actions: inspect.yml, mode "notice", urls = the documents
  * (separated by spaces or commas), grep = what to look for (default: photograph and signature sizes).
  *
+ * grep = FULL saves the whole text with its columns (tables), the links of a page that name a calendar, a PDF or a year,
+ * and, for a scanned PDF (no text in it), its first pages as small pictures in data/notice-pages/ (delete after reading).
+ *
  * Every document is tried directly, then through the site's own relay. PDFs are read with pdftotext. Nothing is
  * published: the excerpts go to data/notice-text.json, for a person (or Claude) to read before writing a fact.
  */
@@ -13,7 +16,8 @@ const L = require("../lib.js");
 
 const SITE = (L.CONFIG.url || "https://news-views.in").replace(/\/$/, "");
 const KEY = String(process.env.RELAY_KEY || "").trim();
-const GREP = new RegExp(process.env.GREP || String.raw`\b\d{1,4} ?(?:kb|k\.b\.|kilo ?bytes?)\b|\b\d{2,4} ?(?:[x×*]|by) ?\d{2,4} ?(?:pixels?|px)|\b\d(?:\.\d)? ?cm ?[x×*]|live photo`, "i");
+const FULL = process.env.GREP === "FULL", PAGES = path.join(__dirname, "..", "data", "notice-pages");
+const GREP = new RegExp((!FULL && process.env.GREP) || String.raw`\b\d{1,4} ?(?:kb|k\.b\.|kilo ?bytes?)\b|\b\d{2,4} ?(?:[x×*]|by) ?\d{2,4} ?(?:pixels?|px)|\b\d(?:\.\d)? ?cm ?[x×*]|live photo`, "i");
 const NEAR = new RegExp(process.env.NEAR || (process.env.GREP ? "." : "photo|signature|thumb|scan|image|jpe?g"), "i");   // own pattern: every match counts
 const AROUND = Number(process.env.AROUND || 320), MAX = Number(process.env.MAX || (process.env.GREP ? 40 : 14));
 
@@ -33,13 +37,30 @@ async function read(url) {
     try {
       const buf = await get(u, h, ms), pdf = buf.subarray(0, 5).toString("latin1") === "%PDF-";
       if (!pdf && /\.pdf(\?|$)/i.test(url)) throw new Error("answered with a page, not a PDF");
-      if (!pdf) return { via, pdf, text: L.stripTags(buf.toString("utf8")) };
+      if (!pdf) return { via, pdf, text: L.stripTags(buf.toString("utf8")), links: FULL ? linksIn(buf.toString("utf8"), url) : undefined };
       const f = path.join(fs.mkdtempSync(path.join(os.tmpdir(), "notice-")), "n.pdf");
       fs.writeFileSync(f, buf);
-      return { via, pdf, bytes: buf.length, text: execFileSync("pdftotext", ["-layout", f, "-"], { maxBuffer: 64e6 }).toString("utf8") };
+      return { via, pdf, file: f, bytes: buf.length, text: execFileSync("pdftotext", ["-layout", f, "-"], { maxBuffer: 64e6 }).toString("utf8") };
     } catch (e) { errors.push(`${via}: ${String((e.cause && e.cause.code) || e.message).slice(0, 90)}`); }
   }
   throw new Error(errors.join(" | "));
+}
+/** Links that lead to a document or name a calendar or a coming year. */
+function linksIn(html, base) {
+  const out = [], seen = new Set();
+  for (const m of html.matchAll(/<a\b[^>]*?href\s*=\s*["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)) {
+    let u; try { u = new URL(m[1].replace(/&amp;/g, "&").trim(), base).href; } catch { continue; }
+    const t = L.stripTags(m[2]).replace(/\s+/g, " ").trim().slice(0, 160);
+    if (!/calend|planner|programme|schedule|\.pdf|202[6-9]|कैले/i.test(t + " " + u) || seen.has(t + u)) continue;
+    seen.add(t + u); if (out.push(t + " | " + u) >= 60) break;
+  }
+  return out;
+}
+/** A scan: its first pages as black-and-white pictures. */
+function pictures(file, n) {
+  fs.mkdirSync(PAGES, { recursive: true });
+  execFileSync("pdftoppm", ["-r", "130", "-mono", "-png", "-l", "5", file, path.join(PAGES, "n" + n)]);
+  return fs.readdirSync(PAGES).filter((f) => f.startsWith(`n${n}-`));
 }
 /** The matching passages, each once, with some text around them. */
 function excerpts(text, grep = GREP, near = NEAR, around = AROUND, max = MAX) {
@@ -58,7 +79,11 @@ async function main() {
   const rows = [], queue = [...urls];
   await Promise.all(Array.from({ length: 6 }, async () => {
     for (let u; (u = queue.shift()); ) {
-      try { const d = await read(u); rows.push({ url: u, via: d.via, bytes: d.bytes, chars: d.text.replace(/\s+/g, " ").trim().length, hits: excerpts(d.text) }); }
+      try {
+        const d = await read(u), chars = d.text.replace(/\s+/g, " ").trim().length;
+        if (FULL) { const text = d.text.replace(/[ \t]+$/gm, "").replace(/\n{3,}/g, "\n\n").slice(0, 60000); rows.push({ url: u, via: d.via, bytes: d.bytes, chars, text, links: d.links, pages: d.pdf && chars < 300 ? pictures(d.file, urls.indexOf(u)) : undefined, hits: [] }); continue; }
+        rows.push({ url: u, via: d.via, bytes: d.bytes, chars: d.text.replace(/\s+/g, " ").trim().length, hits: excerpts(d.text) });
+      }
       catch (e) { rows.push({ url: u, error: e.message }); }
     }
   }));
