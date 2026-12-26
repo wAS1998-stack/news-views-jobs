@@ -1,0 +1,746 @@
+{
+ "pages": "2026-12-26",
+ "docs": "2026-12-26",
+ "src": {
+  "neet": {
+   "u": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/02/202602231394640855.pdf",
+   "gone": 0,
+   "has": [
+    {
+     "v": "10-200",
+     "k": "photo"
+    },
+    {
+     "v": "10-100",
+     "k": "sign"
+    },
+    {
+     "v": "10-200",
+     "k": "thumb"
+    },
+    {
+     "v": "50-300",
+     "k": "cert"
+    },
+    {
+     "v": "10-200",
+     "k": "id"
+    },
+    {
+     "v": "50-300",
+     "k": "id"
+    },
+    {
+     "v": "50-300",
+     "k": "thumb"
+    }
+   ],
+   "ok": "2026-12-26"
+  },
+  "jee-main": {
+   "u": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf",
+   "gone": 0,
+   "has": [
+    {
+     "v": "10-200",
+     "k": "photo"
+    },
+    {
+     "v": "10-100",
+     "k": "sign"
+    },
+    {
+     "v": "50-300",
+     "k": "cert"
+    }
+   ],
+   "ok": "2026-12-26"
+  },
+  "cuet-ug": {
+   "u": "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2026/01/202601031633478370.pdf",
+   "gone": 0,
+   "has": [
+    {
+     "v": "10-200",
+     "k": "photo"
+    },
+    {
+     "v": "10-50",
+     "k": "sign"
+    },
+    {
+     "v": "50-300",
+     "k": "cert"
+    },
+    {
+     "v": "10-200",
+     "k": "id"
+    }
+   ],
+   "ok": "2026-12-26"
+  },
+  "cuet-pg": {
+   "u": "https://nta.gov.in/cms/uploads/Information_Bulletion_of_CUET_PG_2027_e9d18801d9.pdf",
+   "gone": 0,
+   "err": "The operation was aborted due to timeout | UND_ERR_SOCKET"
+  },
+  "ugc-net": {
+   "u": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/20261016860019603.pdf",
+   "gone": 0,
+   "has": [
+    {
+     "v": "10-200",
+     "k": "photo"
+    },
+    {
+     "v": "10-50",
+     "k": "sign"
+    },
+    {
+     "v": "50-300",
+     "k": "cert"
+    }
+   ],
+   "ok": "2026-12-26"
+  },
+  "csir-net": {
+   "u": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/10/202610071407707951.pdf",
+   "gone": 0,
+   "has": [
+    {
+     "v": "10-200",
+     "k": "photo"
+    },
+    {
+     "v": "10-50",
+     "k": "sign"
+    },
+    {
+     "v": "50-300",
+     "k": "cert"
+    },
+    {
+     "v": "10-200",
+     "k": "id"
+    },
+    {
+     "v": "50-300",
+     "k": ""
+    }
+   ],
+   "ok": "2026-12-26"
+  },
+  "cmat": {
+   "u": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf",
+   "gone": 0,
+   "has": [
+    {
+     "v": "10-200",
+     "k": "photo"
+    },
+    {
+     "v": "10-50",
+     "k": "sign"
+    },
+    {
+     "v": "50-300",
+     "k": "cert"
+    }
+   ],
+   "ok": "2026-12-26"
+  },
+  "neet-pg": {
+   "u": "https://nbe.edu.in/IB/Image%20Upload%20Instructions.pdf",
+   "gone": 0,
+   "has": [
+    {
+     "v": "20-100",
+     "k": "sign"
+    },
+    {
+     "v": "-80",
+     "k": "photo"
+    },
+    {
+     "v": "-80",
+     "k": "sign"
+    },
+    {
+     "v": "-80",
+     "k": "thumb"
+    },
+    {
+     "v": "1.5x3.5cm",
+     "k": "sign"
+    },
+    {
+     "v": "3.5x1.5cm",
+     "k": "sign"
+    },
+    {
+     "v": "3.5x1.5cm",
+     "k": "thumb"
+    }
+   ],
+   "ok": "2026-12-26"
+  },
+  "gate": {
+   "u": "https://gate2027.iitm.ac.in/photograph_and_signature",
+   "gone": 0,
+   "has": [
+    {
+     "v": "-600",
+     "k": "photo"
+    },
+    {
+     "v": "-300",
+     "k": "sign"
+    },
+    {
+     "v": "530x690px",
+     "k": "photo"
+    },
+    {
+     "v": "200x260px",
+     "k": "photo"
+    },
+    {
+     "v": "580x180px",
+     "k": "sign"
+    },
+    {
+     "v": "250x80px",
+     "k": "sign"
+    }
+   ],
+   "ok": "2026-12-26"
+  },
+  "wbjee": {
+   "u": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2026/03/202603101506582412.pdf",
+   "gone": 0,
+   "has": [
+    {
+     "v": "10-200",
+     "k": "photo"
+    },
+    {
+     "v": "4-30",
+     "k": "sign"
+    },
+    {
+     "v": "4x3cm",
+     "k": "photo"
+    },
+    {
+     "v": "4x3cm",
+     "k": ""
+    }
+   ],
+   "ok": "2026-12-26"
+  },
+  "mht-cet": {
+   "u": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/CET-IB-3-Years-LLB-_2026.pdf",
+   "gone": 0,
+   "has": [
+    {
+     "v": "20-50",
+     "k": "photo"
+    },
+    {
+     "v": "10-20",
+     "k": "sign"
+    },
+    {
+     "v": "-50",
+     "k": "photo"
+    },
+    {
+     "v": "-20",
+     "k": "sign"
+    },
+    {
+     "v": "-50",
+     "k": "sign"
+    },
+    {
+     "v": "200x230px",
+     "k": "photo"
+    },
+    {
+     "v": "140x60px",
+     "k": "sign"
+    }
+   ],
+   "ok": "2026-12-26"
+  },
+  "keam": {
+   "u": "https://cee.kerala.gov.in/keamonline2026/pdf/howtoupload.pdf",
+   "gone": 0,
+   "err": "HTTP 403 | HTTP 403"
+  },
+  "upsc": {
+   "u": "https://upsconline.nic.in/caf/assets/PDF/instruction-photo-signature-upload-upsc.pdf",
+   "gone": 0,
+   "has": [
+    {
+     "v": "20-200",
+     "k": "photo"
+    },
+    {
+     "v": "20-100",
+     "k": "sign"
+    }
+   ],
+   "ok": "2026-12-26"
+  },
+  "ssc": {
+   "u": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf",
+   "gone": 0,
+   "err": "UND_ERR_CONNECT_TIMEOUT | HTTP 522"
+  },
+  "rrb": {
+   "u": "https://www.rrbcdg.gov.in/uploads/2026/01-ALP/012026ALP-CEN.pdf",
+   "gone": 0,
+   "err": "UND_ERR_CONNECT_TIMEOUT | HTTP 522"
+  },
+  "ibps": {
+   "u": "https://www.ibps.in/wp-content/uploads/Notification_CRP_CSA_XVI-Final.pdf",
+   "gone": 0,
+   "has": [
+    {
+     "v": "20-50",
+     "k": ""
+    },
+    {
+     "v": "10-20",
+     "k": "sign"
+    },
+    {
+     "v": "20-50",
+     "k": "thumb"
+    },
+    {
+     "v": "50-100",
+     "k": "decl"
+    },
+    {
+     "v": "-50",
+     "k": ""
+    },
+    {
+     "v": "-20",
+     "k": "sign"
+    },
+    {
+     "v": "-500",
+     "k": "cert"
+    },
+    {
+     "v": "4.5x3.5cm",
+     "k": "photo"
+    },
+    {
+     "v": "3x3cm",
+     "k": "thumb"
+    },
+    {
+     "v": "10x5cm",
+     "k": "decl"
+    },
+    {
+     "v": "200x230px",
+     "k": ""
+    },
+    {
+     "v": "140x60px",
+     "k": "sign"
+    },
+    {
+     "v": "240x240px",
+     "k": "thumb"
+    },
+    {
+     "v": "800x400px",
+     "k": "decl"
+    }
+   ],
+   "ok": "2026-12-26"
+  },
+  "sbi": {
+   "u": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
+   "gone": 0,
+   "has": [
+    {
+     "v": "20-50",
+     "k": "thumb"
+    },
+    {
+     "v": "20-50",
+     "k": "photo"
+    },
+    {
+     "v": "10-20",
+     "k": "sign"
+    },
+    {
+     "v": "50-100",
+     "k": "decl"
+    },
+    {
+     "v": "-500",
+     "k": "sign"
+    },
+    {
+     "v": "-500",
+     "k": "cert"
+    },
+    {
+     "v": "-50",
+     "k": ""
+    },
+    {
+     "v": "-50",
+     "k": "sign"
+    },
+    {
+     "v": "-20",
+     "k": "sign"
+    },
+    {
+     "v": "3x3cm",
+     "k": "thumb"
+    },
+    {
+     "v": "10x5cm",
+     "k": "decl"
+    },
+    {
+     "v": "240x240px",
+     "k": "thumb"
+    },
+    {
+     "v": "200x230px",
+     "k": "photo"
+    },
+    {
+     "v": "140x60px",
+     "k": "sign"
+    },
+    {
+     "v": "800x400px",
+     "k": "decl"
+    }
+   ],
+   "ok": "2026-12-26"
+  },
+  "rbi": {
+   "u": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/DARODR04122026A37D848FD2444868BB31132061902C99.PDF",
+   "gone": 0,
+   "has": [
+    {
+     "v": "20-50",
+     "k": ""
+    },
+    {
+     "v": "10-20",
+     "k": "decl"
+    },
+    {
+     "v": "20-50",
+     "k": "sign"
+    },
+    {
+     "v": "50-100",
+     "k": "decl"
+    },
+    {
+     "v": "-50",
+     "k": ""
+    },
+    {
+     "v": "-20",
+     "k": "thumb"
+    },
+    {
+     "v": "4.5x3.5cm",
+     "k": "photo"
+    },
+    {
+     "v": "3x3cm",
+     "k": "thumb"
+    },
+    {
+     "v": "10x5cm",
+     "k": "decl"
+    },
+    {
+     "v": "200x230px",
+     "k": ""
+    },
+    {
+     "v": "140x60px",
+     "k": "decl"
+    },
+    {
+     "v": "240x240px",
+     "k": "thumb"
+    },
+    {
+     "v": "800x400px",
+     "k": "decl"
+    }
+   ],
+   "ok": "2026-12-26"
+  },
+  "gds": {
+   "u": "https://www.indiapost.gov.in/gdsonlineengagement/pdf/descriptive-notification.pdf",
+   "gone": 0,
+   "has": [
+    {
+     "v": "30-100",
+     "k": "photo"
+    },
+    {
+     "v": "20-100",
+     "k": "sign"
+    },
+    {
+     "v": "320x400px",
+     "k": "photo"
+    },
+    {
+     "v": "240x300px",
+     "k": ""
+    },
+    {
+     "v": "300x120px",
+     "k": "sign"
+    }
+   ],
+   "ok": "2026-12-26"
+  },
+  "isro": {
+   "u": "https://www.isro.gov.in/media_isro/pdf/recruitmentNotice/2026/August/Bilingual_Advertisement_27082026.pdf",
+   "gone": 0,
+   "has": [
+    {
+     "v": "100-200",
+     "k": "photo"
+    },
+    {
+     "v": "80-150",
+     "k": "sign"
+    },
+    {
+     "v": "80-150",
+     "k": ""
+    },
+    {
+     "v": "-100",
+     "k": "photo"
+    },
+    {
+     "v": "-80",
+     "k": "sign"
+    },
+    {
+     "v": "-200",
+     "k": ""
+    },
+    {
+     "v": "-150",
+     "k": ""
+    },
+    {
+     "v": "140x60px",
+     "k": "sign"
+    }
+   ],
+   "ok": "2026-12-26"
+  },
+  "ctet": {
+   "u": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf",
+   "gone": 0,
+   "has": [
+    {
+     "v": "10-100",
+     "k": "photo"
+    },
+    {
+     "v": "3-30",
+     "k": "sign"
+    },
+    {
+     "v": "3.5x4.5cm",
+     "k": "photo"
+    },
+    {
+     "v": "3.5x1.5cm",
+     "k": "sign"
+    }
+   ],
+   "ok": "2026-12-26"
+  },
+  "bpsc": {
+   "u": "https://bpsconline.bihar.gov.in/downloads/User_Manual.pdf",
+   "gone": 0,
+   "has": [
+    {
+     "v": "-20",
+     "k": "sign"
+    }
+   ],
+   "ok": "2026-12-26"
+  },
+  "uppsc": {
+   "u": "https://uppsc.up.nic.in/CMS/OTR_DOC/OTR_PHOTO_INSTRUCTION.pdf",
+   "gone": 0,
+   "has": [
+    {
+     "v": "-50",
+     "k": "photo"
+    },
+    {
+     "v": "-30",
+     "k": "photo"
+    }
+   ],
+   "ok": "2026-12-26"
+  },
+  "upsssc": {
+   "u": "http://upsssc.gov.in/GuidLineUploadPhoto.htm",
+   "gone": 0,
+   "err": "UND_ERR_CONNECT_TIMEOUT | HTTP 522"
+  },
+  "rajasthan": {
+   "u": "https://rssb.rajasthan.gov.in/storage/guideline_item/1634728462.pdf",
+   "gone": 0,
+   "err": "UND_ERR_CONNECT_TIMEOUT | HTTP 522"
+  },
+  "mp-esb": {
+   "u": "https://esb.mponline.gov.in/Portal/ClientSideCropVyp/instructions.aspx",
+   "gone": 0,
+   "has": [
+    {
+     "v": "-200",
+     "k": ""
+    }
+   ],
+   "ok": "2026-12-26"
+  },
+  "ojas": {
+   "u": "https://ojas.gujarat.gov.in/jobupload.aspx",
+   "gone": 0,
+   "err": "ETIMEDOUT | The operation was aborted due to timeout"
+  },
+  "tnpsc": {
+   "u": "https://www.tnpsc.gov.in/Document/english/Group%20I%20Notification%202026_E.pdf",
+   "gone": 0,
+   "err": "UND_ERR_CONNECT_TIMEOUT | HTTP 522"
+  },
+  "kerala-psc": {
+   "u": "https://www.keralapsc.gov.in/sites/default/files/2026-09/dept-divisional-accountant-sep-2026.pdf",
+   "gone": 0,
+   "has": [
+    {
+     "v": "-30",
+     "k": "photo"
+    }
+   ],
+   "ok": "2026-12-26"
+  },
+  "jkssb": {
+   "u": "https://jkssb.nic.in/Pdf/Advt_05OF2026_06072026.pdf",
+   "gone": 0,
+   "has": [
+    {
+     "v": "10-20",
+     "k": "sign"
+    },
+    {
+     "v": "-100",
+     "k": "cert"
+    }
+   ],
+   "ok": "2026-12-26"
+  },
+  "navodaya": {
+   "u": "https://cbseitms.nic.in/2026/nvsxi_11/assets/pdf/FINAL_CLASS_XI_PROSPECTUS_2027.pdf",
+   "gone": 0,
+   "has": [
+    {
+     "v": "10-100",
+     "k": ""
+    }
+   ],
+   "ok": "2026-12-26"
+  },
+  "pan": {
+   "u": "https://tin.tin.proteantech.in/pan/InstructionDSC.html",
+   "gone": 0,
+   "has": [
+    {
+     "v": "-20",
+     "k": "cert"
+    },
+    {
+     "v": "-10",
+     "k": "cert"
+    },
+    {
+     "v": "-300",
+     "k": "cert"
+    },
+    {
+     "v": "3.5x2.5cm",
+     "k": "cert"
+    },
+    {
+     "v": "2x4.5cm",
+     "k": "cert"
+    }
+   ],
+   "ok": "2026-12-26"
+  },
+  "driving-licence": {
+   "u": "https://sarathi.parivahan.gov.in/sarathiservice/pdf/PhotoSign.pdf",
+   "gone": 0,
+   "has": [
+    {
+     "v": "10-20",
+     "k": ""
+    },
+    {
+     "v": "10-20",
+     "k": "sign"
+    },
+    {
+     "v": "-20",
+     "k": "sign"
+    },
+    {
+     "v": "-20",
+     "k": ""
+    },
+    {
+     "v": "420x525px",
+     "k": ""
+    }
+   ],
+   "ok": "2026-12-26"
+  },
+  "passport": {
+   "u": "https://mportal.passportindia.gov.in/pdf/Guidelines_for_ICAO_Compliant_Photographs_for_Passport_Applications.pdf",
+   "gone": 0,
+   "has": [
+    {
+     "v": "630x810px",
+     "k": "photo"
+    }
+   ],
+   "ok": "2026-12-26"
+  }
+ },
+ "new": {},
+ "log": []
+}
