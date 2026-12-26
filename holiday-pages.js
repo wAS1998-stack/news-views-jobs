@@ -343,6 +343,7 @@ function build(ctx) {
     weekendsPage(o);
   }
   out.pages.push(...require("./bank-today.js").build(ctx, years, { kit, urlOf, saturdays, WORKS }));
+  try { out.pages.push(...require("./ramzan.js").build(ctx, years, { kit, urlOf }).pages); } catch (e) { console.log("RAMZAN PAGES SKIPPED: " + (e.stack || e.message)); }
   out.pages.push(...FE.pages); out.files.push(...FE.files);
 
   /* ---- Links into the section from the rest of the site ---- */
@@ -366,8 +367,9 @@ function build(ctx) {
 const currentOf = (years, iso) => years.find((o) => String(o.year) === iso.slice(0, 4)) || years[0];
 /** Footer links; the site's footer is written before the pages themselves are built. */
 function footLinks(iso) {
-  const o = currentOf(H.load(), iso);
-  return o ? `
+  const o = currentOf(H.load(), iso), rz = require("./ramzan.js").linkFor(iso);
+  return o ? `${rz ? `
+    <a href="${rz.url}">${rz.name}</a>` : ""}
     <a href="/holidays/${o.year}/">Government holidays ${o.year}</a>
     <a href="/holidays/${o.year}/bank/">Bank holidays ${o.year}</a>
     <a href="/bank-holiday-today/">Is the bank open today?</a>
@@ -389,7 +391,7 @@ function images(site) {
     card("long-weekends", `Long Weekends ${o.year}`, ["Every state", "Best days to take leave"]);
     MONTHS.en.forEach((M, m) => { const n = Object.keys(o.events).filter((d) => monOf(d) === m && !bankOff(d) && o.closedOn(d).length).length; card(MSLUG[m], `Bank Holidays in ${M} ${o.year}`, [`State holidays on ${n} date${n === 1 ? "" : "s"}`, "State-wise list"], "Banks"); });
   }
-  L.push(...require("./festivals.js").images(years, HELP));
+  L.push(...require("./festivals.js").images(years, HELP), ...require("./ramzan.js").images());
   return L;
 }
 /* What festivals.js needs from here. */

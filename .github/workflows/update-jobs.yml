@@ -122,6 +122,11 @@ jobs:
         continue-on-error: true
         run: node fetch-rbi.js
 
+      - name: First fast of Ramzan (newspaper headlines, asked only around the new moon; no AI)
+        timeout-minutes: 2
+        continue-on-error: true
+        run: node fetch-ramzan.js
+
       - name: Exam forms (new information bulletins once a day, the official documents behind the photo size pages once a week; no AI)
         timeout-minutes: 6
         continue-on-error: true

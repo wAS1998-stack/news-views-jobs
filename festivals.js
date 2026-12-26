@@ -11,6 +11,7 @@
 const H = require("./holidays.js"), A = require("./astro.js"), CITIES = require("./cities.js");
 const { dow, dayOf, monOf, MONTHS, DAYS, DSHORT, nth, isOff, bankOff } = H;
 const SINCE = "2026-12-26";                                                     // the day these pages first appeared
+const RZ = (T, lang) => require("./ramzan.js").linkFor(T, lang);                // the Ramzan timetable, while it is near
 const uniq = (a) => [...new Set(a)], plus = (iso, n) => new Date(Date.parse(iso + "T00:00:00Z") + n * A.DAY).toISOString().slice(0, 10);
 
 /* ---- Moments of a day in Delhi, and the days on which a tithi is there at such a moment ---- */
@@ -190,7 +191,7 @@ function build(ctx, years, U) {
   out.link = (y, n, lang, html) => { const s = slugOf(n), L = all.get(y); return s && L && L.some((g) => g.f.slug === s) ? `<a href="${lang === "hi" ? "/hi" : ""}/holidays/${y}/${s}/">${html}</a>` : html; };
 
   for (const o of years) for (const lang of ["en", "hi"]) {
-    const K = U.kit(lang), { t, dn, dl, and } = K, C = clockOf(lang), L = all.get(o.year), Y = o.year, hi = lang === "hi";
+    const K = U.kit(lang), { t, dn, dl, and } = K, C = clockOf(lang), L = all.get(o.year), Y = o.year, hi = lang === "hi", rz = RZ(IST_DATE, lang);
     const nameOf = (f) => (f.n)[hi ? 1 : 0], fullOf = (f) => (f.full || f.n)[hi ? 1 : 0], lab = (f, i) => i > 0 ? f.parts[i - 1][hi ? 1 : 0] : nameOf(f), sd = (d) => `${DSHORT[lang][dow(d)]} ${dn(d)}`;
     const either = (ds, join) => { const w = join || t("or", "या"), M = uniq(ds.map(monOf)); const x = M.length === 1 ? ds.map(dayOf) : ds.map(dn); return (x.length < 2 ? x[0] : `${x.slice(0, -1).join(", ")} ${w} ${x[x.length - 1]}`) + (M.length === 1 ? ` ${MONTHS[lang][M[0]]}` : ""); };
     const datesOf = (g) => either(g.ask, g.f.wide ? t("and", "और") : ""), states = o.states, N = states.length;
@@ -301,6 +302,7 @@ function build(ctx, years, U) {
           sect(multi ? t("Why the dates differ", "तारीख अलग-अलग क्यों है") : t("How the date is fixed", "तारीख कैसे तय होती है"), why, "why"),
           adSlot(hi ? "hi-guide-inline" : "guide-inline"),
           f.towns === "sunset" ? towns : "",
+          f.slug === "eid-ul-fitr" && rz && rz.year === Y ? `<p class="hol-jobs"><a href="${rz.url}">${rz.name}: ${t("sehri and iftar time in every town", "हर शहर में सेहरी और इफ़्तार का समय")} &rarr;</a></p>` : "",
           sect(t(`${F} ${Y} holiday: state by state`, `${F} ${Y} की छुट्टी: राज्यवार सूची`), table([t("State", "राज्य"), t("Government offices closed", "सरकारी दफ़्तर बंद"), t("Banks closed", "बैंक बंद"), t("Long weekend", "लंबा वीकेंड")], list.map(row), " fest"), "states"),
           `<p class="tool-note">${t("Schools and colleges follow the calendar of their own board, university or education department. Private companies set their own list.", "स्कूल और कॉलेज अपने बोर्ड, विश्वविद्यालय या शिक्षा विभाग का कैलेंडर मानते हैं। निजी कंपनियां अपनी सूची खुद बनाती हैं।")}</p>`,
           `<p class="cta-row">${prev ? `<a class="btn btn-ghost" href="${urlOf(K, o, prev.f.slug)}">&larr; ${nameOf(prev.f)}</a>` : ""} ${next ? `<a class="btn btn-ghost" href="${urlOf(K, o, next.f.slug)}">${nameOf(next.f)} &rarr;</a>` : ""}</p>`,
@@ -313,7 +315,7 @@ function build(ctx, years, U) {
 
     /* ---- The list of all festivals ---- */
     const fixed = o.central.public.filter((h) => !slugOf(h.n)).map((h) => ({ d: h.d, n: K.N(h.n), fix: h })), split = L.filter((g) => g.ask.length > 1 && !g.f.wide), up = L.filter((g) => g.ask[g.ask.length - 1] >= IST_DATE).slice(0, 3);
-    const items = [...L.map((g) => ({ d: g.ask[0], g })), ...fixed].sort((a, b) => a.d.localeCompare(b.d));
+    const items = [...L.map((g) => ({ d: g.ask[0], g })), ...fixed, ...(rz && rz.year === Y ? [{ d: rz.first, rz }] : [])].sort((a, b) => a.d.localeCompare(b.d));
     const hubLede = t(`The main festivals of ${Y} with the date each government gives. ${split.length} of them have two or more dates, because states count the lunar day differently: ${and(split.map((g) => `${nameOf(g.f)} (${datesOf(g)})`))}.`, `${Y} के मुख्य त्योहार, हर सरकार की दी हुई तारीख के साथ। इनमें से ${split.length} की एक से ज़्यादा तारीखें हैं, क्योंकि राज्य तिथि अलग तरह से गिनते हैं: ${and(split.map((g) => `${nameOf(g.f)} (${datesOf(g)})`))}।`);
     const quick = ["holi", "eid-ul-fitr", "raksha-bandhan", "diwali"].map((s) => L.find((g) => g.f.slug === s)).filter(Boolean);
     const ics = `${hi ? "hi/" : ""}holidays/${Y}/festivals.ics`;
@@ -326,7 +328,7 @@ function build(ctx, years, U) {
       body: [
         up.length ? facts(up.map((g) => [esc(nameOf(g.f)), `${datesOf(g)}<small>${g.ask.length === 1 ? DAYS[lang][dow(g.ask[0])] : t("depends on the state", "राज्य के अनुसार")}</small>`])) : "",
         `<p class="cta-row"><a class="btn btn-ghost" href="/${ics}">${t("Add all to phone calendar", "सभी को फ़ोन कैलेंडर में जोड़ें")}</a></p>`,
-        sect(t(`Festival dates ${Y}, month by month`, `${Y} के त्योहार, महीने के हिसाब से`), table([t("Date", "तारीख"), t("Festival", "त्योहार"), t("Central offices", "केंद्रीय दफ़्तर"), t("States closed", "कितने राज्यों में छुट्टी")], items.map((x) => { if (x.fix) { const n = states.filter((l) => l.whole.some((h) => h.d === x.d)).length; return `<tr><td>${K.ds(x.d)}<small>${DSHORT[lang][dow(x.d)]}</small></td><td>${esc(x.n)}</td><td data-l="${t("Central offices", "केंद्रीय दफ़्तर")}">${t("closed", "बंद")}</td><td data-l="${t("States closed", "राज्यों में छुट्टी")}">${n}</td></tr>`; }
+        sect(t(`Festival dates ${Y}, month by month`, `${Y} के त्योहार, महीने के हिसाब से`), table([t("Date", "तारीख"), t("Festival", "त्योहार"), t("Central offices", "केंद्रीय दफ़्तर"), t("States closed", "कितने राज्यों में छुट्टी")], items.map((x) => { if (x.rz) return `<tr><td>${K.ds(x.d)}<small>${DSHORT[lang][dow(x.d)]}</small></td><td><a href="${rz.url}"><b>${t("Ramzan begins", "रमज़ान शुरू")}</b></a>${rz.set ? "" : ` <small>${t("expected", "उम्मीद")}</small>`}</td><td data-l="${t("Central offices", "केंद्रीय दफ़्तर")}">${t("open", "खुले")}</td><td data-l="${t("States closed", "राज्यों में छुट्टी")}">0</td></tr>`; if (x.fix) { const n = states.filter((l) => l.whole.some((h) => h.d === x.d)).length; return `<tr><td>${K.ds(x.d)}<small>${DSHORT[lang][dow(x.d)]}</small></td><td>${esc(x.n)}</td><td data-l="${t("Central offices", "केंद्रीय दफ़्तर")}">${t("closed", "बंद")}</td><td data-l="${t("States closed", "राज्यों में छुट्टी")}">${n}</td></tr>`; }
           const g = x.g, ds = g.ask; return `<tr><td>${ds.length === 1 ? K.ds(ds[0]) : monOf(ds[0]) === monOf(ds[ds.length - 1]) ? `${ds.map(dayOf).join("/")} ${H.SHORT[lang][monOf(ds[0])]}` : ds.map(K.ds).join(" / ")}<small>${ds.map((d) => DSHORT[lang][dow(d)]).join("/")}</small></td><td><a href="${urlOf(K, o, g.f.slug)}"><b>${esc(fullOf(g.f))}</b></a></td><td data-l="${t("Central offices", "केंद्रीय दफ़्तर")}">${g.central ? K.ds(g.central) : g.optional ? t(`optional, ${K.ds(g.optional)}`, `ऐच्छिक, ${K.ds(g.optional)}`) : "–"}</td><td data-l="${t("States closed", "राज्यों में छुट्टी")}">${Object.keys(g.pub).sort().filter((d) => ds.includes(d)).map((d) => ds.length > 1 ? `${K.ds(d)}: ${g.pub[d]}` : g.pub[d]).join(", ") || t("none (optional)", "कहीं नहीं (ऐच्छिक)")}</td></tr>`; }), " stack two"), "dates"),
         `<p class="tool-note">${t(`The last column counts how many of the ${N} states and union territories on our list close their offices.`, `आखिरी कॉलम बताता है कि हमारी सूची के ${N} राज्यों और केंद्र शासित प्रदेशों में से कितनों में दफ़्तर बंद रहेंगे।`)}</p>`,
         adSlot(hi ? "hi-guide-inline" : "guide-inline"),
@@ -337,11 +339,11 @@ function build(ctx, years, U) {
   }
 
   /** The next festivals, for the home page. */
-  out.home = (lang = "en") => { const K = U.kit(lang), hi = lang === "hi", L = years.flatMap((o) => all.get(o.year).map((g) => ({ o, g }))).filter(({ g }) => g.ask[g.ask.length - 1] >= IST_DATE).slice(0, 8); if (!L.length) return "";
+  out.home = (lang = "en") => { const K = U.kit(lang), hi = lang === "hi", rz = RZ(IST_DATE, lang), L = years.flatMap((o) => all.get(o.year).map((g) => ({ o, g }))).filter(({ g }) => g.ask[g.ask.length - 1] >= IST_DATE).slice(0, 8); if (!L.length) return "";
     const o = L[0].o, ds = (g) => uniq(g.ask.map(monOf)).length === 1 ? `${g.ask.map(dayOf).join("/")} ${H.SHORT[lang][monOf(g.ask[0])]}` : g.ask.map(K.ds).join("/");
     return `<section class="home-tools">
     <div class="hu-head"><h2 class="section-h">${K.t("Next festivals", "अगले त्योहार")}</h2><a class="backlink" href="${K.base}${o.year}/festivals/">${K.t(`All of ${o.year}`, `${o.year} के सभी`)} &rarr;</a></div>
-    <ul class="link-grid">${L.map(({ o: y, g }) => `<li><a href="${K.base}${y.year}/${g.f.slug}/">${esc(g.f.n[hi ? 1 : 0])}: ${ds(g)}</a></li>`).join("")}</ul>
+    <ul class="link-grid">${rz ? `<li><a href="${rz.url}">${rz.name}</a></li>` : ""}${L.map(({ o: y, g }) => `<li><a href="${K.base}${y.year}/${g.f.slug}/">${esc(g.f.n[hi ? 1 : 0])}: ${ds(g)}</a></li>`).join("")}</ul>
   </section>`; };
   return out;
 }

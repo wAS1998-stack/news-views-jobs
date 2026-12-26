@@ -1072,7 +1072,26 @@ h1, h2 { text-wrap: balance; }
 .hol.fest td { white-space: normal; } .hol.fest td .tag, .fest-now .result .tag { display: inline; padding: 0; border: 0; background: none; font: 500 .82rem/1.4 "Public Sans", system-ui, sans-serif; color: var(--muted); } .hol.fest .tag::before, .fest-now .tag::before { content: " \00b7\00a0"; }
 .hol.fest td:nth-child(2) { min-width: 150px; } .hol.fest td:nth-child(3) { min-width: 124px; }
 .hol-cols.towns { columns: 168px 4; } .hol-cols.towns b { min-width: 72px; }
+/* Ramzan timetable (ramzan.js) */
+.rz .rz-loc { margin: 12px 0 0; }
+.rz-set { border: 0; padding: 0; margin: 16px 0 0; font-size: .95rem; }
+.rz-set legend { padding: 0; margin-bottom: 6px; font-size: .86rem; font-weight: 600; color: var(--muted); }
+.rz-set label { display: inline-flex; align-items: center; gap: 7px; margin: 0 18px 4px 0; }
+.rz-set small { color: var(--muted); }
+.rz > .result:first-child { margin-top: 0; }
+.rz > .cta-row { margin: 16px 0 0; }
+.rz-all summary { cursor: pointer; font-weight: 600; color: var(--azure); padding: 6px 0; }
+.rz #rm:empty { display: none; }
+.rz-own { margin-top: 16px; border-top: 1px solid var(--line); padding-top: 12px; }
+.rz-own summary { cursor: pointer; font-weight: 600; }
+.rz-own .tool-grid { margin-top: 12px; }
+.hol.rz-t th:nth-child(n+3), .hol.rz-t td:nth-child(n+3), .hol.rz-n th:nth-child(n+2), .hol.rz-n td:nth-child(n+2) { text-align: right; font-variant-numeric: tabular-nums; }
+.hol.rz-t td:nth-child(n+3) { font-weight: 700; } .hol.rz-t td small { display: block; }
+.hol.rz-t tr.fri td { background: #FBF1E7; } .hol.rz-t tr.now td { background: #E3ECF8; }
+.hol.rz-n td small { display: block; }
+.hol-cols.rz-l { columns: 220px 3; } .hol-cols.rz-l b { min-width: 106px; font-variant-numeric: tabular-nums; }
 @media (max-width: 560px) {
+  .rz > .cta-row .btn { flex: 1 1 28%; padding: 11px 8px; font-size: 14.5px; }
   .hol th, .hol td { padding: 8px 9px; } .hol { font-size: .92rem; } .hol-facts { grid-template-columns: 1fr 1fr; }
   /* date | holiday, then "Banks closed: …" and "Offices closed: …" below it */
   .hol.tight th, .hol.tight td { padding: 8px 6px; }
