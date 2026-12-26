@@ -8,12 +8,9 @@
      /hi/holidays/<year>/…             Hindi, for the lists that have Hindi rules ("rulesHi"), the bank and month pages
    Every list also gets a one-page PDF, a phone calendar (.ics) and, in the Cloudflare build, a picture (og.js). */
 const H = require("./holidays.js");
-const { byDate, dow, dayOf, monOf, MONTHS, DAYS, SHORT, DSHORT, nm } = H;
+const { byDate, dow, dayOf, monOf, MONTHS, DAYS, SHORT, DSHORT, nm, nth, isOff, bankOff } = H;
 
 const ABBR = { en: { "uttar-pradesh": "UP", "madhya-pradesh": "MP", "andhra-pradesh": "AP", chhattisgarh: "CG", "himachal-pradesh": "HP", "jammu-kashmir": "J&K" }, hi: { "uttar-pradesh": "यूपी", "madhya-pradesh": "एमपी" } };
-const nth = (d) => Math.ceil(dayOf(d) / 7);
-const isOff = (d, sat) => dow(d) === 0 || (dow(d) === 6 && (sat === "all" || (sat === "24" && nth(d) % 2 === 0) || (sat === "2" && nth(d) === 2)));
-const bankOff = (d) => isOff(d, "24");
 const uniq = (a) => [...new Set(a)];
 const plain = (n) => String(n).split(" / ").map((x) => x.replace(/ \([^)]*\)/g, "")).join(" / ");   // "Holi (second day)" inside brackets
 // local: only for some districts, a region or some of the staff ("… only"); half: offices close early, so it is listed but is not a day off
@@ -26,8 +23,19 @@ const MSLUG = MONTHS.en.map((m) => m.toLowerCase());
 
 /** Holidays of the whole state on which its offices close, for the planner: { iso: [names] }. */
 const planDays = (l, sat, lang) => byDate(l.public.filter((h) => !bankOnly(h) && !local(h) && !half(h) && !(sat === "all" && sixDay(h))).map((h) => ({ d: h.d, n: nm(h.n, lang) })));
-/** What the pages count, worked out once per year. */
-function prepare(o) {
+/** What the pages count, worked out once per year. rbi: RBI's list as it stands today; what it changed is applied to the bank days. */
+function prepare(o, rbi) {
+  if (!rbi || !rbi.now) rbi = H.loadRBI();                                       // also when called as years.map(prepare)
+  const nameOf = (d) => o.events[d] || (o.events[d] = H.rbiName(rbi, d)), has = new Set();
+  /** Applies RBI's changes to [[date, name]…]; keeps what changed in x.rbi for the pages to say so. */
+  const follow = (x, days) => { has.add(x.slug); const c = H.rbiDiff(rbi, o.year, x.slug, days.map(([d]) => d)); if (!c.add.length && !c.drop.length && !c.part.length) return days;
+    x.rbi = c; for (const [d] of c.part) nameOf(d); return [...days.filter(([d]) => !c.drop.includes(d)), ...c.add.map((d) => [d, nameOf(d)])].sort((a, b) => a[0].localeCompare(b[0])); };
+  o.modified = [o.checked, (rbi.changed || {})[o.year] || ""].sort()[1];
+  o.rbiRead = rbi.read ? new Date(Date.parse(rbi.read) + 198e5).toISOString().slice(0, 10) : o.banks.asOf;
+  for (const l of o.lists) if (l.bank) { const was = new Set(l.bank), now = follow(l, l.bank.map((d) => [d, ""])); l.bank = now.map(([d]) => d); l.bankNames = { ...l.bankNames, ...Object.fromEntries(now.filter(([d]) => !was.has(d))) }; }
+  for (const r of o.banks.regions) r.days = follow(r, r.days);
+  // an RBI office none of our lists covers (Chandigarh, once RBI has filled it in)
+  for (const [slug, [name, hi, office]] of Object.entries(H.AREAS)) { const days = (((rbi.now || {})[String(o.year)] || {})[office] || "").split(" ").filter(Boolean); if (!has.has(slug) && days.length >= 10) o.banks.regions.push({ slug, name, hi, office, days: days.map((d) => [`${o.year}-${d}`, nameOf(`${o.year}-${d}`)]) }); }
   for (const l of o.lists) {
     l.year = o.year;
     l.named = l.public.filter((h) => !bankOnly(h) && !half(h));
@@ -40,8 +48,8 @@ function prepare(o) {
     l.free = l.plan.filter((b) => !b.leave.length);
     l.bankDays = (l.bank || []).map((d) => ({ d, n: (l.bankNames || {})[d] || l.public.filter((h) => h.d === d && !local(h)).map((h) => h.n).join(" / ") || o.events[d] }));
   }
-  o.areas = [...o.lists.filter((l) => l.bank).map((l) => ({ slug: l.slug, name: l.name, hi: l.hi, office: l.office, days: l.bankDays, note: l.bankNote, list: l })),
-    ...o.banks.regions.map((r) => ({ slug: r.slug, name: r.name, hi: r.hi, office: r.office, days: r.days.map(([d, n]) => ({ d, n })) }))].sort((a, b) => a.name.localeCompare(b.name));
+  o.areas = [...o.lists.filter((l) => l.bank).map((l) => ({ slug: l.slug, name: l.name, hi: l.hi, office: l.office, days: l.bankDays, note: l.bankNote, list: l, rbi: l.rbi })),
+    ...o.banks.regions.map((r) => ({ slug: r.slug, name: r.name, hi: r.hi, office: r.office, days: r.days.map(([d, n]) => ({ d, n })), rbi: r.rbi }))].sort((a, b) => a.name.localeCompare(b.name));
   for (const a of o.areas) a.extra = a.days.filter((x) => !bankOff(x.d));       // days closed besides the weekly off
   o.central = o.lists.find((l) => l.slug === "central");
   o.states = o.lists.filter((l) => l !== o.central);
@@ -61,6 +69,12 @@ function kit(lang) {
   const inMonths = (ds0) => and(Object.values(ds0.reduce((o, d) => { (o[monOf(d)] = o[monOf(d)] || []).push(d); return o; }, {})).map((x) => `${and(x.map(dayOf))} ${MONTHS[lang][monOf(x[0])]}`));
   return { lang, t, dn, ds, dl, dy, span, and, N, P, inMonths, base: lang === "hi" ? "/hi/holidays/" : "/holidays/" };
 }
+const saturdays = (y, m) => Array.from({ length: daysIn(y, m) }, (_, i) => isoOf(y, m, i + 1)).filter((d) => dow(d) === 6);
+const WORKS = (K) => K.t("Yes. UPI, IMPS, NEFT and RTGS run on every day of the year, and so do ATMs, cards, net banking and mobile banking. Only branch work waits for the next working day: cheques, demand drafts, lockers and passbooks.",
+  "हां। यूपीआई, आईएमपीएस, एनईएफटी और आरटीजीएस साल के हर दिन चलते हैं। एटीएम, कार्ड, नेट बैंकिंग और मोबाइल बैंकिंग भी चालू रहती है। केवल शाखा के काम अगले कामकाजी दिन होते हैं: चेक, डिमांड ड्राफ्ट, लॉकर और पासबुक।");
+/** What RBI changed in a state's bank days after the order: "RBI added 17 June and removed 16 June". "" when nothing. */
+const rbiTxt = (c, K) => { if (!c) return ""; const D = (L) => K.and(L.map(K.ds)), t = K.t;
+  return [c.add.length && t(`added ${D(c.add)}`, `${D(c.add)} जोड़ा`), c.drop.length && t(`removed ${D(c.drop)}`, `${D(c.drop)} हटाया`), ...c.part.map(([d, o]) => t(`added ${K.ds(d)} for ${K.and(o)} only`, `${K.ds(d)} केवल ${K.and(o)} के लिए जोड़ा`))].filter(Boolean).join(t("; ", "; ")); };
 const NOTE_HI = { "not for offices on a five-day week": "पांच दिन के सप्ताह वाले दफ़्तरों के लिए नहीं", "women employees only": "केवल महिला कर्मचारी" };
 /* The word each order uses for its optional holidays. */
 const OPTIONAL = new Set(["bihar", "rajasthan", "gujarat", "odisha", "andhra-pradesh", "telangana", "madhya-pradesh", "chhattisgarh"]);
@@ -85,7 +99,7 @@ function sheetOf(l, site) {
 
 function build(ctx) {
   const { esc, SITE, IST_DATE, adSlot, ogImage = () => undefined, stateCounts = new Map() } = ctx;
-  const years = H.load().map(prepare);
+  const years = H.load().map((o) => prepare(o));
   const out = { pages: [], files: [], years };
   out.home = out.stateLink = out.foot = () => "";
   if (!years.length) return out;
@@ -97,13 +111,13 @@ function build(ctx) {
   const nav = (o, K, here) => {
     const root = `${K.base}${o.year}/`, S = K.lang === "hi" ? o.lists.filter(hiOf) : o.lists;
     return `<section class="related">${sect(K.t(`All holiday lists for ${o.year}`, `${o.year} की छुट्टियों की सभी सूचियां`),
-      chips(K.t("Lists", "सूचियां"), [...S.map((l) => [urlOf(l, K.lang), l.slug === "central" ? K.t("Central government", "केंद्र सरकार") : K.P(l), here === l.slug]), [`${root}bank/`, K.t("Banks", "बैंक"), here === "bank"],
+      chips(K.t("Lists", "सूचियां"), [...S.map((l) => [urlOf(l, K.lang), l.slug === "central" ? K.t("Central government", "केंद्र सरकार") : K.P(l), here === l.slug]), [`${root}bank/`, K.t("Banks", "बैंक"), here === "bank"], [`${K.lang === "hi" ? "/hi" : ""}/bank-holiday-today/`, K.t("Bank open today?", "आज बैंक खुला है?")],
         ...(K.lang === "hi" ? [[`/holidays/${o.year}/`, "बाकी राज्य (अंग्रेज़ी में)"]] : [[`${root}long-weekends/`, "Long weekends", here === "long-weekends"]])])
       + chips(K.t("Months", "महीने"), MSLUG.map((s, m) => [`${root}${s}/`, MONTHS[K.lang][m], here === s])))}</section>`;
   };
   const page = (o, K, p) => {
     const rel = `${K.lang === "hi" ? "hi/" : ""}holidays/${o.year}/${p.slug ? p.slug + "/" : ""}`;
-    out.pages.push(X.page({ ...p, lang: K.lang, rel, twin: p.twin ? (K.lang === "hi" ? rel.slice(3) : "hi/" + rel) : "", nav: nav(o, K, p.slug || "central"), image: ogImage(`og/holidays/${o.year}-${p.slug || "central"}.png`), modified: o.checked,
+    out.pages.push(X.page({ ...p, lang: K.lang, rel, twin: p.twin ? (K.lang === "hi" ? rel.slice(3) : "hi/" + rel) : "", nav: nav(o, K, p.slug || "central"), image: ogImage(`og/holidays/${o.year}-${p.slug || "central"}.png`), modified: p.modified || o.checked,
       trail: [[K.t("Home", "होम"), K.lang === "hi" ? "/hi/" : "/"], [K.t(`Holidays ${o.year}`, `छुट्टियां ${o.year}`), `${K.base}${o.year}/`], ...(p.slug ? [[p.crumb, `/${rel}`]] : [])] }));
   };
   const source = (o, K, l) => {
@@ -173,7 +187,7 @@ function build(ctx) {
           `बिना छुट्टी लिए: ${K.and(l.free.map((b) => K.span(b.from, b.to)))}। इसमें ${five ? "शनिवार और रविवार" : l.off === "24" ? "रविवार और दूसरा-चौथा शनिवार" : "रविवार और दूसरा शनिवार"} साप्ताहिक अवकाश माना गया है।`) : t("None without taking leave.", "छुट्टी लिए बिना कोई नहीं।") },
     ].filter(Boolean);
     const png = ogImage(pngFile(l));
-    page(o, K, { slug: central ? "" : l.slug, crumb: name, twin: hiOf(l), basedOn: l.source, faq, lede,
+    page(o, K, { slug: central ? "" : l.slug, crumb: name, twin: hiOf(l), basedOn: l.source, faq, lede, modified: l.rbi ? o.modified : o.checked,
       h1: central ? t(`Central Government Holidays ${Y}`, `केंद्र सरकार की छुट्टियां ${Y}`) : t(`${l.name}${ab ? ` (${ab})` : ""} Government Holidays ${Y}`, `${l.hi}${ab ? ` (${ab})` : ""} सरकारी छुट्टियां ${Y}`),
       title: central ? t(`Central Government Holidays ${Y}: List, PDF, Restricted Holidays`, `केंद्र सरकार की छुट्टियां ${Y}: सूची, PDF, प्रतिबंधित अवकाश`) : t(ab ? `${ab} Government Calendar ${Y} (${l.name}): Holiday List, PDF` : `${l.name} Government Calendar ${Y}: Holiday List and PDF`, `${ab || l.hi} सरकारी कैलेंडर ${Y}: छुट्टियों की सूची और PDF`),
       desc: central ? t(`All ${n} central government holidays of ${Y} with dates and days, the ${r} restricted holidays, ${l.free.length} long weekends, and the list as a PDF or phone calendar.`, `${Y} की सभी ${n} केंद्रीय छुट्टियां तारीख और दिन के साथ, ${r} प्रतिबंधित अवकाश, ${l.free.length} लंबे वीकेंड और PDF।`)
@@ -191,7 +205,7 @@ function build(ctx) {
         r ? sect(t(`Restricted holidays ${Y}`, `${resWord} अवकाश ${Y}`), (picks.length ? `<p>${t(`These give a break of three days or more when you take only the restricted day: ${K.and(picks.slice(0, 6).map((p) => `${K.dl(p.d)} (${esc(plain(p.names[0]))}, ${p.days} days)`))}.`,
           `केवल यह एक अवकाश लेने पर तीन या ज़्यादा दिन की छुट्टी बनती है: ${K.and(picks.slice(0, 6).map((p) => `${K.dl(p.d)} (${esc(plain(N(p.names[0])))}, ${p.days} दिन)`))}।`)}</p>` : "") + table(heads, l.restricted.map((h) => `<tr${isOff(h.d, l.off) ? ` class="off"` : ""}><td>${K.ds(h.d)}</td><td>${DAYS[lang][dow(h.d)]}</td><td>${esc(N(h.n))}${h.note ? tag(h.note) : ""}</td></tr>`)), "restricted") : "",
         l.bank ? sect(t(`Bank holidays in ${l.name} ${Y}`, `${l.hi} में बैंक की छुट्टियां ${Y}`), `<p>${t(`Banks close on these ${l.bankDays.length} days, on every Sunday, and on the second and fourth Saturday of each month.`, `इन ${l.bankDays.length} दिनों के अलावा बैंक हर रविवार और महीने के दूसरे और चौथे शनिवार को बंद रहते हैं।`)} <a href="${K.base}${Y}/bank/">${t("Check any date or state", "कोई भी तारीख या राज्य देखें")}</a>.</p>
-          <ul class="hol-cols">${l.bankDays.map((b) => `<li><b>${K.ds(b.d)}</b> ${DSHORT[lang][dow(b.d)]}, ${esc(N(b.n))}</li>`).join("")}</ul>${t(l.bankNote, l.bankNoteHi) ? `<p class="tool-note">${esc(t(l.bankNote, l.bankNoteHi))}</p>` : ""}${l.bankOrder && lang === "en" ? `<p class="tool-note">Bank order: ${esc(l.bankOrder)}.</p>` : ""}`, "banks") : "",
+          <ul class="hol-cols">${l.bankDays.map((b) => `<li><b>${K.ds(b.d)}</b> ${DSHORT[lang][dow(b.d)]}, ${esc(N(b.n))}</li>`).join("")}</ul>${l.rbi ? `<p class="tool-note">${t(`Changed by RBI after the state's order: ${esc(rbiTxt(l.rbi, K))}.`, `राज्य के आदेश के बाद आरबीआई का बदलाव: ${esc(rbiTxt(l.rbi, K))}।`)}</p>` : ""}${t(l.bankNote, l.bankNoteHi) ? `<p class="tool-note">${esc(t(l.bankNote, l.bankNoteHi))}</p>` : ""}${l.bankOrder && lang === "en" ? `<p class="tool-note">Bank order: ${esc(l.bankOrder)}.</p>` : ""}`, "banks") : "",
         central ? sect(t(`State holiday lists ${Y}`, `राज्यों की सूची ${Y}`), `<p>${t("State offices follow their own orders. The number of days off between Monday and Friday is the fairest way to compare them, because some orders also count festivals on Sundays.", "राज्यों के दफ़्तर अपने आदेश मानते हैं। तुलना के लिए सोमवार से शुक्रवार के बीच मिलने वाले दिन देखें, क्योंकि कुछ आदेश रविवार के त्योहार भी गिनते हैं।")}</p>`
           + table([t("State", "राज्य"), t("Named in the order", "आदेश में दर्ज"), t("Days off, Mon–Fri", "सोम–शुक्र"), t("Restricted", "ऐच्छिक")], o.states.map((s) => `<tr><td><a href="${urlOf(s, lang === "hi" && hiOf(s) ? "hi" : "en")}">${esc(K.P(s))}</a></td><td>${s.whole.length}</td><td>${s.week.length}</td><td>${s.optional ? (s.pick ? t(`${s.pick} of ${s.optional}`, `${s.optional} में से ${s.pick}`) : t(`${s.optional} listed`, `सूची में ${s.optional}`)) : "–"}</td></tr>`)), "states")
           : l.niOnly ? "" : sect(t("Compared with central government offices", "केंद्रीय कार्यालयों से अंतर"), `<p>${more.length ? t(`${l.name} closes on ${more.length} weekdays when central offices in Delhi work: `, `${l.hi} में ${more.length} ऐसे कामकाजी दिन छुट्टी है जब दिल्ली के केंद्रीय कार्यालय खुले रहते हैं: `) + more.map((d) => `${K.ds(d)} (${esc(plain(nameOn(l, d)))})`).join(", ") + t(".", "।") : ""}</p>
@@ -206,14 +220,12 @@ function build(ctx) {
   /* ---- Banks ---- */
   const allBut = (o, K, A) => { const n = o.areas.length; if (A.length === n) return K.t("all states listed here", "यहां दिए गए सभी राज्य");
     if (n - A.length < A.length / 2) { const s = new Set(A); return K.t("all except ", "इन्हें छोड़कर सभी: ") + K.and(o.areas.filter((a) => !s.has(a)).map(K.P)); } return A.map(K.P).join(", "); };
-  const saturdays = (y, m) => Array.from({ length: daysIn(y, m) }, (_, i) => isoOf(y, m, i + 1)).filter((d) => dow(d) === 6);
-  const WORKS = (K) => K.t("Yes. UPI, IMPS, NEFT and RTGS run on every day of the year, and so do ATMs, cards, net banking and mobile banking. Only branch work waits for the next working day: cheques, demand drafts, lockers and passbooks.",
-    "हां। यूपीआई, आईएमपीएस, एनईएफटी और आरटीजीएस साल के हर दिन चलते हैं। एटीएम, कार्ड, नेट बैंकिंग और मोबाइल बैंकिंग भी चालू रहती है। केवल शाखा के काम अगले कामकाजी दिन होते हैं: चेक, डिमांड ड्राफ्ट, लॉकर और पासबुक।");
   const bankPage = (o, lang) => {
     const K = kit(lang), { t, N } = K, Y = o.year, A = o.areas, by = [...A].sort((a, b) => a.extra.length - b.extra.length), lo = by[0], hi = by[by.length - 1];
     const all = Object.keys(o.events).filter((d) => o.closedOn(d).length >= A.length * 0.85), full = all.filter((d) => bankOff(d) || o.closedOn(d).length === A.length), apr = `${Y}-04-01`, aprOpen = A.filter((a) => !a.days.some((x) => x.d === apr));
     const names = uniq(A.flatMap((a) => a.days.map((x) => N(x.n)))), data = Object.fromEntries(A.map((a) => [a.slug, Object.fromEntries(a.days.map((x) => [x.d.slice(5), names.indexOf(N(x.n))]))]));
     const start = IST_DATE.startsWith(String(Y)) ? IST_DATE : `${Y}-01-01`;
+    const changed = A.filter((a) => a.rbi), changes = () => changed.length ? `${t("Changes so far:", "अब तक के बदलाव:")} ${esc(changed.map((a) => `${K.P(a)}: ${rbiTxt(a.rbi, K)}`).join(". "))}${t(".", "।")}` : t("No change so far.", "अब तक कोई बदलाव नहीं।");
     const lede = t(`Banks close on every Sunday, on the second and fourth Saturday of each month, and on their state's own holidays. In ${Y} the state holidays add between ${lo.extra.length} days (${lo.name}) and ${hi.extra.length} days (${hi.name}).`,
       `बैंक हर रविवार, महीने के दूसरे और चौथे शनिवार और अपने राज्य की छुट्टियों पर बंद रहते हैं। ${Y} में राज्य की छुट्टियों से ${lo.extra.length} दिन (${lo.hi}) से लेकर ${hi.extra.length} दिन (${hi.hi}) तक और जुड़ते हैं।`);
     const faq = [
@@ -222,7 +234,7 @@ function build(ctx) {
       { q: t(`Are banks closed on all Saturdays in ${Y}?`, `क्या ${Y} में हर शनिवार बैंक बंद रहेंगे?`), a: t("No. Only the second and fourth Saturdays are holidays. Banks work on the first, third and fifth Saturday unless the state has a holiday that day. A five-day week for banks has been proposed but is not in force.", "नहीं। केवल दूसरा और चौथा शनिवार छुट्टी है। पहले, तीसरे और पांचवें शनिवार को बैंक खुलते हैं, जब तक राज्य में उस दिन छुट्टी न हो। बैंकों में पांच दिन के सप्ताह का प्रस्ताव है, पर वह लागू नहीं हुआ है।") },
       { q: t(`Is 1 April ${Y} a bank holiday?`, `क्या 1 अप्रैल ${Y} को बैंक बंद रहेंगे?`), a: t(`Yes, for customers, in most states: banks close their yearly accounts. They stay open in ${K.and(aprOpen.map(K.P))}.`, `हां, ज़्यादातर राज्यों में ग्राहकों के लिए बैंक बंद रहते हैं, क्योंकि वार्षिक लेखाबंदी होती है। ${K.and(aprOpen.map(K.P))} में बैंक खुले रहेंगे।`) },
       { q: t("Do UPI, NEFT and ATMs work on a bank holiday?", "बैंक की छुट्टी के दिन यूपीआई, एनईएफटी और एटीएम चलते हैं?"), a: WORKS(K) }];
-    page(o, K, { slug: "bank", crumb: t("Bank holidays", "बैंक की छुट्टियां"), twin: true, basedOn: o.banks.source, faq, lede,
+    page(o, K, { slug: "bank", crumb: t("Bank holidays", "बैंक की छुट्टियां"), twin: true, modified: o.modified, basedOn: o.banks.source, faq, lede,
       h1: t(`Bank Holidays ${Y}: State-Wise List`, `बैंक की छुट्टियां ${Y}: राज्यवार सूची`), title: t(`Bank Holidays ${Y}: State-Wise List, Saturdays, Every Month`, `बैंक हॉलिडे ${Y}: राज्यवार सूची, शनिवार और हर महीने की छुट्टियां`),
       desc: t(`Bank holidays ${Y} for ${A.length} states and territories: check if your bank is open on any date, second and fourth Saturdays, 1 April closing and month-wise lists.`, `${A.length} राज्यों में ${Y} की बैंक छुट्टियां: किसी भी तारीख पर बैंक खुला है या बंद, दूसरा-चौथा शनिवार, 1 अप्रैल की बंदी और हर महीने की सूची।`),
       body: [
@@ -242,8 +254,8 @@ function build(ctx) {
         adSlot(lang === "hi" ? "hi-guide-inline" : "guide-inline"),
         sect(t("Bank holidays by state", "राज्यवार बैंक की छुट्टियां"), `<p>${t("The number is the days closed besides Sundays and the second and fourth Saturdays.", "संख्या रविवार और दूसरे-चौथे शनिवार के अलावा बंद रहने वाले दिनों की है।")}</p><div class="faq">${A.map((a) => `<details class="faq-item" id="${a.slug}"><summary>${esc(K.P(a))} (${a.extra.length})</summary><div class="faq-a">${a.list ? `<p><a href="${urlOf(a.list, lang === "hi" && hiOf(a.list) ? "hi" : "en")}">${t(`All ${esc(a.name)} government holidays`, `${esc(a.hi)} की सभी सरकारी छुट्टियां`)}</a></p>` : ""}<ul class="hol-cols">${a.days.map((x) => `<li><b>${K.ds(x.d)}</b> ${DSHORT[lang][dow(x.d)]}, ${esc(N(x.n))}</li>`).join("")}</ul></div></details>`).join("")}</div>`, "states"),
         sect(t("What works on a bank holiday", "बैंक की छुट्टी के दिन क्या चलता है"), `<p>${esc(WORKS(K).replace(/^(Yes\.|हां।) /, ""))}</p>`),
-        sect(t("How we checked this list", "यह सूची कैसे जांची गई"), `<p>${t(`State lists come from the orders each government signs under the Negotiable Instruments Act. For Arunachal Pradesh, Mizoram, Sikkim and Tripura we used RBI's own list, as it stood on ${H.fmt(o.banks.asOf)}. ${o.banks.compared} states and territories are in both, and we compared them date by date. On working days they differ in five of them. In Rajasthan (30 October) and Himachal Pradesh (18 October) we follow RBI, which has the extra day. The orders of Chhattisgarh, Jharkhand and Nagaland close banks on 1 April, which RBI's list does not show. Haryana, Madhya Pradesh and Puducherry come from the government's order alone. Punjab is missing because we have not found its signed bank order.`,
-          `राज्यों की सूची उनके परक्राम्य लिखत अधिनियम (NI Act) के हस्ताक्षरित आदेशों से ली गई है। अरुणाचल प्रदेश, मिज़ोरम, सिक्किम और त्रिपुरा के लिए ${H.fmt(o.banks.asOf, "hi")} की आरबीआई की सूची ली गई है। ${o.banks.compared} राज्य और केंद्र शासित प्रदेश दोनों में हैं और उनका हर तारीख पर मिलान किया गया। कामकाजी दिनों में पांच जगह अंतर है। राजस्थान (30 अक्टूबर) और हिमाचल प्रदेश (18 अक्टूबर) में हमने आरबीआई की सूची मानी है, जिसमें एक दिन ज़्यादा है। छत्तीसगढ़, झारखंड और नागालैंड के आदेश 1 अप्रैल को बैंक बंद रखते हैं, जो आरबीआई की सूची में नहीं है। हरियाणा, मध्य प्रदेश और पुदुचेरी की सूची केवल सरकार के आदेश से है। पंजाब का हस्ताक्षरित बैंक आदेश नहीं मिला, इसलिए वह यहां नहीं है।`)}</p>`),
+        sect(t("How we checked this list", "यह सूची कैसे जांची गई"), `<p>${t(`State lists come from the orders each government signs under the Negotiable Instruments Act. For Arunachal Pradesh, Mizoram, Sikkim and Tripura we used RBI's own list. ${o.banks.compared} states and territories are in both, and on ${H.fmt(o.banks.asOf)} we compared them date by date. On working days they differ in five of them. In Rajasthan (30 October) and Himachal Pradesh (18 October) we follow RBI, which has the extra day. The orders of Chhattisgarh, Jharkhand and Nagaland close banks on 1 April, which RBI's list does not show. Haryana, Madhya Pradesh and Puducherry come from the government's order alone. Punjab is missing because we have not found its signed bank order.</p><p>States add or move holidays during the year. This site reads RBI's list again several times a day and takes over what changed. Last read on ${H.fmt(o.rbiRead)}. ${changes("en")}`,
+          `राज्यों की सूची उनके परक्राम्य लिखत अधिनियम (NI Act) के हस्ताक्षरित आदेशों से ली गई है। अरुणाचल प्रदेश, मिज़ोरम, सिक्किम और त्रिपुरा के लिए आरबीआई की सूची ली गई है। ${o.banks.compared} राज्य और केंद्र शासित प्रदेश दोनों में हैं और ${H.fmt(o.banks.asOf, "hi")} को उनका हर तारीख पर मिलान किया गया। कामकाजी दिनों में पांच जगह अंतर है। राजस्थान (30 अक्टूबर) और हिमाचल प्रदेश (18 अक्टूबर) में हमने आरबीआई की सूची मानी है, जिसमें एक दिन ज़्यादा है। छत्तीसगढ़, झारखंड और नागालैंड के आदेश 1 अप्रैल को बैंक बंद रखते हैं, जो आरबीआई की सूची में नहीं है। हरियाणा, मध्य प्रदेश और पुदुचेरी की सूची केवल सरकार के आदेश से है। पंजाब का हस्ताक्षरित बैंक आदेश नहीं मिला, इसलिए वह यहां नहीं है।</p><p>राज्य साल के बीच में भी छुट्टी जोड़ते या बदलते हैं। यह साइट दिन में कई बार आरबीआई की सूची पढ़ती है और बदलाव अपने आप ले लेती है। आखिरी बार ${H.fmt(o.rbiRead, "hi")} को पढ़ी गई। ${changes("hi")}`)}</p>`),
       ], source: t(`Source: <a href="${esc(o.banks.source)}" rel="nofollow noopener" target="_blank">RBI holiday list</a> and state orders. Checked on ${H.fmt(o.checked)}. States can still add or move a holiday; RBI updates its list when they do.`,
         `स्रोत: <a href="${esc(o.banks.source)}" rel="nofollow noopener" target="_blank">आरबीआई की छुट्टियों की सूची</a> और राज्यों के आदेश। ${H.fmt(o.checked, "hi")} को जांचा गया। राज्य बाद में भी छुट्टी जोड़ या बदल सकते हैं।`) });
   };
@@ -272,7 +284,7 @@ function build(ctx) {
           `${K.and(openSat.map(dayOf))} ${M} को शनिवार के दिन बैंक खुले रहेंगे${ex.length ? `, सिवाय उन राज्यों के जहां छुट्टी है: ${ex.map(([d, c]) => `${K.dn(d)} को ${c.length > 8 ? `${c.length} राज्यों` : K.and(c.map(K.P))} में`).join("; ")}` : ""}। ${K.and(offSat.map(dayOf))} ${M} को बैंक बंद रहेंगे।`); })() },
       { q: t("Do UPI, NEFT and ATMs work on a bank holiday?", "बैंक की छुट्टी के दिन यूपीआई, एनईएफटी और एटीएम चलते हैं?"), a: WORKS(K) }];
     const gov = o.central.named.filter((h) => monOf(h.d) === m), free = o.central.free.filter((b) => monOf(b.from) === m || monOf(b.to) === m);
-    page(o, K, { slug: MSLUG[m], crumb: M, twin: true, faq, lede, basedOn: o.banks.source,
+    page(o, K, { slug: MSLUG[m], crumb: M, twin: true, modified: o.modified, faq, lede, basedOn: o.banks.source,
       h1: t(`Bank and Government Holidays in ${M} ${Y}`, `${M} ${Y} में बैंक और सरकारी छुट्टियां`), title: t(`Bank Holidays in ${M} ${Y}: State-Wise Dates, Saturdays`, `${M} ${Y} में बैंक कब बंद रहेंगे: राज्यवार छुट्टियां`),
       desc: t(`${M} ${Y} bank holidays by state and date${bank.length ? `: ${bank.slice(0, 4).map((d) => `${dayOf(d)} ${SHORT.en[m]}`).join(", ")}${bank.length > 4 ? " and more" : ""}` : ""}. Closed Saturdays: ${offSat.map(dayOf).join(" and ")}. Government office holidays too.`,
         `${M} ${Y} में बैंक की छुट्टियां राज्य और तारीख के हिसाब से। बंद शनिवार: ${offSat.map(dayOf).join(" और ")}। केंद्र और राज्यों की सरकारी छुट्टियां भी।`),
@@ -321,6 +333,7 @@ function build(ctx) {
     for (const lang of ["en", "hi"]) { bankPage(o, lang); for (let m = 0; m < 12; m++) monthPage(o, m, lang); }
     weekendsPage(o);
   }
+  out.pages.push(...require("./bank-today.js").build(ctx, years, { kit, urlOf, saturdays, WORKS }));
 
   /* ---- Links into the section from the rest of the site ---- */
   const today = String(cur.year) === IST_DATE.slice(0, 4) ? Number(IST_DATE.slice(5, 7)) - 1 : 0;
@@ -328,7 +341,7 @@ function build(ctx) {
   out.home = (lang = "en") => { const K = kit(lang), Y = cur.year, root = `${K.base}${Y}/`, S = lang === "hi" ? cur.states.filter(hiOf) : cur.states;
     return `<section class="home-tools">
     <div class="hu-head"><h2 class="section-h">${K.t(`Holiday calendar ${Y}`, `छुट्टियों का कैलेंडर ${Y}`)}</h2><a class="backlink" href="${root}">${K.t("All lists", "सभी सूचियां")} &rarr;</a></div>
-    <ul class="link-grid"><li><a href="${root}">${K.t("Central government holidays", "केंद्र सरकार की छुट्टियां")}</a></li><li><a href="${root}bank/">${K.t("Bank holidays, state-wise", "बैंक की छुट्टियां, राज्यवार")}</a></li>${near.map((m) => `<li><a href="${root}${MSLUG[m]}/">${K.t(`Bank holidays in ${MONTHS.en[m]}`, `${MONTHS.hi[m]} में बैंक की छुट्टियां`)}</a></li>`).join("")}${lang === "en" ? `<li><a href="${root}long-weekends/">Long weekends ${Y}</a></li>` : ""}${S.map((l) => `<li><a href="${urlOf(l, lang)}">${K.t(`${esc(ABBR.en[l.slug] || l.name)} holidays`, `${l.hi} की छुट्टियां`)}</a></li>`).join("")}</ul>
+    <ul class="link-grid"><li><a href="${lang === "hi" ? "/hi" : ""}/bank-holiday-today/">${K.t("Is the bank open today?", "आज बैंक खुला है या बंद?")}</a></li><li><a href="${root}">${K.t("Central government holidays", "केंद्र सरकार की छुट्टियां")}</a></li><li><a href="${root}bank/">${K.t("Bank holidays, state-wise", "बैंक की छुट्टियां, राज्यवार")}</a></li>${near.map((m) => `<li><a href="${root}${MSLUG[m]}/">${K.t(`Bank holidays in ${MONTHS.en[m]}`, `${MONTHS.hi[m]} में बैंक की छुट्टियां`)}</a></li>`).join("")}${lang === "en" ? `<li><a href="${root}long-weekends/">Long weekends ${Y}</a></li>` : ""}${S.map((l) => `<li><a href="${urlOf(l, lang)}">${K.t(`${esc(ABBR.en[l.slug] || l.name)} holidays`, `${l.hi} की छुट्टियां`)}</a></li>`).join("")}</ul>
   </section>`; };
   out.stateLink = (slug, lang = "en") => { const K = kit(lang), l = cur.states.find((x) => x.slug === slug), a = cur.areas.find((x) => x.slug === slug), Y = cur.year;
     if (l && (lang === "en" || hiOf(l))) return `<p class="hol-jobs"><a href="${urlOf(l, lang)}">${K.t(`${l.name} government holidays ${Y}: list and PDF`, `${l.hi} की सरकारी छुट्टियां ${Y}: सूची और PDF`)} &rarr;</a></p>`;
@@ -346,19 +359,21 @@ function footLinks(iso) {
   return o ? `
     <a href="/holidays/${o.year}/">Government holidays ${o.year}</a>
     <a href="/holidays/${o.year}/bank/">Bank holidays ${o.year}</a>
+    <a href="/bank-holiday-today/">Is the bank open today?</a>
     <a href="/holidays/${o.year}/long-weekends/">Long weekends ${o.year}</a>` : "";
 }
 
 /** Pictures for og.js: the calendar sheet of every list, and a share image for every page. */
 function images(site) {
-  const L = [];
-  for (const o of H.load().map(prepare)) {
+  const L = [], years = H.load().map((o) => prepare(o));
+  for (const o of years) {
     const card = (slug, title, facts, kicker = `Holiday calendar ${o.year}`) => L.push({ file: `og/holidays/${o.year}-${slug}.png`, kicker, title, facts });
     for (const l of o.lists) {
       L.push({ file: pngFile(l), svg: H.svg(sheetOf(l, site.replace(/^https?:\/\//, ""))) });
       card(l.slug, `${l.slug === "central" ? "Central" : l.name} Government Holidays ${o.year}`, [`${l.whole.length} holidays`, `${l.free.length} long weekends`, "PDF and calendar"]);
     }
     card("bank", `Bank Holidays ${o.year}: State-Wise List`, [`${o.areas.length} states and UTs`, "Check any date"], "Banks");
+    if (o === years[0]) L.push({ file: "og/holidays/bank-today.png", kicker: "Banks", title: "Is the Bank Open Today?", facts: ["Today and tomorrow", "Every state", "RBI list"] });
     card("long-weekends", `Long Weekends ${o.year}`, ["Every state", "Best days to take leave"]);
     MONTHS.en.forEach((M, m) => { const n = Object.keys(o.events).filter((d) => monOf(d) === m && !bankOff(d) && o.closedOn(d).length).length; card(MSLUG[m], `Bank Holidays in ${M} ${o.year}`, [`State holidays on ${n} date${n === 1 ? "" : "s"}`, "State-wise list"], "Banks"); });
   }

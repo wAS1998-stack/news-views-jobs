@@ -117,6 +117,11 @@ jobs:
       - name: Price index and DA rates (Labour Bureau, no AI; asks often only while something is due)
         run: node fetch-da.js
 
+      - name: RBI's bank holiday list (about four times a day, no AI; the holiday pages and "Is the bank open today?" follow it)
+        timeout-minutes: 5
+        continue-on-error: true
+        run: node fetch-rbi.js
+
       - name: Exam forms (new information bulletins once a day, the official documents behind the photo size pages once a week; no AI)
         timeout-minutes: 6
         continue-on-error: true

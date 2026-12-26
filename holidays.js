@@ -150,6 +150,52 @@ function svg(steps) {
     : `<text x="${s.x}" y="${s.y}" font-family="Inter" font-weight="${s.bold ? 800 : 600}" font-size="${s.size}"${s.mid ? ' text-anchor="middle"' : ""} fill="${s.fill || "#000"}">${x(s.s)}</text>`).join("")}</svg>`;
 }
 
+/* ---- RBI's own bank list (data/holidays/rbi.json, read by fetch-rbi.js) -- */
+const nth = (d) => Math.ceil(dayOf(d) / 7);
+const isOff = (d, sat) => dow(d) === 0 || (dow(d) === 6 && (sat === "all" || (sat === "24" && nth(d) % 2 === 0) || (sat === "2" && nth(d) === 2)));
+const bankOff = (d) => isOff(d, "24");
+/* State: name, Hindi name, RBI's offices there. Punjab, Haryana and Puducherry have none of their own (the Chandigarh list
+   is the city's). */
+const AREAS = {
+  "andhra-pradesh": ["Andhra Pradesh", "आंध्र प्रदेश", "Vijayawada"], "arunachal-pradesh": ["Arunachal Pradesh", "अरुणाचल प्रदेश", "Itanagar"], assam: ["Assam", "असम", "Guwahati"],
+  bihar: ["Bihar", "बिहार", "Patna"], chandigarh: ["Chandigarh", "चंडीगढ़", "Chandigarh"], chhattisgarh: ["Chhattisgarh", "छत्तीसगढ़", "Raipur"], delhi: ["Delhi", "दिल्ली", "New Delhi"],
+  goa: ["Goa", "गोवा", "Panaji"], gujarat: ["Gujarat", "गुजरात", "Ahmedabad"], "himachal-pradesh": ["Himachal Pradesh", "हिमाचल प्रदेश", "Shimla"],
+  "jammu-kashmir": ["Jammu & Kashmir", "जम्मू-कश्मीर", "Jammu", "Srinagar"], jharkhand: ["Jharkhand", "झारखंड", "Ranchi"], karnataka: ["Karnataka", "कर्नाटक", "Bengaluru"],
+  kerala: ["Kerala", "केरल", "Thiruvananthapuram", "Kochi"], "madhya-pradesh": ["Madhya Pradesh", "मध्य प्रदेश", "Bhopal"],
+  maharashtra: ["Maharashtra", "महाराष्ट्र", "Mumbai", "Nagpur", "Belapur"], manipur: ["Manipur", "मणिपुर", "Imphal"], meghalaya: ["Meghalaya", "मेघालय", "Shillong"],
+  mizoram: ["Mizoram", "मिज़ोरम", "Aizawl"], nagaland: ["Nagaland", "नागालैंड", "Kohima"], odisha: ["Odisha", "ओडिशा", "Bhubaneswar"], rajasthan: ["Rajasthan", "राजस्थान", "Jaipur"],
+  sikkim: ["Sikkim", "सिक्किम", "Gangtok"], "tamil-nadu": ["Tamil Nadu", "तमिलनाडु", "Chennai"], telangana: ["Telangana", "तेलंगाना", "Hyderabad"],
+  tripura: ["Tripura", "त्रिपुरा", "Agartala"], "uttar-pradesh": ["Uttar Pradesh", "उत्तर प्रदेश", "Lucknow", "Kanpur"], uttarakhand: ["Uttarakhand", "उत्तराखंड", "Dehradun"],
+  "west-bengal": ["West Bengal", "पश्चिम बंगाल", "Kolkata"] };
+const loadRBI = (file = path.join(__dirname, "data", "holidays", "rbi.json")) => { try { return JSON.parse(fs.readFileSync(file, "utf8")); } catch { return { now: {}, gone: {}, names: {} }; } };
+/** What RBI's list says that ours (ISO dates) does not. add: working days it has and we lack; part: the same, but only at
+    some of the state's offices; drop: days of ours that it had once and took off. A day it never had (1 April in three
+    states whose orders close banks) stays. */
+function rbiDiff(rbi, year, slug, ours) {
+  const Y = String(year), now = (rbi.now || {})[Y] || {}, gone = (rbi.gone || {})[Y] || {}, set = (s) => new Set(String(s || "").split(" ").filter(Boolean).map((d) => `${Y}-${d}`));
+  const offices = (AREAS[slug] || []).slice(2).filter((o) => now[o]), has = offices.map((o) => set(now[o])), all = [...new Set(has.flatMap((s) => [...s]))].sort(), mine = new Set(ours);
+  const more = all.filter((d) => !mine.has(d) && !bankOff(d));
+  return { add: more.filter((d) => has.every((s) => s.has(d))), part: more.filter((d) => !has.every((s) => s.has(d))).map((d) => [d, offices.filter((_, i) => has[i].has(d))]),
+    drop: [...mine].filter((d) => offices.some((o) => set(gone[o]).has(d)) && !all.includes(d)) };
+}
+/** RBI's wording -> our name for the day (its Hindi is in names-hi.json). */
+const RBI_NAMES = [[/yearly accounts/i, "Annual closing of bank accounts"], [/election|\bpoll/i, "Election day"], [/khutub|fitr|ramjan/i, "Eid-ul-Fitr"], [/bakri|zuha|azha/i, "Eid-ul-Zuha (Bakrid)"], [/last day of moh?arr?am/i, "Muharram (last day)"], [/shab-i-qadr/i, "Shab-i-Qadr"],
+  [/m[ou]harr?[au]m|ashoora/i, "Muharram"], [/friday following eid/i, "Friday after Eid-i-Milad"], [/milad|mawlid/i, "Milad-un-Nabi"], [/togan/i, "Pa Togan Nengminja Sangma's Death Anniversary"], [/kiang n/i, "U Kiang Nangbah's Death Anniversary"],
+  [/soso tham/i, "U SoSo Tham's Death Anniversary"], [/tirot/i, "U Tirot Sing's Death Anniversary"], [/christmas celebration/i, "Christmas celebration"], [/holi.*(second|2nd) day/i, "Holi (second day)"], [/dhulandi/i, "Holi"], [/dol jatra/i, "Doljatra"],
+  [/yaosang/i, "Yaosang (second day)"], [/navratra sth/i, "Navratra Sthapana"], [/1st navratra/i, "First Navratra"], [/^a+yu[dt]ha? poo?ja/i, "Ayudha Pooja"], [/ayyan ?kali/i, "Ayyankali Jayanthi"], [/basanta? panchami/i, "Basant Panchami"], [/saraswati puja/i, "Saraswati Puja"],
+  [/nababarsha/i, "Bengali New Year (Nababarsha)"], [/parshuram/i, "Parshuram Jayanti"], [/raghunath murmu/i, "Pandit Raghunath Murmu Jayanti"], [/vivekananda/i, "Swami Vivekananda's Birthday"], [/syama prasad/i, "Dr. Syama Prasad Mookerjee's Birthday"],
+  [/buisu/i, "Buisu festival"], [/nazrul/i, "Kazi Nazrul Islam's Birthday"], [/bir bikram/i, "Maharaja Bir Bikram Kishore Manikya's Birthday"], [/hari singh/i, "Maharaja Hari Singh's Birthday"], [/netaji/i, "Netaji Subhas Chandra Bose Jayanti"],
+  [/chh?ath/i, "Chhath Puja"], [/ambedkar/i, "Dr. B. R. Ambedkar Jayanti"], [/drukpa/i, "Drukpa Tshe-zi"], [/deepavali\)|kali puja/i, "Diwali"], [/durga ?shtami|maha ashtami/i, "Durga Ashtami"], [/maha saptami/i, "Durga Puja (Maha Saptami)"], [/^maha ?navami/i, "Maha Navami"],
+  [/^maha dashami/i, "Vijaya Dashami"], [/^dussehra/i, "Dussehra"], [/ganesh ch|vinayaka/i, "Ganesh Chaturthi"], [/samvatsari/i, "Samvatsari"], [/govardhan/i, "Govardhan Puja"], [/imoinu/i, "Imoinu Iratpa"], [/janmashtami|krishna/i, "Janmashtami"], [/kanakadasa/i, "Kanakadasa Jayanti"],
+  [/^kang|^rath/i, "Rath Yatra"], [/rajyo/i, "Kannada Rajyotsava"], [/shivratri/i, "Maha Shivratri"], [/mahalaya/i, "Mahalaya Amavasya"], [/mahavir/i, "Mahavir Jayanti"], [/new year's day celeb/i, "New Year celebration"], [/pang.?lhabsol/i, "Pang Lhabsol"], [/patriot/i, "Patriots' Day"],
+  [/kabir/i, "Sant Kabir Jayanti"], [/ram navami/i, "Ram Navami"], [/state inauguration/i, "Statehood Day"], [/sankardev/i, "Srimanta Sankardeva's Tirubhav Tithi"], [/uttarayana/i, "Makar Sankranti"], [/vikram sam/i, "Gujarati New Year (Vikram Samvat)"]];
+/** RBI's name for a day in our words. A name nobody has translated yet is "a holiday declared by the state" on Hindi pages. */
+function rbiName(rbi, d) {
+  const n = [...new Set(String((rbi.names || {})[d] || "Bank holiday").split("/").map((x) => x.trim()).filter(Boolean).map((x) => (RBI_NAMES.find(([re]) => re.test(x)) || [, x])[1]))].slice(0, 3).join(" / ").slice(0, 90);
+  if (/[A-Za-z]/.test(nm(n, "hi"))) HI[n] = [...new Set(n.split(" / ").map((p) => HI[p] || "राज्य में घोषित अवकाश"))].join(" / ");
+  return n;
+}
+
 /* ---- Words ------------------------------------------------------------ */
 const SHORT = { en: MONTHS.en.map((m) => m.slice(0, 3)), hi: ["जन.", "फर.", "मार्च", "अप्रैल", "मई", "जून", "जुलाई", "अग.", "सित.", "अक्टू.", "नव.", "दिस."] };
 const DSHORT = { en: DAYS.en.map((d) => d.slice(0, 3)), hi: ["रवि", "सोम", "मंगल", "बुध", "गुरु", "शुक्र", "शनि"] };
@@ -185,4 +231,4 @@ const WORDS = {
   hi: { mon: SHORT.hi, dow: DSHORT.hi, h0: "बिना छुट्टी लिए लंबे वीकेंड", h1: "कम छुट्टी में ज़्यादा दिन आराम", off: "आपकी छुट्टी", leave: "इन दिनों छुट्टी लें", hol: "अवकाश", days: "दिन", none: "इस साप्ताहिक अवकाश के साथ कोई लंबा वीकेंड नहीं बनता।" },
 };
 
-module.exports = { hdTable, WORDS, HI, nm, MOON, fmt, load, byDate, hdPlan, optionalBreaks, ics, sheet, pdf, svg, MONTHS, DAYS, SHORT, DSHORT, dow, dayOf, monOf, at };
+module.exports = { nth, isOff, bankOff, AREAS, loadRBI, rbiDiff, rbiName, hdTable, WORDS, HI, nm, MOON, fmt, load, byDate, hdPlan, optionalBreaks, ics, sheet, pdf, svg, MONTHS, DAYS, SHORT, DSHORT, dow, dayOf, monOf, at };
