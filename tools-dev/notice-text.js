@@ -6,6 +6,7 @@
  *
  * grep = FULL saves the whole text with its columns (tables), the links of a page that name a calendar, a PDF or a year,
  * and, for a scanned PDF (no text in it; every PDF with grep = PAGES), its first pages as small pictures in data/notice-pages/ (delete after reading).
+ * md5 = the document's fingerprint: a copy on another site with the same one is the official file.
  *
  * Every document is tried directly, then through the site's own relay. PDFs are read with pdftotext. Nothing is
  * published: the excerpts go to data/notice-text.json, for a person (or Claude) to read before writing a fact.
@@ -40,7 +41,7 @@ async function read(url) {
       if (!pdf) return { via, pdf, text: L.stripTags(buf.toString("utf8")), links: FULL ? linksIn(buf.toString("utf8"), url) : undefined };
       const f = path.join(fs.mkdtempSync(path.join(os.tmpdir(), "notice-")), "n.pdf");
       fs.writeFileSync(f, buf);
-      return { via, pdf, file: f, bytes: buf.length, text: execFileSync("pdftotext", ["-layout", f, "-"], { maxBuffer: 64e6 }).toString("utf8") };
+      return { via, pdf, file: f, bytes: buf.length, md5: require("crypto").createHash("md5").update(buf).digest("hex"), text: execFileSync("pdftotext", ["-layout", f, "-"], { maxBuffer: 64e6 }).toString("utf8") };
     } catch (e) { errors.push(`${via}: ${String((e.cause && e.cause.code) || e.message).slice(0, 90)}`); }
   }
   throw new Error(errors.join(" | "));
@@ -81,7 +82,7 @@ async function main() {
     for (let u; (u = queue.shift()); ) {
       try {
         const d = await read(u), chars = d.text.replace(/\s+/g, " ").trim().length;
-        if (FULL) { const text = d.text.replace(/[ \t]+$/gm, "").replace(/\n{3,}/g, "\n\n").slice(0, 60000); rows.push({ url: u, via: d.via, bytes: d.bytes, chars, text, links: d.links, pages: d.pdf && (SCAN || chars < 300) ? pictures(d.file, urls.indexOf(u)) : undefined, hits: [] }); continue; }
+        if (FULL) { const text = d.text.replace(/[ \t]+$/gm, "").replace(/\n{3,}/g, "\n\n").slice(0, 60000); rows.push({ url: u, via: d.via, bytes: d.bytes, md5: d.md5, chars, text, links: d.links, pages: d.pdf && (SCAN || chars < 300) ? pictures(d.file, urls.indexOf(u)) : undefined, hits: [] }); continue; }
         rows.push({ url: u, via: d.via, bytes: d.bytes, chars: d.text.replace(/\s+/g, " ").trim().length, hits: excerpts(d.text) });
       }
       catch (e) { rows.push({ url: u, error: e.message }); }
