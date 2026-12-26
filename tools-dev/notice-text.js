@@ -5,7 +5,7 @@
  * (separated by spaces or commas), grep = what to look for (default: photograph and signature sizes).
  *
  * grep = FULL saves the whole text with its columns (tables), the links of a page that name a calendar, a PDF or a year,
- * and, for a scanned PDF (no text in it), its first pages as small pictures in data/notice-pages/ (delete after reading).
+ * and, for a scanned PDF (no text in it; every PDF with grep = PAGES), its first pages as small pictures in data/notice-pages/ (delete after reading).
  *
  * Every document is tried directly, then through the site's own relay. PDFs are read with pdftotext. Nothing is
  * published: the excerpts go to data/notice-text.json, for a person (or Claude) to read before writing a fact.
@@ -16,7 +16,7 @@ const L = require("../lib.js");
 
 const SITE = (L.CONFIG.url || "https://news-views.in").replace(/\/$/, "");
 const KEY = String(process.env.RELAY_KEY || "").trim();
-const FULL = process.env.GREP === "FULL", PAGES = path.join(__dirname, "..", "data", "notice-pages");
+const FULL = /^(FULL|PAGES)$/.test(process.env.GREP || ""), SCAN = process.env.GREP === "PAGES", PAGES = path.join(__dirname, "..", "data", "notice-pages");
 const GREP = new RegExp((!FULL && process.env.GREP) || String.raw`\b\d{1,4} ?(?:kb|k\.b\.|kilo ?bytes?)\b|\b\d{2,4} ?(?:[x×*]|by) ?\d{2,4} ?(?:pixels?|px)|\b\d(?:\.\d)? ?cm ?[x×*]|live photo`, "i");
 const NEAR = new RegExp(process.env.NEAR || (process.env.GREP ? "." : "photo|signature|thumb|scan|image|jpe?g"), "i");   // own pattern: every match counts
 const AROUND = Number(process.env.AROUND || 320), MAX = Number(process.env.MAX || (process.env.GREP ? 40 : 14));
@@ -81,7 +81,7 @@ async function main() {
     for (let u; (u = queue.shift()); ) {
       try {
         const d = await read(u), chars = d.text.replace(/\s+/g, " ").trim().length;
-        if (FULL) { const text = d.text.replace(/[ \t]+$/gm, "").replace(/\n{3,}/g, "\n\n").slice(0, 60000); rows.push({ url: u, via: d.via, bytes: d.bytes, chars, text, links: d.links, pages: d.pdf && chars < 300 ? pictures(d.file, urls.indexOf(u)) : undefined, hits: [] }); continue; }
+        if (FULL) { const text = d.text.replace(/[ \t]+$/gm, "").replace(/\n{3,}/g, "\n\n").slice(0, 60000); rows.push({ url: u, via: d.via, bytes: d.bytes, chars, text, links: d.links, pages: d.pdf && (SCAN || chars < 300) ? pictures(d.file, urls.indexOf(u)) : undefined, hits: [] }); continue; }
         rows.push({ url: u, via: d.via, bytes: d.bytes, chars: d.text.replace(/\s+/g, " ").trim().length, hits: excerpts(d.text) });
       }
       catch (e) { rows.push({ url: u, error: e.message }); }
