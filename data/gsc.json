@@ -1,20 +1,15 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "property": "https://news-views.in/",
  "range": [
-  "2026-11-26",
-  "2026-12-23"
+  "2026-11-27",
+  "2026-12-24"
  ],
  "totals": {
   "clicks": 8,
-  "impressions": 355
+  "impressions": 319
  },
  "daily": [
-  {
-   "date": "2026-11-26",
-   "clicks": 0,
-   "impressions": 44
-  },
   {
    "date": "2026-11-27",
    "clicks": 1,
@@ -149,19 +144,24 @@
    "date": "2026-12-23",
    "clicks": 1,
    "impressions": 19
+  },
+  {
+   "date": "2026-12-24",
+   "clicks": 0,
+   "impressions": 8
   }
  ],
  "home": {
   "page": "/",
   "clicks": 0,
-  "impressions": 16,
+  "impressions": 11,
   "ctr": 0,
-  "position": 18.5
+  "position": 23.3
  },
  "brand": {
   "range": [
-   "2026-09-25",
-   "2026-12-23"
+   "2026-09-26",
+   "2026-12-24"
   ],
   "rows": []
  },
@@ -176,15 +176,15 @@
   {
    "page": "/jobs/jhdc-latehar-rural-home-guard-urban-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 2,
-   "impressions": 41,
-   "ctr": 4.88,
-   "position": 2.8
+   "impressions": 29,
+   "ctr": 6.9,
+   "position": 2.7
   },
   {
    "page": "/jobs/naval-dockyard-visakhapatnam-apprentice-fitter-2027/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 1,
-   "impressions": 10,
-   "ctr": 10,
+   "impressions": 12,
+   "ctr": 8.33,
    "position": 2
   },
   {
@@ -204,16 +204,16 @@
   {
    "page": "/jobs/tgpsc-technical-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 1,
-   "impressions": 1,
-   "ctr": 100,
+   "impressions": 2,
+   "ctr": 50,
    "position": 2
   },
   {
    "page": "/",
    "clicks": 0,
-   "impressions": 16,
+   "impressions": 11,
    "ctr": 0,
-   "position": 18.5
+   "position": 23.3
   },
   {
    "page": "/guides/how-to-prepare-ssc-cgl/",
@@ -242,20 +242,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 6
-  },
-  {
-   "page": "/jobs/dcpu-chennai-south-legal-cum-probation-2026/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 2
-  },
-  {
-   "page": "/jobs/district-panchayat-kondagaon-accountant-program-officer-2026/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 10
   },
   {
    "page": "/jobs/djhs-madurai-echo-technician-ayush-medical-2026/",
@@ -309,9 +295,9 @@
   {
    "page": "/jobs/igntu-junior-research-fellow-project-fellow-2026/",
    "clicks": 0,
-   "impressions": 12,
+   "impressions": 6,
    "ctr": 0,
-   "position": 3.3
+   "position": 3.2
   },
   {
    "page": "/jobs/iit-delhi-walkin-senior-project-engineer-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
@@ -326,6 +312,13 @@
    "impressions": 3,
    "ctr": 0,
    "position": 3
+  },
+  {
+   "page": "/jobs/kea-agriculture-officer-assistant-agriculture-officer-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
   },
   {
    "page": "/jobs/lhmc-junior-senior-resident-2026/",
@@ -358,7 +351,7 @@
   {
    "page": "/jobs/niepmd-ear-mould-technician-assistant-professor-2026/",
    "clicks": 0,
-   "impressions": 106,
+   "impressions": 96,
    "ctr": 0,
    "position": 5.9
   },
@@ -370,18 +363,11 @@
    "position": 4
   },
   {
-   "page": "/jobs/rajasthan-safai-karamchari-2026/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 5
-  },
-  {
    "page": "/jobs/rrc-bhubaneswar-level-1-provisional-panel-out-2024/",
    "clicks": 0,
-   "impressions": 15,
+   "impressions": 17,
    "ctr": 0,
-   "position": 6
+   "position": 5.7
   },
   {
    "page": "/jobs/rrc-chennai-provisional-part-panel-out-2026/",
@@ -400,9 +386,9 @@
   {
    "page": "/jobs/smc-faculty-associate-professor-assistant-professor-2026/",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
-   "position": 10
+   "position": 7
   },
   {
    "page": "/jobs/ssc-sr-technical-assistant-accepted-rejected-2026/",
@@ -410,13 +396,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 4
-  },
-  {
-   "page": "/jobs/supreme-court-india-recruit-court-master/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 84
   },
   {
    "page": "/jobs/swr-goods-train-manager-junior-engineer-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
@@ -468,18 +447,25 @@
    "position": 61
   },
   {
+   "page": "/qualification/engineering-diploma/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
    "page": "/qualification/graduate/",
    "clicks": 0,
-   "impressions": 10,
+   "impressions": 7,
    "ctr": 0,
-   "position": 9.2
+   "position": 8.6
   },
   {
    "page": "/qualification/post-graduate/",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 8
+   "position": 37
   },
   {
    "page": "/state/all-india/",
@@ -498,16 +484,16 @@
   {
    "page": "/updates/upsc-epfo-apfc-exam-date-2026-check-exam-dates-at-upsc-gov-in/",
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 6,
    "ctr": 0,
-   "position": 86.6
+   "position": 86.2
   },
   {
    "page": "/updates/wbssc-group-c-and-d-cut-off-2026-check-region-category-and-qualifying-/",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 3,
    "ctr": 0,
-   "position": 64
+   "position": 64.7
   }
  ],
  "topQueries": [
@@ -521,9 +507,9 @@
   {
    "query": "jharkhand government jobs vacancy 2026",
    "clicks": 1,
-   "impressions": 12,
-   "ctr": 8.33,
-   "position": 2.8
+   "impressions": 9,
+   "ctr": 11.11,
+   "position": 2.7
   },
   {
    "query": "part time jobs in peenya",
@@ -554,6 +540,13 @@
    "position": 2
   },
   {
+   "query": "agricultural engineering jobs",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
    "query": "any govt job vacancy in west bengal",
    "clicks": 0,
    "impressions": 1,
@@ -562,13 +555,6 @@
   },
   {
    "query": "ap govt jobs in the last 3 days",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 2
-  },
-  {
-   "query": "assistant probation officer",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
@@ -589,13 +575,6 @@
    "position": 91
   },
   {
-   "query": "court master salary",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 84
-  },
-  {
    "query": "daily wages",
    "clicks": 0,
    "impressions": 1,
@@ -605,9 +584,9 @@
   {
    "query": "dgafms group c cut off",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
-   "position": 62
+   "position": 46
   },
   {
    "query": "divyangjan recruitment 2026",
@@ -619,9 +598,9 @@
   {
    "query": "east coast railway bhubaneswar vacancy",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 5
+   "position": 4
   },
   {
    "query": "epfo apfc exam date",
@@ -661,28 +640,21 @@
   {
    "query": "free job alert 2026",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0,
-   "position": 2.7
+   "position": 2.5
   },
   {
    "query": "free job alert jharkhand",
    "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 3
-  },
-  {
-   "query": "free job alert jharkhand 2026",
-   "clicks": 0,
-   "impressions": 1,
+   "impressions": 3,
    "ctr": 0,
    "position": 3
   },
   {
    "query": "freejobalert jharkhand",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
    "position": 3
   },
@@ -801,14 +773,14 @@
   {
    "query": "igntu recruitment",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 2,
    "ctr": 0,
-   "position": 3.3
+   "position": 2
   },
   {
    "query": "igntu recruitment 2026",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
    "position": 4
   },
@@ -841,13 +813,6 @@
    "position": 2.5
   },
   {
-   "query": "jharkhand government jobs",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
-  },
-  {
    "query": "jharkhand recruitment 2026",
    "clicks": 0,
    "impressions": 1,
@@ -878,19 +843,12 @@
   {
    "query": "job alert jharkhand",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0,
    "position": 3
   },
   {
    "query": "job alert jharkhand 2026",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
-  },
-  {
-   "query": "job vacancy in jharkhand government",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
@@ -948,9 +906,9 @@
   {
    "query": "niepmd chennai recruitment 2026",
    "clicks": 0,
-   "impressions": 19,
+   "impressions": 16,
    "ctr": 0,
-   "position": 5.9
+   "position": 5.8
   },
   {
    "query": "niepmd job vacancy",
@@ -962,23 +920,23 @@
   {
    "query": "niepmd recruitment",
    "clicks": 0,
-   "impressions": 22,
+   "impressions": 21,
    "ctr": 0,
    "position": 5.5
   },
   {
    "query": "niepmd recruitment 2026",
    "clicks": 0,
-   "impressions": 52,
+   "impressions": 48,
    "ctr": 0,
    "position": 6
   },
   {
    "query": "niepmd vacancy 2026",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 4,
    "ctr": 0,
-   "position": 5.5
+   "position": 5.8
   },
   {
    "query": "part time jobs peenya",
@@ -995,11 +953,18 @@
    "position": 3
   },
   {
+   "query": "post graduate jobs",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 66
+  },
+  {
    "query": "surat municipal corporation in the last 3 days",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
-   "position": 10
+   "position": 7
   },
   {
    "query": "things to carry for ssc cgl exam 2026",
@@ -1009,18 +974,18 @@
    "position": 83
   },
   {
+   "query": "tspsc notifications",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
    "query": "university of lucknow recruitment",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
    "position": 84
-  },
-  {
-   "query": "upsc apfc exam date",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 89
   },
   {
    "query": "upsc apfc exam dates",
@@ -1084,49 +1049,35 @@
    "impressions": 1,
    "ctr": 0,
    "position": 3
-  },
-  {
-   "query": "west bengal group c cut off",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 48
-  },
-  {
-   "query": "राजस्थान सफाई कर्मचारी भर्ती 2026",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 5
   }
  ],
  "opportunities": [
   {
    "page": "/jobs/niepmd-ear-mould-technician-assistant-professor-2026/",
    "clicks": 0,
-   "impressions": 106,
+   "impressions": 96,
    "ctr": 0,
    "position": 5.9,
    "queries": [
     {
      "q": "niepmd recruitment 2026",
-     "impressions": 52,
+     "impressions": 48,
      "position": 6
     },
     {
      "q": "niepmd recruitment",
-     "impressions": 22,
+     "impressions": 21,
      "position": 5.5
     },
     {
      "q": "niepmd chennai recruitment 2026",
-     "impressions": 19,
-     "position": 5.9
+     "impressions": 16,
+     "position": 5.8
     },
     {
      "q": "niepmd vacancy 2026",
-     "impressions": 6,
-     "position": 5.5
+     "impressions": 4,
+     "position": 5.8
     },
     {
      "q": "divyangjan recruitment 2026",
@@ -1185,47 +1136,25 @@
    ]
   },
   {
-   "page": "/",
-   "clicks": 0,
-   "impressions": 16,
-   "ctr": 0,
-   "position": 18.5,
-   "queries": [
-    {
-     "q": "chb clerk previous year cut off",
-     "impressions": 1,
-     "position": 91
-    }
-   ]
-  },
-  {
    "page": "/jobs/rrc-bhubaneswar-level-1-provisional-panel-out-2024/",
    "clicks": 0,
-   "impressions": 15,
+   "impressions": 17,
    "ctr": 0,
-   "position": 6,
+   "position": 5.7,
    "queries": [
     {
      "q": "east coast railway bhubaneswar vacancy",
-     "impressions": 1,
-     "position": 5
+     "impressions": 2,
+     "position": 4
     }
    ]
-  },
-  {
-   "page": "/qualification/graduate/",
-   "clicks": 0,
-   "impressions": 10,
-   "ctr": 0,
-   "position": 9.2,
-   "queries": []
   }
  ],
  "lowCtr": [
   {
    "page": "/jobs/niepmd-ear-mould-technician-assistant-professor-2026/",
    "clicks": 0,
-   "impressions": 106,
+   "impressions": 96,
    "ctr": 0,
    "position": 5.9
   }
@@ -1327,6 +1256,7 @@
   "/jobs/jipmer-project-research-scientist-iii-walkin-2026/",
   "/jobs/jrhms-specialist-medical-officer-out-2026/",
   "/jobs/jssh-senior-resident-2026/",
+  "/jobs/kea-agriculture-officer-assistant-agriculture-officer-2026/",
   "/jobs/kochi-metro-recruit-apprentice/",
   "/jobs/ksp-constable-2026/",
   "/jobs/lhmc-junior-senior-resident-2026/",
