@@ -192,7 +192,7 @@
     "log": []
   },
   "notify": {
-    "at": "2026-12-26T21:52:56.484Z",
+    "at": "2026-12-27T00:21:32.622Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -203,20 +203,19 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-26T21:52:58.032Z",
+    "at": "2026-12-27T00:21:33.434Z",
     "ok": true,
-    "submitted": 3,
-    "failed": 0,
-    "limited": false,
-    "kept": 4,
+    "submitted": 0,
+    "budgetLeft": 49,
     "usedToday": 151,
+    "kept": 4,
+    "quotaDay": "2026-12-26",
     "log": [
-      "Indexing API: 3 to send (3 updated, 0 deleted); 148/200 used in Google's day 2026-12-26 (Pacific).",
-      "Indexing API: sent 3."
+      "Indexing API: 0 to send (0 updated, 0 deleted); 151/200 used in Google's day 2026-12-26 (Pacific)."
     ]
   },
   "push": {
-    "at": "2026-12-26T21:53:10.181Z",
+    "at": "2026-12-27T00:21:34.628Z",
     "ok": true,
     "sent": 0,
     "quiet": true,
