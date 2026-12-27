@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-27",
   "tz": "PT",
-  "used": 2,
+  "used": 5,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -28402,5 +28402,17 @@
  "https://news-views.in/jobs/shri-hublal-adarsh-sanskrit-mahavidyalaya-teacher-2026/": {
   "sentAt": "2026-12-27T14:35:42.310Z",
   "hash": "4dae2c3cf36b"
+ },
+ "https://news-views.in/jobs/district-sessions-judge-ludhiana-process-server-2026/": {
+  "sentAt": "2026-12-27T16:57:30.404Z",
+  "hash": "6d6f574490d4"
+ },
+ "https://news-views.in/jobs/ludhiana-district-court-peon-process-server-2026/": {
+  "sentAt": "2026-12-27T16:57:30.647Z",
+  "hash": "0a4c2e2dffc9"
+ },
+ "https://news-views.in/jobs/qiscet-walkin-professor-associate-professor-more-2026/": {
+  "sentAt": "2026-12-27T16:57:30.860Z",
+  "hash": "7dad40447799"
  }
 }
