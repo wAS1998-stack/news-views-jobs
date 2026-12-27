@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-27",
   "tz": "PT",
-  "used": 1,
+  "used": 2,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -28398,5 +28398,9 @@
  "https://news-views.in/jobs/apcrda-principal-planner-senior-planner-more-2026/": {
   "sentAt": "2026-12-27T10:33:41.097Z",
   "hash": "3f45660646fd"
+ },
+ "https://news-views.in/jobs/shri-hublal-adarsh-sanskrit-mahavidyalaya-teacher-2026/": {
+  "sentAt": "2026-12-27T14:35:42.310Z",
+  "hash": "4dae2c3cf36b"
  }
 }
