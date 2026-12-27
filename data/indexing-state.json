@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-27",
   "tz": "PT",
-  "used": 7,
+  "used": 8,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -28422,5 +28422,9 @@
  "https://news-views.in/jobs/punjab-haryana-high-court-additional-district-2026/": {
   "sentAt": "2026-12-27T21:06:20.518Z",
   "hash": "7aba78f2a372"
+ },
+ "https://news-views.in/jobs/iit-tirupati-junior-research-fellow-2026/": {
+  "sentAt": "2026-12-27T23:05:31.310Z",
+  "hash": "82175a8aa47c"
  }
 }
