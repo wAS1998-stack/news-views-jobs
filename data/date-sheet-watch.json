@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T08:20:09.785Z",
+ "at": "2026-12-27T01:40:53.209Z",
  "news": {},
  "out": {},
  "seen": {
@@ -16,5 +16,11 @@
    "examination time table-2027.pdf"
   ]
  },
- "log": []
+ "log": [
+  "mp-board: headlines not read (HTTP 429)",
+  "cg-board: headlines not read (HTTP 429)",
+  "west-bengal: headlines not read (HTTP 429)",
+  "tamil-nadu: headlines not read (HTTP 429)",
+  "andhra: headlines not read (HTTP 429)"
+ ]
 }
