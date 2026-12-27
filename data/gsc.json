@@ -1,20 +1,15 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "property": "https://news-views.in/",
  "range": [
-  "2026-11-27",
-  "2026-12-24"
+  "2026-11-28",
+  "2026-12-25"
  ],
  "totals": {
-  "clicks": 8,
-  "impressions": 319
+  "clicks": 7,
+  "impressions": 279
  },
  "daily": [
-  {
-   "date": "2026-11-27",
-   "clicks": 1,
-   "impressions": 44
-  },
   {
    "date": "2026-11-28",
    "clicks": 0,
@@ -149,6 +144,11 @@
    "date": "2026-12-24",
    "clicks": 0,
    "impressions": 8
+  },
+  {
+   "date": "2026-12-25",
+   "clicks": 0,
+   "impressions": 4
   }
  ],
  "home": {
@@ -160,8 +160,8 @@
  },
  "brand": {
   "range": [
-   "2026-09-26",
-   "2026-12-24"
+   "2026-09-27",
+   "2026-12-25"
   ],
   "rows": []
  },
@@ -175,16 +175,16 @@
   },
   {
    "page": "/jobs/jhdc-latehar-rural-home-guard-urban-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "clicks": 2,
-   "impressions": 29,
-   "ctr": 6.9,
-   "position": 2.7
+   "clicks": 1,
+   "impressions": 18,
+   "ctr": 5.56,
+   "position": 2.5
   },
   {
    "page": "/jobs/naval-dockyard-visakhapatnam-apprentice-fitter-2027/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 1,
-   "impressions": 12,
-   "ctr": 8.33,
+   "impressions": 14,
+   "ctr": 7.14,
    "position": 2
   },
   {
@@ -274,7 +274,7 @@
   {
    "page": "/jobs/hprca-assistant-forest-guards-2027/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
    "position": 3
   },
@@ -293,13 +293,6 @@
    "position": 2
   },
   {
-   "page": "/jobs/igntu-junior-research-fellow-project-fellow-2026/",
-   "clicks": 0,
-   "impressions": 6,
-   "ctr": 0,
-   "position": 3.2
-  },
-  {
    "page": "/jobs/iit-delhi-walkin-senior-project-engineer-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
    "impressions": 1,
@@ -309,7 +302,7 @@
   {
    "page": "/jobs/jipmer-project-research-scientist-iii-walkin-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0,
    "position": 3
   },
@@ -351,9 +344,9 @@
   {
    "page": "/jobs/niepmd-ear-mould-technician-assistant-professor-2026/",
    "clicks": 0,
-   "impressions": 96,
+   "impressions": 73,
    "ctr": 0,
-   "position": 5.9
+   "position": 5.7
   },
   {
    "page": "/jobs/nmdc-announced-jr-engineer-jr-associate-2027/",
@@ -372,9 +365,9 @@
   {
    "page": "/jobs/rrc-chennai-provisional-part-panel-out-2026/",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 3
+   "position": 5
   },
   {
    "page": "/jobs/rrc-nr-act-apprentice-2026/",
@@ -403,13 +396,6 @@
    "impressions": 2,
    "ctr": 0,
    "position": 2
-  },
-  {
-   "page": "/jobs/tnpdcl-diploma-apprentice-2026/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 5
   },
   {
    "page": "/latest/",
@@ -456,9 +442,9 @@
   {
    "page": "/qualification/graduate/",
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 6,
    "ctr": 0,
-   "position": 8.6
+   "position": 8.3
   },
   {
    "page": "/qualification/post-graduate/",
@@ -491,9 +477,9 @@
   {
    "page": "/updates/wbssc-group-c-and-d-cut-off-2026-check-region-category-and-qualifying-/",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0,
-   "position": 64.7
+   "position": 74
   }
  ],
  "topQueries": [
@@ -503,13 +489,6 @@
    "impressions": 3,
    "ctr": 33.33,
    "position": 3.7
-  },
-  {
-   "query": "jharkhand government jobs vacancy 2026",
-   "clicks": 1,
-   "impressions": 9,
-   "ctr": 11.11,
-   "position": 2.7
   },
   {
    "query": "part time jobs in peenya",
@@ -582,13 +561,6 @@
    "position": 2
   },
   {
-   "query": "dgafms group c cut off",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 46
-  },
-  {
    "query": "divyangjan recruitment 2026",
    "clicks": 0,
    "impressions": 1,
@@ -645,20 +617,6 @@
    "position": 2.5
   },
   {
-   "query": "free job alert jharkhand",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 3
-  },
-  {
-   "query": "freejobalert jharkhand",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
-  },
-  {
    "query": "government job india in the last 3 days",
    "clicks": 0,
    "impressions": 1,
@@ -701,6 +659,13 @@
    "position": 3
   },
   {
+   "query": "govt job notification 2027 in ap",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
    "query": "govt job vacancy",
    "clicks": 0,
    "impressions": 1,
@@ -715,14 +680,14 @@
    "position": 3
   },
   {
-   "query": "homeguard job vacancy",
+   "query": "hp govt job apply online",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
    "position": 3
   },
   {
-   "query": "hp govt job apply online",
+   "query": "hp job alert 2026",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
@@ -771,20 +736,6 @@
    "position": 4
   },
   {
-   "query": "igntu recruitment",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 2
-  },
-  {
-   "query": "igntu recruitment 2026",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 4
-  },
-  {
    "query": "iit delhi recruitment",
    "clicks": 0,
    "impressions": 1,
@@ -813,11 +764,11 @@
    "position": 2.5
   },
   {
-   "query": "jharkhand recruitment 2026",
+   "query": "jharkhand government jobs vacancy 2026",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 6,
    "ctr": 0,
-   "position": 3
+   "position": 2.5
   },
   {
    "query": "jharkhand recruitment portal",
@@ -829,7 +780,7 @@
   {
    "query": "jipmer recruitment 2026",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
    "position": 3
   },
@@ -837,13 +788,6 @@
    "query": "job alert in west bengal",
    "clicks": 0,
    "impressions": 1,
-   "ctr": 0,
-   "position": 3
-  },
-  {
-   "query": "job alert jharkhand",
-   "clicks": 0,
-   "impressions": 2,
    "ctr": 0,
    "position": 3
   },
@@ -890,6 +834,13 @@
    "position": 2
   },
   {
+   "query": "naval dockyard visakhapatnam recruitment 2026",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
    "query": "new vacancy 2026",
    "clicks": 0,
    "impressions": 1,
@@ -906,28 +857,21 @@
   {
    "query": "niepmd chennai recruitment 2026",
    "clicks": 0,
-   "impressions": 16,
-   "ctr": 0,
-   "position": 5.8
-  },
-  {
-   "query": "niepmd job vacancy",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 13
-  },
-  {
-   "query": "niepmd recruitment",
-   "clicks": 0,
-   "impressions": 21,
+   "impressions": 13,
    "ctr": 0,
    "position": 5.5
   },
   {
+   "query": "niepmd recruitment",
+   "clicks": 0,
+   "impressions": 12,
+   "ctr": 0,
+   "position": 5.4
+  },
+  {
    "query": "niepmd recruitment 2026",
    "clicks": 0,
-   "impressions": 48,
+   "impressions": 39,
    "ctr": 0,
    "position": 6
   },
@@ -1055,24 +999,24 @@
   {
    "page": "/jobs/niepmd-ear-mould-technician-assistant-professor-2026/",
    "clicks": 0,
-   "impressions": 96,
+   "impressions": 73,
    "ctr": 0,
-   "position": 5.9,
+   "position": 5.7,
    "queries": [
     {
      "q": "niepmd recruitment 2026",
-     "impressions": 48,
+     "impressions": 39,
      "position": 6
     },
     {
-     "q": "niepmd recruitment",
-     "impressions": 21,
+     "q": "niepmd chennai recruitment 2026",
+     "impressions": 13,
      "position": 5.5
     },
     {
-     "q": "niepmd chennai recruitment 2026",
-     "impressions": 16,
-     "position": 5.8
+     "q": "niepmd recruitment",
+     "impressions": 12,
+     "position": 5.4
     },
     {
      "q": "niepmd vacancy 2026",
@@ -1083,11 +1027,6 @@
      "q": "divyangjan recruitment 2026",
      "impressions": 1,
      "position": 6
-    },
-    {
-     "q": "niepmd job vacancy",
-     "impressions": 1,
-     "position": 13
     }
    ]
   },
@@ -1154,9 +1093,9 @@
   {
    "page": "/jobs/niepmd-ear-mould-technician-assistant-professor-2026/",
    "clicks": 0,
-   "impressions": 96,
+   "impressions": 73,
    "ctr": 0,
-   "position": 5.9
+   "position": 5.7
   }
  ],
  "searchPages": [
