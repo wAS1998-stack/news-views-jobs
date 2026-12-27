@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T01:40:53.209Z",
+ "at": "2026-12-27T13:12:31.580Z",
  "news": {},
  "out": {},
  "seen": {
@@ -17,10 +17,6 @@
   ]
  },
  "log": [
-  "mp-board: headlines not read (HTTP 429)",
-  "cg-board: headlines not read (HTTP 429)",
-  "west-bengal: headlines not read (HTTP 429)",
-  "tamil-nadu: headlines not read (HTTP 429)",
-  "andhra: headlines not read (HTTP 429)"
+  "gujarat: the board's list was not read (The operation was aborted due to timeout)"
  ]
 }
