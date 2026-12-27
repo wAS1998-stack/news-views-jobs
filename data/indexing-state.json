@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-26",
   "tz": "PT",
-  "used": 151,
+  "used": 152,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -28390,5 +28390,9 @@
  "https://news-views.in/jobs/svims-faculty-professor-associate-assistant-professor-2026/": {
   "sentAt": "2026-12-26T21:52:57.906Z",
   "hash": "6f1e4ed07889"
+ },
+ "https://news-views.in/jobs/bhel-engineer-executive-trainee-2027/": {
+  "sentAt": "2026-12-27T04:31:29.913Z",
+  "hash": "e7a3c4b53cdd"
  }
 }
