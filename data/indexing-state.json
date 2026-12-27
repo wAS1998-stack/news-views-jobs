@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-27",
   "tz": "PT",
-  "used": 5,
+  "used": 7,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -28414,5 +28414,13 @@
  "https://news-views.in/jobs/qiscet-walkin-professor-associate-professor-more-2026/": {
   "sentAt": "2026-12-27T16:57:30.860Z",
   "hash": "7dad40447799"
+ },
+ "https://news-views.in/jobs/fr-agnel-college-arts-commerce-lower-2026/": {
+  "sentAt": "2026-12-27T21:06:20.265Z",
+  "hash": "bb796c546e62"
+ },
+ "https://news-views.in/jobs/punjab-haryana-high-court-additional-district-2026/": {
+  "sentAt": "2026-12-27T21:06:20.518Z",
+  "hash": "7aba78f2a372"
  }
 }
