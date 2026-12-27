@@ -5087,14 +5087,28 @@
     "id": "erd-punjab-lecturer-admit-card-2026-out-download-hall-ticket-for-decem",
     "type": "admit-card",
     "title": "ERD Punjab Lecturer Admit Card 2026 Out - Download Hall Ticket for December Exam",
-    "organization": "ERD Punjab Lecturer",
-    "org_short": "ERD Punjab",
+    "organization": "Education Recruitment Directorate (ERD), Punjab",
+    "org_short": "ERD",
     "date": "2026-12-22",
-    "link": "https://erd.punjab.gov.in/",
-    "summary": "ERD Punjab Lecturer Admit Card 2026 is out on 22 December. Download the hall ticket for exams on 26 and 27 December. Check subject-wise exam timings. Check the official website for the direct link and full details.",
-    "official_link": "https://erd.punjab.gov.in/",
+    "link": "https://erd.punjab.gov.in/pdf/PublicNotice_Datesheet_RecruitmentLecturer_Cadre.pdf",
+    "summary": "The ERD Punjab Lecturer Admit Card 2026 has been released on the official website erd.punjab.gov.in. Candidates can download their admit cards for the Lecturers' written examination scheduled for December 26 and 27, 2026.",
+    "official_link": "https://erd.punjab.gov.in/pdf/PublicNotice_Datesheet_RecruitmentLecturer_Cadre.pdf",
     "official_website": "https://erd.punjab.gov.in/",
-    "source": "https://www.freejobalert.com/articles/erd-punjab-lecturer-admit-card-2026-3093025"
+    "source": "https://www.freejobalert.com/articles/erd-punjab-lecturer-admit-card-2026-3093025",
+    "exam_name": "Lecturer Cadre (Group B)",
+    "event_date": "2026-12-22",
+    "steps": [
+      "Visit the official website erd.punjab.gov.in",
+      "Navigate to the admit card download section.",
+      "Enter your application number, date of birth, and the last eight digits of your Aadhaar number.",
+      "Submit the details to view and download your admit card.",
+      "Print a copy of your admit card for the examination."
+    ],
+    "details": [
+      "Candidates must download and carry a printed copy of their admit card to the examination centre. The hall ticket contains critical information such as examination centre details, roll number, examination date, session timings, and instructions.",
+      "Only candidates who have completed their final application submission will be able to generate their admit cards. It is imperative to ensure all details are accurate prior to the examination."
+    ],
+    "enriched": "2026-12-27"
   },
   {
     "id": "ibps-rrb-po-prelims-answer-key-2026-out-check-response-sheet-and-calcu",
@@ -5180,14 +5194,28 @@
     "id": "bsf-admit-card-2026-out-download-para-medical-staff-inspector-libraria",
     "type": "admit-card",
     "title": "BSF Admit Card 2026 Out - Download Para Medical Staff & Inspector (Librarian) 3rd Phase E-Admit Card",
-    "organization": "BSF",
-    "org_short": "BSF Admit",
+    "organization": "Directorate General Border Security Force (BSF), Ministry of Home Affairs",
+    "org_short": "BSF",
     "date": "2026-12-22",
     "link": "https://rectt.bsf.gov.in/login?redirect=%2Fdashboard",
-    "summary": "The Directorate General Border Security Force (BSF) has released the E-Admit Card for the 3rd phase examination of its recruitment for Para Medical Staff and Inspector (Librarian) in BSF 2024. The card was made live from 18.12.2026, and the 3rd phase, which covers documentation and medical examinati Check the official website for the direct link and full details.",
+    "summary": "The BSF has released the E-Admit Card for the 3rd Phase examination for Para Medical Staff and Inspector (Librarian). Candidates can check and download their admit cards from the official BSF recruitment website.",
     "official_link": "https://rectt.bsf.gov.in/login?redirect=%2Fdashboard",
-    "official_website": "https://rectt.bsf.gov.in/",
-    "source": "https://www.freejobalert.com/articles/bsf-para-medical-staff-inspector-admit-card-2026-3092965"
+    "official_website": "https://bsf.mha.gov.in/",
+    "source": "https://www.freejobalert.com/articles/bsf-para-medical-staff-inspector-admit-card-2026-3092965",
+    "exam_name": "Para Medical Staff & Inspector (Librarian)",
+    "event_date": "2026-12-18",
+    "steps": [
+      "Visit the BSF recruitment website: https://rectt.bsf.gov.in",
+      "Log in using your credentials.",
+      "Locate the E-Admit Card for the 3rd phase examination.",
+      "Download the admit card.",
+      "Print the admit card for examination."
+    ],
+    "details": [
+      "The 3rd phase examination, which includes documentation and medical examination, is set to commence from 28th December 2026. Only candidates who qualified the CBT are eligible to participate.",
+      "Candidates are advised to keep their admit cards safe and carry a printed copy to the examination center as it is mandatory for entry."
+    ],
+    "enriched": "2026-12-27"
   },
   {
     "id": "gssc-cbt-ii-provisional-result-2026-out-download-police-constable-roun",
@@ -5244,170 +5272,351 @@
     "id": "cpri-exam-date-2026-out-check-cbt-schedule-for-various-posts",
     "type": "exam-date",
     "title": "CPRI Exam Date 2026 Out - Check CBT Schedule for Various Posts",
-    "organization": "CPRI",
-    "org_short": "CPRI Exam",
+    "organization": "Central Power Research Institute",
+    "org_short": "CPRI",
     "date": "2026-12-22",
     "link": "https://www.cpri.res.in/en/career/",
-    "summary": "CPRI Exam Date 2026 is announced. The CBT is tentatively scheduled for 9 and 10 January 2027. Check post-wise details, exam schedule and admit card updates. Check the official website for the direct link and full details.",
+    "summary": "The CPRI Exam Date 2026 has been announced for various posts under Advertisement No. CPRI/06/2026. Candidates who applied can check the examination schedule and upcoming admit card updates on the official website, cpri.res.in.",
     "official_link": "https://www.cpri.res.in/en/career/",
     "official_website": "https://cpri.res.in/",
-    "source": "https://www.freejobalert.com/articles/cpri-exam-date-2026-3092914"
+    "source": "https://www.freejobalert.com/articles/cpri-exam-date-2026-3092914",
+    "exam_name": "Computer Based Test for Various Posts",
+    "event_date": "2026-12-21",
+    "steps": [
+      "Visit the official website cpri.res.in.",
+      "Go to the Careers section.",
+      "Look for the CPRI Exam Date Notification.",
+      "Check the exam schedule and updates.",
+      "Download the admit card when available."
+    ],
+    "details": [
+      "The Computer Based Test is tentatively scheduled for 9 and 10 January 2027, covering multiple posts including Engineering Assistant, Scientific Assistant, and Multi-Tasking Staff. Candidates should remain updated on the official website for potential changes and further instructions.",
+      "The admit card download date will be announced separately. It's crucial for candidates to regularly check the official website for updates regarding the examination schedule and other relevant announcements."
+    ],
+    "enriched": "2026-12-27"
   },
   {
     "id": "isro-sdsc-shar-exam-date-2026-out-check-post-wise-cbt-schedule",
     "type": "exam-date",
     "title": "ISRO SDSC SHAR Exam Date 2026 Out – Check Post Wise CBT Schedule",
-    "organization": "ISRO SDSC SHAR",
-    "org_short": "ISRO SDSC",
+    "organization": "Indian Space Research Organisation",
+    "org_short": "ISRO",
     "date": "2026-12-22",
-    "link": "https://apps.shar.gov.in/",
-    "summary": "ISRO SDSC SHAR Exam Date 2026 is out on 22 December. CBT will be held on 6 January 2027. Check the session-wise exam schedule and admit card updates. Check the official website for the direct link and full details.",
-    "official_link": "https://apps.shar.gov.in/",
-    "official_website": "https://apps.shar.gov.in/",
-    "source": "https://www.freejobalert.com/articles/isro-sdsc-shar-exam-date-2026-3092928"
+    "link": "https://apps.shar.gov.in/sdscshar/advt_03_2026/NoticeforExamDate.pdf",
+    "summary": "The ISRO SDSC SHAR Exam Date 2026 has been officially announced. The Computer Based Test (CBT) for various technical and support staff posts will take place on 6 January 2027. Candidates can download the official examination schedule PDF from the provided link.",
+    "official_link": "https://apps.shar.gov.in/sdscshar/advt_03_2026/NoticeforExamDate.pdf",
+    "official_website": "https://shar.gov.in/",
+    "source": "https://www.freejobalert.com/articles/isro-sdsc-shar-exam-date-2026-3092928",
+    "exam_name": "SDSC SHAR Exam",
+    "event_date": "2026-12-22",
+    "steps": [
+      "Visit the official website apps.shar.gov.in",
+      "Locate the section for examination schedule.",
+      "Click on the download link for the exam date notice.",
+      "Check your registered email for the e-admit card link.",
+      "Ensure you have your application credentials ready."
+    ],
+    "details": [
+      "The Computer Based Test will be conducted in three sessions across India. Candidates should check their specific examination times as allocated in the official notice.",
+      "Further information including the admit card release date and other instructions will be provided via email to registered candidates."
+    ],
+    "enriched": "2026-12-27"
   },
   {
     "id": "cg-state-power-company-admit-card-2026-download-hall-ticket-for-1501-p",
     "type": "admit-card",
     "title": "CG State Power Company Admit Card 2026 - Download Hall Ticket for 1501 Posts",
-    "organization": "CG State Power Company",
-    "org_short": "CG State",
+    "organization": "Chhattisgarh State Power Transmission Company Limited",
+    "org_short": "CSPTCL",
     "date": "2026-12-22",
-    "link": "https://cspc.co.in/",
-    "summary": "CG State Power Company Admit Card 2026 will be released soon for 1501 posts. CBT is scheduled from 28 December 2026 to 15 January 2027. Check download link. Check the official website for the direct link and full details.",
-    "official_link": "https://cspc.co.in/",
+    "link": "https://cdn.digialm.com/EForms/configuredHtml/1258/102606/CA5JBy9lnHhL3sLrGu/Index.html",
+    "summary": "The CSPDCL Admit Card 2026 has been released for recruitment to various posts. Candidates can check and download their hall tickets from the official portal cspc.co.in using their registered user ID and password.",
+    "official_link": "https://cdn.digialm.com/EForms/configuredHtml/1258/102606/CA5JBy9lnHhL3sLrGu/Index.html",
     "official_website": "https://cspc.co.in/",
-    "source": "https://www.freejobalert.com/articles/cg-state-power-company-admit-card-2026-3092941"
+    "source": "https://www.freejobalert.com/articles/cg-state-power-company-admit-card-2026-3092941",
+    "exam_name": "CSPDCL Admit Card 2026",
+    "event_date": "2026-12-23",
+    "steps": [
+      "Visit the official website at cspc.co.in.",
+      "Log in using your registered user ID and password.",
+      "Navigate to the admit card download section.",
+      "Download your hall ticket.",
+      "Verify your examination details before the exam."
+    ],
+    "details": [
+      "Candidates must download their hall tickets before the exam dates and confirm their examination shift, center address, and reporting instructions. The computer-based test is scheduled to be conducted from December 28, 2026, to January 15, 2027.",
+      "This recruitment aims to fill 1,501 vacancies across the Chhattisgarh State Power Companies, including Assistant Engineer, Junior Engineer, Attendant, and Stenographer positions. Ensure all details are correct on your admit card."
+    ],
+    "enriched": "2026-12-27"
   },
   {
     "id": "aiims-resa-exam-date-2026-out-check-scientist-i-scientist-ii-dwt-stage",
     "type": "exam-date",
     "title": "AIIMS RESA Exam Date 2026 Out - Check Scientist-I & Scientist-II DWT Stage-III Schedule PDF",
-    "organization": "AIIMS RESA",
-    "org_short": "AIIMS RESA",
+    "organization": "All India Institute of Medical Sciences (AIIMS), Ansari Nagar, New Delhi",
+    "org_short": "AIIMS",
     "date": "2026-12-22",
-    "link": "https://aiimsexams.ac.in/career/recruitment-notice",
-    "summary": "The All India Institute of Medical Sciences, New Delhi (AIIMS) has released the AIIMS RESA Exam Date 2026 for the Descriptive Written Test (DWT) (Stage-III) of the Recruitment Examination for Scientists. The DWT is scheduled from 27.01.2027 to 03.02.2027 at the Delhi/ NCR centre, in two shifts, for  Check the official website for the direct link and full details.",
-    "official_link": "https://aiimsexams.ac.in/career/recruitment-notice",
+    "link": "https://rrpdocuments.aiimsexams.ac.in/1797920417347-947565601.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261222%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261222T064753Z&X-Amz-Expires=604800&X-Amz-Signature=9abd9fb51cf44ac62ae6c7aed00e45791076caacdc5f3250bdb0a97dbb1c8373&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+    "summary": "AIIMS New Delhi has released the schedule for the Stage-III Descriptive Written Test for Scientists. This information can be checked in the notice available on their official website.",
+    "official_link": "https://rrpdocuments.aiimsexams.ac.in/1797920417347-947565601.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261222%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261222T064753Z&X-Amz-Expires=604800&X-Amz-Signature=9abd9fb51cf44ac62ae6c7aed00e45791076caacdc5f3250bdb0a97dbb1c8373&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
     "official_website": "https://aiimsexams.ac.in/",
-    "source": "https://www.freejobalert.com/articles/aiims-resa-scientist-i-scientist-ii-exam-date-2026-3092957"
+    "source": "https://www.freejobalert.com/articles/aiims-resa-scientist-i-scientist-ii-exam-date-2026-3092957",
+    "exam_name": "Recruitment Examination for Scientists at AIIMS, New Delhi (RESA) 2026",
+    "event_date": "2026-12-22",
+    "steps": [
+      "Visit the official AIIMS website: aiimsexams.ac.in",
+      "Navigate to the 'Career' section.",
+      "Click on 'Recruitment Notices'.",
+      "Find Notice No. 189/2026 for further details.",
+      "Download the schedule PDF from the respective link."
+    ],
+    "details": [
+      "The Stage-III Descriptive Written Test (DWT) is scheduled to take place from 27.01.2027 to 03.02.2027. Candidates should prepare for the exam and must download their admit cards, which will be uploaded 5 days prior to the examination date.",
+      "The results of the previous notifications will guide candidates regarding their performance prior to the DWT, ensuring that those qualified are aware of their upcoming exam dates and requirements."
+    ],
+    "enriched": "2026-12-27"
   },
   {
     "id": "msrls-final-result-2026-out-download-accounts-officer-block-functional",
     "type": "result",
     "title": "MSRLS Final Result 2026 Out - Download Accounts Officer & Block Functional Specialist (Social Inclusion) PDF",
-    "organization": "MSRLS Final",
-    "org_short": "MSRLS Final",
+    "organization": "Mizoram State Rural Livelihoods Society",
+    "org_short": "MSRLS",
     "date": "2026-12-22",
     "link": "https://msrls.nic.in/notification-final-result-post-accounts-officer-and-block-functional-specialist-social-insclusion",
-    "summary": "MSRLS has released the Final Result for the posts of Accounts Officer and Block Functional Specialist (Social Inclusion). The notification was posted on the Recruitments page of msrls.nic.in on 21 December 2026. Candidates who applied for either post can open the official notification there and chec Check the official website for the direct link and full details.",
+    "summary": "The final result notification for the posts of Accounts Officer and Block Functional Specialist (Social Inclusion) has been released by MSRLS. Candidates can check the result on the official MSRLS recruitments page.",
     "official_link": "https://msrls.nic.in/notification-final-result-post-accounts-officer-and-block-functional-specialist-social-insclusion",
     "official_website": "https://msrls.nic.in/",
-    "source": "https://www.freejobalert.com/articles/msrls-accounts-officer-block-functional-specialist-final-result-2026-3092861"
+    "source": "https://www.freejobalert.com/articles/msrls-accounts-officer-block-functional-specialist-final-result-2026-3092861",
+    "exam_name": "Accounts Officer & Block Functional Specialist (Social Inclusion)",
+    "event_date": "2026-12-21",
+    "steps": [
+      "Visit the official website, msrls.nic.in.",
+      "Open the Recruitments page.",
+      "Click on 'NOTIFICATION: Final Result for the Post of Accounts Officer and Block Functional Specialist'.",
+      "Open or download the final result notification.",
+      "Look for your name or roll number and save a copy."
+    ],
+    "details": [
+      "After checking the result, candidates should prepare for the next stage of the recruitment process if applicable. This may include document verification or interviews based on the organization's guidelines.",
+      "Candidates whose names appear in the final result are advised to follow the instructions provided in the notification for further steps in the recruitment process."
+    ],
+    "enriched": "2026-12-27"
   },
   {
     "id": "rrc-wr-sports-quota-eligibility-list-2026-out-download-cricket-footbal",
     "type": "result",
     "title": "RRC WR Sports Quota Eligibility List 2026 Out - Download Cricket, Football, Powerlifting & Volleyball PDF",
-    "organization": "RRC WR Sports Quota Eligibility List",
+    "organization": "Railway Recruitment Cell – Western Railway",
     "org_short": "RRC WR",
     "date": "2026-12-22",
-    "link": "https://www.rrc-wr.com/",
-    "summary": "Railway Recruitment Cell – Western Railway (RRC WR) has released the Sports Quota Eligibility / Ineligibility List (Part II) 2026 for Notification No. RRC/WR/01/2026 (Sports Quota). The notice, dated 21-12-2026, gives the status of applications for the Cricket (Men), Football (Men), Powerlifting (Me Check the official website for the direct link and full details.",
-    "official_link": "https://www.rrc-wr.com/",
+    "link": "https://www.rrc-wr.com/rrwc/Files/03ffb33d-4adc-4068-ae67-14f73ca49c7d.pdf",
+    "summary": "The RRC WR has released the Part II eligibility list for the Sports Quota, including detailed annexures for specific sports like Cricket, Football, Powerlifting, and Volleyball. Candidates can check their status and download the PDF from the official website.",
+    "official_link": "https://www.rrc-wr.com/rrwc/Files/03ffb33d-4adc-4068-ae67-14f73ca49c7d.pdf",
     "official_website": "https://rrc-wr.com/",
-    "source": "https://www.freejobalert.com/articles/rrc-wr-sports-quota-level-1-level-3-2-eligibility-list-2026-3092870"
+    "source": "https://www.freejobalert.com/articles/rrc-wr-sports-quota-level-1-level-3-2-eligibility-list-2026-3092870",
+    "exam_name": "Sports Quota",
+    "event_date": "2026-12-21",
+    "steps": [
+      "Visit the RRC WR official website.",
+      "Locate the 'Sports Quota Eligibility List' section.",
+      "Click on the link for the Eligibility List PDF.",
+      "Download the PDF file for your reference.",
+      "Check your eligibility status listed in the annexures."
+    ],
+    "details": [
+      "The next phase for candidates involves Document Verification (DV) and Trials, although the schedule for these steps has not yet been announced. Candidates are advised to stay updated through the official RRC WR website.",
+      "The eligibility lists categorize candidates into eligible, provisionally eligible, and ineligible. Each sports discipline is sorted accordingly, and further notifications are expected for remaining disciplines."
+    ],
+    "enriched": "2026-12-27"
   },
   {
     "id": "vssc-scientist-engineer-sc-interview-schedule-2026-out-download-interv",
     "type": "result",
     "title": "VSSC Scientist/Engineer-SC Interview Schedule 2026 Out - Download Interview Shortlist PDF (Advt. 336)",
-    "organization": "VSSC Scientist/Engineer-SC Interview Schedule",
-    "org_short": "VSSC Scientist/Engineer-SC",
+    "organization": "Vikram Sarabhai Space Centre (VSSC), Indian Space Research Organisation, Department of Spa",
+    "org_short": "VSSC",
     "date": "2026-12-22",
-    "link": "https://www.vssc.gov.in/careers.html",
-    "summary": "Vikram Sarabhai Space Centre (VSSC), Thiruvananthapuram, has released the VSSC Scientist/Engineer-SC Interview Schedule 2026 for Advt. No. 336 dated 20.09.2025. It lists the candidates shortlisted for interview after the Computer Based Test (CBT) held on 16.09.2026 & 17.09.2026. Interviews will be h Check the official website for the direct link and full details.",
-    "official_link": "https://www.vssc.gov.in/careers.html",
+    "link": "https://www.vssc.gov.in/media-vssc/pdf/recruitments/rmts/336/Interview_Schedule_21122026.pdf",
+    "summary": "The VSSC has released the interview schedule for the Scientist/Engineer-SC posts under Advertisement No. 336. Candidates can download the Interview Schedule PDF from the official website.",
+    "official_link": "https://www.vssc.gov.in/media-vssc/pdf/recruitments/rmts/336/Interview_Schedule_21122026.pdf",
     "official_website": "https://vssc.gov.in/",
-    "source": "https://www.freejobalert.com/articles/vssc-scientist-engineer-sc-interview-schedule-2026-3092871"
+    "source": "https://www.freejobalert.com/articles/vssc-scientist-engineer-sc-interview-schedule-2026-3092871",
+    "exam_name": "Scientist/Engineer-SC",
+    "event_date": "2026-12-18",
+    "steps": [
+      "Visit the VSSC official website.",
+      "Navigate to the Careers Page.",
+      "Look for the Interview Schedule link.",
+      "Download the Interview Schedule PDF.",
+      "Check the schedule for your post number."
+    ],
+    "details": [
+      "The interviews for the Scientist/Engineer-SC posts will be conducted from January 18 to January 20, 2027, at the VSSC Administrative Block in Thiruvananthapuram. Candidates should check the specific date and reporting time for their respective post numbers.",
+      "Candidates who qualify the interview stage will receive further instructions regarding the next steps in the recruitment process based on the interview outcomes."
+    ],
+    "enriched": "2026-12-27"
   },
   {
     "id": "delhi-police-constable-executive-dv-schedule-2026-out-download-roll-nu",
     "type": "exam-date",
     "title": "Delhi Police Constable Executive DV Schedule 2026 Out - Download Roll Number List PDF",
-    "organization": "Delhi Police Constable Executive DV Schedule",
-    "org_short": "Delhi Police",
+    "organization": "Delhi Police",
+    "org_short": "DP",
     "date": "2026-12-22",
-    "link": "https://delhipolice.gov.in/recruitments",
-    "summary": "Delhi Police has released the schedule for codal formalities, document verification (DV) and allocation of venue for medical examination for the post of Constable (Executive) in Delhi Police Examination, 2025. This round is for candidates shortlisted by the Staff Selection Commission (SSC) in its re Check the official website for the direct link and full details.",
-    "official_link": "https://delhipolice.gov.in/recruitments",
+    "link": "https://delhipolice.gov.in/RecruitmentFile/64509_Notice%20of%20DV%20Schedule-.pdf",
+    "summary": "The Delhi Police has released the Document Verification (DV) schedule for the Constable (Executive) examination, along with the roll number list PDF. Candidates can check the details of their DV dates and reporting times on the official Delhi Police recruitment page.",
+    "official_link": "https://delhipolice.gov.in/RecruitmentFile/64509_Notice%20of%20DV%20Schedule-.pdf",
     "official_website": "https://delhipolice.gov.in/",
-    "source": "https://www.freejobalert.com/articles/delhi-police-constable-executive-dv-schedule-2026-3092873"
+    "source": "https://www.freejobalert.com/articles/delhi-police-constable-executive-dv-schedule-2026-3092873",
+    "exam_name": "Constable (Executive)",
+    "event_date": "2026-12-21",
+    "steps": [
+      "Visit the official Delhi Police website.",
+      "Navigate to the 'Recruitments' section.",
+      "Click on the link for the DV Schedule PDF.",
+      "Download the PDF and search for your roll number.",
+      "Note your DV date and reporting time."
+    ],
+    "details": [
+      "The DV is scheduled from December 23 to December 27, 2026, with candidates required to report at 7:00 AM on their respective dates. Medical examinations will follow immediately after the DV process.",
+      "Candidates must carry necessary original documents for verification. Further instructions are available in the schedule PDF, which contains roll numbers categorized by date."
+    ],
+    "enriched": "2026-12-27"
   },
   {
     "id": "hpsc-skt-exam-date-2026-out-check-curator-numismatic-officer-assistant",
     "type": "exam-date",
     "title": "HPSC SKT Exam Date 2026 Out - Check Curator, Numismatic Officer & Assistant Director Schedule PDF",
-    "organization": "HPSC SKT",
-    "org_short": "HPSC SKT",
+    "organization": "Haryana Public Service Commission (HPSC), Panchkula",
+    "org_short": "HPSC",
     "date": "2026-12-22",
-    "link": "https://hpsc.gov.in",
-    "summary": "The Haryana Public Service Commission (HPSC) has announced the SKT exam date for Curator, Numismatic Officer and Assistant Director (Group-B) posts. The combined Subject Knowledge Test (SKT) for all three posts will be held on 21.01.2027 (Thursday). The posts come under Advt. No. 55/2023, 56/2023 an Check the official website for the direct link and full details.",
-    "official_link": "https://hpsc.gov.in",
+    "link": "https://hpsc.gov.in/Portals/0/Ann_Sch_Comb_SKT_Cur_NO_AD_21_12_2026.pdf",
+    "summary": "HPSC has released the exam date for the Combined Subject Knowledge Test for the posts of Curator, Numismatic Officer, and Assistant Director. The exam is scheduled for January 21, 2027. The announcement can be checked on the official HPSC website.",
+    "official_link": "https://hpsc.gov.in/Portals/0/Ann_Sch_Comb_SKT_Cur_NO_AD_21_12_2026.pdf",
     "official_website": "https://hpsc.gov.in/",
-    "source": "https://www.freejobalert.com/articles/hpsc-skt-curator-numismatic-officer-assistant-director-exam-date-2026-3092882"
+    "source": "https://www.freejobalert.com/articles/hpsc-skt-curator-numismatic-officer-assistant-director-exam-date-2026-3092882",
+    "exam_name": "Combined Subject Knowledge Test (SKT)",
+    "event_date": "2026-12-21",
+    "steps": [
+      "Go to the official HPSC website at hpsc.gov.in.",
+      "Open the Examination section.",
+      "Select the Scheme / Pattern of Exam page.",
+      "Find the announcement about the Combined Subject Knowledge Test.",
+      "Download and save the PDF for details."
+    ],
+    "details": [
+      "The SKT will be held on January 21, 2027, for the posts of Curator, Numismatic Officer, and Assistant Director across different departments. Specific timings and venues for the exam have not yet been disclosed.",
+      "Candidates should regularly check the official website for updates regarding the admit card and other related information as the exam date approaches."
+    ],
+    "enriched": "2026-12-27"
   },
   {
     "id": "iim-shillong-non-faculty-answer-key-2026-out-download-assistant-manage",
     "type": "answer-key",
     "title": "IIM Shillong Non-Faculty Answer Key 2026 Out - Download Assistant Manager (Accounts) & Other Posts PDF",
-    "organization": "IIM Shillong Non-Faculty",
+    "organization": "Indian Institute of Management Shillong",
     "org_short": "IIM Shillong",
     "date": "2026-12-22",
-    "link": "https://www.iimshillong.ac.in/careers/",
-    "summary": "IIM Shillong has released the IIM Shillong Non-Faculty Answer Key 2026 for the written test for Non-Faculty Positions held on 21 December 2026 at IIM Shillong. The answer keys for Assistant Manager (Accounts), Assistant Manager (IT Infrastructure) and Assistant Manager (Mechanical Infrastructure) ar Check the official website for the direct link and full details.",
-    "official_link": "https://www.iimshillong.ac.in/careers/",
+    "link": "https://www.iimshillong.ac.in/wp-content/uploads/2026/12/Answer-Keys-for-website.pdf",
+    "summary": "IIM Shillong has released the answer keys for the written test for three Assistant Manager non-faculty posts. Candidates can check the answer key PDF on the official website.",
+    "official_link": "https://www.iimshillong.ac.in/wp-content/uploads/2026/12/Answer-Keys-for-website.pdf",
     "official_website": "https://iimshillong.ac.in/",
-    "source": "https://www.freejobalert.com/articles/iim-shillong-non-faculty-assistant-manager-answer-key-2026-3092831"
+    "source": "https://www.freejobalert.com/articles/iim-shillong-non-faculty-assistant-manager-answer-key-2026-3092831",
+    "exam_name": "Written Test for Non-Faculty Positions",
+    "event_date": "2026-12-21",
+    "steps": [
+      "Visit the official website www.iimshillong.ac.in.",
+      "Open the Careers page.",
+      "Click the link 'Answer Keys: Written test for Non-Faculty Positions'.",
+      "Download the PDF and find the column for your post and question booklet number.",
+      "Compare your answers with the correct answers for Question No. 1 to 50."
+    ],
+    "details": [
+      "The notice does not provide a marking scheme or details on the objection process, including fees or deadlines. It also does not specify whether the answer key is provisional or final.",
+      "Candidates are advised to verify their answers against the provided answer key and await further instructions from IIM Shillong regarding the next steps."
+    ],
+    "enriched": "2026-12-27"
   },
   {
     "id": "oavs-admit-card-2026-out-download-hall-ticket-for-tgt-pgt-principal-po",
     "type": "admit-card",
     "title": "OAVS Admit Card 2026 Out - Download Hall Ticket for TGT, PGT & Principal Posts",
-    "organization": "OAVS",
-    "org_short": "OAVS Admit",
+    "organization": "Odisha Adarsha Vidyalaya Sangathan",
+    "org_short": "OAVS",
     "date": "2026-12-22",
     "link": "https://cdn.digialm.com/EForms/configuredHtml/1258/101464/Vkovb8ovwTThA367lS/login.html",
-    "summary": "Access the OAVS Admit Card 2026 download link for 815 Principal and Teacher vacancies under Advertisement No. 01/2026. Check the subject-wise exam schedule, login credentials, shift timings, reporting time and hall ticket download procedure. Check the official website for the direct link and full details.",
+    "summary": "The OAVS Admit Card 2026 has been released for the recruitment of various teaching posts. Candidates can check and download their admit cards on the official website oav.edu.in.",
     "official_link": "https://cdn.digialm.com/EForms/configuredHtml/1258/101464/Vkovb8ovwTThA367lS/login.html",
-    "official_website": "https://cdn.digialm.com/",
-    "source": "https://www.freejobalert.com/articles/oavs-tgt-pgt-principal-admit-card-2026-3091856"
+    "official_website": "https://oav.edu.in/",
+    "source": "https://www.freejobalert.com/articles/oavs-tgt-pgt-principal-admit-card-2026-3091856",
+    "exam_name": "OAVS Recruitment Examination 2026",
+    "event_date": "2026-12-18",
+    "steps": [
+      "Visit the official website: oav.edu.in",
+      "Navigate to the Admit Card download section.",
+      "Enter your User ID and Password.",
+      "Complete the CAPTCHA verification.",
+      "Download and print your e-admit card."
+    ],
+    "details": [
+      "Candidates must download their admit cards to appear for the Computer-Based Test (CBT) scheduled from 21 to 24 December and 29 to 30 December 2026. It is important to verify the details on the admit card such as exam date and centre.",
+      "After successfully downloading the admit card, candidates should check the allotted examination date, shift, reporting time, and examination centre address to ensure they arrive prepared on the exam day."
+    ],
+    "enriched": "2026-12-27"
   },
   {
     "id": "nta-acc-cee-exam-city-intimation-slip-2027-out-download-army-cadet-col",
     "type": "admit-card",
     "title": "NTA ACC CEE Exam City Intimation Slip 2027 Out - Download Army Cadet College Exam City Slip",
-    "organization": "NTA ACC CEE Exam City Intimation Slip",
-    "org_short": "NTA ACC",
+    "organization": "National Testing Agency",
+    "org_short": "NTA",
     "date": "2026-12-22",
-    "link": "https://cnr.nic.in/ExamDocumentsPortal/login?appFormId=VgqT8fTBgr1pQUk%2BJPihFQ%3D%3D&examAttempt=01&moduleId=60",
-    "summary": "The National Testing Agency (NTA) has released the ACC CEE January 2027 examination city intimation slip for the Army Cadet College entrance examination. Check the direct download link, examination date, admit card release date and examination pattern. Check the official website for the direct link and full details.",
-    "official_link": "https://cnr.nic.in/ExamDocumentsPortal/login?appFormId=VgqT8fTBgr1pQUk%2BJPihFQ%3D%3D&examAttempt=01&moduleId=60",
-    "official_website": "https://cnr.nic.in/",
-    "source": "https://www.freejobalert.com/articles/nta-acc-cee-exam-city-intimation-slip-2027-3092845"
+    "link": "https://exams.nta.nic.in/acccee/",
+    "summary": "The NTA ACC CEE Exam City Intimation Slip 2027 has been released for candidates appearing for the January 2027 session. Candidates can check and download their examination city slips from the official website.",
+    "official_link": "https://exams.nta.nic.in/acccee/",
+    "official_website": "https://nta.ac.in/",
+    "source": "https://www.freejobalert.com/articles/nta-acc-cee-exam-city-intimation-slip-2027-3092845",
+    "exam_name": "Common Entrance Examination for Army Cadet College (ACC CEE)",
+    "event_date": "2026-12-21",
+    "steps": [
+      "Visit the official website: exams.nta.nic.in/acccee/",
+      "Login using your application number and password.",
+      "Find the link for the Exam City Intimation Slip.",
+      "Click to download the slip.",
+      "Review the allotted examination city and plan your travel accordingly."
+    ],
+    "details": [
+      "The city intimation slip provides information about the examination city for the upcoming entrance exam, allowing candidates to make necessary travel arrangements. It is important for candidates to note that this is not the admit card.",
+      "The ACC CEE Admit Card 2027 is expected to be released on 28 December 2026, and candidates should check the official portal for updates and any additional information regarding the exam."
+    ],
+    "enriched": "2026-12-27"
   },
   {
     "id": "rrb-guwahati-document-verification-2026-out-download-dv-notice-pdf-05-",
     "type": "exam-date",
     "title": "RRB Guwahati Document Verification 2026 Out - Download DV Notice PDF (05/2024)",
-    "organization": "RRB Guwahati Document Verification",
+    "organization": "Railway Recruitment Board Guwahati",
     "org_short": "RRB Guwahati",
     "date": "2026-12-22",
     "link": "https://rrb.indianrailways.gov.in/-/image/1797865971710DV_(2).pdf/examsDocuments",
-    "summary": "Railway Recruitment Board Guwahati (RRB Guwahati) has released a Document Verification notice for 05/2024. It was posted on the RRB Guwahati page on 21-12-2026. Candidates of 05/2024 can download the official notice PDF to check the DV details it gives. The overview, the release date, the download l Check the official website for the direct link and full details.",
+    "summary": "RRB Guwahati has released the Document Verification notice for the 05/2024 recruitment. Candidates should check the PDF for the DV schedule available on the official website.",
     "official_link": "https://rrb.indianrailways.gov.in/-/image/1797865971710DV_(2).pdf/examsDocuments",
     "official_website": "https://rrb.indianrailways.gov.in/",
-    "source": "https://www.freejobalert.com/articles/rrb-guwahati-rrb-ntpc-graduate-document-verification-2026-3092851"
+    "source": "https://www.freejobalert.com/articles/rrb-guwahati-rrb-ntpc-graduate-document-verification-2026-3092851",
+    "exam_name": "Document Verification 2026",
+    "event_date": "2026-12-21",
+    "steps": [
+      "Visit the official website of RRB Guwahati: rrb.indianrailways.gov.in/guwahati",
+      "Open the link '(05/2024) Document Verification (21-12-2026)'",
+      "Download the PDF to check the details for document verification",
+      "Save a copy for later use"
+    ],
+    "details": [
+      "Candidates who have applied for the 05/2024 recruitment should refer to the document verification notice for important details regarding the process. This notice includes the schedule and requirements for the document verification.",
+      "After reviewing the notice, ensure you prepare the required documents ready for verification on the specified dates. Stay updated through the official website for any further announcements related to the examination process."
+    ],
+    "enriched": "2026-12-27"
   },
   {
     "id": "raigarh-pmay-g-eligible-ineligible-list-2026-out-download-block-coordi",
