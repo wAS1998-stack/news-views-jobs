@@ -192,7 +192,7 @@
     "log": []
   },
   "notify": {
-    "at": "2026-12-27T00:21:32.622Z",
+    "at": "2026-12-27T02:30:14.121Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -203,7 +203,7 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-27T00:21:33.434Z",
+    "at": "2026-12-27T02:30:14.841Z",
     "ok": true,
     "submitted": 0,
     "budgetLeft": 49,
@@ -215,12 +215,11 @@
     ]
   },
   "push": {
-    "at": "2026-12-27T00:21:34.628Z",
+    "at": "2026-12-27T02:30:37.460Z",
     "ok": true,
-    "sent": 0,
-    "quiet": true,
+    "sent": 60,
     "log": [
-      "push-notify: nothing new to send (quiet hours)."
+      "push-notify: 60 sent\n  job jkssb-sub-inspector-sub-inspector-2026 en [('s-jammu-kashmir' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job jkssb-sub-inspector-sub-inspector-2026 en [('s-jammu-kashmir' in topics || 's-any' in topics) && 'q-engineering-diploma' i"
     ]
   },
   "enrich": {
