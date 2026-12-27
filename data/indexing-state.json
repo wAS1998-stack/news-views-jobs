@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-27",
   "tz": "PT",
-  "used": 0,
+  "used": 1,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -28394,5 +28394,9 @@
  "https://news-views.in/jobs/bhel-engineer-executive-trainee-2027/": {
   "sentAt": "2026-12-27T04:31:29.913Z",
   "hash": "e7a3c4b53cdd"
+ },
+ "https://news-views.in/jobs/apcrda-principal-planner-senior-planner-more-2026/": {
+  "sentAt": "2026-12-27T10:33:41.097Z",
+  "hash": "3f45660646fd"
  }
 }
