@@ -192,7 +192,7 @@
     "log": []
   },
   "notify": {
-    "at": "2026-12-27T06:34:12.300Z",
+    "at": "2026-12-27T08:33:25.644Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -203,23 +203,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-27T06:34:13.049Z",
+    "at": "2026-12-27T08:33:26.466Z",
     "ok": true,
     "submitted": 0,
-    "budgetLeft": 48,
-    "usedToday": 152,
+    "budgetLeft": 200,
+    "usedToday": 0,
     "kept": 4,
-    "quotaDay": "2026-12-26",
+    "quotaDay": "2026-12-27",
     "log": [
-      "Indexing API: 0 to send (0 updated, 0 deleted); 152/200 used in Google's day 2026-12-26 (Pacific)."
+      "Indexing API: 0 to send (0 updated, 0 deleted); 0/200 used in Google's day 2026-12-27 (Pacific)."
     ]
   },
   "push": {
-    "at": "2026-12-27T06:34:15.244Z",
+    "at": "2026-12-27T08:33:27.686Z",
     "ok": true,
-    "sent": 2,
+    "sent": 0,
+    "quiet": false,
     "log": [
-      "push-notify: 2 sent\n  job cuj-assistant-professor-education-walkin-2026 en ['s-central' in topics && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job cuj-assistant-professor-education-walkin-2026 hi ['s-central' in topics && 'q-post-graduate' in topics && 'l-hi' in topics]: ok"
+      "push-notify: nothing new to send."
     ]
   },
   "enrich": {
