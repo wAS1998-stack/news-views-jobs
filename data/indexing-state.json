@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-28",
   "tz": "PT",
-  "used": 73,
+  "used": 77,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -28738,5 +28738,21 @@
  "https://news-views.in/jobs/wdra-consultant-2026/": {
   "sentAt": "2026-12-28T19:24:00.518Z",
   "hash": "a4e27e907f4c"
+ },
+ "https://news-views.in/jobs/aiims-nagpur-bio-medical-engineer-2026/": {
+  "sentAt": "2026-12-28T21:23:56.008Z",
+  "hash": "f685d9a5c648"
+ },
+ "https://news-views.in/jobs/apmdc-assistant-manager-2026/": {
+  "sentAt": "2026-12-28T21:23:56.271Z",
+  "hash": "ebf0c994e071"
+ },
+ "https://news-views.in/jobs/iit-bhu-varanasi-junior-research-assistant-2026/": {
+  "sentAt": "2026-12-28T21:23:56.543Z",
+  "hash": "672cc9509044"
+ },
+ "https://news-views.in/jobs/jkssb-constable-advt-17-2026/": {
+  "sentAt": "2026-12-28T21:23:56.803Z",
+  "hash": "9adebbad60f8"
  }
 }
