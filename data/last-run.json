@@ -196,7 +196,7 @@
     "log": []
   },
   "notify": {
-    "at": "2026-12-28T09:12:20.541Z",
+    "at": "2026-12-28T11:20:29.653Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -207,24 +207,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-28T09:12:26.601Z",
+    "at": "2026-12-28T11:20:34.740Z",
     "ok": true,
-    "submitted": 26,
+    "submitted": 18,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 26,
+    "usedToday": 44,
     "log": [
-      "Indexing API: 26 to send (26 updated, 0 deleted); 0/200 used in Google's day 2026-12-28 (Pacific).",
-      "Indexing API: sent 26."
+      "Indexing API: 18 to send (18 updated, 0 deleted); 26/200 used in Google's day 2026-12-28 (Pacific).",
+      "Indexing API: sent 18."
     ]
   },
   "push": {
-    "at": "2026-12-28T09:13:49.520Z",
+    "at": "2026-12-28T11:21:55.844Z",
     "ok": true,
-    "sent": 108,
+    "sent": 104,
     "log": [
-      "push-notify: 108 sent\n  job iocl-gujarat-refinery-apprentice-technician-trade-2027 en ['s-gujarat' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job iocl-gujarat-refinery-apprentice-technician-trade-2027 en ['s-gujarat' in topics && 'q-engineering-diploma' in topics && 'l-en' in top"
+      "push-notify: 104 sent\n  job jagtial-district-watchman-cook-more-2026 en ['s-telangana' in topics && 'q-10th-pass' in topics && 'l-en' in topics]: ok\n  job jagtial-district-watchman-cook-more-2026 en ['s-telangana' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job jagtial-"
     ]
   },
   "enrich": {
