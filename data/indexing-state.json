@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-27",
   "tz": "PT",
-  "used": 12,
+  "used": 13,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -28442,5 +28442,9 @@
  "https://news-views.in/jobs/wapcos-expert-engineer-more-2027/": {
   "sentAt": "2026-12-28T05:08:37.667Z",
   "hash": "158c1a99d8f7"
+ },
+ "https://news-views.in/jobs/rcf-kapurthala-sports-quota-2027/": {
+  "sentAt": "2026-12-28T06:31:24.963Z",
+  "hash": "2d19b8a4a91d"
  }
 }
