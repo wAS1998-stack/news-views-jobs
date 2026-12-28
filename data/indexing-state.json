@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-27",
   "tz": "PT",
-  "used": 9,
+  "used": 12,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -28430,5 +28430,17 @@
  "https://news-views.in/jobs/icar-crri-young-professional-i-yp-2026/": {
   "sentAt": "2026-12-28T03:48:41.494Z",
   "hash": "6d35ff765515"
+ },
+ "https://news-views.in/jobs/engagement-part-time-medical-consultant-mc/": {
+  "sentAt": "2026-12-28T05:08:37.168Z",
+  "hash": "85160528d06f"
+ },
+ "https://news-views.in/jobs/gurugram-court-process-server-peon-2027/": {
+  "sentAt": "2026-12-28T05:08:37.422Z",
+  "hash": "965ad4d125d1"
+ },
+ "https://news-views.in/jobs/wapcos-expert-engineer-more-2027/": {
+  "sentAt": "2026-12-28T05:08:37.667Z",
+  "hash": "158c1a99d8f7"
  }
 }
