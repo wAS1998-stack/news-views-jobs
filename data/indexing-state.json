@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-28",
   "tz": "PT",
-  "used": 77,
+  "used": 88,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -28754,5 +28754,49 @@
  "https://news-views.in/jobs/jkssb-constable-advt-17-2026/": {
   "sentAt": "2026-12-28T21:23:56.803Z",
   "hash": "9adebbad60f8"
+ },
+ "https://news-views.in/jobs/banaskantha-district-public-prosecutor-women-public-2026/": {
+  "sentAt": "2026-12-28T23:44:21.512Z",
+  "hash": "64f210fb4552"
+ },
+ "https://news-views.in/jobs/bisag-n-young-professional-2027/": {
+  "sentAt": "2026-12-28T23:44:21.736Z",
+  "hash": "7f58b74119f4"
+ },
+ "https://news-views.in/jobs/bric-thsti-walkin-research-officer-senior-2026/": {
+  "sentAt": "2026-12-28T23:44:21.960Z",
+  "hash": "288904c4d4ef"
+ },
+ "https://news-views.in/jobs/collector-office-dahod-public-prosecutor-additional-2026/": {
+  "sentAt": "2026-12-28T23:44:22.185Z",
+  "hash": "063284a542c3"
+ },
+ "https://news-views.in/jobs/district-court-khurda-junior-clerk-senior-2026/": {
+  "sentAt": "2026-12-28T23:44:22.411Z",
+  "hash": "f118d54a584c"
+ },
+ "https://news-views.in/jobs/district-magistrate-office-banaskantha-district-public-2026/": {
+  "sentAt": "2026-12-28T23:44:22.603Z",
+  "hash": "5443c60736fc"
+ },
+ "https://news-views.in/jobs/icar-isri-junior-research-fellow-walkin-2026/": {
+  "sentAt": "2026-12-28T23:44:22.813Z",
+  "hash": "e2e417d7b5be"
+ },
+ "https://news-views.in/jobs/iit-gandhinagar-junior-research-fellow-materials-2026/": {
+  "sentAt": "2026-12-28T23:44:23.000Z",
+  "hash": "6eb42d5836a1"
+ },
+ "https://news-views.in/jobs/nihe-junior-research-fellow-field-worker-2026/": {
+  "sentAt": "2026-12-28T23:44:23.211Z",
+  "hash": "97ddfe0c84f0"
+ },
+ "https://news-views.in/jobs/pm-abhim-heoc-deo-public-health-2026/": {
+  "sentAt": "2026-12-28T23:44:23.397Z",
+  "hash": "36ffe206a266"
+ },
+ "https://news-views.in/jobs/swsm-up-assistant-accountant-accountant-more-2026/": {
+  "sentAt": "2026-12-28T23:44:23.585Z",
+  "hash": "5eb7f7ad1172"
  }
 }
