@@ -191,7 +191,7 @@
     "log": []
   },
   "notify": {
-    "at": "2026-12-28T01:23:47.534Z",
+    "at": "2026-12-28T03:48:39.991Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -202,24 +202,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-28T01:23:48.337Z",
+    "at": "2026-12-28T03:48:41.621Z",
     "ok": true,
-    "submitted": 0,
-    "budgetLeft": 192,
-    "usedToday": 8,
+    "submitted": 1,
+    "failed": 0,
+    "limited": false,
     "kept": 4,
-    "quotaDay": "2026-12-27",
+    "usedToday": 9,
     "log": [
-      "Indexing API: 0 to send (0 updated, 0 deleted); 8/200 used in Google's day 2026-12-27 (Pacific)."
+      "Indexing API: 1 to send (1 updated, 0 deleted); 8/200 used in Google's day 2026-12-27 (Pacific).",
+      "Indexing API: sent 1."
     ]
   },
   "push": {
-    "at": "2026-12-28T01:23:53.459Z",
+    "at": "2026-12-28T03:48:53.676Z",
     "ok": true,
-    "sent": 0,
-    "quiet": true,
+    "sent": 30,
     "log": [
-      "push-notify: nothing new to send (quiet hours)."
+      "push-notify: 30 sent\n  job punjab-haryana-high-court-additional-district-2026 en [('s-haryana' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job punjab-haryana-high-court-additional-district-2026 hi [('s-haryana' in topics || 's-any' in topics) && 'q-graduate' "
     ]
   },
   "enrich": {

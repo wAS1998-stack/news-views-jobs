@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-27",
   "tz": "PT",
-  "used": 8,
+  "used": 9,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -28426,5 +28426,9 @@
  "https://news-views.in/jobs/iit-tirupati-junior-research-fellow-2026/": {
   "sentAt": "2026-12-27T23:05:31.310Z",
   "hash": "82175a8aa47c"
+ },
+ "https://news-views.in/jobs/icar-crri-young-professional-i-yp-2026/": {
+  "sentAt": "2026-12-28T03:48:41.494Z",
+  "hash": "6d35ff765515"
  }
 }
