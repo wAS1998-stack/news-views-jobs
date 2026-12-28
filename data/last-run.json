@@ -191,7 +191,7 @@
     "log": []
   },
   "notify": {
-    "at": "2026-12-28T11:20:29.653Z",
+    "at": "2026-12-28T13:20:57.967Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -202,24 +202,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-28T11:20:34.740Z",
+    "at": "2026-12-28T13:21:01.102Z",
     "ok": true,
-    "submitted": 18,
+    "submitted": 9,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 44,
+    "usedToday": 53,
     "log": [
-      "Indexing API: 18 to send (18 updated, 0 deleted); 26/200 used in Google's day 2026-12-28 (Pacific).",
-      "Indexing API: sent 18."
+      "Indexing API: 9 to send (9 updated, 0 deleted); 44/200 used in Google's day 2026-12-28 (Pacific).",
+      "Indexing API: sent 9."
     ]
   },
   "push": {
-    "at": "2026-12-28T11:21:55.844Z",
+    "at": "2026-12-28T13:22:14.310Z",
     "ok": true,
-    "sent": 104,
+    "sent": 56,
     "log": [
-      "push-notify: 104 sent\n  job jagtial-district-watchman-cook-more-2026 en ['s-telangana' in topics && 'q-10th-pass' in topics && 'l-en' in topics]: ok\n  job jagtial-district-watchman-cook-more-2026 en ['s-telangana' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job jagtial-"
+      "push-notify: 56 sent\n  job optcl-mt-jmt-jmot-more-2027 en ['s-odisha' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job optcl-mt-jmt-jmot-more-2027 hi ['s-odisha' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job cet-clerk-cum-data-entry-operator-2026 en ['s-kerala'"
     ]
   },
   "enrich": {

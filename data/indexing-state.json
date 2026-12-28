@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-28",
   "tz": "PT",
-  "used": 44,
+  "used": 53,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -28622,5 +28622,41 @@
  "https://news-views.in/jobs/sub-divisional-officer-kalimpong-sadar-accredited-2026/": {
   "sentAt": "2026-12-28T11:20:34.614Z",
   "hash": "4e17b34d6c45"
+ },
+ "https://news-views.in/jobs/aiims-mangalagiri-deo-lab-technician-pts-2026/": {
+  "sentAt": "2026-12-28T13:20:59.048Z",
+  "hash": "c847693136e0"
+ },
+ "https://news-views.in/jobs/cet-clerk-cum-data-entry-operator-2026/": {
+  "sentAt": "2026-12-28T13:20:59.300Z",
+  "hash": "46b79c269c48"
+ },
+ "https://news-views.in/jobs/iaf-ldc-2027/": {
+  "sentAt": "2026-12-28T13:20:59.563Z",
+  "hash": "e22b407beeef"
+ },
+ "https://news-views.in/jobs/icmr-project-research-scientist-iii-2026/": {
+  "sentAt": "2026-12-28T13:20:59.823Z",
+  "hash": "268f7ae0ed8a"
+ },
+ "https://news-views.in/jobs/iiitdm-kancheepuram-research-intern-walkin-2026/": {
+  "sentAt": "2026-12-28T13:21:00.053Z",
+  "hash": "673936eb0d47"
+ },
+ "https://news-views.in/jobs/nalco-deputy-manager-manager-more-2026/": {
+  "sentAt": "2026-12-28T13:21:00.261Z",
+  "hash": "22464655eef9"
+ },
+ "https://news-views.in/jobs/niamt-assistant-professor-on-contract-walkin-2026/": {
+  "sentAt": "2026-12-28T13:21:00.496Z",
+  "hash": "79c6d5f10379"
+ },
+ "https://news-views.in/jobs/optcl-mt-jmt-jmot-more-2027/": {
+  "sentAt": "2026-12-28T13:21:00.740Z",
+  "hash": "a14b891dddf7"
+ },
+ "https://news-views.in/jobs/svpnpa-stenographer-laboratory-technician-more-2026/": {
+  "sentAt": "2026-12-28T13:21:00.976Z",
+  "hash": "d6fe95109487"
  }
 }
