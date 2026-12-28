@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-28",
   "tz": "PT",
-  "used": 53,
+  "used": 60,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -28658,5 +28658,33 @@
  "https://news-views.in/jobs/svpnpa-stenographer-laboratory-technician-more-2026/": {
   "sentAt": "2026-12-28T13:21:00.976Z",
   "hash": "d6fe95109487"
+ },
+ "https://news-views.in/jobs/district-magistrate-banaskantha-additional-public-2026/": {
+  "sentAt": "2026-12-28T16:01:23.314Z",
+  "hash": "90d378bd0885"
+ },
+ "https://news-views.in/jobs/icar-cpcri-project-assistant-walkin-advt-200-4-2026/": {
+  "sentAt": "2026-12-28T16:01:23.530Z",
+  "hash": "6c5812935bd4"
+ },
+ "https://news-views.in/jobs/jnpa-deputy-chief-vigilance-officer-2026/": {
+  "sentAt": "2026-12-28T16:01:23.762Z",
+  "hash": "a514f6d19fcd"
+ },
+ "https://news-views.in/jobs/jsam-senior-research-fellow-ayurveda-walkin-2026/": {
+  "sentAt": "2026-12-28T16:01:23.977Z",
+  "hash": "4ee5cb261020"
+ },
+ "https://news-views.in/jobs/mggau-professor-reader-more-2026/": {
+  "sentAt": "2026-12-28T16:01:24.203Z",
+  "hash": "c0c7b3ad55ab"
+ },
+ "https://news-views.in/jobs/mpigr-steno-typist-assistant-2026/": {
+  "sentAt": "2026-12-28T16:01:24.399Z",
+  "hash": "cc90afcdd39b"
+ },
+ "https://news-views.in/jobs/pdkv-walkin-zoo-curator-education-officer-2026/": {
+  "sentAt": "2026-12-28T16:01:24.582Z",
+  "hash": "8205e6692e52"
  }
 }
