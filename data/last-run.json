@@ -246,7 +246,7 @@
     "log": []
   },
   "notify": {
-    "at": "2026-12-28T23:44:20.336Z",
+    "at": "2026-12-29T01:46:22.330Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -257,25 +257,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-28T23:44:23.712Z",
+    "at": "2026-12-29T01:46:24.272Z",
     "ok": true,
-    "submitted": 11,
+    "submitted": 4,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 88,
+    "usedToday": 92,
     "log": [
-      "Indexing API: 11 to send (11 updated, 0 deleted); 77/200 used in Google's day 2026-12-28 (Pacific).",
-      "Indexing API: sent 11."
+      "Indexing API: 4 to send (4 updated, 0 deleted); 88/200 used in Google's day 2026-12-28 (Pacific).",
+      "Indexing API: sent 4."
     ]
   },
   "push": {
-    "at": "2026-12-28T23:44:54.171Z",
+    "at": "2026-12-29T01:47:09.955Z",
     "ok": true,
-    "sent": 0,
-    "quiet": true,
+    "sent": 138,
     "log": [
-      "push-notify: nothing new to send (quiet hours)."
+      "push-notify: 138 sent\n  job jkssb-constable-2026 en [('s-jammu-kashmir' in topics || 's-any' in topics) && 'q-10th-pass' in topics && 'l-en' in topics]: ok\n  job jkssb-constable-2026 hi [('s-jammu-kashmir' in topics || 's-any' in topics) && 'q-10th-pass' in topics && 'l-hi' in topics]: ok\n  job jkss"
     ]
   },
   "rbi": {

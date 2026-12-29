@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-28",
   "tz": "PT",
-  "used": 88,
+  "used": 92,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -28798,5 +28798,21 @@
  "https://news-views.in/jobs/swsm-up-assistant-accountant-accountant-more-2026/": {
   "sentAt": "2026-12-28T23:44:23.585Z",
   "hash": "5eb7f7ad1172"
+ },
+ "https://news-views.in/jobs/fssai-joint-director-senior-manager-more-2026/": {
+  "sentAt": "2026-12-29T01:46:23.482Z",
+  "hash": "8f7619ded723"
+ },
+ "https://news-views.in/jobs/goa-samagra-shiksha-walkin-technical-assistant-2026/": {
+  "sentAt": "2026-12-29T01:46:23.694Z",
+  "hash": "b0a47d9cec4d"
+ },
+ "https://news-views.in/jobs/moefcc-assistant-stenographer-more-2026/": {
+  "sentAt": "2026-12-29T01:46:23.931Z",
+  "hash": "7304e9859516"
+ },
+ "https://news-views.in/jobs/rrc-swr-sports-quota-group-c-group-d-2027/": {
+  "sentAt": "2026-12-29T01:46:24.145Z",
+  "hash": "1a4eb25e738d"
  }
 }
