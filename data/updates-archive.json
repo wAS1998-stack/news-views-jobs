@@ -855,6 +855,72 @@
     }
   },
   {
+    "id": "mpesb-exam-calendar-released-check-tentative-2027",
+    "type": "exam-date",
+    "title": "MPESB Exam Calendar 2027 Released - Check Tentative Schedule at esb.mp.gov.in",
+    "organization": "Madhya Pradesh Employees Selection Board",
+    "org_short": "MPESB",
+    "date": "2026-12-05",
+    "link": "https://esb.mp.gov.in/exams_schedule/exams_schedule.htm",
+    "summary": "The Madhya Pradesh Employees Selection Board has released the MPESB Exam Calendar 2027, detailing 19 proposed recruitment and entrance examinations. Candidates can check the tentative examination schedule at esb.mp.gov.in.",
+    "details": [
+      "The MPESB Exam Calendar 2027 includes examinations for various positions, with approximately 27,943 vacancies projected. The schedule covers major posts such as Primary Teachers, Secondary Teachers, Police Constables, and more.",
+      "Candidates should note that the calendar is tentative; specific application details, including dates and qualifications, will be announced separately for each recruitment."
+    ],
+    "official_link": "https://esb.mp.gov.in/exams_schedule/exams_schedule.htm",
+    "official_website": "https://esb.mp.gov.in/",
+    "source": "https://www.freejobalert.com/articles/mpesb-exam-calendar-2027-3087941",
+    "exam_name": "MPESB Exam Calendar 2027",
+    "steps": [
+      "Visit the official website at esb.mp.gov.in",
+      "Navigate to the 'Exams Schedule' section",
+      "Locate the MPESB Exam Calendar 2027 link",
+      "Click on the link to download the PDF",
+      "Check the calendar for exam names and estimated vacancies"
+    ],
+    "enriched": "2026-12-27"
+  },
+  {
+    "id": "bihar-stet-answer-key-date-2026",
+    "type": "answer-key",
+    "title": "Bihar STET Answer Key Date 2026",
+    "organization": "Bihar School Examination Board",
+    "org_short": "BSEB",
+    "date": "2026-12-05",
+    "link": "https://stetregistration.cbrt.co.in/",
+    "summary": "The Bihar School Examination Board has released the Answer Key for the Bihar State Teacher Eligibility Test 2026. Candidates who appeared for the exam can check their answer key on the official website.",
+    "exam_name": "Bihar State Teacher Eligibility Test (BSTET / STET-2026)",
+    "event_date": "2026-12-08",
+    "steps": [
+      "Go to the official website of BSEB.",
+      "Navigate to the important links section.",
+      "Click on the link for the Answer Key.",
+      "Enter your Registration No./Roll No. and DOB/Password.",
+      "Complete the Captcha code if specified and submit."
+    ],
+    "details": [
+      "Following the release of the Answer Key, candidates will be able to review their answers and assess their performance in the exam. Any discrepancies can generally be raised through the official process as per BSEB guidelines.",
+      "Results for the Bihar STET will be published soon after the answer key release, ensuring that candidates stay informed about their examination outcomes."
+    ],
+    "official_link": "https://stetregistration.cbrt.co.in/",
+    "official_website": "https://bceceboard.bihar.gov.in/",
+    "source": "https://www.sarkariexam.com/bihar-stet-2026/",
+    "hi": {
+      "title": "बिहार STET उत्तर कुंजी तिथि 2026",
+      "organization": "बिहार स्कूल परीक्षा बोर्ड",
+      "exam_name": "बिहार राज्य शिक्षक पात्रता परीक्षा (BSTET / STET-2026)",
+      "summary": "बिहार स्कूल परीक्षा बोर्ड ने बिहार राज्य शिक्षक पात्रता परीक्षा 2026 के लिए उत्तर कुंजी जारी की है। जो उम्मीदवार परीक्षा में शामिल हुए हैं, वे अपनी उत्तर कुंजी आधिकारिक वेबसाइट पर चेक कर सकते हैं।",
+      "steps": [
+        "BSEB की आधिकारिक वेबसाइट पर जाएं।",
+        "महत्वपूर्ण लिंक्स सेक्शन पर जाएं।",
+        "उत्तर कुंजी के लिंक पर क्लिक करें।",
+        "अपना रजिस्ट्रेशन नंबर/रोल नंबर और जन्म तिथि/पासवर्ड दर्ज करें।",
+        "यदि कहा गया हो, तो कैप्चा कोड पूरा करें और सबमिट करें।"
+      ],
+      "at": "2026-12-06"
+    }
+  },
+  {
     "id": "hprca-final-answer-key-2026-out-download-teacher-physical-education-el",
     "type": "answer-key",
     "title": "HPRCA Final Answer Key 2026 Out - Download Teacher Physical Education Elementary & Sanskrit",
