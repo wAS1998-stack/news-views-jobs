@@ -251,7 +251,7 @@
     "log": []
   },
   "notify": {
-    "at": "2026-12-29T13:47:41.947Z",
+    "at": "2026-12-29T15:51:15.564Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -262,24 +262,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-29T13:47:49.067Z",
+    "at": "2026-12-29T15:51:18.086Z",
     "ok": true,
-    "submitted": 28,
+    "submitted": 6,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 72,
+    "usedToday": 78,
     "log": [
-      "Indexing API: 28 to send (28 updated, 0 deleted); 44/200 used in Google's day 2026-12-29 (Pacific).",
-      "Indexing API: sent 28."
+      "Indexing API: 6 to send (6 updated, 0 deleted); 72/200 used in Google's day 2026-12-29 (Pacific).",
+      "Indexing API: sent 6."
     ]
   },
   "push": {
-    "at": "2026-12-29T13:49:22.397Z",
+    "at": "2026-12-29T15:52:11.936Z",
     "ok": true,
-    "sent": 144,
+    "sent": 54,
     "log": [
-      "push-notify: 144 sent\n  job wb-gram-panchayat-approved-2027 en ['s-west-bengal' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job wb-gram-panchayat-approved-2027 hi ['s-west-bengal' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job esic-haridwar-walkin-professor-ass"
+      "push-notify: 54 sent\n  job panchayat-samiti-boudh-jogana-sahayaka-2026 en ['s-odisha' in topics && 'q-10th-pass' in topics && 'l-en' in topics]: ok\n  job panchayat-samiti-boudh-jogana-sahayaka-2026 hi ['s-odisha' in topics && 'q-10th-pass' in topics && 'l-hi' in topics]: ok\n  job csir-cmeri-coefm-pr"
     ]
   },
   "rbi": {

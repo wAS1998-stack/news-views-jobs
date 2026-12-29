@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-29",
   "tz": "PT",
-  "used": 72,
+  "used": 78,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -29158,5 +29158,29 @@
  "https://news-views.in/jobs/yisu-assistant-professor-2026/": {
   "sentAt": "2026-12-29T13:47:48.281Z",
   "hash": "a864ecfeb417"
+ },
+ "https://news-views.in/jobs/csir-cmeri-coefm-project-assistant-ii-2026/": {
+  "sentAt": "2026-12-29T15:51:16.785Z",
+  "hash": "c36819a8e2a7"
+ },
+ "https://news-views.in/jobs/gudm-mis-support-team-member-2026/": {
+  "sentAt": "2026-12-29T15:51:17.019Z",
+  "hash": "49d4cf2fef05"
+ },
+ "https://news-views.in/jobs/gudm-water-supply-sewerage-expert-2026/": {
+  "sentAt": "2026-12-29T15:51:17.285Z",
+  "hash": "106f7f39c376"
+ },
+ "https://news-views.in/jobs/nagarkurnool-district-typist-sweeper-more-2026/": {
+  "sentAt": "2026-12-29T15:51:17.517Z",
+  "hash": "405e98ff0e21"
+ },
+ "https://news-views.in/jobs/panchayat-samiti-boudh-jogana-sahayaka-2026/": {
+  "sentAt": "2026-12-29T15:51:17.747Z",
+  "hash": "f11f19ae7b05"
+ },
+ "https://news-views.in/jobs/sju-office-assistant-physics-lab-assistant-2026/": {
+  "sentAt": "2026-12-29T15:51:17.959Z",
+  "hash": "b19755cc657f"
  }
 }
