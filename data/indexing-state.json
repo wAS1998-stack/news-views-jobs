@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-29",
   "tz": "PT",
-  "used": 88,
+  "used": 93,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -29222,5 +29222,25 @@
  "https://news-views.in/jobs/tmh-it-technical-engineer-walkin-2026/": {
   "sentAt": "2026-12-29T21:01:01.953Z",
   "hash": "34c55136e46f"
+ },
+ "https://news-views.in/jobs/artppg-state-information-commissioner-2026/": {
+  "sentAt": "2026-12-29T23:02:08.055Z",
+  "hash": "590c180bb74d"
+ },
+ "https://news-views.in/jobs/ilbs-project-technical-support-iii-molecular-2026/": {
+  "sentAt": "2026-12-29T23:02:08.286Z",
+  "hash": "43bb42b610ad"
+ },
+ "https://news-views.in/jobs/jipmer-project-technical-support-dietician-2026/": {
+  "sentAt": "2026-12-29T23:02:08.515Z",
+  "hash": "3742d92acfe5"
+ },
+ "https://news-views.in/jobs/nagaland-university-project-associate-i-walkin-2026/": {
+  "sentAt": "2026-12-29T23:02:08.734Z",
+  "hash": "fdcd4a8e866c"
+ },
+ "https://news-views.in/jobs/sjhifm-district-field-associates-2026/": {
+  "sentAt": "2026-12-29T23:02:08.967Z",
+  "hash": "f6f314ce00e8"
  }
 }
