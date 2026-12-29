@@ -241,7 +241,7 @@
     "log": []
   },
   "notify": {
-    "at": "2026-12-29T15:51:15.564Z",
+    "at": "2026-12-29T18:29:07.791Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -252,24 +252,25 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-29T15:51:18.086Z",
+    "at": "2026-12-29T18:29:09.334Z",
     "ok": true,
-    "submitted": 6,
+    "submitted": 3,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 78,
+    "usedToday": 81,
     "log": [
-      "Indexing API: 6 to send (6 updated, 0 deleted); 72/200 used in Google's day 2026-12-29 (Pacific).",
-      "Indexing API: sent 6."
+      "Indexing API: 3 to send (3 updated, 0 deleted); 78/200 used in Google's day 2026-12-29 (Pacific).",
+      "Indexing API: sent 3."
     ]
   },
   "push": {
-    "at": "2026-12-29T15:52:11.936Z",
+    "at": "2026-12-29T18:29:39.558Z",
     "ok": true,
-    "sent": 54,
+    "sent": 0,
+    "quiet": true,
     "log": [
-      "push-notify: 54 sent\n  job panchayat-samiti-boudh-jogana-sahayaka-2026 en ['s-odisha' in topics && 'q-10th-pass' in topics && 'l-en' in topics]: ok\n  job panchayat-samiti-boudh-jogana-sahayaka-2026 hi ['s-odisha' in topics && 'q-10th-pass' in topics && 'l-hi' in topics]: ok\n  job csir-cmeri-coefm-pr"
+      "push-notify: nothing new to send (quiet hours)."
     ]
   },
   "rbi": {

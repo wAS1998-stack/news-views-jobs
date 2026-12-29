@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-29",
   "tz": "PT",
-  "used": 78,
+  "used": 81,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -29182,5 +29182,17 @@
  "https://news-views.in/jobs/sju-office-assistant-physics-lab-assistant-2026/": {
   "sentAt": "2026-12-29T15:51:17.959Z",
   "hash": "b19755cc657f"
+ },
+ "https://news-views.in/jobs/aiims-new-delhi-project-technical-support-2-2026/": {
+  "sentAt": "2026-12-29T18:29:08.744Z",
+  "hash": "406103884ea9"
+ },
+ "https://news-views.in/jobs/bmc-postgraduate-medical-officers-registrars-house-2027/": {
+  "sentAt": "2026-12-29T18:29:08.982Z",
+  "hash": "c0fd56299be5"
+ },
+ "https://news-views.in/jobs/kvk-kumher-technology-agent-2026/": {
+  "sentAt": "2026-12-29T18:29:09.209Z",
+  "hash": "0eae4806e3e5"
  }
 }
