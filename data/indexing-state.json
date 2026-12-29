@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-28",
   "tz": "PT",
-  "used": 92,
+  "used": 99,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -28814,5 +28814,33 @@
  "https://news-views.in/jobs/rrc-swr-sports-quota-group-c-group-d-2027/": {
   "sentAt": "2026-12-29T01:46:24.145Z",
   "hash": "1a4eb25e738d"
+ },
+ "https://news-views.in/jobs/edcil-consultant-2027/": {
+  "sentAt": "2026-12-29T05:30:31.218Z",
+  "hash": "38f16fb480bd"
+ },
+ "https://news-views.in/jobs/neepco-apprentice-graduate-apprentice-trade-apprentice-2026/": {
+  "sentAt": "2026-12-29T05:30:31.455Z",
+  "hash": "ea91f42ed582"
+ },
+ "https://news-views.in/jobs/npc-consultant-2026/": {
+  "sentAt": "2026-12-29T05:30:31.693Z",
+  "hash": "3b1747b4ba43"
+ },
+ "https://news-views.in/jobs/nsu-guest-faculty-2026/": {
+  "sentAt": "2026-12-29T05:30:31.932Z",
+  "hash": "609f25864121"
+ },
+ "https://news-views.in/jobs/pbcwwb-accounts-officer-2026/": {
+  "sentAt": "2026-12-29T05:30:32.164Z",
+  "hash": "0b9b672493d2"
+ },
+ "https://news-views.in/jobs/sdau-agricultural-assistant-walkin-2026/": {
+  "sentAt": "2026-12-29T05:30:32.383Z",
+  "hash": "08d964389611"
+ },
+ "https://news-views.in/jobs/sdau-senior-research-fellow-walkin-2026/": {
+  "sentAt": "2026-12-29T05:30:32.596Z",
+  "hash": "63cadf2d5ea8"
  }
 }

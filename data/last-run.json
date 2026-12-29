@@ -233,7 +233,7 @@
     "log": []
   },
   "notify": {
-    "at": "2026-12-29T01:46:22.330Z",
+    "at": "2026-12-29T05:30:30.111Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -244,24 +244,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-29T01:46:24.272Z",
+    "at": "2026-12-29T05:30:32.721Z",
     "ok": true,
-    "submitted": 4,
+    "submitted": 7,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 92,
+    "usedToday": 99,
     "log": [
-      "Indexing API: 4 to send (4 updated, 0 deleted); 88/200 used in Google's day 2026-12-28 (Pacific).",
-      "Indexing API: sent 4."
+      "Indexing API: 7 to send (7 updated, 0 deleted); 92/200 used in Google's day 2026-12-28 (Pacific).",
+      "Indexing API: sent 7."
     ]
   },
   "push": {
-    "at": "2026-12-29T01:47:09.955Z",
+    "at": "2026-12-29T05:31:38.883Z",
     "ok": true,
-    "sent": 138,
+    "sent": 74,
     "log": [
-      "push-notify: 138 sent\n  job jkssb-constable-2026 en [('s-jammu-kashmir' in topics || 's-any' in topics) && 'q-10th-pass' in topics && 'l-en' in topics]: ok\n  job jkssb-constable-2026 hi [('s-jammu-kashmir' in topics || 's-any' in topics) && 'q-10th-pass' in topics && 'l-hi' in topics]: ok\n  job jkss"
+      "push-notify: 74 sent\n  job jkssb-junior-engineer-civil-2026 en [('s-jammu-kashmir' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job jkssb-junior-engineer-civil-2026 en [('s-jammu-kashmir' in topics || 's-any' in topics) && 'q-engineering-diploma' in topics && "
     ]
   },
   "rbi": {
