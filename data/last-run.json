@@ -243,7 +243,7 @@
     "log": []
   },
   "notify": {
-    "at": "2026-12-29T11:40:52.188Z",
+    "at": "2026-12-29T13:47:41.947Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -254,24 +254,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-29T11:40:58.723Z",
+    "at": "2026-12-29T13:47:49.067Z",
     "ok": true,
-    "submitted": 27,
+    "submitted": 28,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 44,
+    "usedToday": 72,
     "log": [
-      "Indexing API: 27 to send (27 updated, 0 deleted); 17/200 used in Google's day 2026-12-29 (Pacific).",
-      "Indexing API: sent 27."
+      "Indexing API: 28 to send (28 updated, 0 deleted); 44/200 used in Google's day 2026-12-29 (Pacific).",
+      "Indexing API: sent 28."
     ]
   },
   "push": {
-    "at": "2026-12-29T11:42:24.056Z",
+    "at": "2026-12-29T13:49:22.397Z",
     "ok": true,
-    "sent": 92,
+    "sent": 144,
     "log": [
-      "push-notify: 92 sent\n  job cgpsc-deputy-collector-dsp-more-2026 en ['s-chhattisgarh' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job cgpsc-deputy-collector-dsp-more-2026 hi ['s-chhattisgarh' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job smp-kolkata-commander-s"
+      "push-notify: 144 sent\n  job wb-gram-panchayat-approved-2027 en ['s-west-bengal' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job wb-gram-panchayat-approved-2027 hi ['s-west-bengal' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job esic-haridwar-walkin-professor-ass"
     ]
   },
   "rbi": {

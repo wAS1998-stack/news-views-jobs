@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-29",
   "tz": "PT",
-  "used": 44,
+  "used": 72,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -28628,8 +28628,8 @@
   "hash": "c847693136e0"
  },
  "https://news-views.in/jobs/cet-clerk-cum-data-entry-operator-2026/": {
-  "sentAt": "2026-12-28T13:20:59.300Z",
-  "hash": "46b79c269c48"
+  "sentAt": "2026-12-29T13:47:48.939Z",
+  "hash": "72ac062cddd6"
  },
  "https://news-views.in/jobs/iaf-ldc-2027/": {
   "sentAt": "2026-12-28T13:20:59.563Z",
@@ -28680,8 +28680,8 @@
   "hash": "c0c7b3ad55ab"
  },
  "https://news-views.in/jobs/mpigr-steno-typist-assistant-2026/": {
-  "sentAt": "2026-12-28T16:01:24.399Z",
-  "hash": "cc90afcdd39b"
+  "sentAt": "2026-12-29T13:47:48.689Z",
+  "hash": "01620cda7022"
  },
  "https://news-views.in/jobs/pdkv-walkin-zoo-curator-education-officer-2026/": {
   "sentAt": "2026-12-28T16:01:24.582Z",
@@ -29056,7 +29056,107 @@
   "hash": "52815c05f2fb"
  },
  "https://news-views.in/jobs/yisu-registrar-2026/": {
-  "sentAt": "2026-12-29T11:40:58.595Z",
-  "hash": "6689d607e419"
+  "sentAt": "2026-12-29T13:47:48.489Z",
+  "hash": "54db01d674b0"
+ },
+ "https://news-views.in/jobs/aiims-delhi-project-research-scientist-ii-non-medical-2026/": {
+  "sentAt": "2026-12-29T13:47:43.074Z",
+  "hash": "3adf0d653d07"
+ },
+ "https://news-views.in/jobs/aiims-delhi-project-research-scientist-project-iii-medical-2026/": {
+  "sentAt": "2026-12-29T13:47:43.318Z",
+  "hash": "e26921a01812"
+ },
+ "https://news-views.in/jobs/angrau-physical-director-physical-education-walk-2026/": {
+  "sentAt": "2026-12-29T13:47:43.562Z",
+  "hash": "a02d1792c9c7"
+ },
+ "https://news-views.in/jobs/angrau-teaching-associate-university-library-walkin-2026/": {
+  "sentAt": "2026-12-29T13:47:43.833Z",
+  "hash": "450d0ac30204"
+ },
+ "https://news-views.in/jobs/aps-ahmednagar-ldc-deo-more-2026/": {
+  "sentAt": "2026-12-29T13:47:44.058Z",
+  "hash": "e090a1329085"
+ },
+ "https://news-views.in/jobs/avfu-field-assistant-walkin-2026/": {
+  "sentAt": "2026-12-29T13:47:44.284Z",
+  "hash": "652a1b2f1380"
+ },
+ "https://news-views.in/jobs/cci-consultant-finance-marketing-walkin-2026/": {
+  "sentAt": "2026-12-29T13:47:44.514Z",
+  "hash": "e93e25625747"
+ },
+ "https://news-views.in/jobs/cci-walkin-mill-operator-kiln-operator-2026/": {
+  "sentAt": "2026-12-29T13:47:44.709Z",
+  "hash": "ab51e47eddbf"
+ },
+ "https://news-views.in/jobs/dcpu-ranipet-support-person-2026/": {
+  "sentAt": "2026-12-29T13:47:44.908Z",
+  "hash": "de81c5444537"
+ },
+ "https://news-views.in/jobs/dcpu-tiruchirappalli-support-person-2026/": {
+  "sentAt": "2026-12-29T13:47:45.144Z",
+  "hash": "eaeeeb45e3d1"
+ },
+ "https://news-views.in/jobs/esic-haridwar-walkin-professor-assistant-professor-2026/": {
+  "sentAt": "2026-12-29T13:47:45.341Z",
+  "hash": "697344b75539"
+ },
+ "https://news-views.in/jobs/esis-hospital-thane-walkin-medical-officer-2026/": {
+  "sentAt": "2026-12-29T13:47:45.558Z",
+  "hash": "82767a4bfd18"
+ },
+ "https://news-views.in/jobs/gtu-ipr-chair-2026/": {
+  "sentAt": "2026-12-29T13:47:45.752Z",
+  "hash": "b378593a37b0"
+ },
+ "https://news-views.in/jobs/hvpnl-accountant-2026/": {
+  "sentAt": "2026-12-29T13:47:45.952Z",
+  "hash": "839a337f94e4"
+ },
+ "https://news-views.in/jobs/jncasr-project-associate-2026/": {
+  "sentAt": "2026-12-29T13:47:46.181Z",
+  "hash": "7312f6b8089d"
+ },
+ "https://news-views.in/jobs/mpesb-police-constable-2026/": {
+  "sentAt": "2026-12-29T13:47:46.382Z",
+  "hash": "17b149dc8f6b"
+ },
+ "https://news-views.in/jobs/mpkv-young-professional-lab-field-assistant-2026/": {
+  "sentAt": "2026-12-29T13:47:46.580Z",
+  "hash": "494d14aab3c8"
+ },
+ "https://news-views.in/jobs/nift-director-general-2026/": {
+  "sentAt": "2026-12-29T13:47:46.797Z",
+  "hash": "d701a5a6e607"
+ },
+ "https://news-views.in/jobs/nios-walkin-research-assistant-senior-consultant-2026/": {
+  "sentAt": "2026-12-29T13:47:46.996Z",
+  "hash": "75b2bd014815"
+ },
+ "https://news-views.in/jobs/nit-goa-junior-research-fellow-project-2026/": {
+  "sentAt": "2026-12-29T13:47:47.200Z",
+  "hash": "8433357320b6"
+ },
+ "https://news-views.in/jobs/nmedt-social-media-manager-content-writer-2026/": {
+  "sentAt": "2026-12-29T13:47:47.424Z",
+  "hash": "2d890327d8be"
+ },
+ "https://news-views.in/jobs/smtr-nature-conservation-practitioner-intern-naturalist-2026/": {
+  "sentAt": "2026-12-29T13:47:47.626Z",
+  "hash": "a15907098ea9"
+ },
+ "https://news-views.in/jobs/tmc-senior-resident-walkin-2026/": {
+  "sentAt": "2026-12-29T13:47:47.876Z",
+  "hash": "45e537fd8215"
+ },
+ "https://news-views.in/jobs/wb-gram-panchayat-approved-2027/": {
+  "sentAt": "2026-12-29T13:47:48.074Z",
+  "hash": "78810114f474"
+ },
+ "https://news-views.in/jobs/yisu-assistant-professor-2026/": {
+  "sentAt": "2026-12-29T13:47:48.281Z",
+  "hash": "a864ecfeb417"
  }
 }
