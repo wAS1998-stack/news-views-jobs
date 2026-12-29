@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T01:42:03.456Z",
+ "at": "2026-12-29T04:46:21.420Z",
  "asked": {
   "SSC 2027-28": "2026-12-29",
   "RRB 2027": "2026-12-29",
@@ -190,6 +190,8 @@
   }
  },
  "log": [
+  "2026-12-29 RRB 2027: headlines not read (HTTP 429)",
+  "2026-12-29 IBPS 2027-28: headlines not read (HTTP 429)",
   "2026-12-28 www.ibps.in: fetch failed",
   "2026-12-26 MPSC (Maharashtra) 2027: headlines not read (HTTP 429)"
  ],
