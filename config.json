@@ -2,7 +2,7 @@
   "_README": "This is the ONLY file you need to edit. url + email, feeds (jobs + results/admit-cards), caps per run. The automation runs 6x/day; data/last-run.json shows how the last run went.",
   "url": "https://news-views.in",
   "email": "contact@news-views.in",
-  "adsenseId": "",
+  "adsenseId": "ca-pub-8950596142554388",
   "adsenseSlot": "",
   "adsenseSlots": {},
   "adsTxtExtra": [],

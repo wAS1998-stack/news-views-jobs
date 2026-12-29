@@ -26,6 +26,10 @@ const checks = [], pages = [];
 let HEADLINE_ONLY = new Set();
 try { const L = require("../lib.js"); HEADLINE_ONLY = new Set(L.loadJobs().filter((j) => L.factless(j)).map((j) => j.id)); } catch { /* the check works without the store */ }
 let headlineOnlySeen = 0;
+/** AdSense: its code stands once in the head of every page Google may index, with the ID of config.json, and on no other. */
+let ADS = "";
+try { ADS = JSON.parse(fs.readFileSync(path.join(ROOT, "config.json"), "utf8")).adsenseId || ""; } catch { /* no ads then */ }
+const adCodes = (h) => (h.split("</head>")[0].match(/<script async src="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=[^"]*" crossorigin="anonymous"><\/script>/g) || []);
 const add = (id, level, detail) => { checks.push({ id, level, detail: String(detail).slice(0, 400) }); };
 const ok = (id, d = "") => add(id, "ok", d), warn = (id, d) => add(id, "warn", d), fail = (id, d) => add(id, "fail", d);
 
@@ -62,6 +66,10 @@ async function checkPage(url, kind, expectIndexable = true) {
   if (!desc.trim()) bad("no meta description");
   if (expectIndexable && canon !== url) bad(`canonical ${canon || "(none)"} != url`);
   if (expectIndexable && /noindex/i.test(robots)) bad("in the sitemap but noindex");
+  if (ADS) {
+    const n = adCodes(h), want = /noindex/i.test(robots) ? 0 : 1;
+    if (n.length !== want || n.some((x) => !x.includes(`client=${ADS}"`))) bad(`AdSense code: ${n.length} in the head, expected ${want}`); else row.ads = want;
+  }
   const lds = [...h.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/gi)].map((m) => m[1]);
   const types = [];
   for (const raw of lds) {
@@ -133,7 +141,11 @@ async function main() {
     return r;
   });
   const byPath = Object.fromEntries(core.map((c, i) => [c[0], coreRes[i]]));
-  for (const p of ["/ads.txt", "/app-ads.txt"]) { const r = await get(SITE + p); add("file " + p, "ok", `status ${r.status}, ${r.bytes} B${r.status === 200 ? ": " + r.body.split("\n")[0].slice(0, 80) : " (expected until the ad IDs are set)"}`); }
+  for (const p of ["/ads.txt", "/app-ads.txt"]) {
+    const r = await get(SITE + p), line = p === "/ads.txt" && ADS ? `google.com, ${ADS.replace(/^ca-/, "")}, DIRECT, f08c47fec0942fa0` : "";
+    if (line && !(r.status === 200 && r.body.split(/\r?\n/).includes(line))) fail("file " + p, `status ${r.status}: AdSense's line is missing`);
+    else add("file " + p, "ok", `status ${r.status}, ${r.bytes} B${r.status === 200 ? ": " + r.body.split("\n")[0].slice(0, 80) : " (expected until the ad IDs are set)"}`);
+  }
 
   const robots = byPath["/robots.txt"].body;
   for (const need of ["Sitemap: " + SITE + "/sitemap.xml", "Disallow: /api/", "Disallow: /hi/jobs/"]) (robots.includes(need) ? ok : fail)("robots " + need, robots.includes(need) ? "" : "missing");
@@ -230,6 +242,7 @@ async function main() {
   await pool(sample, 5, ([u, kind]) => checkPage(u, kind, true));
   const badPages = pages.filter((p) => p.problems.length);
   (badPages.length ? fail : ok)("page sample", `${pages.length} pages checked, ${badPages.length} with problems`);
+  if (ADS) { const n = pages.filter((p) => p.ads === 1).length; (n ? ok : fail)("AdSense code", `${ADS} in the head of ${n} of ${pages.length} sampled pages; not on the 404 page: ${!adCodes(nf.body).length}`); }
   // the size of the backlog the AI still has to read (it grows while the AI account has no credit: see aiStatus in data/last-run.json)
   if (HEADLINE_ONLY.size) (HEADLINE_ONLY.size > 40 ? warn : ok)("headline-only jobs", `${HEADLINE_ONLY.size} job page(s) list only the headline and official links (no dates yet, no JobPosting); ${headlineOnlySeen} in this sample`);
   const ms = pages.map((p) => p.ms).sort((a, b) => a - b);

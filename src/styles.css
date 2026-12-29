@@ -712,6 +712,7 @@ html { scroll-behavior: smooth; }
 
 /* ===========================  v17: in-content ad slots  =========================== */
 .ad-slot { margin: 26px 0; padding: 0; min-height: 280px; }   /* space kept for the ad, so the page doesn't jump */
+.no-ads .ad-slot { display: none; }   /* pages without the AdSense code (build.js head) */
 .ad-slot .ad-fallback { display: none; }
 /* no ad came: the same space shows a house promo (app / Telegram) instead of collapsing and shifting the page */
 .ad-slot:has(ins[data-ad-status="unfilled"]) ins, .ad-slot:has(ins[data-ad-status="unfilled"]) .ad-label { display: none; }

@@ -479,7 +479,10 @@ function head(o) {
   const ldBlocks = (o.ld || [])
     .map((x) => `<script type="application/ld+json">${ldJson(x)}</script>`)
     .join("");
-  const adsense = SITE.adsenseId && !o.noAds
+  // AdSense goes on every page that has content of its own. Google forbids ads on screens without it, so error pages
+  // (noAds) and pages we keep out of search because they are thin (noindex: headline-only jobs, empty lists) have none.
+  const ads = SITE.adsenseId && !o.noAds && !o.noindex;
+  const adsense = ads
     ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${SITE.adsenseId}" crossorigin="anonymous"></script>`
     : "";
   // App bar for Android visitors: rendered in every page but hidden unless a tiny inline script (run before the first
@@ -526,7 +529,7 @@ ${adsense}
 ${SITE.webAdsHead || ""}
 ${ldBlocks}
 </head>
-<body>
+<body${SITE.adsenseId && !ads ? ' class="no-ads"' : ""}>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head"><div class="wrap">
   <a class="brand" href="/" aria-label="${esc(SITE.brand)} home">
@@ -2902,7 +2905,7 @@ We do not ask you to create an account or submit personal information to read ou
 We use cookies to understand how visitors use the site and to improve it.
 
 ## Third-party advertising (Google AdSense)
-We may use third-party advertising companies, including Google, to serve ads when you visit our website. Google's use of advertising cookies (including the DoubleClick cookie) enables it and its partners to serve ads based on your visit to this and other sites. You may opt out of personalised advertising by visiting Google's Ads Settings. Third-party vendors and ad networks may also use cookies to serve ads based on your prior visits.
+Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and other sites on the internet. You may opt out of personalised advertising in [Google's Ads Settings](https://www.google.com/settings/ads). You can also opt out of some other vendors' use of cookies for personalised advertising at [www.aboutads.info](https://www.aboutads.info/choices/). Google explains [how it uses information from sites and apps that use its services](https://policies.google.com/technologies/partner-sites).
 
 ## Analytics
 We may use analytics tools to measure traffic and usage patterns in aggregate. This data is not used to personally identify you.

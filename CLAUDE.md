@@ -179,9 +179,14 @@ hurting users or breaking Google's policies.
 - The site must state it is **not affiliated with the government** (it does: footer, About, app disclaimer).
 
 ## Ads (how they switch on)
-- **Website (AdSense):** put the publisher ID in `config.json` → `adsenseId` ("ca-pub-…"). The build then adds the
-  AdSense script, the verification meta tag and `ads.txt`. Optional `adsenseSlot` (an in-article ad unit ID) turns on
-  the manual in-content units in `adSlot()`; otherwise AdSense Auto ads places them.
+- **Website (AdSense):** switched on 29 Dec 2026 with the owner's ID (`config.json` → `adsenseId`, "ca-pub-…"). `head()` in
+  build.js puts the AdSense script in the head of every page Google may index; error pages (`noAds`) and noindex pages
+  (headline-only jobs, thin organisations, "-explained" twins: `<body class="no-ads">`) carry none, because Google forbids
+  ads on screens without content of their own. The build also writes the verification meta tag and `ads.txt`;
+  `check-live.yml` checks both on the live site. **No ad shows until Google has approved the site** (Sites page of the
+  owner's AdSense account). Next step after approval: the owner creates one In-article ad unit and gives its number →
+  `adsenseSlot`, which turns on the manual units in `adSlot()` at the safe places. Until then only Auto ads (if the owner
+  switches them on in AdSense) would place ads, and those do not know the Apply buttons.
 - **App (AdMob):** put `admob.appId` ("ca-app-pub-…~…") and `admob.banner`, `admob.inline`, `admob.interstitial`,
   `admob.rewarded` ("ca-app-pub-…/…"; the rewarded unit's reward item/amount in AdMob doesn't matter, the app grants the
   pass itself) in `config.json`. Pushing that rebuilds the app (android.yml watches config.json) and the site
