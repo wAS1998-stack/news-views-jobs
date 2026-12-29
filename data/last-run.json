@@ -250,7 +250,7 @@
     "log": []
   },
   "notify": {
-    "at": "2026-12-29T09:02:45.609Z",
+    "at": "2026-12-29T11:40:52.188Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -261,24 +261,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-29T09:02:51.095Z",
+    "at": "2026-12-29T11:40:58.723Z",
     "ok": true,
-    "submitted": 17,
+    "submitted": 27,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 17,
+    "usedToday": 44,
     "log": [
-      "Indexing API: 17 to send (17 updated, 0 deleted); 0/200 used in Google's day 2026-12-29 (Pacific).",
-      "Indexing API: sent 17."
+      "Indexing API: 27 to send (27 updated, 0 deleted); 17/200 used in Google's day 2026-12-29 (Pacific).",
+      "Indexing API: sent 27."
     ]
   },
   "push": {
-    "at": "2026-12-29T09:04:09.904Z",
+    "at": "2026-12-29T11:42:24.056Z",
     "ok": true,
-    "sent": 78,
+    "sent": 92,
     "log": [
-      "push-notify: 78 sent\n  job hppa-crid-crim-zcrim-field-coordinator-2026 en ['s-haryana' in topics && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job hppa-crid-crim-zcrim-field-coordinator-2026 en ['s-haryana' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job hpp"
+      "push-notify: 92 sent\n  job cgpsc-deputy-collector-dsp-more-2026 en ['s-chhattisgarh' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job cgpsc-deputy-collector-dsp-more-2026 hi ['s-chhattisgarh' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job smp-kolkata-commander-s"
     ]
   },
   "rbi": {
