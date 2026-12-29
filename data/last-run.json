@@ -247,7 +247,7 @@
     "log": []
   },
   "notify": {
-    "at": "2026-12-29T06:57:28.509Z",
+    "at": "2026-12-29T09:02:45.609Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -258,24 +258,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-29T06:57:31.417Z",
+    "at": "2026-12-29T09:02:51.095Z",
     "ok": true,
-    "submitted": 10,
+    "submitted": 17,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 109,
+    "usedToday": 17,
     "log": [
-      "Indexing API: 10 to send (10 updated, 0 deleted); 99/200 used in Google's day 2026-12-28 (Pacific).",
-      "Indexing API: sent 10."
+      "Indexing API: 17 to send (17 updated, 0 deleted); 0/200 used in Google's day 2026-12-29 (Pacific).",
+      "Indexing API: sent 17."
     ]
   },
   "push": {
-    "at": "2026-12-29T06:58:40.122Z",
+    "at": "2026-12-29T09:04:09.904Z",
     "ok": true,
-    "sent": 48,
+    "sent": 78,
     "log": [
-      "push-notify: 48 sent\n  job iit-bombay-junior-mechanic-2027 en ['s-maharashtra' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job iit-bombay-junior-mechanic-2027 en ['s-maharashtra' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job iit-bombay-junior-mechan"
+      "push-notify: 78 sent\n  job hppa-crid-crim-zcrim-field-coordinator-2026 en ['s-haryana' in topics && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job hppa-crid-crim-zcrim-field-coordinator-2026 en ['s-haryana' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job hpp"
     ]
   },
   "rbi": {
