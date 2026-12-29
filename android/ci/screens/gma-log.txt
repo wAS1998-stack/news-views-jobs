@@ -1,33 +1,33 @@
-12-25 17:14:08.917  4831  4831 I Ads     : JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html:1123)
-12-25 17:14:14.819  4831  4831 I Ads     : JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.js?n=true&lv=sdk_20190107_RC02:1116)
-12-25 17:14:22.412  4831  4831 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
-12-25 17:14:22.436  4831  5254 I Ads     : Ad failed to load : 0
-12-25 17:14:23.404  4831  4831 I Ads     : JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html:1123)
-12-25 17:14:23.979  4831  4831 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
-12-25 17:14:24.002  4831  5204 I Ads     : Ad failed to load : 0
-12-25 17:14:24.029  4831  4831 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
-12-25 17:14:24.040  4831  5238 I Ads     : Ad failed to load : 0
-12-25 17:14:39.613  4831  4831 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
-12-25 17:14:39.629  4831  5180 I Ads     : Ad failed to load : 0
-12-25 17:14:40.963  4831  4831 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
-12-25 17:14:40.972  4831  4831 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
-12-25 17:14:40.974  4831  5253 I Ads     : Ad failed to load : 0
-12-25 17:14:41.009  4831  5203 I Ads     : Ad failed to load : 0
-12-25 17:14:50.885  4831  4831 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
-12-25 17:14:50.888  4831  5204 I Ads     : Ad failed to load : 0
-12-25 17:15:06.969  4831  4831 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
-12-25 17:15:06.972  4831  6410 I Ads     : Ad failed to load : 0
-12-25 17:15:10.405  4831  4831 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
-12-25 17:15:10.416  4831  6454 I Ads     : Ad failed to load : 0
-12-25 17:15:11.641  4831  4831 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
-12-25 17:15:11.648  4831  6449 I Ads     : Ad failed to load : 0
-12-25 17:15:11.874  4831  4831 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
-12-25 17:15:11.884  4831  6456 I Ads     : Ad failed to load : 0
-12-25 17:15:41.484  4831  4831 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
-12-25 17:15:41.495  4831  6686 I Ads     : Ad failed to load : 0
-12-25 17:16:11.804  4831  4831 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
-12-25 17:16:11.815  4831  6784 I Ads     : Ad failed to load : 0
-12-25 17:16:16.073  4831  4831 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
-12-25 17:16:16.076  4831  6683 I Ads     : Ad failed to load : 0
-12-25 17:16:16.158  4831  4831 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
-12-25 17:16:16.160  4831  6686 I Ads     : Ad failed to load : 0
+12-29 02:59:42.315  4800  4800 I Ads     : JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html:1123)
+12-29 02:59:50.720  4800  4800 I Ads     : JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.js?n=true&lv=sdk_20190107_RC02:1116)
+12-29 03:00:03.053  4800  4800 I Ads     : JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html:1123)
+12-29 03:00:04.836  4800  4800 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
+12-29 03:00:04.866  4800  5388 I Ads     : Ad failed to load : 0
+12-29 03:00:10.820  4800  4800 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
+12-29 03:00:10.856  4800  5433 I Ads     : Ad failed to load : 0
+12-29 03:00:11.328  4800  4800 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
+12-29 03:00:11.392  4800  5284 I Ads     : Ad failed to load : 0
+12-29 03:00:27.055  4800  4800 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
+12-29 03:00:27.076  4800  5209 I Ads     : Ad failed to load : 0
+12-29 03:00:30.264  4800  4800 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
+12-29 03:00:30.341  4800  5284 I Ads     : Ad failed to load : 0
+12-29 03:00:33.966  4800  4800 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
+12-29 03:00:33.978  4800  5209 I Ads     : Ad failed to load : 0
+12-29 03:00:34.110  4800  4800 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
+12-29 03:00:34.149  4800  5286 I Ads     : Ad failed to load : 0
+12-29 03:00:50.607  4800  4800 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
+12-29 03:00:50.621  4800  5285 I Ads     : Ad failed to load : 0
+12-29 03:00:59.855  4800  4800 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
+12-29 03:00:59.871  4800  5281 I Ads     : Ad failed to load : 0
+12-29 03:01:01.691  4800  4800 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
+12-29 03:01:01.711  4800  5285 I Ads     : Ad failed to load : 0
+12-29 03:01:06.409  4800  4800 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
+12-29 03:01:06.421  4800  5288 I Ads     : Ad failed to load : 0
+12-29 03:01:28.148  4800  4800 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
+12-29 03:01:28.159  4800  5435 I Ads     : Ad failed to load : 0
+12-29 03:02:02.684  4800  4800 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
+12-29 03:02:02.687  4800  5905 I Ads     : Ad failed to load : 0
+12-29 03:02:02.949  4800  4800 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
+12-29 03:02:02.954  4800  5286 I Ads     : Ad failed to load : 0
+12-29 03:02:07.566  4800  4800 I Ads     : Received log message: <Google:HTML> Incorrect native ad response. Click actions were not properly specified
+12-29 03:02:07.569  4800  5281 I Ads     : Ad failed to load : 0
