@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-28",
   "tz": "PT",
-  "used": 99,
+  "used": 109,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -28842,5 +28842,45 @@
  "https://news-views.in/jobs/sdau-senior-research-fellow-walkin-2026/": {
   "sentAt": "2026-12-29T05:30:32.596Z",
   "hash": "63cadf2d5ea8"
+ },
+ "https://news-views.in/jobs/aps-kanpur-tgt-prt-more-2026/": {
+  "sentAt": "2026-12-29T06:57:29.527Z",
+  "hash": "e8ccc8c5e73b"
+ },
+ "https://news-views.in/jobs/central-bank-india-suaps-office-assistant-2026/": {
+  "sentAt": "2026-12-29T06:57:29.747Z",
+  "hash": "23434be0c3d1"
+ },
+ "https://news-views.in/jobs/cza-deputy-inspector-general-2026/": {
+  "sentAt": "2026-12-29T06:57:29.953Z",
+  "hash": "731cc4afe954"
+ },
+ "https://news-views.in/jobs/esic-bengaluru-visiting-part-time-lecturer-2026/": {
+  "sentAt": "2026-12-29T06:57:30.144Z",
+  "hash": "cd6d5f13fb0e"
+ },
+ "https://news-views.in/jobs/iit-bombay-junior-mechanic-2027/": {
+  "sentAt": "2026-12-29T06:57:30.317Z",
+  "hash": "3ada9ad9136b"
+ },
+ "https://news-views.in/jobs/iit-bombay-junior-mechanic-junior-lab-2026/": {
+  "sentAt": "2026-12-29T06:57:30.544Z",
+  "hash": "13fc0ca78d34"
+ },
+ "https://news-views.in/jobs/ism-associate-2026/": {
+  "sentAt": "2026-12-29T06:57:30.754Z",
+  "hash": "a9a6abfdf4d6"
+ },
+ "https://news-views.in/jobs/mpkv-research-associate-assistant-research-associate-2026/": {
+  "sentAt": "2026-12-29T06:57:30.927Z",
+  "hash": "deb727401032"
+ },
+ "https://news-views.in/jobs/sgpgims-project-research-scientist-ii-nephrology-2026/": {
+  "sentAt": "2026-12-29T06:57:31.102Z",
+  "hash": "5868f706daa3"
+ },
+ "https://news-views.in/jobs/sgpgims-project-technical-support-iii-2026/": {
+  "sentAt": "2026-12-29T06:57:31.292Z",
+  "hash": "71759b5034c4"
  }
 }

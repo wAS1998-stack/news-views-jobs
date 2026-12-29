@@ -231,7 +231,7 @@
     "log": []
   },
   "notify": {
-    "at": "2026-12-29T05:30:30.111Z",
+    "at": "2026-12-29T06:57:28.509Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -242,24 +242,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-29T05:30:32.721Z",
+    "at": "2026-12-29T06:57:31.417Z",
     "ok": true,
-    "submitted": 7,
+    "submitted": 10,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 99,
+    "usedToday": 109,
     "log": [
-      "Indexing API: 7 to send (7 updated, 0 deleted); 92/200 used in Google's day 2026-12-28 (Pacific).",
-      "Indexing API: sent 7."
+      "Indexing API: 10 to send (10 updated, 0 deleted); 99/200 used in Google's day 2026-12-28 (Pacific).",
+      "Indexing API: sent 10."
     ]
   },
   "push": {
-    "at": "2026-12-29T05:31:38.883Z",
+    "at": "2026-12-29T06:58:40.122Z",
     "ok": true,
-    "sent": 74,
+    "sent": 48,
     "log": [
-      "push-notify: 74 sent\n  job jkssb-junior-engineer-civil-2026 en [('s-jammu-kashmir' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job jkssb-junior-engineer-civil-2026 en [('s-jammu-kashmir' in topics || 's-any' in topics) && 'q-engineering-diploma' in topics && "
+      "push-notify: 48 sent\n  job iit-bombay-junior-mechanic-2027 en ['s-maharashtra' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job iit-bombay-junior-mechanic-2027 en ['s-maharashtra' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job iit-bombay-junior-mechan"
     ]
   },
   "rbi": {
