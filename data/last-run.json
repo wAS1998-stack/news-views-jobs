@@ -2,7 +2,7 @@
   "date": "2026-12-29",
   "runs": {},
   "fetch": {
-    "at": "2026-12-29T17:03:25.509Z",
+    "at": "2026-12-29T17:43:34.633Z",
     "integrations": {
       "ai": "OpenAI (gpt-4.1-nano)",
       "googleIndexing": true,
@@ -12,22 +12,21 @@
     "feeds": 4,
     "ai": "OpenAI (gpt-4.1-nano)",
     "aiStatus": "paused: daily AI budget reached (₹6.3 of ₹7 in the last 24 hours)",
-    "newJobs": 7,
+    "newJobs": 4,
     "newUpdates": 0,
     "feedStatus": {
-      "https://www.freejobalert.com/feed/": "100 items via direct; newest 2026-12-29; 78 already known",
+      "https://www.freejobalert.com/feed/": "100 items via direct; newest 2026-12-29; 84 already known",
       "https://www.sarkariexam.com/feed/": "40 items via direct; newest 2026-12-29; 5 already known",
-      "https://www.indgovtjobs.in/feeds/posts/default?alt=rss": "25 items via direct; newest 2026-12-29; 13 already known",
+      "https://www.indgovtjobs.in/feeds/posts/default?alt=rss": "25 items via direct; newest 2026-12-29; 12 already known",
       "https://www.sarkarijobs.com/feed/": "30 items via direct; newest 2026-12-29; 30 already known"
     },
     "updDiag": {
-      "seen": 39,
-      "known": 34,
+      "seen": 36,
+      "known": 32,
       "added": 0,
       "filtered": [
         "SSC CHSL 10+2 Admit Card 2026",
-        "Mumbai Port AEE, Executive Engineer Syllabus 2026 Out - Download Assistant Execu",
-        "CCSU BA Third Semester (NEP) Sanskrit Special Exam Date 2026 Out - Check Schedul"
+        "Mumbai Port AEE, Executive Engineer Syllabus 2026 Out - Download Assistant Execu"
       ],
       "samples": [
         "BPSC AEDO Exam Date 2026",
@@ -48,6 +47,7 @@
       ]
     },
     "log": [
+      "   = same source page as an existing job, skipped: Deendayal Port Authority Engineer Recruitment 2026 - Apply Online for 05 Posts",
       "   = near-duplicate headline, skipped: IPPB Assistant Manager & Junior Associate Recruitment 2027 - Apply Online for 285 Posts",
       "   = near-duplicate headline, skipped: Bank of Maharashtra Generalist Officer Recruitment 2026 - Apply Online for 500 Posts",
       "   = rejected after reading on an earlier run, skipped: NABARD Assistant Manager Recruitment 2027 - Apply Online for 158 Posts",
@@ -68,7 +68,6 @@
       "   = id sbi-rajbhasha-adhikari-2026 is retired (redirected), skipped: SBI Rajbhasha Adhikari Recruitment 2026 - Apply Online for 21 Posts",
       "   = rejected after reading on an earlier run, skipped: UPESSC UP Headmaster Exam City Details 2026",
       "   = rejected after reading on an earlier run, skipped: UPESSC UP Principal Inter Level Exam City Details 2026",
-      "   = id uiic-assistant-2027 is retired (redirected), skipped: UIIC Assistant Recruitment 2027 - Apply Online for 400 Posts",
       "   = rejected after reading on an earlier run, skipped: Indian Coast Guard AC 01/2028 Batch Online Form",
       "   = same source page as an existing job, skipped: UIIC Assistant Online Form 2026 – Start",
       "   = rejected after reading on an earlier run, skipped: MPPSC Pre Online Form 2027 – Start",
@@ -77,10 +76,10 @@
   },
   "note": "Written by the automation after each step so run health can be checked without opening Actions logs.",
   "watch": {
-    "at": "2026-12-29T17:04:17.856Z",
+    "at": "2026-12-29T17:44:09.402Z",
     "aiStatus": "paused: daily AI budget reached (₹6.3 of ₹7 in the last 24 hours)",
     "sources": 59,
-    "healthy": 18,
+    "healthy": 21,
     "newLinks": 2,
     "publishedJobs": 0,
     "publishedUpdates": 0,
@@ -90,32 +89,32 @@
     ],
     "sources_health": {
       "nvs": "paused (fails 390, geo-blocked; last: 2026-12-29 news-views.in: HTTP 502 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
-      "ctet": "8 links, 0 new via news-views.in",
+      "rbi": "10 links, 0 new via news-views.in",
       "aiims": "paused (fails 139; last: 2026-12-29 0 notice links via direct)",
       "army": "paused (fails 390, geo-blocked; last: 2026-12-29 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "navy": "paused (fails 390, geo-blocked; last: 2026-12-29 news-views.in: HTTP 522 | api.allorigins.win: HTTP 502 | api.codetabs.com: HTTP)",
       "iaf-agniveer": "paused (fails 390, geo-blocked; last: 2026-12-29 news-views.in: HTTP 530 | api.allorigins.win: HTTP 500 | api.codetabs.com: HTTP)",
       "rrb-portal": "paused (fails 144, geo-blocked; last: 2026-12-29 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
-      "dsssb": "8 links, 0 new via news-views.in",
+      "ibps": "13 links, 0 new via news-views.in",
       "ncs": "paused (fails 139; last: 2026-12-29 0 notice links via direct)",
-      "nta": "1 links, 0 new via news-views.in",
-      "kvs": "1 links, 0 new via news-views.in",
+      "ctet": "8 links, 0 new via news-views.in",
+      "dsssb": "8 links, 0 new via news-views.in",
       "rpsc": "paused (fails 40, geo-blocked; last: 2026-12-29 news-views.in: HTTP 502 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "mppsc": "paused (fails 310, geo-blocked; last: 2026-12-29 news-views.in: HTTP 522 | api.allorigins.win: The operation was aborted due to )",
       "mpsc": "paused (fails 390; last: 2026-12-29 0 notice links via direct)",
-      "indiapost-gds": "142 links, 0 new via news-views.in",
+      "uppsc": "1 links, 0 new via news-views.in",
       "kpsc": "paused (fails 390, geo-blocked; last: 2026-12-29 news-views.in: HTTP 522 | api.allorigins.win: HTTP 408 | api.codetabs.com: HTTP)",
       "appsc": "paused (fails 390, geo-blocked; last: 2026-12-29 news-views.in: HTTP 522 | api.allorigins.win: The operation was aborted due to )",
-      "bpsc": "7 links, 0 new via news-views.in",
+      "kvs": "1 links, 0 new via news-views.in",
       "wbpsc": "paused (fails 179, geo-blocked; last: 2026-12-29 news-views.in: HTTP 522 | api.allorigins.win: The operation was aborted due to )",
-      "upsc": "30 links, 0 new via news-views.in",
+      "tgpsc": "7 links, 0 new via news-views.in",
       "hpsc": "paused (fails 390, geo-blocked; last: 2026-12-29 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "hppsc": "paused (fails 390, geo-blocked; last: 2026-12-29 news-views.in: HTTP 530 | api.allorigins.win: The operation was aborted due to )",
       "ukpsc": "paused (fails 390, geo-blocked; last: 2026-12-29 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
-      "tgpsc": "7 links, 0 new via news-views.in",
+      "bpsc": "7 links, 0 new via news-views.in",
       "cgpsc": "paused (fails 390, geo-blocked; last: 2026-12-29 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "gpsc": "paused (fails 390, geo-blocked; last: 2026-12-29 news-views.in: HTTP 502 | api.allorigins.win: HTTP 408 | api.codetabs.com: HTTP)",
-      "uppsc": "1 links, 0 new via news-views.in",
+      "upsc": "30 links, 0 new via news-views.in",
       "ppsc": "paused (fails 390, geo-blocked; last: 2026-12-29 news-views.in: HTTP 502 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "apsc": "paused (fails 208, geo-blocked; last: 2026-12-29 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "jkpsc": "paused (fails 390, geo-blocked; last: 2026-12-29 news-views.in: HTTP 502 | api.allorigins.win: HTTP 500 | api.codetabs.com: HTTP)",
@@ -124,8 +123,8 @@
       "rssb": "paused (fails 390, geo-blocked; last: 2026-12-29 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "esb-mp": "paused (fails 390, geo-blocked; last: 2026-12-29 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "jpsc": "47 links, 0 new via news-views.in",
+      "indiapost-gds": "142 links, 0 new via api.allorigins.win",
       "hssc": "10 links, 0 new via direct",
-      "keralapsc": "6 links, 0 new via news-views.in",
       "jssc": "paused (fails 390, geo-blocked; last: 2026-12-29 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "osssc": "paused (fails 139, geo-blocked; last: 2026-12-29 0 notice links via news-views.in)",
       "gsssb": "paused (fails 390, geo-blocked; last: 2026-12-29 news-views.in: HTTP 502 | api.allorigins.win: HTTP 520 | api.codetabs.com: HTTP)",
@@ -133,21 +132,21 @@
       "hprca": "paused (fails 390, geo-blocked; last: 2026-12-29 news-views.in: HTTP 530 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "jkssb": "paused (fails 64, geo-blocked; last: 2026-12-29 0 notice links via news-views.in)",
       "kea": "paused (fails 390, geo-blocked; last: 2026-12-29 news-views.in: HTTP 522 | api.allorigins.win: HTTP 408 | api.codetabs.com: HTTP)",
-      "bssc": "802 links, 0 new via news-views.in",
+      "keralapsc": "6 links, 0 new via news-views.in",
       "dsssb2": "paused (fails 390, geo-blocked; last: 2026-12-29 news-views.in: HTTP 404 | api.allorigins.win: HTTP 520 | api.codetabs.com: HTTP)",
       "uksssc": "26 links, 0 new via direct",
       "opsc": "5 links, 0 new via news-views.in",
-      "csbc": "195 links, 0 new via news-views.in",
+      "wbssc": "14 links, 0 new via news-views.in",
       "tnusrb": "paused (fails 390, geo-blocked; last: 2026-12-29 news-views.in: HTTP 522 | api.allorigins.win: HTTP 500 | api.codetabs.com: HTTP)",
       "tslprb": "paused (fails 390, geo-blocked; last: 2026-12-29 0 notice links via news-views.in)",
       "slprb-ap": "paused (fails 390, geo-blocked; last: 2026-12-29 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
+      "bssc": "802 links, 0 new via news-views.in",
+      "csbc": "195 links, 0 new via news-views.in",
       "uppbpb": "6 links, 0 new via news-views.in",
-      "wbssc": "14 links, 0 new via news-views.in",
-      "ibps": "error: news-views.in: HTTP 403 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP 521 (fails 1)",
-      "ssc": "error: news-views.in: HTTP 522 | api.allorigins.win: HTTP 408 | api.codetabs.com: HTTP 521 (fails 1)",
-      "bpssc": "error: news-views.in: HTTP 526 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP 521 (fails 1)",
-      "tnpsc": "error: news-views.in: HTTP 522 | api.allorigins.win: HTTP 520 | api.codetabs.com: HTTP 521 (fails 1)",
-      "rbi": "error: news-views.in: HTTP 502 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP 521 (fails 2)"
+      "bpssc": "209 links, 0 new via news-views.in",
+      "ssc": "9 links, 0 new via news-views.in",
+      "tnpsc": "0 notice links (fails 2)",
+      "nta": "error: news-views.in: HTTP 403 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP 521 (fails 1)"
     },
     "log": [
       "Watch: 59 official sources | AI OpenAI (gpt-4.1-nano) | pdf on | max publish 25",
@@ -156,22 +155,22 @@
     ]
   },
   "apply": {
-    "at": "2026-12-29T17:04:21.593Z",
+    "at": "2026-12-29T17:44:19.028Z",
     "ok": true,
     "aiStatus": "paused: AI budget: upkeep wait (₹6.3 of ₹7 used in the last 24 hours; new notices come first)",
-    "checked": 0,
+    "checked": 1,
     "found": 0,
-    "due": 11,
+    "due": 12,
     "cands": 4,
     "passed": 1,
     "jobsWithCands": 1,
-    "careers": 1,
+    "careers": 2,
     "log": [
       "Warning: TT: undefined function: 21",
       "  (AI budget: upkeep wait (₹6.3 of ₹7 used in the last 24 hours; new notices come first) — the work is kept for a later run)",
-      "apply-links: checked 0, found 0 real application pages (11 due, pdf reader on)",
+      "apply-links: checked 1, found 0 real application pages (12 due, pdf reader on)",
       "  stopped: the AI is not answering (AI budget: upkeep wait (₹6.3 of ₹7 used in the last 24 hours; new notices come first))",
-      "  candidates seen 4, passed the rules 1 (in 1 jobs); recruitment pages found: 1"
+      "  candidates seen 4, passed the rules 1 (in 1 jobs); recruitment pages found: 2"
     ]
   },
   "enrich": {
@@ -245,9 +244,9 @@
     ]
   },
   "market": {
-    "at": "2026-12-29T17:04",
+    "at": "2026-12-29T17:44",
     "ok": true,
-    "status": "read 5 h ago",
+    "status": "ok",
     "log": []
   },
   "notify": {
@@ -283,11 +282,29 @@
     ]
   },
   "rbi": {
-    "at": "2026-12-29T12:21:42.644Z",
+    "at": "2026-12-29T17:44:39.921Z",
     "ok": true,
     "months": 13,
-    "notes": [],
-    "log": []
+    "notes": [
+      "2026-12-29 2027: added 01-26 (Bhopal)",
+      "2026-12-29 2027: added 03-06 (Bhopal), 03-10 (Bhopal), 03-23 (Bhopal), 03-26 (Bhopal)",
+      "2026-12-29 2027: added 04-01 (Bhopal), 04-15 (Bhopal), 04-19 (Bhopal)",
+      "2026-12-29 2027: added 05-17 (Bhopal), 05-20 (Bhopal)",
+      "2026-12-29 2027: added 06-16 (Bhopal)",
+      "2026-12-29 2027: added 08-17 (Bhopal), 08-25 (Bhopal)",
+      "2026-12-29 2027: added 10-02 (Bhopal), 10-09 (Bhopal), 10-29 (Bhopal), 10-30 (Bhopal)",
+      "2026-12-29 2027: added 12-25 (Bhopal)"
+    ],
+    "log": [
+      "rbi: 2026-12-29 2027: added 01-26 (Bhopal)",
+      "rbi: 2026-12-29 2027: added 03-06 (Bhopal), 03-10 (Bhopal), 03-23 (Bhopal), 03-26 (Bhopal)",
+      "rbi: 2026-12-29 2027: added 04-01 (Bhopal), 04-15 (Bhopal), 04-19 (Bhopal)",
+      "rbi: 2026-12-29 2027: added 05-17 (Bhopal), 05-20 (Bhopal)",
+      "rbi: 2026-12-29 2027: added 06-16 (Bhopal)",
+      "rbi: 2026-12-29 2027: added 08-17 (Bhopal), 08-25 (Bhopal)",
+      "rbi: 2026-12-29 2027: added 10-02 (Bhopal), 10-09 (Bhopal), 10-29 (Bhopal), 10-30 (Bhopal)",
+      "rbi: 2026-12-29 2027: added 12-25 (Bhopal)"
+    ]
   },
   "gsc": {
     "at": "2026-12-29T00:21:18.852Z",
