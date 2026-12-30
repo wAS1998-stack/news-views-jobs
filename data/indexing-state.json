@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-29",
   "tz": "PT",
-  "used": 93,
+  "used": 95,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -29242,5 +29242,13 @@
  "https://news-views.in/jobs/sjhifm-district-field-associates-2026/": {
   "sentAt": "2026-12-29T23:02:08.967Z",
   "hash": "f6f314ce00e8"
+ },
+ "https://news-views.in/jobs/nainital-bank-advisor-it-2026/": {
+  "sentAt": "2026-12-30T01:02:28.980Z",
+  "hash": "1013e8856a40"
+ },
+ "https://news-views.in/jobs/nainital-bank-advisor-stc-2026/": {
+  "sentAt": "2026-12-30T01:02:29.242Z",
+  "hash": "b7db0e4a85a1"
  }
 }
