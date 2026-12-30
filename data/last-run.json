@@ -255,7 +255,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-30T11:00:48.754Z",
+    "at": "2026-12-30T13:02:07.642Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -266,24 +266,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-30T11:00:58.520Z",
+    "at": "2026-12-30T13:02:12.651Z",
     "ok": true,
-    "submitted": 23,
+    "submitted": 19,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 34,
+    "usedToday": 53,
     "log": [
-      "Indexing API: 23 to send (23 updated, 0 deleted); 11/200 used in Google's day 2026-12-30 (Pacific).",
-      "Indexing API: sent 23."
+      "Indexing API: 19 to send (19 updated, 0 deleted); 34/200 used in Google's day 2026-12-30 (Pacific).",
+      "Indexing API: sent 19."
     ]
   },
   "push": {
-    "at": "2026-12-30T11:02:19.022Z",
+    "at": "2026-12-30T13:03:28.505Z",
     "ok": true,
-    "sent": 84,
+    "sent": 80,
     "log": [
-      "push-notify: 84 sent\n  job women-child-development-department-durg-cook-2026 en ['s-chhattisgarh' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job women-child-development-department-durg-cook-2026 hi ['s-chhattisgarh' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  j"
+      "push-notify: 80 sent\n  job aiims-raipur-faculty-professor-associate-professor-2026 en ['s-chhattisgarh' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job aiims-raipur-faculty-professor-associate-professor-2026 hi ['s-chhattisgarh' in topics && 'q-graduate' in topics && 'l-hi' in top"
     ]
   },
   "rbi": {
