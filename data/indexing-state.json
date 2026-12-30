@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-30",
   "tz": "PT",
-  "used": 92,
+  "used": 104,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -29702,5 +29702,53 @@
  "https://news-views.in/jobs/wapcos-computer-operator-nontechnical-civil-engineer-2026/": {
   "sentAt": "2026-12-30T19:10:28.948Z",
   "hash": "62b3d690f9eb"
+ },
+ "https://news-views.in/jobs/ap-high-court-field-assistant-2026/": {
+  "sentAt": "2026-12-30T21:50:10.108Z",
+  "hash": "58a74741c6a5"
+ },
+ "https://news-views.in/jobs/aphc-record-assistant-2026/": {
+  "sentAt": "2026-12-30T21:50:10.336Z",
+  "hash": "db0568b307f6"
+ },
+ "https://news-views.in/jobs/aphc-stenographer-grade-3-2026/": {
+  "sentAt": "2026-12-30T21:50:10.561Z",
+  "hash": "12584f88adbc"
+ },
+ "https://news-views.in/jobs/district-ayush-society-mahendergarh-yoga-instructor-2026/": {
+  "sentAt": "2026-12-30T21:50:10.763Z",
+  "hash": "778b6b36a18e"
+ },
+ "https://news-views.in/jobs/gri-guest-faculty-walkin-2026/": {
+  "sentAt": "2026-12-30T21:50:10.950Z",
+  "hash": "47179f393f60"
+ },
+ "https://news-views.in/jobs/iav-accountant-2026/": {
+  "sentAt": "2026-12-30T21:50:11.162Z",
+  "hash": "f03d40cadb06"
+ },
+ "https://news-views.in/jobs/kgmu-lab-assistant-data-entry-operator-2026/": {
+  "sentAt": "2026-12-30T21:50:11.405Z",
+  "hash": "92ed69297f63"
+ },
+ "https://news-views.in/jobs/mppsc-mining-inspector-2026/": {
+  "sentAt": "2026-12-30T21:50:11.593Z",
+  "hash": "e1fb0377687b"
+ },
+ "https://news-views.in/jobs/ossc-junior-executive-assistant-2026/": {
+  "sentAt": "2026-12-30T21:50:11.847Z",
+  "hash": "d060d0a01eda"
+ },
+ "https://news-views.in/jobs/osssc-junior-assistant-2026/": {
+  "sentAt": "2026-12-30T21:50:12.035Z",
+  "hash": "2cb1385cf415"
+ },
+ "https://news-views.in/jobs/raiganj-university-junior-research-fellow-2026/": {
+  "sentAt": "2026-12-30T21:50:12.226Z",
+  "hash": "5e7954b203ed"
+ },
+ "https://news-views.in/jobs/tripura-ica-young-professional-2026/": {
+  "sentAt": "2026-12-30T21:50:12.428Z",
+  "hash": "c478c9a8396e"
  }
 }
