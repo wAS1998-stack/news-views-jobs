@@ -241,7 +241,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-30T06:14:42.982Z",
+    "at": "2026-12-30T06:52:29.609Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -252,24 +252,23 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-30T06:14:45.476Z",
+    "at": "2026-12-30T06:52:30.254Z",
     "ok": true,
-    "submitted": 7,
-    "failed": 0,
-    "limited": false,
-    "kept": 4,
+    "submitted": 0,
+    "budgetLeft": 83,
     "usedToday": 117,
+    "kept": 4,
+    "quotaDay": "2026-12-29",
     "log": [
-      "Indexing API: 7 to send (7 updated, 0 deleted); 110/200 used in Google's day 2026-12-29 (Pacific).",
-      "Indexing API: sent 7."
+      "Indexing API: 0 to send (0 updated, 0 deleted); 117/200 used in Google's day 2026-12-29 (Pacific)."
     ]
   },
   "push": {
-    "at": "2026-12-30T06:15:38.125Z",
+    "at": "2026-12-30T06:53:21.581Z",
     "ok": true,
-    "sent": 34,
+    "sent": 10,
     "log": [
-      "push-notify: 34 sent\n  job rrc-ser-apprentice-2027 en ['s-central' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job rrc-ser-apprentice-2027 hi ['s-central' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job pstcl-assa-je-ldc-2026 en ['s-punjab' in topics && 'q-gradu"
+      "push-notify: 10 sent\n  follow o-upsc-cds upsc-cds-i-final-result-2026-out-download-ota-merit-list-pdf en: ok\n  follow o-upsc-cds upsc-cds-i-final-result-2026-out-download-ota-merit-list-pdf hi: ok\n  follow o-haryana-police haryana-police-constable-pmt-result-2026-out-male-constable-gd-male-co en: ok"
     ]
   },
   "rbi": {
