@@ -2,7 +2,7 @@
   "date": "2026-12-30",
   "runs": {},
   "fetch": {
-    "at": "2026-12-30T14:16:54.064Z",
+    "at": "2026-12-30T14:57:57.663Z",
     "integrations": {
       "ai": "OpenAI (gpt-4.1-nano)",
       "googleIndexing": true,
@@ -11,18 +11,18 @@
     },
     "feeds": 4,
     "ai": "OpenAI (gpt-4.1-nano)",
-    "aiStatus": "ok (0 calls; ₹5.5 of ₹7 used in the last 24 h)",
-    "newJobs": 0,
+    "aiStatus": "ok (11 calls; ₹5.9 of ₹7 used in the last 24 h)",
+    "newJobs": 11,
     "newUpdates": 0,
     "feedStatus": {
-      "https://www.freejobalert.com/feed/": "100 items via direct; newest 2026-12-30; 68 already known",
+      "https://www.freejobalert.com/feed/": "100 items via direct; newest 2026-12-30; 60 already known",
       "https://www.sarkariexam.com/feed/": "40 items via direct; newest 2026-12-30; 7 already known",
       "https://www.indgovtjobs.in/feeds/posts/default?alt=rss": "25 items via direct; newest 2026-12-30; 9 already known",
       "https://www.sarkarijobs.com/feed/": "30 items via direct; newest 2026-12-29; 30 already known"
     },
     "updDiag": {
-      "seen": 56,
-      "known": 45,
+      "seen": 53,
+      "known": 43,
       "added": 0,
       "filtered": [
         "Tripura University RET Examination 2026 Result Out - Check Marks Statement Onlin",
@@ -33,8 +33,7 @@
         "CBPBU Supplementary Ph.D. Course Work Admit Card 2026 Out",
         "TN DMA Sanitary Inspector Revised Counselling Schedule 2026 Out - Download Corri",
         "KEA RTO Motor Vehicle Inspector Syllabus 2026 Out - Download RPC & KK Cadre PDF",
-        "Palamuru University MCA 4th Semester Regular and 2nd Semester Backlog Result 202",
-        "BSAEU Result 2026 Out - Check B.Ed and M.Ed Results"
+        "Palamuru University MCA 4th Semester Regular and 2nd Semester Backlog Result 202"
       ],
       "samples": [
         "RRB Document Verification 2026 Out - Download DV PDF for NTPC-G, JE-DMS-CMA & Te",
@@ -84,10 +83,10 @@
   },
   "note": "Written by the automation after each step so run health can be checked without opening Actions logs.",
   "watch": {
-    "at": "2026-12-30T14:17:37.860Z",
-    "aiStatus": "ok (0 calls; ₹5.5 of ₹7 used in the last 24 h)",
+    "at": "2026-12-30T14:58:25.182Z",
+    "aiStatus": "ok (0 calls; ₹5.9 of ₹7 used in the last 24 h)",
     "sources": 59,
-    "healthy": 20,
+    "healthy": 23,
     "newLinks": 0,
     "publishedJobs": 0,
     "publishedUpdates": 0,
@@ -102,24 +101,24 @@
       "rrb-portal": "paused (fails 149, geo-blocked; last: 2026-12-30 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "ctet": "8 links, 0 new via news-views.in",
       "ncs": "paused (fails 144; last: 2026-12-30 0 notice links via direct)",
-      "nta": "1 links, 0 new via news-views.in",
       "ibps": "13 links, 0 new via news-views.in",
+      "dsssb": "8 links, 0 new via news-views.in",
       "rpsc": "paused (fails 45, geo-blocked; last: 2026-12-30 news-views.in: HTTP 502 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "mppsc": "paused (fails 315, geo-blocked; last: 2026-12-30 news-views.in: HTTP 522 | api.allorigins.win: HTTP 408 | api.codetabs.com: HTTP)",
       "mpsc": "paused (fails 395; last: 2026-12-30 0 notice links via direct)",
-      "dsssb": "8 links, 0 new via news-views.in",
+      "indiapost-gds": "142 links, 0 new via news-views.in",
       "kpsc": "paused (fails 395, geo-blocked; last: 2026-12-30 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "appsc": "paused (fails 395, geo-blocked; last: 2026-12-30 news-views.in: HTTP 530 | api.allorigins.win: HTTP 502 | api.codetabs.com: HTTP)",
-      "indiapost-gds": "142 links, 0 new via news-views.in",
+      "tgpsc": "5 links, 0 new via news-views.in",
       "wbpsc": "paused (fails 184, geo-blocked; last: 2026-12-30 news-views.in: HTTP 522 | api.allorigins.win: HTTP 520 | api.codetabs.com: HTTP)",
       "bpsc": "7 links, 0 new via news-views.in",
       "hpsc": "paused (fails 395, geo-blocked; last: 2026-12-30 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "hppsc": "paused (fails 395, geo-blocked; last: 2026-12-30 news-views.in: HTTP 500 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "ukpsc": "paused (fails 395, geo-blocked; last: 2026-12-30 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
-      "tgpsc": "5 links, 0 new via news-views.in",
+      "uppsc": "1 links, 0 new via news-views.in",
       "cgpsc": "paused (fails 395, geo-blocked; last: 2026-12-30 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "gpsc": "paused (fails 395, geo-blocked; last: 2026-12-30 news-views.in: HTTP 502 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
-      "kvs": "1 links, 0 new via news-views.in",
+      "upsc": "30 links, 0 new via news-views.in",
       "ppsc": "paused (fails 395, geo-blocked; last: 2026-12-30 news-views.in: HTTP 502 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "apsc": "paused (fails 213, geo-blocked; last: 2026-12-30 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "jkpsc": "paused (fails 395, geo-blocked; last: 2026-12-30 news-views.in: HTTP 502 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
@@ -127,9 +126,9 @@
       "upsssc": "paused (fails 8, geo-blocked; last: 2026-12-30 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "rssb": "paused (fails 395, geo-blocked; last: 2026-12-30 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "esb-mp": "paused (fails 395, geo-blocked; last: 2026-12-30 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
-      "upsc": "30 links, 0 new via news-views.in",
-      "keralapsc": "6 links, 0 new via news-views.in",
-      "uppsc": "1 links, 0 new via news-views.in",
+      "kvs": "1 links, 0 new via news-views.in",
+      "nta": "1 links, 0 new via news-views.in",
+      "hssc": "10 links, 0 new via direct",
       "jssc": "paused (fails 395, geo-blocked; last: 2026-12-30 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "osssc": "paused (fails 144, geo-blocked; last: 2026-12-30 0 notice links via news-views.in)",
       "gsssb": "paused (fails 395, geo-blocked; last: 2026-12-30 news-views.in: HTTP 502 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
@@ -137,21 +136,21 @@
       "hprca": "paused (fails 395, geo-blocked; last: 2026-12-30 news-views.in: HTTP 530 | api.allorigins.win: The operation was aborted due to )",
       "jkssb": "paused (fails 69, geo-blocked; last: 2026-12-30 0 notice links via news-views.in)",
       "kea": "paused (fails 395, geo-blocked; last: 2026-12-30 news-views.in: HTTP 522 | api.allorigins.win: The operation was aborted due to )",
-      "hssc": "10 links, 0 new via direct",
-      "dsssb2": "paused (fails 395, geo-blocked; last: 2026-12-30 news-views.in: HTTP 404 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "bssc": "802 links, 0 new via news-views.in",
+      "dsssb2": "paused (fails 395, geo-blocked; last: 2026-12-30 news-views.in: HTTP 404 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
+      "uksssc": "24 links, 0 new via direct",
+      "keralapsc": "6 links, 0 new via news-views.in",
       "wbssc": "14 links, 0 new via news-views.in",
-      "opsc": "5 links, 0 new via news-views.in",
       "tnusrb": "paused (fails 395, geo-blocked; last: 2026-12-30 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
       "tslprb": "paused (fails 395, geo-blocked; last: 2026-12-30 0 notice links via news-views.in)",
       "slprb-ap": "paused (fails 395, geo-blocked; last: 2026-12-30 news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP)",
-      "uksssc": "24 links, 0 new via direct",
+      "opsc": "5 links, 0 new via news-views.in",
+      "uppbpb": "6 links, 0 new via news-views.in",
       "jpsc": "47 links, 0 new via news-views.in",
       "csbc": "195 links, 0 new via news-views.in",
-      "uppbpb": "6 links, 0 new via news-views.in",
-      "bpssc": "error: news-views.in: HTTP 526 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP 521 (fails 2)",
-      "ssc": "error: news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP 521 (fails 2)",
-      "tnpsc": "error: news-views.in: HTTP 522 | api.allorigins.win: HTTP 522 | api.codetabs.com: HTTP 521 (fails 2)"
+      "bpssc": "209 links, 0 new via news-views.in",
+      "ssc": "9 links, 0 new via news-views.in",
+      "tnpsc": "31 links, 0 new via news-views.in"
     },
     "log": [
       "Watch: 59 official sources | AI OpenAI (gpt-4.1-nano) | pdf on | max publish 25",
@@ -159,21 +158,22 @@
     ]
   },
   "apply": {
-    "at": "2026-12-30T14:17:41.655Z",
+    "at": "2026-12-30T14:58:52.568Z",
     "ok": true,
-    "aiStatus": "paused: AI budget: upkeep wait (₹5.5 of ₹7 used in the last 24 hours; new notices come first)",
-    "checked": 0,
+    "aiStatus": "paused: AI budget: upkeep wait (₹5.9 of ₹7 used in the last 24 hours; new notices come first)",
+    "checked": 5,
     "found": 0,
     "due": 20,
-    "cands": 368,
-    "passed": 5,
+    "cands": 4,
+    "passed": 1,
     "jobsWithCands": 1,
-    "careers": 0,
+    "careers": 1,
     "log": [
-      "  (AI budget: upkeep wait (₹5.5 of ₹7 used in the last 24 hours; new notices come first) — the work is kept for a later run)",
-      "apply-links: checked 0, found 0 real application pages (20 due, pdf reader on)",
-      "  stopped: the AI is not answering (AI budget: upkeep wait (₹5.5 of ₹7 used in the last 24 hours; new notices come first))",
-      "  candidates seen 368, passed the rules 5 (in 1 jobs); recruitment pages found: 0"
+      "Warning: TT: undefined function: 21",
+      "  (AI budget: upkeep wait (₹5.9 of ₹7 used in the last 24 hours; new notices come first) — the work is kept for a later run)",
+      "apply-links: checked 5, found 0 real application pages (20 due, pdf reader on)",
+      "  stopped: the AI is not answering (AI budget: upkeep wait (₹5.9 of ₹7 used in the last 24 hours; new notices come first))",
+      "  candidates seen 4, passed the rules 1 (in 1 jobs); recruitment pages found: 1"
     ]
   },
   "da": {
@@ -190,9 +190,9 @@
     ]
   },
   "market": {
-    "at": "2026-12-30T14:17",
+    "at": "2026-12-30T14:59",
     "ok": true,
-    "status": "read 5 h ago",
+    "status": "ok",
     "log": []
   },
   "enrich": {
@@ -276,11 +276,35 @@
     ]
   },
   "rbi": {
-    "at": "2026-12-30T09:38:48.614Z",
+    "at": "2026-12-30T14:59:11.967Z",
     "ok": true,
     "months": 13,
-    "notes": [],
-    "log": []
+    "notes": [
+      "2026-12-30 2027: added 01-26 (Belapur, Srinagar)",
+      "2026-12-30 2027: added 02-19 (Belapur)",
+      "2026-12-30 2027: added 03-06 (Belapur, Srinagar), 03-10 (Belapur, Srinagar), 03-22 (Belapur), 03-26 (Belapur), 03-05 (Srinagar)",
+      "2026-12-30 2027: added 04-01 (Belapur, Srinagar), 04-07 (Belapur, Srinagar), 04-14 (Belapur, Srinagar), 04-15 (Belapur), 04-19 (Belapur)",
+      "2026-12-30 2027: added 05-01 (Belapur), 05-17 (Belapur, Srinagar), 05-20 (Belapur, Srinagar), 05-18 (Srinagar)",
+      "2026-12-30 2027: added 06-16 (Belapur, Srinagar)",
+      "2026-12-30 2027: added 07-05 (Srinagar)",
+      "2026-12-30 2027: added 08-20 (Srinagar), 08-25 (Srinagar)",
+      "2026-12-30 2027: added 09-04 (Belapur), 09-23 (Srinagar)",
+      "2026-12-30 2027: added 10-02 (Belapur, Srinagar), 10-09 (Belapur, Srinagar), 10-29 (Belapur, Srinagar), 10-30 (Belapur), 10-26 (Srinagar)",
+      "2026-12-30 2027: added 12-25 (Belapur, Srinagar)"
+    ],
+    "log": [
+      "rbi: 2026-12-30 2027: added 01-26 (Belapur, Srinagar)",
+      "rbi: 2026-12-30 2027: added 02-19 (Belapur)",
+      "rbi: 2026-12-30 2027: added 03-06 (Belapur, Srinagar), 03-10 (Belapur, Srinagar), 03-22 (Belapur), 03-26 (Belapur), 03-05 (Srinagar)",
+      "rbi: 2026-12-30 2027: added 04-01 (Belapur, Srinagar), 04-07 (Belapur, Srinagar), 04-14 (Belapur, Srinagar), 04-15 (Belapur), 04-19 (Belapur)",
+      "rbi: 2026-12-30 2027: added 05-01 (Belapur), 05-17 (Belapur, Srinagar), 05-20 (Belapur, Srinagar), 05-18 (Srinagar)",
+      "rbi: 2026-12-30 2027: added 06-16 (Belapur, Srinagar)",
+      "rbi: 2026-12-30 2027: added 07-05 (Srinagar)",
+      "rbi: 2026-12-30 2027: added 08-20 (Srinagar), 08-25 (Srinagar)",
+      "rbi: 2026-12-30 2027: added 09-04 (Belapur), 09-23 (Srinagar)",
+      "rbi: 2026-12-30 2027: added 10-02 (Belapur, Srinagar), 10-09 (Belapur, Srinagar), 10-29 (Belapur, Srinagar), 10-30 (Belapur), 10-26 (Srinagar)",
+      "rbi: 2026-12-30 2027: added 12-25 (Belapur, Srinagar)"
+    ]
   },
   "gsc": {
     "at": "2026-12-30T00:20:17.881Z",

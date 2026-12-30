@@ -1,5 +1,5 @@
 {
- "read": "2026-12-30T09:38:48.613Z",
+ "read": "2026-12-30T14:59:11.965Z",
  "now": {
   "2026": {
    "Agartala": "12-25",
@@ -68,10 +68,10 @@
    "Shimla": "01-26 03-06 03-10 03-23 03-26 04-15 05-17 05-20 06-18 08-25 10-02 10-15 10-18 10-29 12-25",
    "Thiruvananthapuram": "01-02 01-26 03-06 03-10 03-25 03-26 04-01 04-14 04-15 05-01 05-17 08-14 08-24 08-28 09-11 09-15 09-22 10-02 10-09 10-28 12-25",
    "Vijayawada": "01-15 01-26 03-06 03-10 03-22 03-26 04-01 04-07 04-14 04-15 05-17 06-16 08-24 09-04 10-02 10-07 10-09 10-29 12-25",
-   "Belapur": "",
+   "Belapur": "01-26 02-19 03-06 03-10 03-22 03-26 04-01 04-07 04-14 04-15 04-19 05-01 05-17 05-20 06-16 09-04 10-02 10-09 10-29 10-30 12-25",
    "Bhopal": "01-26 03-06 03-10 03-23 03-26 04-01 04-15 04-19 05-17 05-20 06-16 08-17 08-25 10-02 10-09 10-29 10-30 12-25",
    "Chandigarh": "",
-   "Srinagar": ""
+   "Srinagar": "01-26 03-05 03-06 03-10 04-01 04-07 04-14 05-17 05-18 05-20 06-16 07-05 08-20 08-25 09-23 10-02 10-09 10-26 10-29 12-25"
   }
  },
  "gone": {
@@ -110,7 +110,7 @@
   "2027-02-19": "Chhatrapati Shivaji Maharaj Jayanti",
   "2027-02-20": "State Day/Statehood Day/Sant Ravidas Jayanti",
   "2027-03-10": "Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan",
-  "2027-03-22": "Holi (Second Day)/Bihar Diwas/Holika Dahan/Dol Jatra",
+  "2027-03-22": "Holi/Holi (Second Day)/Bihar Diwas/Holika Dahan/Dol Jatra",
   "2027-03-23": "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dhulandi",
   "2027-03-24": "Holi",
   "2027-03-25": "Maundy Thursday",
@@ -159,7 +159,7 @@
   "2027-09-29": "Mahalaya Amavasye",
   "2027-09-30": "Navratra Sthapna",
   "2027-09-02": "Tirubhav Tithi of Srimanta Sankardeva",
-  "2027-09-04": "Ganesh Chaturthi (1st Day)/Samvatsari (Chaturthi Paksha)/Vinayaka Chaturthi/Varasiddhi Vinayaka Vrata",
+  "2027-09-04": "Ganesh Chaturthi (1st Day)/Ganesh Puja/Samvatsari (Chaturthi Paksha)/Vinayaka Chaturthi/Varasiddhi Vinayaka Vrata",
   "2027-10-11": "Durga Puja (Dasain)",
   "2027-10-12": "Durga Puja (Dasain)",
   "2027-10-15": "Laxmi Puja/Maharishi Valmiki's Birthday/Kumar Purnima",
@@ -192,10 +192,21 @@
   "2027-12-03": "Feast of St. Francis Xavier"
  },
  "changed": {
-  "2027": "2026-12-29"
+  "2027": "2026-12-30"
  },
  "wait": {},
  "log": [
+  "2026-12-30 2027: added 01-26 (Belapur, Srinagar)",
+  "2026-12-30 2027: added 02-19 (Belapur)",
+  "2026-12-30 2027: added 03-06 (Belapur, Srinagar), 03-10 (Belapur, Srinagar), 03-22 (Belapur), 03-26 (Belapur), 03-05 (Srinagar)",
+  "2026-12-30 2027: added 04-01 (Belapur, Srinagar), 04-07 (Belapur, Srinagar), 04-14 (Belapur, Srinagar), 04-15 (Belapur), 04-19 (Belapur)",
+  "2026-12-30 2027: added 05-01 (Belapur), 05-17 (Belapur, Srinagar), 05-20 (Belapur, Srinagar), 05-18 (Srinagar)",
+  "2026-12-30 2027: added 06-16 (Belapur, Srinagar)",
+  "2026-12-30 2027: added 07-05 (Srinagar)",
+  "2026-12-30 2027: added 08-20 (Srinagar), 08-25 (Srinagar)",
+  "2026-12-30 2027: added 09-04 (Belapur), 09-23 (Srinagar)",
+  "2026-12-30 2027: added 10-02 (Belapur, Srinagar), 10-09 (Belapur, Srinagar), 10-29 (Belapur, Srinagar), 10-30 (Belapur), 10-26 (Srinagar)",
+  "2026-12-30 2027: added 12-25 (Belapur, Srinagar)",
   "2026-12-29 2027: added 01-26 (Bhopal)",
   "2026-12-29 2027: added 03-06 (Bhopal), 03-10 (Bhopal), 03-23 (Bhopal), 03-26 (Bhopal)",
   "2026-12-29 2027: added 04-01 (Bhopal), 04-15 (Bhopal), 04-19 (Bhopal)",
