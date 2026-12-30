@@ -1,8 +1,8 @@
 {
  "_day": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "tz": "PT",
-  "used": 117,
+  "used": 11,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -11652,8 +11652,8 @@
   "hash": "a957c58c2ba7"
  },
  "https://news-views.in/jobs/nmdc-apprentice-out-walkin-trade-technician-2026/": {
-  "sentAt": "2026-11-25T12:34:43.533Z",
-  "hash": "d2b5a679b0a2"
+  "sentAt": "2026-12-30T08:59:44.360Z",
+  "hash": "5563b6c9ddd4"
  },
  "https://news-views.in/jobs/pu-clerk-2026/": {
   "sentAt": "2026-11-25T12:34:43.733Z",
@@ -29338,5 +29338,45 @@
  "https://news-views.in/jobs/southern-railway-senior-resident-2026/": {
   "sentAt": "2026-12-30T06:14:45.349Z",
   "hash": "74dd14c5ebb7"
+ },
+ "https://news-views.in/jobs/aiims-jodhpur-project-research-scientist-i-advt-318-2026/": {
+  "sentAt": "2026-12-30T08:59:42.038Z",
+  "hash": "ea6568f21c95"
+ },
+ "https://news-views.in/jobs/aps-prayagraj-teaching-non-teaching-tgt-2026/": {
+  "sentAt": "2026-12-30T08:59:42.266Z",
+  "hash": "933374f7baed"
+ },
+ "https://news-views.in/jobs/csir-cftri-project-associate-i-pat-2026/": {
+  "sentAt": "2026-12-30T08:59:42.523Z",
+  "hash": "8ad9d4d188a8"
+ },
+ "https://news-views.in/jobs/district-collector-theni-gender-specialist-it-2026/": {
+  "sentAt": "2026-12-30T08:59:42.806Z",
+  "hash": "a759fd1716c6"
+ },
+ "https://news-views.in/jobs/district-social-welfare-office-theni-gender-2026/": {
+  "sentAt": "2026-12-30T08:59:43.026Z",
+  "hash": "e7689f34aff4"
+ },
+ "https://news-views.in/jobs/goa-university-research-assistant-walkin-2026/": {
+  "sentAt": "2026-12-30T08:59:43.276Z",
+  "hash": "966e2ad6e0db"
+ },
+ "https://news-views.in/jobs/jipmer-assistant-professor-2027/": {
+  "sentAt": "2026-12-30T08:59:43.522Z",
+  "hash": "55bb9c897b85"
+ },
+ "https://news-views.in/jobs/nit-karnataka-non-teaching-group-a-2027/": {
+  "sentAt": "2026-12-30T08:59:43.704Z",
+  "hash": "573ee5b0b64f"
+ },
+ "https://news-views.in/jobs/rbi-liaison-officer-2027/": {
+  "sentAt": "2026-12-30T08:59:43.931Z",
+  "hash": "1ca2d1a6ae19"
+ },
+ "https://news-views.in/jobs/sjhifm-interns-research-assistant-more-2026/": {
+  "sentAt": "2026-12-30T08:59:44.156Z",
+  "hash": "4834a58871dc"
  }
 }

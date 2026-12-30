@@ -247,7 +247,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-30T06:52:29.609Z",
+    "at": "2026-12-30T08:59:40.806Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -258,23 +258,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-30T06:52:30.254Z",
+    "at": "2026-12-30T08:59:44.487Z",
     "ok": true,
-    "submitted": 0,
-    "budgetLeft": 83,
-    "usedToday": 117,
+    "submitted": 11,
+    "failed": 0,
+    "limited": false,
     "kept": 4,
-    "quotaDay": "2026-12-29",
+    "usedToday": 11,
     "log": [
-      "Indexing API: 0 to send (0 updated, 0 deleted); 117/200 used in Google's day 2026-12-29 (Pacific)."
+      "Indexing API: 11 to send (11 updated, 0 deleted); 0/200 used in Google's day 2026-12-30 (Pacific).",
+      "Indexing API: sent 11."
     ]
   },
   "push": {
-    "at": "2026-12-30T06:53:21.581Z",
+    "at": "2026-12-30T09:00:52.598Z",
     "ok": true,
-    "sent": 10,
+    "sent": 44,
     "log": [
-      "push-notify: 10 sent\n  follow o-upsc-cds upsc-cds-i-final-result-2026-out-download-ota-merit-list-pdf en: ok\n  follow o-upsc-cds upsc-cds-i-final-result-2026-out-download-ota-merit-list-pdf hi: ok\n  follow o-haryana-police haryana-police-constable-pmt-result-2026-out-male-constable-gd-male-co en: ok"
+      "push-notify: 44 sent\n  job sjhifm-interns-research-assistant-more-2026 en ['s-haryana' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job sjhifm-interns-research-assistant-more-2026 hi ['s-haryana' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job district-collector-"
     ]
   },
   "rbi": {
