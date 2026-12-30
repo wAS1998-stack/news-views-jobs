@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-29",
   "tz": "PT",
-  "used": 110,
+  "used": 117,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -29310,5 +29310,33 @@
  "https://news-views.in/jobs/krcl-senior-section-officer-2026/": {
   "sentAt": "2026-12-30T05:32:59.158Z",
   "hash": "27db1ff93993"
+ },
+ "https://news-views.in/jobs/cci-walk-consultant-2026/": {
+  "sentAt": "2026-12-30T06:14:44.012Z",
+  "hash": "583be878a991"
+ },
+ "https://news-views.in/jobs/dr-pdkv-laboratory-attendant-beldar-more-2026/": {
+  "sentAt": "2026-12-30T06:14:44.222Z",
+  "hash": "dbbc3626bb8c"
+ },
+ "https://news-views.in/jobs/icar-t3-t4-extended-2026/": {
+  "sentAt": "2026-12-30T06:14:44.454Z",
+  "hash": "72a2d3a15e02"
+ },
+ "https://news-views.in/jobs/nhm-chandigarh-medical-officer-mch-under-2026/": {
+  "sentAt": "2026-12-30T06:14:44.677Z",
+  "hash": "c1ada2c8919a"
+ },
+ "https://news-views.in/jobs/pstcl-assa-je-ldc-2026/": {
+  "sentAt": "2026-12-30T06:14:44.911Z",
+  "hash": "5f5882f90fe0"
+ },
+ "https://news-views.in/jobs/rrc-ser-apprentice-2027/": {
+  "sentAt": "2026-12-30T06:14:45.133Z",
+  "hash": "2346274865cb"
+ },
+ "https://news-views.in/jobs/southern-railway-senior-resident-2026/": {
+  "sentAt": "2026-12-30T06:14:45.349Z",
+  "hash": "74dd14c5ebb7"
  }
 }

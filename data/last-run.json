@@ -243,7 +243,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-30T05:32:56.847Z",
+    "at": "2026-12-30T06:14:42.982Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -254,24 +254,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-30T05:32:59.285Z",
+    "at": "2026-12-30T06:14:45.476Z",
     "ok": true,
-    "submitted": 6,
+    "submitted": 7,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 110,
+    "usedToday": 117,
     "log": [
-      "Indexing API: 6 to send (6 updated, 0 deleted); 104/200 used in Google's day 2026-12-29 (Pacific).",
-      "Indexing API: sent 6."
+      "Indexing API: 7 to send (7 updated, 0 deleted); 110/200 used in Google's day 2026-12-29 (Pacific).",
+      "Indexing API: sent 7."
     ]
   },
   "push": {
-    "at": "2026-12-30T05:33:35.722Z",
+    "at": "2026-12-30T06:15:38.125Z",
     "ok": true,
-    "sent": 56,
+    "sent": 34,
     "log": [
-      "push-notify: 56 sent\n  job cgssb-constable-excise-constable-more-2026 en [('s-chhattisgarh' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job cgssb-constable-excise-constable-more-2026 hi [('s-chhattisgarh' in topics || 's-any' in topics) && 'q-graduate' in top"
+      "push-notify: 34 sent\n  job rrc-ser-apprentice-2027 en ['s-central' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job rrc-ser-apprentice-2027 hi ['s-central' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job pstcl-assa-je-ldc-2026 en ['s-punjab' in topics && 'q-gradu"
     ]
   },
   "rbi": {
