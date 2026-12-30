@@ -190,5 +190,38 @@
     "ok": true,
     "status": "read 4 h ago",
     "log": []
+  },
+  "notify": {
+    "at": "2026-12-30T19:10:26.723Z",
+    "ok": true,
+    "websub": 204,
+    "sitemap-latest.xml": 204,
+    "news-sitemap.xml": 204,
+    "feed.xml": 204,
+    "log": [
+      "notify-search: {\"websub\":204,\"sitemap-latest.xml\":204,\"news-sitemap.xml\":204,\"feed.xml\":204}"
+    ]
+  },
+  "indexing-api": {
+    "at": "2026-12-30T19:10:29.074Z",
+    "ok": true,
+    "submitted": 5,
+    "failed": 0,
+    "limited": false,
+    "kept": 4,
+    "usedToday": 92,
+    "log": [
+      "Indexing API: 5 to send (5 updated, 0 deleted); 87/200 used in Google's day 2026-12-30 (Pacific).",
+      "Indexing API: sent 5."
+    ]
+  },
+  "push": {
+    "at": "2026-12-30T19:10:55.886Z",
+    "ok": true,
+    "sent": 0,
+    "quiet": true,
+    "log": [
+      "push-notify: nothing new to send (quiet hours)."
+    ]
   }
 }

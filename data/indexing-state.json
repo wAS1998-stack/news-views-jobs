@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-30",
   "tz": "PT",
-  "used": 87,
+  "used": 92,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -29682,5 +29682,25 @@
  "https://news-views.in/jobs/wbprb-rifleman-2026/": {
   "sentAt": "2026-12-30T17:09:12.417Z",
   "hash": "cdff27c52286"
+ },
+ "https://news-views.in/jobs/kudumbashree-district-mission-kollam-nrlm-office-2026/": {
+  "sentAt": "2026-12-30T19:10:27.925Z",
+  "hash": "512192ee3ad7"
+ },
+ "https://news-views.in/jobs/mpa-sr-accounts-officer-2026/": {
+  "sentAt": "2026-12-30T19:10:28.174Z",
+  "hash": "6b05930edbde"
+ },
+ "https://news-views.in/jobs/mppsc-assistant-engineer-2026/": {
+  "sentAt": "2026-12-30T19:10:28.431Z",
+  "hash": "61274c9cf8c3"
+ },
+ "https://news-views.in/jobs/nhidcl-senior-expert-expert-2026/": {
+  "sentAt": "2026-12-30T19:10:28.695Z",
+  "hash": "9c2f43952ea6"
+ },
+ "https://news-views.in/jobs/wapcos-computer-operator-nontechnical-civil-engineer-2026/": {
+  "sentAt": "2026-12-30T19:10:28.948Z",
+  "hash": "62b3d690f9eb"
  }
 }
