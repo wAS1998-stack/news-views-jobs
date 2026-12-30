@@ -238,7 +238,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-30T15:04:33.172Z",
+    "at": "2026-12-30T17:09:08.121Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -249,24 +249,25 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-30T15:04:37.942Z",
+    "at": "2026-12-30T17:09:12.542Z",
     "ok": true,
-    "submitted": 18,
+    "submitted": 16,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 71,
+    "usedToday": 87,
     "log": [
-      "Indexing API: 18 to send (18 updated, 0 deleted); 53/200 used in Google's day 2026-12-30 (Pacific).",
-      "Indexing API: sent 18."
+      "Indexing API: 16 to send (16 updated, 0 deleted); 71/200 used in Google's day 2026-12-30 (Pacific).",
+      "Indexing API: sent 16."
     ]
   },
   "push": {
-    "at": "2026-12-30T15:05:47.957Z",
+    "at": "2026-12-30T17:09:46.350Z",
     "ok": true,
-    "sent": 120,
+    "sent": 0,
+    "quiet": true,
     "log": [
-      "push-notify: 120 sent\n  job ap-high-court-typist-2026 en ['s-andhra-pradesh' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job ap-high-court-typist-2026 hi ['s-andhra-pradesh' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job aphc-examiner-2026 en ['s-andhra-pradesh"
+      "push-notify: nothing new to send (quiet hours)."
     ]
   },
   "rbi": {
