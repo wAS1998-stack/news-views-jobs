@@ -241,7 +241,7 @@
     ]
   },
   "notify": {
-    "at": "2026-12-30T03:32:30.555Z",
+    "at": "2026-12-30T05:32:56.847Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -252,24 +252,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-30T03:32:33.719Z",
+    "at": "2026-12-30T05:32:59.285Z",
     "ok": true,
-    "submitted": 9,
+    "submitted": 6,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 104,
+    "usedToday": 110,
     "log": [
-      "Indexing API: 9 to send (9 updated, 0 deleted); 95/200 used in Google's day 2026-12-29 (Pacific).",
-      "Indexing API: sent 9."
+      "Indexing API: 6 to send (6 updated, 0 deleted); 104/200 used in Google's day 2026-12-29 (Pacific).",
+      "Indexing API: sent 6."
     ]
   },
   "push": {
-    "at": "2026-12-30T03:33:31.145Z",
+    "at": "2026-12-30T05:33:35.722Z",
     "ok": true,
-    "sent": 130,
+    "sent": 56,
     "log": [
-      "push-notify: 130 sent\n  job mppgcl-office-assistant-junior-stenographer-more-2026 en [('s-madhya-pradesh' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job mppgcl-office-assistant-junior-stenographer-more-2026 en [('s-madhya-pradesh' in topics || 's-any' in top"
+      "push-notify: 56 sent\n  job cgssb-constable-excise-constable-more-2026 en [('s-chhattisgarh' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job cgssb-constable-excise-constable-more-2026 hi [('s-chhattisgarh' in topics || 's-any' in topics) && 'q-graduate' in top"
     ]
   },
   "rbi": {

@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-29",
   "tz": "PT",
-  "used": 104,
+  "used": 110,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -29286,5 +29286,29 @@
  "https://news-views.in/jobs/mppgcl-office-assistant-junior-stenographer-more-2026/": {
   "sentAt": "2026-12-30T03:32:33.592Z",
   "hash": "c42f38e5d9a1"
+ },
+ "https://news-views.in/jobs/cgssb-constable-excise-constable-more-2026/": {
+  "sentAt": "2026-12-30T05:32:57.979Z",
+  "hash": "cf40651a9ccb"
+ },
+ "https://news-views.in/jobs/collector-district-magistrate-panchmahal-additional-2026/": {
+  "sentAt": "2026-12-30T05:32:58.207Z",
+  "hash": "61d2b0ec2419"
+ },
+ "https://news-views.in/jobs/csb-sspc-junior-research-fellow-walkin-2026/": {
+  "sentAt": "2026-12-30T05:32:58.454Z",
+  "hash": "e0fa363045b4"
+ },
+ "https://news-views.in/jobs/dio-program-director-program-executive-more-2026/": {
+  "sentAt": "2026-12-30T05:32:58.706Z",
+  "hash": "ea5aa934922f"
+ },
+ "https://news-views.in/jobs/iit-kanpur-computer-analyst-2026/": {
+  "sentAt": "2026-12-30T05:32:58.956Z",
+  "hash": "e8973dc0df07"
+ },
+ "https://news-views.in/jobs/krcl-senior-section-officer-2026/": {
+  "sentAt": "2026-12-30T05:32:59.158Z",
+  "hash": "27db1ff93993"
  }
 }
