@@ -205,7 +205,7 @@
     "log": []
   },
   "notify": {
-    "at": "2026-12-31T05:00:16.261Z",
+    "at": "2026-12-31T07:04:54.573Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -216,24 +216,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-31T05:00:18.205Z",
+    "at": "2026-12-31T07:04:56.963Z",
     "ok": true,
-    "submitted": 5,
+    "submitted": 6,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 118,
+    "usedToday": 124,
     "log": [
-      "Indexing API: 5 to send (5 updated, 0 deleted); 113/200 used in Google's day 2026-12-30 (Pacific).",
-      "Indexing API: sent 5."
+      "Indexing API: 6 to send (6 updated, 0 deleted); 118/200 used in Google's day 2026-12-30 (Pacific).",
+      "Indexing API: sent 6."
     ]
   },
   "push": {
-    "at": "2026-12-31T05:01:15.704Z",
+    "at": "2026-12-31T07:05:57.546Z",
     "ok": true,
-    "sent": 38,
+    "sent": 30,
     "log": [
-      "push-notify: 38 sent\n  job hprca-assistant-lecturer-by-feb-2027 en ['s-himachal-pradesh' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job hprca-assistant-lecturer-by-feb-2027 en ['s-himachal-pradesh' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job hprc"
+      "push-notify: 30 sent\n  job jkssb-from-february-2026 en ['s-jammu-kashmir' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job jkssb-from-february-2026 hi ['s-jammu-kashmir' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job iit-guwahati-lab-assistant-lab-attendant-2026"
     ]
   },
   "enrich": {

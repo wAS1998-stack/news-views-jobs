@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-30",
   "tz": "PT",
-  "used": 118,
+  "used": 124,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -29806,5 +29806,29 @@
  "https://news-views.in/jobs/upbdmfr-economics-statistics-officer-2026/": {
   "sentAt": "2026-12-31T05:00:18.078Z",
   "hash": "ea0d11ffe20e"
+ },
+ "https://news-views.in/jobs/iit-guwahati-lab-assistant-lab-attendant-2026/": {
+  "sentAt": "2026-12-31T07:04:55.666Z",
+  "hash": "00f3fd6400d6"
+ },
+ "https://news-views.in/jobs/jkssb-from-february-2026/": {
+  "sentAt": "2026-12-31T07:04:55.925Z",
+  "hash": "8bc91143182a"
+ },
+ "https://news-views.in/jobs/kvasu-computer-assistant-walkin-2026/": {
+  "sentAt": "2026-12-31T07:04:56.169Z",
+  "hash": "2adc6789ec7f"
+ },
+ "https://news-views.in/jobs/mppsc-taxation-assistant-2026/": {
+  "sentAt": "2026-12-31T07:04:56.402Z",
+  "hash": "55075670a73f"
+ },
+ "https://news-views.in/jobs/tiss-junior-research-fellow-2026/": {
+  "sentAt": "2026-12-31T07:04:56.640Z",
+  "hash": "6c796cfc4b46"
+ },
+ "https://news-views.in/jobs/zilla-parishad-amravati-legal-officer-2026/": {
+  "sentAt": "2026-12-31T07:04:56.835Z",
+  "hash": "99f76a727373"
  }
 }
