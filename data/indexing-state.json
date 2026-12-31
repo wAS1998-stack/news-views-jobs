@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-31",
   "tz": "PT",
-  "used": 94,
+  "used": 104,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -30202,5 +30202,45 @@
  "https://news-views.in/jobs/ncahp-senior-consultant-2026/": {
   "sentAt": "2026-12-31T18:59:53.994Z",
   "hash": "629b4cfb5608"
+ },
+ "https://news-views.in/jobs/aiims-research-associate-i-2026/": {
+  "sentAt": "2026-12-31T21:00:44.358Z",
+  "hash": "8f43f365237e"
+ },
+ "https://news-views.in/jobs/cari-kolkata-walkin-senior-research-fellow-2026/": {
+  "sentAt": "2026-12-31T21:00:44.591Z",
+  "hash": "4ed376322dfb"
+ },
+ "https://news-views.in/jobs/cci-temporary-multi-tasking-staff-walk-2026/": {
+  "sentAt": "2026-12-31T21:00:44.846Z",
+  "hash": "6f160b38fa8d"
+ },
+ "https://news-views.in/jobs/kpesrb-operator-2026/": {
+  "sentAt": "2026-12-31T21:00:45.097Z",
+  "hash": "0726bb921894"
+ },
+ "https://news-views.in/jobs/kpesrb-operator-industries-commerce-2026/": {
+  "sentAt": "2026-12-31T21:00:45.364Z",
+  "hash": "a81eb9499f95"
+ },
+ "https://news-views.in/jobs/kpesrb-operator-trainee-2026/": {
+  "sentAt": "2026-12-31T21:00:45.564Z",
+  "hash": "9c66287472fc"
+ },
+ "https://news-views.in/jobs/ladakh-youth-services-sports-technical-officials-2026/": {
+  "sentAt": "2026-12-31T21:00:45.793Z",
+  "hash": "bf07cf0c92fc"
+ },
+ "https://news-views.in/jobs/manuu-nurse-walkin-2026/": {
+  "sentAt": "2026-12-31T21:00:46.022Z",
+  "hash": "325b5449555a"
+ },
+ "https://news-views.in/jobs/mpuat-walkin-young-professional-field-assistant-2026/": {
+  "sentAt": "2026-12-31T21:00:46.225Z",
+  "hash": "c1e63a8cdb44"
+ },
+ "https://news-views.in/jobs/pandu-college-assistant-professor-walkin-2026/": {
+  "sentAt": "2026-12-31T21:00:46.438Z",
+  "hash": "dcd82bf1a56f"
  }
 }
