@@ -1,5 +1,5 @@
 {
- "read": "2026-12-31T12:05:49.447Z",
+ "read": "2026-12-31T17:23:35.180Z",
  "now": {
   "2026": {
    "Agartala": "12-25",
@@ -70,7 +70,7 @@
    "Vijayawada": "01-15 01-26 03-06 03-10 03-22 03-26 04-01 04-07 04-14 04-15 05-17 06-16 08-24 09-04 10-02 10-07 10-09 10-29 12-25",
    "Belapur": "01-26 02-19 03-06 03-10 03-22 03-26 04-01 04-07 04-14 04-15 04-19 05-01 05-17 05-20 06-16 09-04 10-02 10-09 10-29 10-30 12-25",
    "Bhopal": "01-26 03-06 03-10 03-23 03-26 04-01 04-15 04-19 05-17 05-20 06-16 08-17 08-25 10-02 10-09 10-29 10-30 12-25",
-   "Chandigarh": "",
+   "Chandigarh": "01-15 01-26 03-10 03-23 04-01 04-15 04-19 05-17 08-25 10-02 10-09 10-15 10-29 12-25",
    "Srinagar": "01-26 03-05 03-06 03-10 04-01 04-07 04-14 05-17 05-18 05-20 06-16 07-05 08-20 08-25 09-23 10-02 10-09 10-26 10-29 12-25"
   }
  },
@@ -96,7 +96,7 @@
   "2027-01-11": "Missionary Day",
   "2027-01-12": "Birth Day of Swami Vivekananda",
   "2027-01-14": "Makar Sankranti",
-  "2027-01-15": "Maghe Sankranti/Makara Sankranti/Uttarayana Punya Kala/Pongal/Magh Bihu",
+  "2027-01-15": "Maghe Sankranti/Makara Sankranti/Uttarayana Punya Kala/Pongal/Magh Bihu/Birthday of Sri Guru Gobind Singh Ji",
   "2027-01-16": "Thiruvalluvar Day",
   "2027-01-19": "Imoinu",
   "2027-01-20": "Gaan-Ngai",
@@ -192,10 +192,17 @@
   "2027-12-03": "Feast of St. Francis Xavier"
  },
  "changed": {
-  "2027": "2026-12-30"
+  "2027": "2026-12-31"
  },
  "wait": {},
  "log": [
+  "2026-12-31 2027: added 01-15 (Chandigarh), 01-26 (Chandigarh)",
+  "2026-12-31 2027: added 03-10 (Chandigarh), 03-23 (Chandigarh)",
+  "2026-12-31 2027: added 04-01 (Chandigarh), 04-15 (Chandigarh), 04-19 (Chandigarh)",
+  "2026-12-31 2027: added 05-17 (Chandigarh)",
+  "2026-12-31 2027: added 08-25 (Chandigarh)",
+  "2026-12-31 2027: added 10-02 (Chandigarh), 10-09 (Chandigarh), 10-15 (Chandigarh), 10-29 (Chandigarh)",
+  "2026-12-31 2027: added 12-25 (Chandigarh)",
   "2026-12-30 2027: added 01-26 (Belapur, Srinagar)",
   "2026-12-30 2027: added 02-19 (Belapur)",
   "2026-12-30 2027: added 03-06 (Belapur, Srinagar), 03-10 (Belapur, Srinagar), 03-22 (Belapur), 03-26 (Belapur), 03-05 (Srinagar)",

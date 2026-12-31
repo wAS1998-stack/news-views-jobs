@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T14:07:20.960Z",
+ "at": "2026-12-31T17:23:36.979Z",
  "asked": {
   "SSC 2027-28": "2026-12-31",
   "RRB 2027": "2026-12-31",
@@ -8,7 +8,12 @@
   "RPSC 2027": "2026-12-31",
   "MPSC (Maharashtra) 2027": "2026-12-31"
  },
- "out": {},
+ "out": {
+  "RRB 2027": {
+   "on": "2026-12-31",
+   "papers": 4
+  }
+ },
  "docs": {
   "upsc": {
    "typed": "2026-05-20 https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
@@ -190,6 +195,7 @@
   }
  },
  "log": [
+  "2026-12-31 RRB 2027: out since 2026-12-31, document not read",
   "2026-12-31 SSC 2027-28: headlines not read (HTTP 503)",
   "2026-12-31 RRB 2027: headlines not read (HTTP 503)",
   "2026-12-31 IBPS 2027-28: headlines not read (HTTP 503)",
