@@ -1,12 +1,12 @@
 {
- "at": "2026-12-30T16:23:07.449Z",
+ "at": "2026-12-31T01:41:34.283Z",
  "asked": {
-  "SSC 2027-28": "2026-12-30",
-  "RRB 2027": "2026-12-30",
-  "IBPS 2027-28": "2026-12-30",
-  "UPPSC 2027": "2026-12-30",
-  "RPSC 2027": "2026-12-30",
-  "MPSC (Maharashtra) 2027": "2026-12-30"
+  "SSC 2027-28": "2026-12-31",
+  "RRB 2027": "2026-12-31",
+  "IBPS 2027-28": "2026-12-31",
+  "UPPSC 2027": "2026-12-31",
+  "RPSC 2027": "2026-12-31",
+  "MPSC (Maharashtra) 2027": "2026-12-31"
  },
  "out": {},
  "docs": {
@@ -190,6 +190,7 @@
   }
  },
  "log": [
+  "2026-12-31 nta: bad XRef entry",
   "2026-12-30 SSC 2027-28: headlines not read (HTTP 429)",
   "2026-12-30 MPSC (Maharashtra) 2027: headlines not read (HTTP 429)",
   "2026-12-30 nta: bad XRef entry",
@@ -198,5 +199,5 @@
   "2026-12-28 www.ibps.in: fetch failed",
   "2026-12-26 MPSC (Maharashtra) 2027: headlines not read (HTTP 429)"
  ],
- "looked": "2026-12-30"
+ "looked": "2026-12-31"
 }
