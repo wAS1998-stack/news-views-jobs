@@ -194,7 +194,7 @@
     "log": []
   },
   "notify": {
-    "at": "2026-12-31T14:11:10.235Z",
+    "at": "2026-12-31T16:47:25.479Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -205,24 +205,25 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-31T14:11:16.713Z",
+    "at": "2026-12-31T16:47:30.242Z",
     "ok": true,
-    "submitted": 25,
+    "submitted": 17,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 73,
+    "usedToday": 90,
     "log": [
-      "Indexing API: 25 to send (25 updated, 0 deleted); 48/200 used in Google's day 2026-12-31 (Pacific).",
-      "Indexing API: sent 25."
+      "Indexing API: 17 to send (17 updated, 0 deleted); 73/200 used in Google's day 2026-12-31 (Pacific).",
+      "Indexing API: sent 17."
     ]
   },
   "push": {
-    "at": "2026-12-31T14:12:29.229Z",
+    "at": "2026-12-31T16:48:01.311Z",
     "ok": true,
-    "sent": 128,
+    "sent": 0,
+    "quiet": true,
     "log": [
-      "push-notify: 128 sent\n  job aiims-raipur-walkin-deo-laboratory-technician-2026 en ['s-chhattisgarh' in topics && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job aiims-raipur-walkin-deo-laboratory-technician-2026 hi ['s-chhattisgarh' in topics && 'q-post-graduate' in topics && 'l-hi' in to"
+      "push-notify: nothing new to send (quiet hours)."
     ]
   },
   "enrich": {
