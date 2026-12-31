@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-30",
   "tz": "PT",
-  "used": 104,
+  "used": 110,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -29750,5 +29750,29 @@
  "https://news-views.in/jobs/tripura-ica-young-professional-2026/": {
   "sentAt": "2026-12-30T21:50:12.428Z",
   "hash": "c478c9a8396e"
+ },
+ "https://news-views.in/jobs/hppwd-multi-task-worker-2026/": {
+  "sentAt": "2026-12-31T00:22:57.249Z",
+  "hash": "23affe61ac87"
+ },
+ "https://news-views.in/jobs/iiith-senior-executive-executive-student-residences-2026/": {
+  "sentAt": "2026-12-31T00:22:57.475Z",
+  "hash": "7b520df872ea"
+ },
+ "https://news-views.in/jobs/kgmu-research-scientist-i-2026/": {
+  "sentAt": "2026-12-31T00:22:57.711Z",
+  "hash": "8f5c07f0e1bd"
+ },
+ "https://news-views.in/jobs/mpa-chief-engineer-2026/": {
+  "sentAt": "2026-12-31T00:22:57.946Z",
+  "hash": "7377bf386859"
+ },
+ "https://news-views.in/jobs/mppsc-assistant-director-gramodyog-2026/": {
+  "sentAt": "2026-12-31T00:22:58.185Z",
+  "hash": "89ca2fce478f"
+ },
+ "https://news-views.in/jobs/osssc-pharmacy-officer-2026/": {
+  "sentAt": "2026-12-31T00:22:58.382Z",
+  "hash": "32b757455a51"
  }
 }
