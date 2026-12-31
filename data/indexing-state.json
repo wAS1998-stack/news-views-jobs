@@ -1,8 +1,8 @@
 {
  "_day": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "tz": "PT",
-  "used": 124,
+  "used": 15,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -27412,8 +27412,8 @@
   "hash": "5d77b3a0f379"
  },
  "https://news-views.in/jobs/uiic-assistant-2026/": {
-  "sentAt": "2026-12-24T13:57:42.610Z",
-  "hash": "9120c3b024a8"
+  "sentAt": "2026-12-31T09:41:22.304Z",
+  "hash": "7d685a566689"
  },
  "https://news-views.in/jobs/university-allahabad-research-assistant-2026/": {
   "sentAt": "2026-12-24T13:57:42.817Z",
@@ -29830,5 +29830,61 @@
  "https://news-views.in/jobs/zilla-parishad-amravati-legal-officer-2026/": {
   "sentAt": "2026-12-31T07:04:56.835Z",
   "hash": "99f76a727373"
+ },
+ "https://news-views.in/jobs/audc-guest-faculty-life-science-bioinformatics-2026/": {
+  "sentAt": "2026-12-31T09:41:19.254Z",
+  "hash": "43da3fd6bd70"
+ },
+ "https://news-views.in/jobs/csir-cgcri-junior-research-fellow-2026/": {
+  "sentAt": "2026-12-31T09:41:19.489Z",
+  "hash": "01cf10df9807"
+ },
+ "https://news-views.in/jobs/dfpd-assistant-professor-2026/": {
+  "sentAt": "2026-12-31T09:41:19.726Z",
+  "hash": "5b18b5828012"
+ },
+ "https://news-views.in/jobs/esic-varanasi-faculty-walkin-professor-associate-advt-6-2026/": {
+  "sentAt": "2026-12-31T09:41:19.958Z",
+  "hash": "0d70c5e2beb1"
+ },
+ "https://news-views.in/jobs/icar-cicr-young-professional-i-2026/": {
+  "sentAt": "2026-12-31T09:41:20.193Z",
+  "hash": "24365de64bce"
+ },
+ "https://news-views.in/jobs/iit-gandhinagar-junior-research-fellow-chemistry-2026/": {
+  "sentAt": "2026-12-31T09:41:20.415Z",
+  "hash": "9a0728e095b5"
+ },
+ "https://news-views.in/jobs/iit-roorkee-project-attendant-civil-engineering-2026/": {
+  "sentAt": "2026-12-31T09:41:20.638Z",
+  "hash": "40ca558bc663"
+ },
+ "https://news-views.in/jobs/kashi-naresh-university-director-walkin-2026/": {
+  "sentAt": "2026-12-31T09:41:20.864Z",
+  "hash": "5ce1eff3ecc3"
+ },
+ "https://news-views.in/jobs/kpesrb-operator-fitter-2026/": {
+  "sentAt": "2026-12-31T09:41:21.084Z",
+  "hash": "783344f54965"
+ },
+ "https://news-views.in/jobs/lucknow-university-research-assistant-walkin-2026/": {
+  "sentAt": "2026-12-31T09:41:21.284Z",
+  "hash": "85b4ad681acd"
+ },
+ "https://news-views.in/jobs/ncra-centre-director-2026/": {
+  "sentAt": "2026-12-31T09:41:21.484Z",
+  "hash": "95d048ce6de7"
+ },
+ "https://news-views.in/jobs/nit-meghalaya-research-project-intern-2026/": {
+  "sentAt": "2026-12-31T09:41:21.704Z",
+  "hash": "0b90bd4d0b3b"
+ },
+ "https://news-views.in/jobs/nitt-junior-research-fellow-jrf-project-2026/": {
+  "sentAt": "2026-12-31T09:41:21.904Z",
+  "hash": "6c6b1388f33d"
+ },
+ "https://news-views.in/jobs/vmmc-project-technical-support-project-nurse-2026/": {
+  "sentAt": "2026-12-31T09:41:22.102Z",
+  "hash": "31344bc4ac5e"
  }
 }

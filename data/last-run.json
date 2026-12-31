@@ -200,7 +200,7 @@
     "log": []
   },
   "notify": {
-    "at": "2026-12-31T07:04:54.573Z",
+    "at": "2026-12-31T09:41:18.164Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -211,24 +211,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-31T07:04:56.963Z",
+    "at": "2026-12-31T09:41:22.430Z",
     "ok": true,
-    "submitted": 6,
+    "submitted": 15,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 124,
+    "usedToday": 15,
     "log": [
-      "Indexing API: 6 to send (6 updated, 0 deleted); 118/200 used in Google's day 2026-12-30 (Pacific).",
-      "Indexing API: sent 6."
+      "Indexing API: 15 to send (15 updated, 0 deleted); 0/200 used in Google's day 2026-12-31 (Pacific).",
+      "Indexing API: sent 15."
     ]
   },
   "push": {
-    "at": "2026-12-31T07:05:57.546Z",
+    "at": "2026-12-31T09:42:17.470Z",
     "ok": true,
-    "sent": 30,
+    "sent": 52,
     "log": [
-      "push-notify: 30 sent\n  job jkssb-from-february-2026 en ['s-jammu-kashmir' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job jkssb-from-february-2026 hi ['s-jammu-kashmir' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job iit-guwahati-lab-assistant-lab-attendant-2026"
+      "push-notify: 52 sent\n  job icar-cicr-young-professional-i-2026 en ['s-tamil-nadu' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job icar-cicr-young-professional-i-2026 hi ['s-tamil-nadu' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job nit-meghalaya-research-projec"
     ]
   },
   "enrich": {
