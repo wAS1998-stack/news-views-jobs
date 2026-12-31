@@ -200,7 +200,7 @@
     "log": []
   },
   "notify": {
-    "at": "2026-12-31T12:08:35.804Z",
+    "at": "2026-12-31T14:11:10.235Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -211,24 +211,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-31T12:08:43.104Z",
+    "at": "2026-12-31T14:11:16.713Z",
     "ok": true,
-    "submitted": 33,
+    "submitted": 25,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 48,
+    "usedToday": 73,
     "log": [
-      "Indexing API: 33 to send (33 updated, 0 deleted); 15/200 used in Google's day 2026-12-31 (Pacific).",
-      "Indexing API: sent 33."
+      "Indexing API: 25 to send (25 updated, 0 deleted); 48/200 used in Google's day 2026-12-31 (Pacific).",
+      "Indexing API: sent 25."
     ]
   },
   "push": {
-    "at": "2026-12-31T12:10:01.990Z",
+    "at": "2026-12-31T14:12:29.229Z",
     "ok": true,
-    "sent": 80,
+    "sent": 128,
     "log": [
-      "push-notify: 80 sent\n  job ukpsc-ro-aro-review-officer-assistant-2026 en ['s-uttarakhand' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job ukpsc-ro-aro-review-officer-assistant-2026 hi ['s-uttarakhand' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job aiims-bathind"
+      "push-notify: 128 sent\n  job aiims-raipur-walkin-deo-laboratory-technician-2026 en ['s-chhattisgarh' in topics && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job aiims-raipur-walkin-deo-laboratory-technician-2026 hi ['s-chhattisgarh' in topics && 'q-post-graduate' in topics && 'l-hi' in to"
     ]
   },
   "enrich": {
