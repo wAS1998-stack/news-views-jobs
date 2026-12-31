@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-31",
   "tz": "PT",
-  "used": 90,
+  "used": 94,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -30186,5 +30186,21 @@
  "https://news-views.in/jobs/wbpsc-sub-inspector-schools-2026/": {
   "sentAt": "2026-12-31T16:47:30.117Z",
   "hash": "bad1178d0cea"
+ },
+ "https://news-views.in/jobs/air-patna-casual-news-reader-translator-2026/": {
+  "sentAt": "2026-12-31T18:59:53.216Z",
+  "hash": "3910ab0111eb"
+ },
+ "https://news-views.in/jobs/dfccil-dy-cpm-pm-mechanical-2026/": {
+  "sentAt": "2026-12-31T18:59:53.480Z",
+  "hash": "f5508924332c"
+ },
+ "https://news-views.in/jobs/mmmut-startup-ecosystem-manager-2026/": {
+  "sentAt": "2026-12-31T18:59:53.746Z",
+  "hash": "f64bbc4ebdc9"
+ },
+ "https://news-views.in/jobs/ncahp-senior-consultant-2026/": {
+  "sentAt": "2026-12-31T18:59:53.994Z",
+  "hash": "629b4cfb5608"
  }
 }
