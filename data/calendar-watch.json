@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T01:41:34.283Z",
+ "at": "2026-12-31T04:56:36.384Z",
  "asked": {
   "SSC 2027-28": "2026-12-31",
   "RRB 2027": "2026-12-31",
@@ -190,6 +190,12 @@
   }
  },
  "log": [
+  "2026-12-31 SSC 2027-28: headlines not read (HTTP 503)",
+  "2026-12-31 RRB 2027: headlines not read (HTTP 503)",
+  "2026-12-31 IBPS 2027-28: headlines not read (HTTP 503)",
+  "2026-12-31 UPPSC 2027: headlines not read (HTTP 503)",
+  "2026-12-31 RPSC 2027: headlines not read (HTTP 503)",
+  "2026-12-31 MPSC (Maharashtra) 2027: headlines not read (HTTP 503)",
   "2026-12-31 nta: bad XRef entry",
   "2026-12-30 SSC 2027-28: headlines not read (HTTP 429)",
   "2026-12-30 MPSC (Maharashtra) 2027: headlines not read (HTTP 429)",
