@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-30",
   "tz": "PT",
-  "used": 110,
+  "used": 113,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -29774,5 +29774,17 @@
  "https://news-views.in/jobs/osssc-pharmacy-officer-2026/": {
   "sentAt": "2026-12-31T00:22:58.382Z",
   "hash": "32b757455a51"
+ },
+ "https://news-views.in/jobs/iiit-hyderabad-assistant-manager-student-residences-2026/": {
+  "sentAt": "2026-12-31T02:25:18.975Z",
+  "hash": "ee1039942321"
+ },
+ "https://news-views.in/jobs/kea-teacher-kannada-teacher-english-teacher-2026/": {
+  "sentAt": "2026-12-31T02:25:19.219Z",
+  "hash": "10c2cd833bff"
+ },
+ "https://news-views.in/jobs/nlsiu-executive-2026/": {
+  "sentAt": "2026-12-31T02:25:19.457Z",
+  "hash": "34a53524f31a"
  }
 }
