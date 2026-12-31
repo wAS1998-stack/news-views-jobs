@@ -202,7 +202,7 @@
     "log": []
   },
   "notify": {
-    "at": "2026-12-31T09:41:18.164Z",
+    "at": "2026-12-31T12:08:35.804Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -213,24 +213,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-31T09:41:22.430Z",
+    "at": "2026-12-31T12:08:43.104Z",
     "ok": true,
-    "submitted": 15,
+    "submitted": 33,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 15,
+    "usedToday": 48,
     "log": [
-      "Indexing API: 15 to send (15 updated, 0 deleted); 0/200 used in Google's day 2026-12-31 (Pacific).",
-      "Indexing API: sent 15."
+      "Indexing API: 33 to send (33 updated, 0 deleted); 15/200 used in Google's day 2026-12-31 (Pacific).",
+      "Indexing API: sent 33."
     ]
   },
   "push": {
-    "at": "2026-12-31T09:42:17.470Z",
+    "at": "2026-12-31T12:10:01.990Z",
     "ok": true,
-    "sent": 52,
+    "sent": 80,
     "log": [
-      "push-notify: 52 sent\n  job icar-cicr-young-professional-i-2026 en ['s-tamil-nadu' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job icar-cicr-young-professional-i-2026 hi ['s-tamil-nadu' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job nit-meghalaya-research-projec"
+      "push-notify: 80 sent\n  job ukpsc-ro-aro-review-officer-assistant-2026 en ['s-uttarakhand' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job ukpsc-ro-aro-review-officer-assistant-2026 hi ['s-uttarakhand' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job aiims-bathind"
     ]
   },
   "enrich": {
