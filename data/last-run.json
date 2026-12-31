@@ -197,7 +197,7 @@
     "log": []
   },
   "notify": {
-    "at": "2026-12-31T02:25:17.663Z",
+    "at": "2026-12-31T03:03:09.279Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -208,24 +208,23 @@
     ]
   },
   "indexing-api": {
-    "at": "2026-12-31T02:25:19.585Z",
+    "at": "2026-12-31T03:03:09.835Z",
     "ok": true,
-    "submitted": 3,
-    "failed": 0,
-    "limited": false,
-    "kept": 4,
+    "submitted": 0,
+    "budgetLeft": 87,
     "usedToday": 113,
+    "kept": 4,
+    "quotaDay": "2026-12-30",
     "log": [
-      "Indexing API: 3 to send (3 updated, 0 deleted); 110/200 used in Google's day 2026-12-30 (Pacific).",
-      "Indexing API: sent 3."
+      "Indexing API: 0 to send (0 updated, 0 deleted); 113/200 used in Google's day 2026-12-30 (Pacific)."
     ]
   },
   "push": {
-    "at": "2026-12-31T02:26:16.064Z",
+    "at": "2026-12-31T03:03:36.021Z",
     "ok": true,
-    "sent": 166,
+    "sent": 90,
     "log": [
-      "push-notify: 166 sent\n  job dsssb-advt-out-nursing-officer-more-2026 en [('s-delhi' in topics || 's-any' in topics) && 'q-10th-pass' in topics && 'l-en' in topics]: ok\n  job dsssb-advt-out-nursing-officer-more-2026 en [('s-delhi' in topics || 's-any' in topics) && 'q-engineering-diploma' in topics &"
+      "push-notify: 90 sent\n  job aphc-process-server-2026 en [('s-andhra-pradesh' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job aphc-process-server-2026 hi [('s-andhra-pradesh' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  j"
     ]
   },
   "enrich": {
