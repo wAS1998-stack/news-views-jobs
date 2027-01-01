@@ -192,7 +192,7 @@
     "log": []
   },
   "notify": {
-    "at": "2027-01-01T03:55:54.636Z",
+    "at": "2027-01-01T06:13:54.796Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -203,24 +203,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2027-01-01T03:55:56.644Z",
+    "at": "2027-01-01T06:13:58.662Z",
     "ok": true,
-    "submitted": 5,
+    "submitted": 14,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 124,
+    "usedToday": 138,
     "log": [
-      "Indexing API: 5 to send (5 updated, 0 deleted); 119/200 used in Google's day 2026-12-31 (Pacific).",
-      "Indexing API: sent 5."
+      "Indexing API: 14 to send (14 updated, 0 deleted); 124/200 used in Google's day 2026-12-31 (Pacific).",
+      "Indexing API: sent 14."
     ]
   },
   "push": {
-    "at": "2027-01-01T03:56:57.279Z",
+    "at": "2027-01-01T06:15:02.163Z",
     "ok": true,
-    "sent": 146,
+    "sent": 128,
     "log": [
-      "push-notify: 146 sent\n  job ukpsc-ae-je-assistant-engineer-junior-2027 en [('s-uttarakhand' in topics || 's-any' in topics) && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job ukpsc-ae-je-assistant-engineer-junior-2027 en [('s-uttarakhand' in topics || 's-any' in topics) && 'q-engineering-diplo"
+      "push-notify: 128 sent\n  job mp-anganwadi-anganwadi-worker-helper-2026 en [('s-madhya-pradesh' in topics || 's-any' in topics) && 'q-12th-pass' in topics && 'l-en' in topics]: ok\n  job mp-anganwadi-anganwadi-worker-helper-2026 hi [('s-madhya-pradesh' in topics || 's-any' in topics) && 'q-12th-pass' i"
     ]
   },
   "enrich": {
