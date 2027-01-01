@@ -1,8 +1,8 @@
 {
  "_day": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "tz": "PT",
-  "used": 138,
+  "used": 15,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -30378,5 +30378,65 @@
  "https://news-views.in/jobs/vjti-ad-hoc-faculty-walkin-2026/": {
   "sentAt": "2027-01-01T06:13:58.536Z",
   "hash": "c6363ebefe97"
+ },
+ "https://news-views.in/jobs/aiims-raipur-field-worker-2027/": {
+  "sentAt": "2027-01-01T08:14:28.482Z",
+  "hash": "678226d716e9"
+ },
+ "https://news-views.in/jobs/esic-mch-asramam-walkin-professor-assistant-2026/": {
+  "sentAt": "2027-01-01T08:14:28.735Z",
+  "hash": "83877bdfec22"
+ },
+ "https://news-views.in/jobs/goa-ayush-walkin-accountant-medical-superintendent-2027/": {
+  "sentAt": "2027-01-01T08:14:28.988Z",
+  "hash": "6efed5285ade"
+ },
+ "https://news-views.in/jobs/icar-iari-assam-young-professional-i-2026/": {
+  "sentAt": "2027-01-01T08:14:29.204Z",
+  "hash": "86877c729fb5"
+ },
+ "https://news-views.in/jobs/icmr-nirwoh-scientist-d-2027/": {
+  "sentAt": "2027-01-01T08:14:29.425Z",
+  "hash": "4a7866cc88e8"
+ },
+ "https://news-views.in/jobs/indian-airforce-agniveer-vayu-intake-2028/": {
+  "sentAt": "2027-01-01T08:14:29.658Z",
+  "hash": "495fe251d7c4"
+ },
+ "https://news-views.in/jobs/j-k-health-medical-education-department-2026/": {
+  "sentAt": "2027-01-01T08:14:29.895Z",
+  "hash": "7ebb0d7db17d"
+ },
+ "https://news-views.in/jobs/jipmer-project-technical-support-iii-obstetrics-2026/": {
+  "sentAt": "2027-01-01T08:14:30.128Z",
+  "hash": "d99b5ce99dad"
+ },
+ "https://news-views.in/jobs/nabcons-gis-expert-2026/": {
+  "sentAt": "2027-01-01T08:14:30.327Z",
+  "hash": "665f2f62ad9a"
+ },
+ "https://news-views.in/jobs/rbi-liaison-officer-advt-4-27-2027/": {
+  "sentAt": "2027-01-01T08:14:30.532Z",
+  "hash": "a2d0a11a9f37"
+ },
+ "https://news-views.in/jobs/regional-mental-hospital-ratnagiri-deo-other-2026/": {
+  "sentAt": "2027-01-01T08:14:30.744Z",
+  "hash": "853d0cbdc21b"
+ },
+ "https://news-views.in/jobs/tiss-field-work-supervisor-2026/": {
+  "sentAt": "2027-01-01T08:14:30.945Z",
+  "hash": "d2d2382b9052"
+ },
+ "https://news-views.in/jobs/tiss-school-facilitator-2026/": {
+  "sentAt": "2027-01-01T08:14:31.170Z",
+  "hash": "81f151902294"
+ },
+ "https://news-views.in/jobs/tmc-actrec-project-co-ordinator-walkin-2026/": {
+  "sentAt": "2027-01-01T08:14:31.379Z",
+  "hash": "4d1b484136f6"
+ },
+ "https://news-views.in/jobs/tmc-adhoc-consultant-walkin-2027/": {
+  "sentAt": "2027-01-01T08:14:31.583Z",
+  "hash": "8db386c1f34e"
  }
 }

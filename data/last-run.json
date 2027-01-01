@@ -192,7 +192,7 @@
     "log": []
   },
   "notify": {
-    "at": "2027-01-01T06:13:54.796Z",
+    "at": "2027-01-01T08:14:27.315Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -203,24 +203,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2027-01-01T06:13:58.662Z",
+    "at": "2027-01-01T08:14:31.710Z",
     "ok": true,
-    "submitted": 14,
+    "submitted": 15,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 138,
+    "usedToday": 15,
     "log": [
-      "Indexing API: 14 to send (14 updated, 0 deleted); 124/200 used in Google's day 2026-12-31 (Pacific).",
-      "Indexing API: sent 14."
+      "Indexing API: 15 to send (15 updated, 0 deleted); 0/200 used in Google's day 2027-01-01 (Pacific).",
+      "Indexing API: sent 15."
     ]
   },
   "push": {
-    "at": "2027-01-01T06:15:02.163Z",
+    "at": "2027-01-01T08:15:10.211Z",
     "ok": true,
-    "sent": 128,
+    "sent": 38,
     "log": [
-      "push-notify: 128 sent\n  job mp-anganwadi-anganwadi-worker-helper-2026 en [('s-madhya-pradesh' in topics || 's-any' in topics) && 'q-12th-pass' in topics && 'l-en' in topics]: ok\n  job mp-anganwadi-anganwadi-worker-helper-2026 hi [('s-madhya-pradesh' in topics || 's-any' in topics) && 'q-12th-pass' i"
+      "push-notify: 38 sent\n  job esic-mch-asramam-walkin-professor-assistant-2026 en ['s-central' in topics && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job esic-mch-asramam-walkin-professor-assistant-2026 hi ['s-central' in topics && 'q-post-graduate' in topics && 'l-hi' in topics]: ok\n  job"
     ]
   },
   "enrich": {
