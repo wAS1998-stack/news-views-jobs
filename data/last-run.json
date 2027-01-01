@@ -241,5 +241,38 @@
     "months": 12,
     "notes": [],
     "log": []
+  },
+  "notify": {
+    "at": "2027-01-01T20:09:06.848Z",
+    "ok": true,
+    "websub": 204,
+    "sitemap-latest.xml": 204,
+    "news-sitemap.xml": 204,
+    "feed.xml": 204,
+    "log": [
+      "notify-search: {\"websub\":204,\"sitemap-latest.xml\":204,\"news-sitemap.xml\":204,\"feed.xml\":204}"
+    ]
+  },
+  "indexing-api": {
+    "at": "2027-01-01T20:09:11.223Z",
+    "ok": true,
+    "submitted": 15,
+    "failed": 0,
+    "limited": false,
+    "kept": 4,
+    "usedToday": 118,
+    "log": [
+      "Indexing API: 15 to send (15 updated, 0 deleted); 103/200 used in Google's day 2027-01-01 (Pacific).",
+      "Indexing API: sent 15."
+    ]
+  },
+  "push": {
+    "at": "2027-01-01T20:09:41.846Z",
+    "ok": true,
+    "sent": 0,
+    "quiet": true,
+    "log": [
+      "push-notify: nothing new to send (quiet hours)."
+    ]
   }
 }
