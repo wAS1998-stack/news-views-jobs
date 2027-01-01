@@ -1,20 +1,15 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "property": "https://news-views.in/",
  "range": [
-  "2026-12-02",
-  "2026-12-29"
+  "2026-12-03",
+  "2026-12-30"
  ],
  "totals": {
   "clicks": 8,
-  "impressions": 194
+  "impressions": 210
  },
  "daily": [
-  {
-   "date": "2026-12-02",
-   "clicks": 1,
-   "impressions": 8
-  },
   {
    "date": "2026-12-03",
    "clicks": 0,
@@ -149,6 +144,11 @@
    "date": "2026-12-29",
    "clicks": 0,
    "impressions": 15
+  },
+  {
+   "date": "2026-12-30",
+   "clicks": 1,
+   "impressions": 24
   }
  ],
  "home": {
@@ -160,8 +160,8 @@
  },
  "brand": {
   "range": [
-   "2026-10-01",
-   "2026-12-29"
+   "2026-10-02",
+   "2026-12-30"
   ],
   "rows": []
  },
@@ -188,17 +188,17 @@
    "position": 9.5
   },
   {
-   "page": "/jobs/rltri-general-duty-medical-officer-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "page": "/jobs/svims-faculty-professor-associate-assistant-professor-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 1,
-   "impressions": 14,
-   "ctr": 7.14,
-   "position": 3
+   "impressions": 24,
+   "ctr": 4.17,
+   "position": 2
   },
   {
    "page": "/jobs/tgpsc-technical-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 1,
-   "impressions": 2,
-   "ctr": 50,
+   "impressions": 3,
+   "ctr": 33.33,
    "position": 2
   },
   {
@@ -251,13 +251,6 @@
    "position": 7
   },
   {
-   "page": "/jobs/esic-walkin-senior-resident-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
-  },
-  {
    "page": "/jobs/goa-samagra-shiksha-walkin-instructor-advt-99-27-2026/",
    "clicks": 0,
    "impressions": 1,
@@ -267,7 +260,7 @@
   {
    "page": "/jobs/hprca-assistant-forest-guards-2027/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "clicks": 0,
-   "impressions": 9,
+   "impressions": 10,
    "ctr": 0,
    "position": 3
   },
@@ -323,9 +316,9 @@
   {
    "page": "/jobs/lucknow-university-research-assistant-young-professional-202/",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
-   "position": 85
+   "position": 86
   },
   {
    "page": "/jobs/nec-research-officer-2026/",
@@ -351,9 +344,16 @@
   {
    "page": "/jobs/nmdc-announced-jr-engineer-jr-associate-2027/",
    "clicks": 0,
-   "impressions": 8,
+   "impressions": 9,
    "ctr": 0,
-   "position": 3.9
+   "position": 3.7
+  },
+  {
+   "page": "/jobs/rltri-general-duty-medical-officer-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 3
   },
   {
    "page": "/jobs/rrc-bhubaneswar-level-1-provisional-panel-out-2024/",
@@ -389,13 +389,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 4
-  },
-  {
-   "page": "/jobs/svims-faculty-professor-associate-assistant-professor-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 2
   },
   {
    "page": "/jobs/swr-goods-train-manager-junior-engineer-2026/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
@@ -470,9 +463,9 @@
   {
    "page": "/updates/upsc-epfo-apfc-exam-date-2026-check-exam-dates-at-upsc-gov-in/",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 4,
    "ctr": 0,
-   "position": 85.6
+   "position": 89.3
   }
  ],
  "topQueries": [
@@ -491,11 +484,11 @@
    "position": 1
   },
   {
-   "query": "sarkari job in the last 3 days",
+   "query": "svims recruitment 2026 official website",
    "clicks": 1,
    "impressions": 1,
    "ctr": 100,
-   "position": 3
+   "position": 2
   },
   {
    "query": "tgpsc apply online",
@@ -529,6 +522,13 @@
    "query": "andhra pradesh assistant professor recruitment 2026",
    "clicks": 0,
    "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "query": "ap assistant professor recruitment 2026",
+   "clicks": 0,
+   "impressions": 4,
    "ctr": 0,
    "position": 2
   },
@@ -605,7 +605,7 @@
   {
    "query": "free job alert hp",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
    "position": 3
   },
@@ -619,7 +619,7 @@
   {
    "query": "government job vacancy 2026",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
    "position": 3
   },
@@ -659,6 +659,13 @@
    "position": 2
   },
   {
+   "query": "govt job notification in the last 3 days",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
    "query": "govt job vacancy",
    "clicks": 0,
    "impressions": 1,
@@ -666,11 +673,11 @@
    "position": 3
   },
   {
-   "query": "govt job vacancy 2026",
+   "query": "group exams in telangana",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 3
+   "position": 2
   },
   {
    "query": "himachal recruitment",
@@ -757,6 +764,13 @@
    "position": 3
   },
   {
+   "query": "job notification 2026",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
    "query": "job satara",
    "clicks": 0,
    "impressions": 1,
@@ -820,13 +834,6 @@
    "position": 2
   },
   {
-   "query": "new vacancy in west bengal government",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
-  },
-  {
    "query": "nlc india limited internship",
    "clicks": 0,
    "impressions": 1,
@@ -862,6 +869,20 @@
    "position": 7
   },
   {
+   "query": "svims job notification 2026",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "query": "svims recruitment",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 2
+  },
+  {
    "query": "things to carry for ssc cgl exam 2026",
    "clicks": 0,
    "impressions": 1,
@@ -881,20 +902,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 2
-  },
-  {
-   "query": "university of lucknow recruitment",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 84
-  },
-  {
-   "query": "upsc apfc exam dates",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 71
   },
   {
    "query": "upsc epfo apfc exam date",
@@ -919,13 +926,6 @@
   },
   {
    "query": "west bengal government job recruitment 2026",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
-  },
-  {
-   "query": "west bengal govt job apply online",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
