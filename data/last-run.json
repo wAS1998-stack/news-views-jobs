@@ -188,7 +188,7 @@
     "log": []
   },
   "notify": {
-    "at": "2027-01-01T08:14:27.315Z",
+    "at": "2027-01-01T10:54:06.222Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -199,24 +199,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2027-01-01T08:14:31.710Z",
+    "at": "2027-01-01T10:54:09.479Z",
     "ok": true,
-    "submitted": 15,
+    "submitted": 10,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 15,
+    "usedToday": 25,
     "log": [
-      "Indexing API: 15 to send (15 updated, 0 deleted); 0/200 used in Google's day 2027-01-01 (Pacific).",
-      "Indexing API: sent 15."
+      "Indexing API: 10 to send (10 updated, 0 deleted); 15/200 used in Google's day 2027-01-01 (Pacific).",
+      "Indexing API: sent 10."
     ]
   },
   "push": {
-    "at": "2027-01-01T08:15:10.211Z",
+    "at": "2027-01-01T10:54:48.626Z",
     "ok": true,
-    "sent": 38,
+    "sent": 28,
     "log": [
-      "push-notify: 38 sent\n  job esic-mch-asramam-walkin-professor-assistant-2026 en ['s-central' in topics && 'q-post-graduate' in topics && 'l-en' in topics]: ok\n  job esic-mch-asramam-walkin-professor-assistant-2026 hi ['s-central' in topics && 'q-post-graduate' in topics && 'l-hi' in topics]: ok\n  job"
+      "push-notify: 28 sent\n  job atma-palamu-block-technical-manager-assistant-2026 en ['s-jharkhand' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job atma-palamu-block-technical-manager-assistant-2026 hi ['s-jharkhand' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job d"
     ]
   },
   "enrich": {

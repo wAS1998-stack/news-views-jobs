@@ -2,7 +2,7 @@
  "_day": {
   "date": "2027-01-01",
   "tz": "PT",
-  "used": 15,
+  "used": 25,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -30438,5 +30438,45 @@
  "https://news-views.in/jobs/tmc-adhoc-consultant-walkin-2027/": {
   "sentAt": "2027-01-01T08:14:31.583Z",
   "hash": "8db386c1f34e"
+ },
+ "https://news-views.in/jobs/aiims-new-delhi-veterinary-officer-2027/": {
+  "sentAt": "2027-01-01T10:54:07.485Z",
+  "hash": "c24230128cf3"
+ },
+ "https://news-views.in/jobs/atma-palamu-block-technical-manager-assistant-2026/": {
+  "sentAt": "2027-01-01T10:54:07.705Z",
+  "hash": "a6f3ee995497"
+ },
+ "https://news-views.in/jobs/ciet-ncert-technical-personnel-walkin-2026/": {
+  "sentAt": "2027-01-01T10:54:07.930Z",
+  "hash": "c717d09bf7ac"
+ },
+ "https://news-views.in/jobs/cupb-faculty-part-time-faculty-2026/": {
+  "sentAt": "2027-01-01T10:54:08.154Z",
+  "hash": "601ce038d4ff"
+ },
+ "https://news-views.in/jobs/curaj-assistant-professor-walkin-2026/": {
+  "sentAt": "2027-01-01T10:54:08.351Z",
+  "hash": "1ce765c943df"
+ },
+ "https://news-views.in/jobs/district-hospital-nagpur-laboratory-technician-2027/": {
+  "sentAt": "2027-01-01T10:54:08.561Z",
+  "hash": "ee6a52ca1d6f"
+ },
+ "https://news-views.in/jobs/district-minor-forest-produce-cooperative-union-advt-3558-2026/": {
+  "sentAt": "2027-01-01T10:54:08.762Z",
+  "hash": "43280de57603"
+ },
+ "https://news-views.in/jobs/iit-delhi-project-assistant-principal-project-2026/": {
+  "sentAt": "2027-01-01T10:54:08.980Z",
+  "hash": "7ea7d3e9d1db"
+ },
+ "https://news-views.in/jobs/sctimst-project-research-scientist-ii-2026/": {
+  "sentAt": "2027-01-01T10:54:09.165Z",
+  "hash": "3d1002134409"
+ },
+ "https://news-views.in/jobs/ut-dnh-dd-paediatrician-2027/": {
+  "sentAt": "2027-01-01T10:54:09.351Z",
+  "hash": "1021fb263187"
  }
 }
