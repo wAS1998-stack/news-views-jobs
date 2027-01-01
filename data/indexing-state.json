@@ -2,7 +2,7 @@
  "_day": {
   "date": "2027-01-01",
   "tz": "PT",
-  "used": 118,
+  "used": 132,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -27808,8 +27808,8 @@
   "hash": "448d7f2f8992"
  },
  "https://news-views.in/jobs/dhs-virudhunagar-therapeutic-assistant-multipurpose-2027/": {
-  "sentAt": "2026-12-25T10:02:48.312Z",
-  "hash": "a59463128d83"
+  "sentAt": "2027-01-01T22:38:38.332Z",
+  "hash": "ca20e72bcd76"
  },
  "https://news-views.in/jobs/east-godavari-district-court-special-judicial-2026/": {
   "sentAt": "2026-12-25T10:02:48.519Z",
@@ -30846,5 +30846,57 @@
  "https://news-views.in/jobs/tmc-varanasi-medical-officer-medical-physicist-2027/": {
   "sentAt": "2027-01-01T20:09:11.095Z",
   "hash": "68c62fcc7e3e"
+ },
+ "https://news-views.in/jobs/aiish-speech-language-pathologist-audiologist-2026/": {
+  "sentAt": "2027-01-01T22:38:35.699Z",
+  "hash": "1b5a90158250"
+ },
+ "https://news-views.in/jobs/civil-hospital-buldhana-ictc-lab-technician-2026/": {
+  "sentAt": "2027-01-01T22:38:35.948Z",
+  "hash": "095c13533139"
+ },
+ "https://news-views.in/jobs/dhs-virudhunagar-health-inspector-medical-officer-2027/": {
+  "sentAt": "2027-01-01T22:38:36.169Z",
+  "hash": "8fdcc14c5c63"
+ },
+ "https://news-views.in/jobs/iucte-bhu-research-assistant-before-december-2027/": {
+  "sentAt": "2027-01-01T22:38:36.397Z",
+  "hash": "37159b064d29"
+ },
+ "https://news-views.in/jobs/jagtial-district-office-subordinate-cook-kamati-2027/": {
+  "sentAt": "2027-01-01T22:38:36.610Z",
+  "hash": "55b64bf70215"
+ },
+ "https://news-views.in/jobs/jmi-research-associate-research-assistant-walk-2027/": {
+  "sentAt": "2027-01-01T22:38:36.804Z",
+  "hash": "8c397f8cfbe0"
+ },
+ "https://news-views.in/jobs/kamrup-metro-district-court-peon-by-2027/": {
+  "sentAt": "2027-01-01T22:38:37.001Z",
+  "hash": "9803666b5526"
+ },
+ "https://news-views.in/jobs/latehar-forest-division-senior-junior-research-2027/": {
+  "sentAt": "2027-01-01T22:38:37.177Z",
+  "hash": "612612fccfb6"
+ },
+ "https://news-views.in/jobs/latehar-forest-division-team-leader-rs-2027/": {
+  "sentAt": "2027-01-01T22:38:37.384Z",
+  "hash": "865e38cbe19f"
+ },
+ "https://news-views.in/jobs/nhm-barabanki-doctor-general-physician-emo-2027/": {
+  "sentAt": "2027-01-01T22:38:37.599Z",
+  "hash": "e3660d5bcd01"
+ },
+ "https://news-views.in/jobs/nitk-surathkal-principal-scientific-technical-officers-2027/": {
+  "sentAt": "2027-01-01T22:38:37.804Z",
+  "hash": "8c2ce783d238"
+ },
+ "https://news-views.in/jobs/pondicherry-university-controller-examinations-2027/": {
+  "sentAt": "2027-01-01T22:38:37.981Z",
+  "hash": "422b5e941996"
+ },
+ "https://news-views.in/jobs/vbspu-walkin-guest-lecturer-2027/": {
+  "sentAt": "2027-01-01T22:38:38.154Z",
+  "hash": "df30682098fd"
  }
 }
