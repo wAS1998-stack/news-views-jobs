@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-31",
   "tz": "PT",
-  "used": 111,
+  "used": 119,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -30270,5 +30270,37 @@
  "https://news-views.in/jobs/tafcofed-accountant-regional-project-lead-more-2026/": {
   "sentAt": "2026-12-31T23:03:11.825Z",
   "hash": "527d4e8ae76d"
+ },
+ "https://news-views.in/jobs/aycl-commercial-consultant-as-personal-assistant-2026/": {
+  "sentAt": "2027-01-01T01:15:20.713Z",
+  "hash": "23ae100f4a7d"
+ },
+ "https://news-views.in/jobs/cdpd-walkin-creche-worker-creche-helper-2026/": {
+  "sentAt": "2027-01-01T01:15:20.940Z",
+  "hash": "a43f40f97621"
+ },
+ "https://news-views.in/jobs/csir-ihbt-consultant-walkin-2026/": {
+  "sentAt": "2027-01-01T01:15:21.193Z",
+  "hash": "419de450380a"
+ },
+ "https://news-views.in/jobs/ibps-direct-2026/": {
+  "sentAt": "2027-01-01T01:15:21.454Z",
+  "hash": "69dd4157ee30"
+ },
+ "https://news-views.in/jobs/ibps-executive-secretary-2027/": {
+  "sentAt": "2027-01-01T01:15:21.702Z",
+  "hash": "92b79f6eaf69"
+ },
+ "https://news-views.in/jobs/iit-ropar-junior-research-fellow-computer-2026/": {
+  "sentAt": "2027-01-01T01:15:21.906Z",
+  "hash": "7df444f3dd69"
+ },
+ "https://news-views.in/jobs/nabcons-finance-accounts-expert-senior-consultant-2026/": {
+  "sentAt": "2027-01-01T01:15:22.135Z",
+  "hash": "2646b2395d4a"
+ },
+ "https://news-views.in/jobs/nabfid-senior-analyst-2026/": {
+  "sentAt": "2027-01-01T01:15:22.356Z",
+  "hash": "43b0e3d2bb3f"
  }
 }
