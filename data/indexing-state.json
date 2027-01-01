@@ -2,7 +2,7 @@
  "_day": {
   "date": "2026-12-31",
   "tz": "PT",
-  "used": 119,
+  "used": 124,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -30302,5 +30302,25 @@
  "https://news-views.in/jobs/nabfid-senior-analyst-2026/": {
   "sentAt": "2027-01-01T01:15:22.356Z",
   "hash": "43b0e3d2bb3f"
+ },
+ "https://news-views.in/jobs/actrec-junior-research-fellow-walk-2026/": {
+  "sentAt": "2027-01-01T03:55:55.626Z",
+  "hash": "ca5179faf4bd"
+ },
+ "https://news-views.in/jobs/iim-kozhikode-support-engineer-2026/": {
+  "sentAt": "2027-01-01T03:55:55.848Z",
+  "hash": "aafd0e35f7bb"
+ },
+ "https://news-views.in/jobs/rie-nellore-walkin-assistant-professor-assistant-2026/": {
+  "sentAt": "2027-01-01T03:55:56.077Z",
+  "hash": "bf9197ee0573"
+ },
+ "https://news-views.in/jobs/ripans-professor-associate-professor-more-2026/": {
+  "sentAt": "2027-01-01T03:55:56.313Z",
+  "hash": "42bb4c2cba9b"
+ },
+ "https://news-views.in/jobs/ukpsc-ae-je-assistant-engineer-junior-2027/": {
+  "sentAt": "2027-01-01T03:55:56.518Z",
+  "hash": "2e0f8face1db"
  }
 }
