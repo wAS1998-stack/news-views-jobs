@@ -1,6 +1,6 @@
 {
- "pages": "2027-01-01",
- "docs": "2026-12-26",
+ "pages": "2027-01-02",
+ "docs": "2027-01-02",
  "src": {
   "neet": {
    "u": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/02/202602231394640855.pdf",
@@ -35,7 +35,7 @@
      "k": "thumb"
     }
    ],
-   "ok": "2026-12-26"
+   "ok": "2027-01-02"
   },
   "jee-main": {
    "u": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf",
@@ -54,7 +54,7 @@
      "k": "cert"
     }
    ],
-   "ok": "2026-12-26"
+   "ok": "2027-01-02"
   },
   "cuet-ug": {
    "u": "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2026/01/202601031633478370.pdf",
@@ -77,12 +77,26 @@
      "k": "id"
     }
    ],
-   "ok": "2026-12-26"
+   "ok": "2027-01-02"
   },
   "cuet-pg": {
    "u": "https://nta.gov.in/cms/uploads/Information_Bulletion_of_CUET_PG_2027_e9d18801d9.pdf",
    "gone": 0,
-   "err": "The operation was aborted due to timeout | UND_ERR_SOCKET"
+   "has": [
+    {
+     "v": "10-200",
+     "k": "photo"
+    },
+    {
+     "v": "10-50",
+     "k": "sign"
+    },
+    {
+     "v": "50-300",
+     "k": "cert"
+    }
+   ],
+   "ok": "2027-01-02"
   },
   "ugc-net": {
    "u": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/20261016860019603.pdf",
@@ -101,7 +115,7 @@
      "k": "cert"
     }
    ],
-   "ok": "2026-12-26"
+   "ok": "2027-01-02"
   },
   "csir-net": {
    "u": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/10/202610071407707951.pdf",
@@ -128,7 +142,7 @@
      "k": ""
     }
    ],
-   "ok": "2026-12-26"
+   "ok": "2027-01-02"
   },
   "cmat": {
    "u": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf",
@@ -147,7 +161,7 @@
      "k": "cert"
     }
    ],
-   "ok": "2026-12-26"
+   "ok": "2027-01-02"
   },
   "neet-pg": {
    "u": "https://nbe.edu.in/IB/Image%20Upload%20Instructions.pdf",
@@ -182,7 +196,7 @@
      "k": "thumb"
     }
    ],
-   "ok": "2026-12-26"
+   "ok": "2027-01-02"
   },
   "gate": {
    "u": "https://gate2027.iitm.ac.in/photograph_and_signature",
@@ -213,7 +227,7 @@
      "k": "sign"
     }
    ],
-   "ok": "2026-12-26"
+   "ok": "2027-01-02"
   },
   "wbjee": {
    "u": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2026/03/202603101506582412.pdf",
@@ -236,7 +250,7 @@
      "k": ""
     }
    ],
-   "ok": "2026-12-26"
+   "ok": "2027-01-02"
   },
   "mht-cet": {
    "u": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/CET-IB-3-Years-LLB-_2026.pdf",
@@ -271,7 +285,8 @@
      "k": "sign"
     }
    ],
-   "ok": "2026-12-26"
+   "ok": "2026-12-26",
+   "err": "a page instead of the PDF"
   },
   "keam": {
    "u": "https://cee.kerala.gov.in/keamonline2026/pdf/howtoupload.pdf",
@@ -291,7 +306,7 @@
      "k": "sign"
     }
    ],
-   "ok": "2026-12-26"
+   "ok": "2027-01-02"
   },
   "ssc": {
    "u": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf",
@@ -364,7 +379,7 @@
      "k": "decl"
     }
    ],
-   "ok": "2026-12-26"
+   "ok": "2027-01-02"
   },
   "sbi": {
    "u": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
@@ -431,7 +446,7 @@
      "k": "decl"
     }
    ],
-   "ok": "2026-12-26"
+   "ok": "2027-01-02"
   },
   "rbi": {
    "u": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/DARODR04122026A37D848FD2444868BB31132061902C99.PDF",
@@ -490,7 +505,7 @@
      "k": "decl"
     }
    ],
-   "ok": "2026-12-26"
+   "ok": "2027-01-02"
   },
   "gds": {
    "u": "https://www.indiapost.gov.in/gdsonlineengagement/pdf/descriptive-notification.pdf",
@@ -517,7 +532,8 @@
      "k": "sign"
     }
    ],
-   "ok": "2026-12-26"
+   "ok": "2026-12-26",
+   "err": "The operation was aborted due to timeout | HTTP 503"
   },
   "isro": {
    "u": "https://www.isro.gov.in/media_isro/pdf/recruitmentNotice/2026/August/Bilingual_Advertisement_27082026.pdf",
@@ -556,7 +572,7 @@
      "k": "sign"
     }
    ],
-   "ok": "2026-12-26"
+   "ok": "2027-01-02"
   },
   "ctet": {
    "u": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf",
@@ -579,7 +595,7 @@
      "k": "sign"
     }
    ],
-   "ok": "2026-12-26"
+   "ok": "2027-01-02"
   },
   "bpsc": {
    "u": "https://bpsconline.bihar.gov.in/downloads/User_Manual.pdf",
@@ -590,7 +606,7 @@
      "k": "sign"
     }
    ],
-   "ok": "2026-12-26"
+   "ok": "2027-01-02"
   },
   "uppsc": {
    "u": "https://uppsc.up.nic.in/CMS/OTR_DOC/OTR_PHOTO_INSTRUCTION.pdf",
@@ -605,12 +621,12 @@
      "k": "photo"
     }
    ],
-   "ok": "2026-12-26"
+   "ok": "2027-01-02"
   },
   "upsssc": {
    "u": "http://upsssc.gov.in/GuidLineUploadPhoto.htm",
    "gone": 0,
-   "err": "UND_ERR_CONNECT_TIMEOUT | HTTP 522"
+   "err": "EAI_AGAIN | HTTP 530"
   },
   "rajasthan": {
    "u": "https://rssb.rajasthan.gov.in/storage/guideline_item/1634728462.pdf",
@@ -626,7 +642,7 @@
      "k": ""
     }
    ],
-   "ok": "2026-12-26"
+   "ok": "2027-01-02"
   },
   "ojas": {
    "u": "https://ojas.gujarat.gov.in/jobupload.aspx",
@@ -647,7 +663,7 @@
      "k": "photo"
     }
    ],
-   "ok": "2026-12-26"
+   "ok": "2027-01-02"
   },
   "jkssb": {
    "u": "https://jkssb.nic.in/Pdf/Advt_05OF2026_06072026.pdf",
@@ -662,7 +678,7 @@
      "k": "cert"
     }
    ],
-   "ok": "2026-12-26"
+   "ok": "2027-01-02"
   },
   "navodaya": {
    "u": "https://cbseitms.nic.in/2026/nvsxi_11/assets/pdf/FINAL_CLASS_XI_PROSPECTUS_2027.pdf",
@@ -673,7 +689,7 @@
      "k": ""
     }
    ],
-   "ok": "2026-12-26"
+   "ok": "2027-01-02"
   },
   "pan": {
    "u": "https://tin.tin.proteantech.in/pan/InstructionDSC.html",
@@ -700,7 +716,7 @@
      "k": "cert"
     }
    ],
-   "ok": "2026-12-26"
+   "ok": "2027-01-02"
   },
   "driving-licence": {
    "u": "https://sarathi.parivahan.gov.in/sarathiservice/pdf/PhotoSign.pdf",
@@ -727,7 +743,7 @@
      "k": ""
     }
    ],
-   "ok": "2026-12-26"
+   "ok": "2027-01-02"
   },
   "passport": {
    "u": "https://mportal.passportindia.gov.in/pdf/Guidelines_for_ICAO_Compliant_Photographs_for_Passport_Applications.pdf",
@@ -738,7 +754,7 @@
      "k": "photo"
     }
    ],
-   "ok": "2026-12-26"
+   "ok": "2027-01-02"
   }
  },
  "new": {},
