@@ -1,5 +1,32 @@
 [
   {
+    "id": "ssc-cancellation-notice-for-canteen-attendant-and-assistant-halwai-cum-cook-post",
+    "type": "exam-date",
+    "title": "SSC Cancellation Notice for Canteen Attendant and Assistant Halwai-cum-Cook Posts 2026",
+    "organization": "Staff Selection Commission",
+    "org_short": "SSC",
+    "exam_name": "Selection Post Examination, Phase-XIV",
+    "date": "2027-01-02",
+    "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/cancellation_notice_RHQ2026_01012027.pdf",
+    "official_link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/cancellation_notice_RHQ2026_01012027.pdf",
+    "official_website": "https://ssc.gov.in/",
+    "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/cancellation_notice_RHQ2026_01012027.pdf",
+    "via": "official",
+    "summary": "The Staff Selection Commission has released a cancellation notice for the posts of Canteen Attendant and Assistant Halwai-cum-Cook under the Selection Post Examination, Phase-XIV of 2026. For more details, refer to the provided notice link.",
+    "steps": [
+      "Visit ssc.gov.in.",
+      "Navigate to the 'Notices' section.",
+      "Look for the cancellation notice related to the Selection Post Examination, Phase-XIV.",
+      "Click on the link to view or download the notice.",
+      "Read the details regarding the cancellation of the posts."
+    ],
+    "details": [
+      "Following this cancellation notice, the respective posts will no longer be available for recruitment. Candidates who applied for these positions should consider alternative opportunities.",
+      "For any further updates or inquiries, candidates are advised to regularly check the official SSC website."
+    ],
+    "enriched": "2027-01-02"
+  },
+  {
     "id": "gbocwwb-light-vehicle-driver-result-2027-out-download-goa-marklist-pdf",
     "type": "result",
     "title": "GBOCWWB Light Vehicle Driver Result 2027 Out - Download Goa Marklist PDF",
@@ -22163,30 +22190,5 @@
     "official_link": "https://cdn.digialm.com/EForms/configuredHtml/852/102849/R4GjKCybZNIpEdP46C/login.html",
     "official_website": "https://ossc.gov.in/",
     "source": "https://www.freejobalert.com/articles/ossc-cgl-specialist-answer-key-2026-3088864"
-  },
-  {
-    "id": "rpsc-1st-grade-final-result-2026-released-subject-wise-merit-list-cut-",
-    "type": "result",
-    "title": "RPSC 1st Grade Final Result 2026 Released - Subject-Wise Merit List & Cut Off",
-    "organization": "Rajasthan Public Service Commission",
-    "org_short": "RPSC",
-    "date": "2026-12-09",
-    "link": "https://rpsc.rajasthan.gov.in/news",
-    "summary": "The Rajasthan Public Service Commission has released the RPSC 1st Grade Final Result 2026 for the School Lecturer and Coach Recruitment 2025. Candidates can download the subject-wise final merit lists, reserve lists, and category-wise cut-off marks through the official website.",
-    "exam_name": "RPSC 1st Grade Final Result 2026",
-    "event_date": "2026-12-08",
-    "steps": [
-      "Visit the official website at rpsc.rajasthan.gov.in",
-      "Navigate to the news section for RPSC 1st Grade Final Result 2026",
-      "Download the subject-wise merit list PDFs",
-      "For individual marks, use the result search facility with your Roll Number and Date of Birth"
-    ],
-    "details": [
-      "Candidates can search for their roll numbers in the respective merit list PDFs. The final selection lists, including main selection and reserve lists, have been published along with category-wise cut-off marks.",
-      "Next, candidates are advised to check their individual examination marks using the designated result search feature on the RPSC website."
-    ],
-    "official_link": "https://rpsc.rajasthan.gov.in/news",
-    "official_website": "https://rpsc.rajasthan.gov.in/",
-    "source": "https://www.freejobalert.com/articles/rpsc-1st-grade-final-result-2026-3088868"
   }
 ]
