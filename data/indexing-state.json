@@ -2,7 +2,7 @@
  "_day": {
   "date": "2027-01-02",
   "tz": "PT",
-  "used": 18,
+  "used": 32,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -29604,8 +29604,8 @@
   "hash": "99dcc897367a"
  },
  "https://news-views.in/jobs/niper-ahmedabad-research-associate-iii-2026/": {
-  "sentAt": "2026-12-30T15:04:37.227Z",
-  "hash": "4203e1b93949"
+  "sentAt": "2027-01-02T14:02:20.816Z",
+  "hash": "35e9fa6a4979"
  },
  "https://news-views.in/jobs/pgich-chief-nursing-officer-nursing-superintendent-2026/": {
   "sentAt": "2026-12-30T15:04:37.419Z",
@@ -29740,8 +29740,8 @@
   "hash": "d060d0a01eda"
  },
  "https://news-views.in/jobs/osssc-junior-assistant-2026/": {
-  "sentAt": "2026-12-30T21:50:12.035Z",
-  "hash": "2cb1385cf415"
+  "sentAt": "2027-01-02T14:02:20.455Z",
+  "hash": "8f86febd1bbc"
  },
  "https://news-views.in/jobs/raiganj-university-junior-research-fellow-2026/": {
   "sentAt": "2026-12-30T21:50:12.226Z",
@@ -29772,8 +29772,8 @@
   "hash": "89ca2fce478f"
  },
  "https://news-views.in/jobs/osssc-pharmacy-officer-2026/": {
-  "sentAt": "2026-12-31T00:22:58.382Z",
-  "hash": "32b757455a51"
+  "sentAt": "2027-01-02T14:02:20.637Z",
+  "hash": "ed05c39d07cd"
  },
  "https://news-views.in/jobs/iiit-hyderabad-assistant-manager-student-residences-2026/": {
   "sentAt": "2026-12-31T02:25:18.975Z",
@@ -31020,8 +31020,8 @@
   "hash": "d7108aea3759"
  },
  "https://news-views.in/jobs/jipmer-project-associate-project-research-scientist-2027/": {
-  "sentAt": "2027-01-02T11:20:33.343Z",
-  "hash": "4ce8da096622"
+  "sentAt": "2027-01-02T14:02:20.278Z",
+  "hash": "8a77c1cc7ca6"
  },
  "https://news-views.in/jobs/mamc-walkin-laboratory-technician-scientist-c-2027/": {
   "sentAt": "2027-01-02T11:20:33.543Z",
@@ -31050,5 +31050,45 @@
  "https://news-views.in/jobs/drdl-consultant-2027/": {
   "sentAt": "2027-01-02T12:01:23.789Z",
   "hash": "3907a2bc394e"
+ },
+ "https://news-views.in/jobs/aiims-bibinagar-yoga-spokesperson-2027/": {
+  "sentAt": "2027-01-02T14:02:18.243Z",
+  "hash": "078ef6fc3a98"
+ },
+ "https://news-views.in/jobs/cdm-pho-peer-supporter-walkin-2027/": {
+  "sentAt": "2027-01-02T14:02:18.481Z",
+  "hash": "1f48482f6e57"
+ },
+ "https://news-views.in/jobs/csvtu-walkin-assistant-professor-lecturer-2026/": {
+  "sentAt": "2027-01-02T14:02:18.677Z",
+  "hash": "809fe9211c8a"
+ },
+ "https://news-views.in/jobs/district-programme-officer-icds-prayagraj-anganwadi-2027/": {
+  "sentAt": "2027-01-02T14:02:18.904Z",
+  "hash": "79b1bfdd466c"
+ },
+ "https://news-views.in/jobs/icds-kaushambi-anganwadi-sahayika-2027/": {
+  "sentAt": "2027-01-02T14:02:19.136Z",
+  "hash": "7b6b65cffb54"
+ },
+ "https://news-views.in/jobs/pjtau-teaching-associate-walkin-2027/": {
+  "sentAt": "2027-01-02T14:02:19.325Z",
+  "hash": "2348b2f644b2"
+ },
+ "https://news-views.in/jobs/punjab-master-cadre-out-2027/": {
+  "sentAt": "2027-01-02T14:02:19.554Z",
+  "hash": "9f5747d653c5"
+ },
+ "https://news-views.in/jobs/sjhifm-research-assistant-research-coordinator-2027/": {
+  "sentAt": "2027-01-02T14:02:19.735Z",
+  "hash": "42d74321729e"
+ },
+ "https://news-views.in/jobs/south-eastern-railway-act-apprentice-2027/": {
+  "sentAt": "2027-01-02T14:02:19.915Z",
+  "hash": "021b312e5db3"
+ },
+ "https://news-views.in/jobs/upsssc-lower-pcs-from-january-2027/": {
+  "sentAt": "2027-01-02T14:02:20.097Z",
+  "hash": "fc83dcf39bdc"
  }
 }

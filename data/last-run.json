@@ -267,7 +267,7 @@
     "log": []
   },
   "notify": {
-    "at": "2027-01-02T12:01:22.627Z",
+    "at": "2027-01-02T14:02:17.232Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -278,24 +278,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2027-01-02T12:01:23.916Z",
+    "at": "2027-01-02T14:02:20.942Z",
     "ok": true,
-    "submitted": 2,
+    "submitted": 14,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 18,
+    "usedToday": 32,
     "log": [
-      "Indexing API: 2 to send (2 updated, 0 deleted); 16/200 used in Google's day 2027-01-02 (Pacific).",
-      "Indexing API: sent 2."
+      "Indexing API: 14 to send (14 updated, 0 deleted); 18/200 used in Google's day 2027-01-02 (Pacific).",
+      "Indexing API: sent 14."
     ]
   },
   "push": {
-    "at": "2027-01-02T12:01:47.873Z",
+    "at": "2027-01-02T14:03:47.904Z",
     "ok": true,
-    "sent": 16,
+    "sent": 112,
     "log": [
-      "push-notify: 16 sent\n  job aau-it-expert-walkin-2026 en ['s-assam' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job aau-it-expert-walkin-2026 en ['s-assam' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job aau-it-expert-walkin-2026 hi ['s-assam' in topic"
+      "push-notify: 112 sent\n  job punjab-master-cadre-out-2027 en ['s-punjab' in topics && 'q-graduate' in topics && 'l-en' in topics]: ok\n  job punjab-master-cadre-out-2027 hi ['s-punjab' in topics && 'q-graduate' in topics && 'l-hi' in topics]: ok\n  job csvtu-walkin-assistant-professor-lecturer-2026 en "
     ]
   },
   "gsc": {
