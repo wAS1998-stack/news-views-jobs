@@ -2,7 +2,7 @@
  "_day": {
   "date": "2027-01-02",
   "tz": "PT",
-  "used": 16,
+  "used": 18,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -31042,5 +31042,13 @@
  "https://news-views.in/jobs/ujvnl-diploma-apprentice-2027/": {
   "sentAt": "2027-01-02T11:20:34.448Z",
   "hash": "8834660ac36b"
+ },
+ "https://news-views.in/jobs/aau-it-expert-walkin-2026/": {
+  "sentAt": "2027-01-02T12:01:23.573Z",
+  "hash": "86cde8b1fced"
+ },
+ "https://news-views.in/jobs/drdl-consultant-2027/": {
+  "sentAt": "2027-01-02T12:01:23.789Z",
+  "hash": "3907a2bc394e"
  }
 }
