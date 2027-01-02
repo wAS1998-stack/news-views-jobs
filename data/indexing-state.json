@@ -2,7 +2,7 @@
  "_day": {
   "date": "2027-01-02",
   "tz": "PT",
-  "used": 3,
+  "used": 16,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -30990,5 +30990,57 @@
  "https://news-views.in/jobs/upsssc-assistant-deputy-controller-advt-1-2027/": {
   "sentAt": "2027-01-02T08:44:01.892Z",
   "hash": "6058e5089920"
+ },
+ "https://news-views.in/jobs/aiims-jodhpur-research-officer-yoga-therapist-2027/": {
+  "sentAt": "2027-01-02T11:20:31.691Z",
+  "hash": "e8f197038eb1"
+ },
+ "https://news-views.in/jobs/dhs-tirupathur-yoga-naturopathy-consultant-2027/": {
+  "sentAt": "2027-01-02T11:20:31.950Z",
+  "hash": "b7ebd288f526"
+ },
+ "https://news-views.in/jobs/district-forest-office-ranipet-intern-naturalist-2027/": {
+  "sentAt": "2027-01-02T11:20:32.206Z",
+  "hash": "87eef46947d7"
+ },
+ "https://news-views.in/jobs/district-health-society-tirupathur-yoga-naturopathy-2027/": {
+  "sentAt": "2027-01-02T11:20:32.466Z",
+  "hash": "556de33a8e1c"
+ },
+ "https://news-views.in/jobs/esic-hospital-kota-walkin-specialist-senior-2027/": {
+  "sentAt": "2027-01-02T11:20:32.706Z",
+  "hash": "5a3be4c04887"
+ },
+ "https://news-views.in/jobs/hbch-rc-muzaffarpur-walkin-mts-nurse-2027/": {
+  "sentAt": "2027-01-02T11:20:32.931Z",
+  "hash": "25c1fe4e37ea"
+ },
+ "https://news-views.in/jobs/ilbs-senior-research-fellow-2027/": {
+  "sentAt": "2027-01-02T11:20:33.136Z",
+  "hash": "d7108aea3759"
+ },
+ "https://news-views.in/jobs/jipmer-project-associate-project-research-scientist-2027/": {
+  "sentAt": "2027-01-02T11:20:33.343Z",
+  "hash": "4ce8da096622"
+ },
+ "https://news-views.in/jobs/mamc-walkin-laboratory-technician-scientist-c-2027/": {
+  "sentAt": "2027-01-02T11:20:33.543Z",
+  "hash": "eca5366bc84f"
+ },
+ "https://news-views.in/jobs/nabfid-officers-2027/": {
+  "sentAt": "2027-01-02T11:20:33.773Z",
+  "hash": "23f81645e615"
+ },
+ "https://news-views.in/jobs/spa-delhi-consultant-engineer-2027/": {
+  "sentAt": "2027-01-02T11:20:34.018Z",
+  "hash": "f1ecca194521"
+ },
+ "https://news-views.in/jobs/tmc-hbch-varanasi-senior-resident-medical-2027/": {
+  "sentAt": "2027-01-02T11:20:34.228Z",
+  "hash": "4d1bd510c722"
+ },
+ "https://news-views.in/jobs/ujvnl-diploma-apprentice-2027/": {
+  "sentAt": "2027-01-02T11:20:34.448Z",
+  "hash": "8834660ac36b"
  }
 }
