@@ -1,8 +1,8 @@
 {
  "_day": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "tz": "PT",
-  "used": 152,
+  "used": 3,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -30978,5 +30978,17 @@
  "https://news-views.in/jobs/upsssc-assistant-deputy-controller-2027/": {
   "sentAt": "2027-01-02T07:52:55.817Z",
   "hash": "06fcf47c2ae9"
+ },
+ "https://news-views.in/jobs/dlsa-karwar-para-legal-volunteers-2026/": {
+  "sentAt": "2027-01-02T08:44:01.475Z",
+  "hash": "d8679b3b25b1"
+ },
+ "https://news-views.in/jobs/rvskvv-stenographer-peon-chaukidar-more-2026/": {
+  "sentAt": "2027-01-02T08:44:01.691Z",
+  "hash": "d468e5e19502"
+ },
+ "https://news-views.in/jobs/upsssc-assistant-deputy-controller-advt-1-2027/": {
+  "sentAt": "2027-01-02T08:44:01.892Z",
+  "hash": "6058e5089920"
  }
 }
