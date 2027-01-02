@@ -2,7 +2,7 @@
  "_day": {
   "date": "2027-01-01",
   "tz": "PT",
-  "used": 132,
+  "used": 139,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -30898,5 +30898,33 @@
  "https://news-views.in/jobs/vbspu-walkin-guest-lecturer-2027/": {
   "sentAt": "2027-01-01T22:38:38.154Z",
   "hash": "df30682098fd"
+ },
+ "https://news-views.in/jobs/iim-mumbai-research-associate-centre-excellence-2026/": {
+  "sentAt": "2027-01-02T01:22:12.384Z",
+  "hash": "670cd96dd6f4"
+ },
+ "https://news-views.in/jobs/iit-indore-sic-technical-supervisor-other-2026/": {
+  "sentAt": "2027-01-02T01:22:12.662Z",
+  "hash": "a4740b803e1f"
+ },
+ "https://news-views.in/jobs/rlda-general-manager-manager-more-2026/": {
+  "sentAt": "2027-01-02T01:22:12.889Z",
+  "hash": "c5098b34e189"
+ },
+ "https://news-views.in/jobs/simdega-district-superintendent-2026/": {
+  "sentAt": "2027-01-02T01:22:13.137Z",
+  "hash": "a38a0ed1fc82"
+ },
+ "https://news-views.in/jobs/sofed-accountant-assistant-resort-manager-more-2026/": {
+  "sentAt": "2027-01-02T01:22:13.420Z",
+  "hash": "98d958db3545"
+ },
+ "https://news-views.in/jobs/thsti-project-manager-clinical-development-services-2026/": {
+  "sentAt": "2027-01-02T01:22:13.657Z",
+  "hash": "77893b5938d4"
+ },
+ "https://news-views.in/jobs/thsti-walkin-project-associate-project-associate-2026/": {
+  "sentAt": "2027-01-02T01:22:13.928Z",
+  "hash": "f7f1f56d30d7"
  }
 }
