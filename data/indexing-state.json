@@ -2,7 +2,7 @@
  "_day": {
   "date": "2027-01-01",
   "tz": "PT",
-  "used": 142,
+  "used": 152,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -30938,5 +30938,45 @@
  "https://news-views.in/jobs/swr-instrument-harmonium-player-light-vocal-2027/": {
   "sentAt": "2027-01-02T05:51:12.894Z",
   "hash": "d24ffbf1f176"
+ },
+ "https://news-views.in/jobs/cbmr-project-research-scientist-i-non-2027/": {
+  "sentAt": "2027-01-02T07:52:53.597Z",
+  "hash": "3acd80399672"
+ },
+ "https://news-views.in/jobs/csauk-assistant-professor-2027/": {
+  "sentAt": "2027-01-02T07:52:53.857Z",
+  "hash": "5ac89248617c"
+ },
+ "https://news-views.in/jobs/csauk-assistant-professor-advt-19-2027/": {
+  "sentAt": "2027-01-02T07:52:54.096Z",
+  "hash": "aab0c8649cb4"
+ },
+ "https://news-views.in/jobs/epi-senior-manager-manager-2027/": {
+  "sentAt": "2027-01-02T07:52:54.400Z",
+  "hash": "7bf5507b2597"
+ },
+ "https://news-views.in/jobs/gtdc-lower-division-clerk-2027/": {
+  "sentAt": "2027-01-02T07:52:54.653Z",
+  "hash": "16a7e25317e4"
+ },
+ "https://news-views.in/jobs/kgmu-project-research-scientist-project-technical-advt-1557-26-2026/": {
+  "sentAt": "2027-01-02T07:52:54.867Z",
+  "hash": "0c62dbecf505"
+ },
+ "https://news-views.in/jobs/railtel-cloud-administrator-storage-backup-2027/": {
+  "sentAt": "2027-01-02T07:52:55.109Z",
+  "hash": "bf75c40daa4a"
+ },
+ "https://news-views.in/jobs/tmc-senior-resident-radio-diagnosis-walkin-2026/": {
+  "sentAt": "2027-01-02T07:52:55.322Z",
+  "hash": "aab096018366"
+ },
+ "https://news-views.in/jobs/uas-dharwad-project-assistant-biotechnology-walkin-2026/": {
+  "sentAt": "2027-01-02T07:52:55.578Z",
+  "hash": "969dca824eb3"
+ },
+ "https://news-views.in/jobs/upsssc-assistant-deputy-controller-2027/": {
+  "sentAt": "2027-01-02T07:52:55.817Z",
+  "hash": "06fcf47c2ae9"
  }
 }

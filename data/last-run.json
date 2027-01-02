@@ -238,7 +238,7 @@
     "log": []
   },
   "notify": {
-    "at": "2027-01-02T05:51:11.218Z",
+    "at": "2027-01-02T07:52:52.397Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -249,24 +249,24 @@
     ]
   },
   "indexing-api": {
-    "at": "2027-01-02T05:51:13.022Z",
+    "at": "2027-01-02T07:52:55.946Z",
     "ok": true,
-    "submitted": 3,
+    "submitted": 10,
     "failed": 0,
     "limited": false,
     "kept": 4,
-    "usedToday": 142,
+    "usedToday": 152,
     "log": [
-      "Indexing API: 3 to send (3 updated, 0 deleted); 139/200 used in Google's day 2027-01-01 (Pacific).",
-      "Indexing API: sent 3."
+      "Indexing API: 10 to send (10 updated, 0 deleted); 142/200 used in Google's day 2027-01-01 (Pacific).",
+      "Indexing API: sent 10."
     ]
   },
   "push": {
-    "at": "2027-01-02T05:51:55.973Z",
+    "at": "2027-01-02T07:53:40.393Z",
     "ok": true,
-    "sent": 64,
+    "sent": 42,
     "log": [
-      "push-notify: 64 sent\n  job hssc-si-out-sub-inspector-2027 en [('s-haryana' in topics || 's-any' in topics) && 'q-10th-pass' in topics && 'l-en' in topics]: ok\n  job hssc-si-out-sub-inspector-2027 hi [('s-haryana' in topics || 's-any' in topics) && 'q-10th-pass' in topics && 'l-hi' in topics]: ok\n  j"
+      "push-notify: 42 sent\n  job gtdc-lower-division-clerk-2027 en ['s-goa' in topics && 'q-12th-pass' in topics && 'l-en' in topics]: ok\n  job gtdc-lower-division-clerk-2027 en ['s-goa' in topics && 'q-engineering-diploma' in topics && 'l-en' in topics]: ok\n  job gtdc-lower-division-clerk-2027 hi ['s-goa"
     ]
   },
   "gsc": {
