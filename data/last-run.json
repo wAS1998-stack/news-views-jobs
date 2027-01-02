@@ -236,7 +236,7 @@
     "log": []
   },
   "notify": {
-    "at": "2027-01-02T01:22:11.425Z",
+    "at": "2027-01-02T03:48:37.184Z",
     "ok": true,
     "websub": 204,
     "sitemap-latest.xml": 204,
@@ -247,25 +247,23 @@
     ]
   },
   "indexing-api": {
-    "at": "2027-01-02T01:22:14.055Z",
+    "at": "2027-01-02T03:48:37.798Z",
     "ok": true,
-    "submitted": 7,
-    "failed": 0,
-    "limited": false,
-    "kept": 4,
+    "submitted": 0,
+    "budgetLeft": 61,
     "usedToday": 139,
+    "kept": 4,
+    "quotaDay": "2027-01-01",
     "log": [
-      "Indexing API: 7 to send (7 updated, 0 deleted); 132/200 used in Google's day 2027-01-01 (Pacific).",
-      "Indexing API: sent 7."
+      "Indexing API: 0 to send (0 updated, 0 deleted); 139/200 used in Google's day 2027-01-01 (Pacific)."
     ]
   },
   "push": {
-    "at": "2027-01-02T01:22:44.018Z",
+    "at": "2027-01-02T03:49:13.979Z",
     "ok": true,
-    "sent": 0,
-    "quiet": true,
+    "sent": 126,
     "log": [
-      "push-notify: nothing new to send (quiet hours)."
+      "push-notify: 126 sent\n  job district-programme-officer-icds-mau-anganwadi-2026 en [('s-uttar-pradesh' in topics || 's-any' in topics) && 'q-12th-pass' in topics && 'l-en' in topics]: ok\n  job district-programme-officer-icds-mau-anganwadi-2026 hi [('s-uttar-pradesh' in topics || 's-any' in topics) &&"
     ]
   },
   "gsc": {
