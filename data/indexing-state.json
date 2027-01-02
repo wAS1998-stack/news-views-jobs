@@ -2,7 +2,7 @@
  "_day": {
   "date": "2027-01-01",
   "tz": "PT",
-  "used": 139,
+  "used": 142,
   "drained": 0
  },
  "https://news-views.in/jobs/conservator-forest-plantation-research-evaluation-advt-2-27-2026/": {
@@ -30926,5 +30926,17 @@
  "https://news-views.in/jobs/thsti-walkin-project-associate-project-associate-2026/": {
   "sentAt": "2027-01-02T01:22:13.928Z",
   "hash": "f7f1f56d30d7"
+ },
+ "https://news-views.in/jobs/hssc-si-out-sub-inspector-2027/": {
+  "sentAt": "2027-01-02T05:51:12.432Z",
+  "hash": "be22339a2899"
+ },
+ "https://news-views.in/jobs/nci-jhajjar-project-technical-support-iii-2027/": {
+  "sentAt": "2027-01-02T05:51:12.661Z",
+  "hash": "f96cbfc46388"
+ },
+ "https://news-views.in/jobs/swr-instrument-harmonium-player-light-vocal-2027/": {
+  "sentAt": "2027-01-02T05:51:12.894Z",
+  "hash": "d24ffbf1f176"
  }
 }
