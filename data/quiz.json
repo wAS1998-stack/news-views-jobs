@@ -1,5 +1,123 @@
 [
   {
+    "id": "current-affairs-quiz-2027-01-02",
+    "date": "2027-01-02",
+    "digest_id": "current-affairs-2027-01-02",
+    "title": "Current Affairs Quiz 2 January 2027",
+    "questions": [
+      {
+        "q": "What significant event did the President of India participate in as part of New Year celebrations?",
+        "options": [
+          "Skill development training program",
+          "Review of National Games",
+          "Cheetah cub birth announcement",
+          "Engagements in Rairangpur, Odisha"
+        ],
+        "answer": 3,
+        "why": "The article mentions the President's participation in programs in Rairangpur, Odisha."
+      },
+      {
+        "q": "Who reviewed the preparations for the upcoming National Games?",
+        "options": [
+          "Union Sports Minister Dr. Mansukh Mandaviya",
+          "The President of India",
+          "Union Minister Dr. Virendra Kumar",
+          "Prime Minister Narendra Modi"
+        ],
+        "answer": 0,
+        "why": "The review was conducted by Union Sports Minister Dr. Mansukh Mandaviya and Meghalaya Chief Minister Conrad K. Sangma."
+      },
+      {
+        "q": "How much was settled in pending dividend payments by IEPFA?",
+        "options": [
+          "₹188 crores",
+          "₹150 crores",
+          "₹200 crores",
+          "₹250 crores"
+        ],
+        "answer": 0,
+        "why": "The article states that IEPFA has settled pending dividend payments amounting to ₹188 crores."
+      },
+      {
+        "q": "What aspect of government initiatives is highlighted regarding Scheduled Caste youth in Kerala?",
+        "options": [
+          "Increased literacy rate",
+          "Skill development training programs",
+          "Job placements",
+          "Health care improvements"
+        ],
+        "answer": 1,
+        "why": "The article notes that 428 Scheduled Caste youth have been enrolled in skill development training programs in Kerala."
+      },
+      {
+        "q": "Which country did Prime Minister Narendra Modi thank for New Year wishes?",
+        "options": [
+          "Bangladesh",
+          "Pakistan",
+          "Nepal",
+          "Sri Lanka"
+        ],
+        "answer": 0,
+        "why": "The article mentions that Prime Minister Modi thanked Bangladeshi Prime Minister Tariq Rahman."
+      },
+      {
+        "q": "What is the aim of the proposed amendments in third-party motor insurance?",
+        "options": [
+          "To increase premium rates",
+          "To eliminate insurance",
+          "To reduce claims",
+          "To reward responsible driving"
+        ],
+        "answer": 3,
+        "why": "The proposed amendments aim to reward responsible driving and enhance road safety."
+      },
+      {
+        "q": "What did Union Minister Dr. Virendra Kumar emphasize for sanitation workers?",
+        "options": [
+          "Job security",
+          "Health benefits",
+          "Higher wages",
+          "Safety and dignity"
+        ],
+        "answer": 3,
+        "why": "The article highlights Dr. Kumar's emphasis on safety, dignity, and empowerment of sanitation workers."
+      },
+      {
+        "q": "What significant event related to wildlife conservation was reported in Kuno National Park?",
+        "options": [
+          "Increase in tiger population",
+          "Birth of five cubs",
+          "New species introduced",
+          "Decrease in habitat loss"
+        ],
+        "answer": 1,
+        "why": "The birth of five cheetah cubs was reported as increasing India's cheetah population."
+      },
+      {
+        "q": "By how much did coal dispatches increase in December 2026?",
+        "options": [
+          "12.34%",
+          "16.46%",
+          "20.56%",
+          "15.75%"
+        ],
+        "answer": 1,
+        "why": "Coal dispatches saw an increase of 16.46% in December 2026."
+      },
+      {
+        "q": "Until when has the customs duty exemption on cotton imports been extended?",
+        "options": [
+          "March 31, 2027",
+          "December 31, 2027",
+          "June 30, 2027",
+          "May 31, 2027"
+        ],
+        "answer": 2,
+        "why": "The government has extended the customs duty exemption on cotton imports until June 30, 2027."
+      }
+    ]
+  },
+  {
     "id": "current-affairs-quiz-2026-12-29",
     "date": "2026-12-29",
     "digest_id": "current-affairs-2026-12-29",
