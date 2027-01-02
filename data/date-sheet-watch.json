@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T01:45:17.575Z",
+ "at": "2027-01-02T13:22:04.143Z",
  "news": {},
  "out": {},
  "seen": {
@@ -16,5 +16,8 @@
    "examination time table-2027.pdf"
   ]
  },
- "log": []
+ "log": [
+  "cbse: headlines not read (HTTP 429)",
+  "up-board: headlines not read (HTTP 429)"
+ ]
 }
